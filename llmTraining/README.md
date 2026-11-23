@@ -89,8 +89,35 @@ llmTraining/.venv-gguf/bin/python llmTraining/.llama.cpp/convert_hf_to_gguf.py $
     --outfile $G/uw-tw-qwen3-1.7b-d3-bf16.gguf
 llama-quantize $G/uw-tw-qwen3-1.7b-d3-bf16.gguf $G/uw-tw-qwen3-1.7b-d3-Q8_0.gguf Q8_0
 llama-quantize $G/uw-tw-qwen3-1.7b-d3-bf16.gguf $G/uw-tw-qwen3-1.7b-d3-Q4_K_M.gguf Q4_K_M
+llama-quantize $G/uw-tw-qwen3-1.7b-d3-bf16.gguf $G/uw-tw-qwen3-1.7b-d3-Q5_K_M.gguf Q5_K_M   # released
 ```
 
 Copy the `.gguf` files into a folder under LM Studio's models folder; it lists them as
 `uw-tw-qwen3-1.7b-d3@q8_0` / `@q4_k_m` and runs them with its llama.cpp engine. Score them with
 Step 6 of the plan before publishing.
+
+## Release
+
+The chosen model is D3 (`lora-r16-d3.yaml`): MLX 5-bit for Mac, GGUF Q5_K_M for Windows and Linux.
+Its small companion is D3's recipe on Qwen3-0.6B (`lora-r16-d3-0.6b.yaml`): MLX 6-bit and GGUF Q6_K.
+`llmTraining/make_release.sh` assembles `outputs/release/` from those builds with the model card
+(`llmTraining/model-card/README.md`) and the Apache 2.0 `LICENSE`, and prints the upload commands in
+its header. Finish the card's TODOs (attribution, CC BY-SA version, repository names) first.
+
+`compare/` holds the scripts that compare models on held-out files (`by-project.js`,
+`compare-heldout.js`, `by-category.js`, `mcnemar.js`, `mcnemar-cat.js`); each says how to run it in
+its first lines.
+
+`npm run sync:llm-training` copies `llmTraining`, `llmTrainingData` and `llm-eval-results` to the
+external drive (without the virtual environments and the llama.cpp source).
+
+## Rebuilding the released model's data
+
+The exporter drops checks the algorithm answers with certainty, using the saved algorithm results in
+`llmTrainingData/results/` and `ALGORITHM_CERTAIN_CONFIDENCE`. Both changed with the algorithm
+calibration (`plans/algorithm-confidence.md`, 2026-11-21): the released D3 model was trained on data
+built from the old results (backed up in `llmTrainingData/results-before-calibration/`) with the old
+cutoff 100. Built today, the same recipe gives 11,068 training examples instead of 10,265 (7,070 the same;
+`llmTrainingData/finetune-d3-calibrated`). To rebuild the original data, check out the commit before the
+calibration (`5fd445b`) and use the backed-up results as `llmTrainingData/results/`. The model was not
+retrained: with the new algorithm and cutoff 95 the app's top-1 with it is as before (Step 6).

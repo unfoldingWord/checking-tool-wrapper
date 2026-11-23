@@ -2,9 +2,11 @@
 import { ALGORITHM } from '../src/common/constants';
 import {
   buildTranslationOptionsPrompt,
+  capConfidenceWithoutHistory,
   getBestSelections,
   getBestTWordSelectionWithConfidenceFromLlm,
   getExtraParams,
+  LLM_NO_HISTORY_MAX_CONFIDENCE,
   parseLlmSelectionOptions,
   queryAiAPI,
 } from '../src/utils/checkingSuggestionsUtils';
@@ -351,7 +353,9 @@ describe('AI extra request params', () => {
   });
 
   test('direct request merges extra params, which cannot replace model, stream or messages', async () => {
-    global.fetch = jest.fn().mockResolvedValue({ ok: false, status: 500, text: () => Promise.resolve('error') });
+    global.fetch = jest.fn().mockResolvedValue({
+      ok: false, status: 500, text: () => Promise.resolve('error'),
+    });
 
     await expect(queryAiAPI('question', {
       baseUrl: 'http://localhost:1234',
@@ -419,7 +423,7 @@ describe('getBestSelections with AI and a certain algorithm answer', () => {
         model: ALGORITHM, elapsedStr: '0', algorithmFirst: true,
         bestSelections: [{ selections: [{ text: 'la', occurrence: 1 }, { text: 'iglesia', occurrence: 1 }], confidence: 100 }],
       },
-      { model: 'test-model', bestSelections: [{ selections: [{ text: 'Roma', occurrence: 1 }], confidence: 95 }] },
+      { model: 'test-model', bestSelections: [{ selections: [{ text: 'Roma', occurrence: 1 }], confidence: LLM_NO_HISTORY_MAX_CONFIDENCE }] }, // no history: capped
     ]);
   });
 
@@ -439,13 +443,11 @@ describe('getBestSelections with AI and a certain algorithm answer', () => {
 
     expect(query).toHaveBeenCalledTimes(1);
     expect(results[0].algorithmFirst).toBeUndefined();
-    expect(results[0]).toMatchObject({
-      model: 'test-model', bestSelections: [{ selections: [{ text: 'iglesia', occurrence: 1 }], confidence: 90 }],
-    });
+    expect(results[0]).toMatchObject({ model: 'test-model', bestSelections: [{ selections: [{ text: 'iglesia', occurrence: 1 }], confidence: 90 }] });
   });
 
   test.each([
-    ['used when the top option reaches it', 80, true],
+    ['used when the top option reaches it', 50, true], // the related-key option scores in the 50s
     ['the default when not a number', '80', false],
   ])('algorithmCertainConfidence is %s', async (_, algorithmCertainConfidence, algorithmFirst) => {
     const query = jest.fn().mockResolvedValue({ replyText: '"iglesia",90', actualModel: 'test-model' });
@@ -467,8 +469,48 @@ describe('getBestSelections with AI and a certain algorithm answer', () => {
     expect(!!results[0].algorithmFirst).toBe(algorithmFirst);
 
     if (algorithmFirst) {
-      expect(results[0].bestSelections[0].confidence).toBeGreaterThanOrEqual(80);
+      expect(results[0].bestSelections[0].confidence).toBeGreaterThanOrEqual(50);
       expect(results[0].bestSelections[0].confidence).toBeLessThan(100);
     }
+  });
+});
+
+describe('AI confidence without history (N5)', () => {
+  const job = selections => ({
+    verseText: 'Pablo saludó a la iglesia',
+    llmQueryUrl: 'http://localhost:1234',
+    targetLanguageDetails: { id: 'es-419' },
+    alignedGLText: 'church',
+    gatewayLanguageCode: 'en',
+    selectionsData: { selections },
+  });
+
+  afterEach(() => {
+    delete window.AiAPIs;
+  });
+
+  test(`is capped at ${LLM_NO_HISTORY_MAX_CONFIDENCE} with no history, keeping the order`, async () => {
+    window.AiAPIs = { query: jest.fn().mockResolvedValue({ replyText: '"iglesia",98\n"la iglesia",75\n"a",40' }) };
+    const [result] = await getBestSelections(job({}));
+
+    expect(result.bestSelections.map(option => option.confidence)).toEqual([70, 70, 40]);
+    expect(result.bestSelections[0].selections).toEqual([{ text: 'iglesia', occurrence: 1 }]);
+  });
+
+  test('is unchanged with history', async () => {
+    window.AiAPIs = { query: jest.fn().mockResolvedValue({ replyText: '"iglesia",98' }) };
+    // a rendering not in the verse, so the algorithm is not certain and the AI is asked
+    const [result] = await getBestSelections(job({ church: { congregación: 3 } }));
+
+    expect(result.bestSelections[0].confidence).toBe(98);
+  });
+
+  test('capConfidenceWithoutHistory leaves empty and history results alone', () => {
+    const result = { error: false, bestSelections: [{ selections: [], confidence: 90 }] };
+
+    expect(capConfidenceWithoutHistory(result, { church: { iglesia: 1 } })).toBe(result);
+    expect(capConfidenceWithoutHistory({ error: true, bestSelections: [] }, {})).toEqual({ error: true, bestSelections: [] });
+    expect(capConfidenceWithoutHistory(result, { church: {} }).bestSelections[0].confidence).toBe(70);
+    expect(result.bestSelections[0].confidence).toBe(90);
   });
 });

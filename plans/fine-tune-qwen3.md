@@ -525,7 +525,11 @@ means regenerating the data and retraining, or the fine-tuned model loses accura
      result governs**, so this condition is met for plain llama.cpp. **Mac build decided 2026-11-18: MLX 5-bit**
      (same accuracy as 8-bit, 1.1 GB, passes the suite). Still to check: the engine
      Windows and Linux users will actually run. Builds to release: MLX 8-bit or 5-bit (same accuracy, 1.7 vs 1.1 GB) for Mac,
-     GGUF Q4_K_M (1.0 GB) for Windows and Linux; MLX 4-bit is no longer needed.
+     GGUF Q4_K_M (1.0 GB) for Windows and Linux; MLX 4-bit is no longer needed. **Changed
+     2026-11-19 (author): the 1.7B GGUF release is Q5_K_M** (1.2 GB), rebuilt from `fused-d3`:
+     68.1% (569) on (b), `ne_*` 66.9%, wrong at ≥ 80 94; same as the earlier Q5_K_M build (570,
+     3 / 2 changed) and as MLX 5-bit (17 / 16, p = 1.0); suite 67% top-1, 11% wrong, 100 ms (as
+     Q4_K_M). 5 bits keep a margin, since the 0.6B loses accuracy at 4 bits.
   2. **One request per query.** The fine-tune breaks with `llmGrouping` > 1 (Q3); make sure that
      setting cannot quietly be used with it, or warn when it is.
      **Decided 2026-11-18: documented in the model card only** (`llmTraining/model-card/README.md`,
@@ -1066,3 +1070,125 @@ training). More data helps, so the **release model stays D3, trained on every pr
 original test projects**; this broad model was only a test.
 
 Not run on the broad model: the suitability suite and GGUF builds (the release model is D3).
+
+### 2026-11-18: D3 trained on every project (release candidate, not chosen)
+
+`llmTraining/lora-r16-d3-all.yaml`: D3 on every project, the four original test projects included
+(`LLM_FINETUNE_TEST_PROJECTS="none-held-out"`, which matches no project; the exporter now leaves out
+an empty split's files, since mlx-lm fails on an empty or blank `test.jsonl`). Only **463 more
+training examples** than D3 (10,728 vs 10,265, +4.5%): the caps and filters drop most of the four
+projects (five of their files are the same Titus verses). Validation loss 3.17 → 0.063 (1,000) →
+0.065 (end). Built as MLX 5-bit and GGUF Q4_K_M (`uw-tw-qwen3-1.7b-all`).
+
+With no held-out projects, the clean test is the suitability suite (its verses are left out of all
+training):
+
+| Build | Top-1 | Top-1 hand-written | Wrong at ≥ 80 | Suite |
+|---|---|---|---|---|
+| D3 MLX 5-bit | **75%** | **90%** | **11%** | PASS |
+| All projects MLX 5-bit | 70% | 84% | 13% | fail |
+| D3 GGUF Q4_K_M (llama.cpp) | **67%** | **87%** | 11% | fail |
+| All projects GGUF Q4_K_M (llama.cpp) | 62% | 78% | 11% | fail |
+
+Per case (run 1, MLX 5-bit), 3 of 55 differ, all right for D3 and wrong for the new model (p = 0.25):
+`es-nothing-fits` (nothing should be selected; D3 gives no answer, the new model "la casa" at 75),
+`xx-related-key` ("sema" for `kirano sema`) and `real-bn-2co-3-13-veil`. On the original 9 files
+it scores 79.6% (D3 68.3%), but it trained on them, so that only shows nothing broke.
+
+**Choice: keep D3 as the release model.** The extra data is small, the only clean test points (not
+significantly) the wrong way, and D3 has held-out evidence (68.3% on 835 cases, 74.2% for its
+broad-test twin on 6,076) that the new model cannot have.
+
+### 2026-11-18: Qwen3-0.6B as a candidate
+
+`llmTraining/lora-r16-d3-0.6b.yaml`: D3's recipe and data on `Qwen/Qwen3-0.6B`, which has the same
+tokenizer and chat template (`check_data.py --model Qwen/Qwen3-0.6B` passes on `finetune-d3`).
+Validation loss 2.95 → 0.087 (1,200) → 0.095 (end), against D3's ~0.065-0.075; 1.4 hours (D3 2.8).
+Fused and converted to MLX 8-bit and 5-bit; the stock 0.6B converted to MLX 8-bit the same way.
+Step 6 (b) on the 835 held-out cases and (a) the suite (`-r 3 -g 1`, results in
+`llm-eval-results/finetune-0.6b/`), LM Studio's MLX engine:
+
+| | Size | (b) top-1 | (b) `ne_*` | (b) wrong at ≥ 80 | (a) top-1 | (a) wrong at ≥ 80 | (a) median ms | (a) suite |
+|---|---|---|---|---|---|---|---|---|
+| D3 1.7B MLX 5-bit | 1.1 GB | **68.3%** | **66.6%** | 91 | **75%** | **11%** | 126 | PASS |
+| 0.6B fine-tune MLX 8-bit | 0.6 GB | 64.8% | 63.0% | 91 | 63% | 13% | 79 | fail (top-1) |
+| 0.6B fine-tune MLX 5-bit | 0.4 GB | 63.6% | 61.0% | 92 | 64% | 13% | **71** | fail (top-1) |
+| Stock 0.6B MLX 8-bit | 0.6 GB | 54.4% | 54.7% | 213 | 58% | 16% | 1,198 | fail (3 bars) |
+| Stock 1.7B MLX 8-bit | 1.7 GB | 51.7% | 53.3% | 257 | 62% | 24% | | fail |
+| Stock 4b | 2.3 GB | 59.3% | 63.3% | 193 | 68% | 22% | | fail |
+
+Paired on (b): D3 5-bit vs 0.6B 8-bit 53 / 24 (p = 0.001), vs 0.6B 5-bit 61 / 22 (p = 2e-5); 0.6B
+8-bit vs 5-bit 20 / 10 (p = 0.10); 0.6B 8-bit vs stock 4b 88 / 42 (p = 7e-5). The stock 0.6B often
+does not stop thinking (42 empty answers, 91% CSV format, 1.2 s per suggestion); the fine-tune
+fixes that (6 empty, 100% CSV).
+
+**Result:** fine-tuning lifts the 0.6B by 10 points, above stock 4b and stock 1.7B, with as few
+confident wrong answers as D3 on (b). But it is 3.5-4.7 points below D3 on (b), 11-12 on the
+suite (failing its top-1 bar), and below D3 on unseen languages, in every band from 60 to 94.
+It saves 0.7 GB (5-bit: 0.4 vs 1.1 GB) and ~55 ms per suggestion.
+
+**Choice: D3 (1.7B) stays the model.** The 0.6B fine-tune is a usable fallback only for computers
+that cannot hold the 1.1 GB 1.7B build. Its adapter is `llmTraining/outputs/lora-r16-d3-0.6b`.
+
+**Released as the small companion (decided 2026-11-18, author).** GGUF built as for the 1.7B (bf16
+from the fused weights with the 0.6B base model's tokenizer files, then `llama-quantize`) and scored
+through plain llama.cpp (`llama-server` 1.0.0):
+
+| Build | Size | (b) top-1 | (b) `ne_*` | (b) wrong at ≥ 80 | (a) top-1 | (a) wrong at ≥ 80 | (a) median ms |
+|---|---|---|---|---|---|---|---|
+| MLX 8-bit | 0.6 GB | 64.8% (541) | 63.0% | 91 | 63% | 13% | 79 |
+| GGUF Q8_0, llama.cpp | 0.6 GB | 64.7% (540) | 63.5% | 92 | 60% | 11% | 55 |
+| GGUF Q4_K_M, llama.cpp | 0.4 GB | 63.0% (526) | 62.2% | 98 | 60% | | 44 |
+
+Paired on (b): MLX 8-bit vs Q8_0 6 / 5 (p = 1.0); Q8_0 vs Q4_K_M 23 / 9 (**p = 0.02**). Unlike the
+1.7B, the 0.6B loses accuracy at 4 bits, so the 0.6B builds are 8-bit at first: MLX 8-bit for
+Mac and GGUF Q8_0 for Windows and Linux (0.6 GB each).
+
+**5-bit GGUF (2026-11-19):** Q5_K_M (0.43 GB) 64.3% (537), `ne_*` 62.7%, wrong at ≥ 80 90, suite 60%
+top-1 / 11% wrong / 48 ms; Q6_K (0.48 GB) 64.8% (541). Paired against Q8_0: Q5_K_M 11 / 8
+(p = 0.65), Q6_K 4 / 5 (p = 1.0). So Q5_K_M loses nothing measurable, and **the 0.6B GGUF release is
+Q5_K_M**; Mac stays MLX 8-bit.
+
+**MLX 6-bit (2026-11-19):** 0.47 GB, 64.1% (535), `ne_*` 63.0%, wrong at ≥ 80 95, suite 64% top-1 /
+13% wrong / 75 ms. Paired: MLX 8-bit vs 6-bit 12 / 6 (p = 0.24), 6-bit vs 5-bit 18 / 14 (p = 0.60).
+On MLX the three levels are within noise (8-bit 64.8%, 6-bit 64.1%, 5-bit 63.6%), with 8-bit
+highest and the fewest confident wrong answers (91 vs 95 and 92). 6-bit saves only 0.14 GB over
+8-bit, so Mac stays MLX 8-bit.
+
+**Release decided 2026-11-19 (author): 6 bits for both 0.6B builds**, MLX 6-bit (0.47 GB) for Mac and
+GGUF Q6_K (0.48 GB) for Windows and Linux. Both are within noise of their 8-bit builds (MLX 64.1%
+vs 64.8%, p = 0.24; GGUF 64.8% vs 64.7%, p = 1.0) and above the 4-bit loss. Card: `llmTraining/model-card-0.6b/README.md`
+(it says to prefer the 1.7B when the computer can run it); `llmTraining/make_release.sh` builds its
+release folders with the 1.7B's.
+
+### 2026-11-20: Qwen2.5-0.5B-Instruct as the low-memory candidate (not chosen)
+
+`llmTraining/lora-r16-d3-qwen2.5-0.5b.yaml`: D3's recipe and data on `Qwen/Qwen2.5-0.5B-Instruct`
+(Apache 2.0; 24 layers, hidden size 896). Qwen2.5 has no thinking mode: `check_data.py --model
+Qwen/Qwen2.5-0.5B-Instruct` passes with the answer alone as the trained part, and the app's
+`/no_think` is plain prompt text. Validation loss 3.54 → 0.24 (1,000) → 0.21 (end), against 0.095
+for Qwen3-0.6B and ~0.07 for D3; 1.1 hours. GGUF only (the author's choice for this test): stock
+model and fine-tune converted with the base model's tokenizer files, scored through plain
+llama.cpp (`llama-server` 1.0.0) with Step 6 (b) and (a):
+
+| GGUF build | Size | (b) top-1 | (b) `ne_*` | (b) wrong at ≥ 80 | (a) top-1 | (a) wrong at ≥ 80 | (a) empty | (a) median ms |
+|---|---|---|---|---|---|---|---|---|
+| Qwen3-1.7B fine-tune, Q5_K_M | 1.2 GB | **68.1%** | **66.9%** | 94 | **67%** | 11% | | 100 |
+| Qwen3-0.6B fine-tune, Q6_K (released) | 0.5 GB | 64.8% | 63.8% | **92** | 60% | 11% | | 50 |
+| Qwen2.5-0.5B fine-tune, Q6_K | 0.5 GB | 55.1% (460) | 56.1% | 101 | 49% | 12% | 31 | 40 |
+| Qwen2.5-0.5B fine-tune, Q8_0 | 0.5 GB | 55.8% (466) | 55.5% | 105 | 50% | 11% | 24 | 41 |
+| Qwen2.5-0.5B stock, Q8_0 | 0.5 GB | 42.9% (358) | 39.5% | 282 | 45% | 31% | 29 | 49 |
+| Algorithm alone | | 53.5% | 55.2% | 181 | | | | |
+
+Paired on (b): Qwen3-0.6B Q6_K vs Qwen2.5-0.5B Q6_K 108 / 27 (p = 1e-12), vs Q8_0 108 / 33
+(p = 2e-10); Qwen2.5 Q8_0 vs Q6_K 13 / 7 (p = 0.26). By band, the Qwen2.5 fine-tune is below the
+algorithm at 85-89 and 80-84 (47-49% and 50-56% vs 50.9% and 56.1%) and gains little where the
+algorithm is unsure (1-59: 21-23% vs 49% for Qwen3-0.6B; no algorithm answer: 11-14% vs 42%). It
+also gives no suggestion at all for 34 held-out checks outside `ne_*` (Qwen3-0.6B: 2), and 24-31
+empty answers on the suite.
+
+**Result:** fine-tuning lifts Qwen2.5-0.5B by 12-13 points and fixes its output format (stock: 52%
+CSV), but it ends barely above the algorithm alone (+1.6 to +2.3 points), below it in two bands,
+and 9-10 points below the Qwen3-0.6B fine-tune at the same size; it fails the Step 6 bar and the
+suite (top-1 49-50%). **The Qwen3-0.6B fine-tune stays the low-memory model.** Qwen2.5-0.5B is
+not worth more tuning here: it saves no memory (both 0.5 GB at 6 bits) and is only ~10 ms faster.

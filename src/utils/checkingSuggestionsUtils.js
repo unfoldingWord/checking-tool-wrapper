@@ -110,6 +110,8 @@ const MAX_PROMPT_UNMATCHED_TRANSLATIONS = 5;
  *   response_format). They are applied after temperature, max_tokens and chat_template_kwargs, so
  *   they can override those; a key set to undefined is left out of the request. They cannot
  *   override model, stream or messages. Same rules as translationCore's main-process query.
+ * @param {Array<{role: string, content: string}>} [options.messages] - chat messages to send in
+ *   place of `systemPrompt` and `query`, when valid (see {@link getValidChatMessages})
  * @returns {Promise<{replyText: string, reasoningText: string, actualModel: string}>} Object containing:
  *   - replyText: Complete accumulated answer text from the model, or its reasoning text when
  *     the model gave no separate answer
@@ -133,6 +135,7 @@ const MAX_PROMPT_UNMATCHED_TRANSLATIONS = 5;
 async function streamChatMessage(options) {
   const {
     apiToken, baseUrl, model, systemPrompt, query, temperature, maxTokens, enable_thinking, extraParams,
+    messages,
   } = options;
   const url = `${baseUrl}/v1/chat/completions`;
   const headers = { 'Content-Type': 'application/json' };
@@ -154,10 +157,7 @@ async function streamChatMessage(options) {
         // these are always set here and cannot be overridden
         model,
         stream: true,
-        messages: [
-          { role: 'system', content: systemPrompt },
-          { role: 'user', content: query },
-        ],
+        messages: getValidChatMessages(messages) || buildChatMessages(systemPrompt, query),
       }),
     });
   } catch (error) {
@@ -299,6 +299,92 @@ export function applyThinkingDirective({ systemPrompt, query }, enableThinking) 
   return { systemPrompt: `/no_think\n${systemPrompt}`, query: `/no_think\n${query}` };
 }
 
+/** roles a chat message may have in a `messages` list sent to the AI */
+const CHAT_MESSAGE_ROLES = ['system', 'user', 'assistant'];
+
+/**
+ * Checks a list of chat messages and copies it: a non-empty array of
+ * `{ role: 'system' | 'user' | 'assistant', content: string }` ending in a user message. Anything
+ * else gives null, so callers fall back to the system prompt + query pair.
+ *
+ * @param {*} messages - the list to check
+ * @returns {Array<{role: string, content: string}>|null} - a copy holding only `role` and `content`
+ */
+export function getValidChatMessages(messages) {
+  if (!Array.isArray(messages) || !messages.length) {
+    return null;
+  }
+
+  const valid = messages.every(message => CHAT_MESSAGE_ROLES.includes(message?.role) &&
+    typeof message.content === 'string');
+
+  if (!valid || messages[messages.length - 1].role !== 'user') {
+    return null;
+  }
+  return messages.map(({ role, content }) => ({ role, content }));
+}
+
+/**
+ * The `messages` form of {@link applyThinkingDirective}: when thinking is off, `/no_think` goes
+ * at the start of the first system message, if there is one, and of the last user message (the
+ * request). For `[system, user]` that is exactly what {@link applyThinkingDirective} does; earlier
+ * user turns (worked examples given as chat turns) are left as they are.
+ *
+ * @param {Array<{role: string, content: string}>} messages - valid messages (see
+ *   {@link getValidChatMessages})
+ * @param {boolean} enableThinking - true leaves them unchanged
+ * @returns {Array<{role: string, content: string}>} - a new list
+ */
+export function applyThinkingDirectiveToMessages(messages, enableThinking) {
+  const result = messages.map(message => ({ ...message }));
+
+  if (enableThinking) {
+    return result;
+  }
+
+  const system = result.find(message => message.role === 'system');
+
+  if (system) {
+    system.content = `/no_think\n${system.content}`;
+  }
+
+  const lastUser = result[result.length - 1];
+  lastUser.content = `/no_think\n${lastUser.content}`;
+  return result;
+}
+
+/**
+ * Turns a `messages` list into the system prompt + query pair, for a translationCore that cannot
+ * send `messages` (no `window.AiAPIs.features.messages`). The first system message is the system
+ * prompt (or '' when there is none); every other message's text, in order, is the query, separated
+ * by blank lines. For `[system, user]` this gives back exactly the two texts.
+ *
+ * @param {Array<{role: string, content: string}>} messages - valid messages
+ * @returns {{systemPrompt: string, query: string}}
+ */
+export function chatMessagesToSystemAndQuery(messages) {
+  const systemIndex = messages.findIndex(message => message.role === 'system');
+  const systemPrompt = systemIndex >= 0 ? messages[systemIndex].content : '';
+  const query = messages.filter((message, index) => index !== systemIndex)
+    .map(message => message.content)
+    .join('\n\n');
+  return { systemPrompt, query };
+}
+
+/**
+ * The `messages` of a chat-completions request built from a system prompt and a query, as
+ * translationCore's main process builds them: no system message when the system prompt is empty.
+ *
+ * @param {string} systemPrompt - system prompt; '' or missing sends no system message
+ * @param {string} query - user message
+ * @returns {Array<{role: string, content: string}>}
+ */
+export function buildChatMessages(systemPrompt, query) {
+  const messages = systemPrompt ? [{ role: 'system', content: systemPrompt }] : [];
+  messages.push({ role: 'user', content: query });
+  return messages;
+}
+
 /**
  * Sends a text query to a locally running OpenAI-compatible server and returns the model's response text
  * along with timing information.
@@ -334,6 +420,12 @@ export function applyThinkingDirective({ systemPrompt, query }, enableThinking) 
  *   AI's behavior and context for the conversation
  * @param {object} [options.extraParams] - Extra request body fields, e.g. `{ seed: 42, top_k: 20 }`;
  *   see {@link streamChatMessage} for how they are merged. Passed to `window.AiAPIs.query` too.
+ * @param {Array<{role: string, content: string}>} [options.messages] - chat messages to send in
+ *   place of `systemPrompt` and `query` (e.g. worked examples as earlier chat turns). Used only when
+ *   valid ({@link getValidChatMessages}); `/no_think` is added by
+ *   {@link applyThinkingDirectiveToMessages}. A translationCore whose `window.AiAPIs` lacks
+ *   `features.messages` cannot send them, so they are sent there as the system prompt + query pair
+ *   of {@link chatMessagesToSystemAndQuery}, with a warning.
  * @returns {Promise<{response: string, elapsedStr: string, model: string}>} Object containing:
  *   - **response**: The complete text of the model's reply
  *   - **elapsedStr**: Elapsed time in seconds as a string with 2 decimal places (e.g., "2.35")
@@ -370,10 +462,25 @@ export async function queryAiAPI(query, options = {}) {
     enable_thinking = false,
     systemPrompt = 'You are a helpful assistant.',
     extraParams,
+    messages,
   } = options;
   const startTime = Date.now();
+  const AiAPIs = getAiAPIs();
+  const validMessages = getValidChatMessages(messages);
+  let finalMessages = validMessages && applyThinkingDirectiveToMessages(validMessages, enable_thinking);
+  let finalQuery;
+  let finalSystemPrompt;
 
-  const { query: finalQuery, systemPrompt: finalSystemPrompt } = applyThinkingDirective({ systemPrompt, query }, enable_thinking);
+  if (finalMessages) {
+    ({ query: finalQuery, systemPrompt: finalSystemPrompt } = chatMessagesToSystemAndQuery(finalMessages));
+
+    if (AiAPIs && !AiAPIs.features?.messages) {
+      console.warn('queryAiAPI - this translationCore cannot send chat messages, so they are sent as a system prompt and query');
+      finalMessages = undefined;
+    }
+  } else {
+    ({ query: finalQuery, systemPrompt: finalSystemPrompt } = applyThinkingDirective({ systemPrompt, query }, enable_thinking));
+  }
 
   let replyText_ = null;
   let reasoningText_ = null;
@@ -390,14 +497,20 @@ export async function queryAiAPI(query, options = {}) {
     systemPrompt: finalSystemPrompt,
     temperature,
   };
-  const AiAPIs = getAiAPIs();
+
+  if (finalMessages) {
+    lmQueryOptions.messages = finalMessages;
+  }
 
   // console.log('queryAiAPI - starting fetch isAiAPIQueryAvailable', isAiAPIQueryAvailable);
   let error = false;
 
   if (AiAPIs) { // calling Electron process
     try {
-      const answer = await AiAPIs.query(query, lmQueryOptions);
+      // translationCore's main process sends this argument as the user message, so it gets the
+      // thinking directive too, as on the direct HTTP path and in the fine-tuning data
+      // (plans/improve-single-prompt.md, Q7)
+      const answer = await AiAPIs.query(finalQuery, lmQueryOptions);
       // console.log(answer);
       replyText_ = answer.replyText || answer.reasoningText;
       reasoningText_ = answer.reasoningText;
@@ -696,6 +809,12 @@ export function normalizeForCompare(word, langId = '') {
  * @param {string} glLangCode - gateway-language code, for lowercasing GL words
  * @param {string} verseContent - target-language verse words, separated by spaces
  * @param {string} [targetLangCode=''] - target-language code, for lowercasing target words
+ * @param {object} [options]
+ * @param {boolean} [options.markVerseFit=false] - **prompt experiments only** (variant X1 of
+ *   plans/improve-single-prompt.md; the app's prompt does not use it): end each line with what was
+ *   found in the verse: ` - in verse` (verse fit 2), ` - verse has "<words>"` (verse fit 1: the verse
+ *   words matching the rendering's words, exactly or by {@link wordSimilarity}, in verse order), or
+ *   ` - not in verse`
  * @returns {string} - the lines joined by `\n`, or '' when there is no history
  * @example
  * formatPreviousTranslations(
@@ -704,10 +823,12 @@ export function normalizeForCompare(word, langId = '') {
  * );
  * // '"các nơi thánh" (chosen 1 time for "of the holy places")\n"Nơi Thánh" (chosen 1 time for "Holy")'
  */
-function formatPreviousTranslations(previousTranslationData, glPhrase, glLangCode, verseContent, targetLangCode = '') {
+export function formatPreviousTranslations(previousTranslationData, glPhrase, glLangCode, verseContent, targetLangCode = '', options = {}) {
+  const { markVerseFit = false } = options;
   const normalizeWords = text => (text || '').split(/\s+/).filter(Boolean)
     .map(word => normalizeForCompare(word, targetLangCode));
   const verseWords = normalizeWords(verseContent);
+  const originalVerseWords = (verseContent || '').split(/\s+/).filter(Boolean);
   const verseWordSet = new Set(verseWords);
   const byRendering = new Map();
 
@@ -762,10 +883,52 @@ function formatPreviousTranslations(previousTranslationData, glPhrase, glLangCod
     entries.slice(0, MAX_PROMPT_UNMATCHED_TRANSLATIONS);
 
   // one plain line per rendering - easier for small models to read than JSON, and fewer tokens
-  return chosen.map(({
-    phrase, rendering, count,
-  }) => `"${rendering}" (chosen ${count} time${count === 1 ? '' : 's'} for "${phrase}")`)
-    .join('\n');
+  /**
+   * The verse words of a rendering found in the verse only as other forms, in verse order.
+   * @param {string} rendering
+   * @returns {string}
+   */
+  const verseFormsOf = rendering => {
+    const positions = new Set();
+
+    for (const word of normalizeWords(rendering)) {
+      let best = verseWords.indexOf(word);
+
+      if (best < 0) {
+        let bestSimilarity = 0;
+
+        verseWords.forEach((verseWord, index) => {
+          const similarity = wordSimilarity(word, verseWord);
+
+          if (similarity > bestSimilarity) {
+            bestSimilarity = similarity;
+            best = index;
+          }
+        });
+      }
+
+      if (best >= 0) {
+        positions.add(best);
+      }
+    }
+    return [...positions].sort((a, b) => a - b).map(index => originalVerseWords[index]).join(' ');
+  };
+
+  const verseFitMark = ({ rendering, verseFit }) => {
+    if (verseFit === 2) {
+      return ' - in verse';
+    }
+    return verseFit === 1 ? ` - verse has "${verseFormsOf(rendering)}"` : ' - not in verse';
+  };
+
+  // one plain line per rendering - easier for small models to read than JSON, and fewer tokens
+  return chosen.map(entry => {
+    const {
+      phrase, rendering, count,
+    } = entry;
+    const line = `"${rendering}" (chosen ${count} time${count === 1 ? '' : 's'} for "${phrase}")`;
+    return markVerseFit ? `${line}${verseFitMark(entry)}` : line;
+  }).join('\n');
 }
 
 /**
@@ -1468,7 +1631,262 @@ function findBestAvailableOrderedMatchPositions(normalizedWordList, phraseWords)
 }
 
 /**
- * Scores how good a match is, 0-100, standing in for the AI's confidence.
+ * Weights of {@link scoreSuggestionFromHistory}, fitted on the training data's tune projects and
+ * checked on its held-out projects (plans/algorithm-confidence.md, Step 2 revised: held-out AUC 0.789
+ * -> 0.874, wrong options shown at confidence 80 or more 1,585 -> 121).
+ */
+const HISTORY_SCORE = {
+  /** closeness of a rendering found in order with other verse words between its words */
+  ordered: 0.2,
+  /** closeness of a rendering found with its words slightly out of order */
+  unordered: 0.3,
+  /** closeness of a match with some of the rendering's words missing, before coverage */
+  partial: 0.6,
+  /**
+   * closeness of a fuzzy match (similar word forms) through the exact GL key; such matches were right
+   * 79% of the time on tune and 92% on test. Through a related key the GL-key weight already lowers
+   * them, and the fit found no further reduction.
+   */
+  fuzzyExactKey: 0.85,
+  /**
+   * each word of a suggestion that is not a word of the history rendering it is compared with multiplies
+   * its closeness by this; only for `scoreSelectionsFromHistory` (measuring AI answers, Step 5b), since
+   * the algorithm's own options have no extra words
+   */
+  extraWord: 0.7,
+  /** coverage (words found / rendering words) is raised to this power for partial and fuzzy matches */
+  coverageExponent: 1.5,
+  /** each verse word between the matched words multiplies closeness by this */
+  gapFactor: 0.5,
+  /**
+   * a related (not exact) GL key: weight `relatedKeyMax * (relatedKeyBase + (1 - relatedKeyBase) *
+   * relatedness)`, so 0.36-0.6
+   */
+  relatedKeyMax: 0.6,
+  relatedKeyBase: 0.6,
+  /** the matched words occur more than once in the verse, so another occurrence may be meant */
+  repeatedInVerse: 0.5,
+  /**
+   * a verse word next to the match is a word of a rendering of the exact GL key, so the user's own
+   * selections for this phrase suggest a longer selection. Words of other keys' renderings are left out:
+   * they misfired ('la' of 'la ley' for 'the faith'), and they put a longer related-key rendering ('la
+   * foi' for 'fe') above the exact key's ('foi'), which was right twice as often (Step 4).
+   */
+  historyNeighbour: 0.4,
+  /** another history rendering is also in the verse word for word */
+  competingRendering: 0.7,
+};
+
+/**
+ * Times a rendering must have been chosen before for a match to be certain (confidence 100), with the
+ * other conditions of {@link scoreSuggestionFromHistory}. With 5, certain answers were right 95.0% of
+ * the time on the held-out projects and 95.2% on tune (3: 94.2% and 94.2%; 4: 94.5% and 95.0%),
+ * against 86.4% held out for the old rule (exact GL key, verbatim); the target is 95% (Step 4).
+ */
+const CERTAIN_MIN_HISTORY_COUNT = 5;
+
+/**
+ * The fuzzy pass (similar word forms) runs when no candidate's confidence reaches this. With it, fuzzy
+ * candidates compete by confidence whenever the verbatim and partial matches are weak: top-1 rose on tune
+ * (11,590 -> 11,625) and test (3,478 -> 3,487) against the old trigger (no match score above 80); any
+ * cutoff from 50 to "always" gave the same top-1, and higher ones only added low-ranked options
+ * (plans/algorithm-confidence.md, Step 5).
+ */
+const FUZZY_PASS_BELOW_CONFIDENCE = 50;
+
+/**
+ * Confidence of a suggestion from the user's selection history (plans/algorithm-confidence.md): how
+ * closely it matches the most similar history rendering, lower when that rendering came from a GL key
+ * that is not the exact GL phrase, and lower when the verse makes the match doubtful.
+ *
+ *   confidence = 100 x closeness x GL-key weight x verse checks, 1-99
+ *
+ * - closeness: 1 for the rendering found word for word; `HISTORY_SCORE.ordered` or `.unordered` when its
+ *   words are separated or swapped; `HISTORY_SCORE.partial` x coverage^`coverageExponent` when some are
+ *   missing; coverage^`coverageExponent` for a fuzzy match (times `fuzzyExactKey` through the exact GL
+ *   key); each gap word multiplies by `gapFactor`.
+ *   Word similarity of a fuzzy match is not used: on the training data it did not predict whether the
+ *   match was right.
+ * - GL-key weight: 1 for the exact GL key, else 0.36-0.6 by relatedness.
+ * - verse checks: `repeatedInVerse`, `historyNeighbour`, `competingRendering`.
+ *
+ * How often the rendering was chosen is not a factor: on the training data it did not predict the right
+ * answer once the verse checks were applied (the history holds many inflected forms, and the one in the
+ * verse is usually right however rarely it was chosen). It decides certainty only: 100, the level at
+ * which the app does not ask the AI, needs a verbatim match from the exact GL key that passes every verse
+ * check, from a rendering chosen at least {@link CERTAIN_MIN_HISTORY_COUNT} times.
+ *
+ * @param {object} features - how the suggestion was found, as `explain` reports them in
+ *   {@link getBestTWordSelectionWithConfidenceAlgorithm}: `path`, `exactKey`, `relatedness`, `count`,
+ *   `renderingWords`, `matchedWords`, `gap`, `runsInVerse`, `neighbourInExactKeyHistory`, `verbatimRenderings`
+ * @returns {number} - 100 when certain, else 1-99
+ */
+function scoreSuggestionFromHistory(features, { extraWordFactor = HISTORY_SCORE.extraWord } = {}) {
+  const {
+    path, exactKey, relatedness = 0, count = 0, renderingWords = 1, matchedWords = 1, gap = 0,
+    runsInVerse = 1, neighbourInExactKeyHistory = 0, verbatimRenderings = 1, extraWords = 0,
+  } = features;
+  const repeated = runsInVerse > 1;
+  const neighbour = neighbourInExactKeyHistory > 0;
+  const competing = verbatimRenderings > 1;
+
+  if (path === 'verbatim' && exactKey && !repeated && !neighbour && !competing && !extraWords
+    && count >= CERTAIN_MIN_HISTORY_COUNT) {
+    return 100;
+  }
+
+  const coverage = (matchedWords / renderingWords) ** HISTORY_SCORE.coverageExponent;
+  const gapWeight = HISTORY_SCORE.gapFactor ** gap;
+  const closeness = {
+    verbatim: 1,
+    ordered: HISTORY_SCORE.ordered * gapWeight,
+    unordered: HISTORY_SCORE.unordered * gapWeight,
+    partial: HISTORY_SCORE.partial * coverage * gapWeight,
+    slice: HISTORY_SCORE.partial * coverage,
+    fuzzy: (exactKey ? HISTORY_SCORE.fuzzyExactKey : 1) * coverage * gapWeight,
+  }[path] ?? HISTORY_SCORE.partial * coverage;
+  const keyWeight = exactKey ? 1 :
+    HISTORY_SCORE.relatedKeyMax * (HISTORY_SCORE.relatedKeyBase + (1 - HISTORY_SCORE.relatedKeyBase) * relatedness);
+  const verseWeight = (repeated ? HISTORY_SCORE.repeatedInVerse : 1)
+    * (neighbour ? HISTORY_SCORE.historyNeighbour : 1)
+    * (competing ? HISTORY_SCORE.competingRendering : 1);
+
+  return Math.max(1, Math.min(99, Math.round(100 * closeness * keyWeight * verseWeight * extraWordFactor ** extraWords)));
+}
+
+/**
+ * Positions in `wordList` of a suggestion's words, each at its occurrence.
+ * @param {Array<string>} wordList - verse words
+ * @param {Array<{text: string, occurrence: number}>} selections
+ * @returns {Array<number>|null} - ascending positions, or null when a word is not in the verse
+ */
+function positionsOfSelections(wordList, selections) {
+  const positions = (selections || []).map(({ text, occurrence = 1 }) => {
+    let seen = 0;
+    return wordList.findIndex(word => word === text && ++seen === occurrence);
+  });
+  return positions.length && positions.every(position => position >= 0) ? positions.sort((a, b) => a - b) : null;
+}
+
+/**
+ * Confidence of any suggestion (an AI answer, for one) from the user's selection history, on the same
+ * scale as the algorithm's (plans/algorithm-confidence.md, Step 5b). **Not used by the app:** for
+ * measuring only (`__tests__/calibrateAiConfidence.test.js`). Giving AI answers this score instead of the
+ * AI's own confidence made the first suggestion shown in AI mode right 3-5 points less often with the
+ * fine-tuned model (whose own confidences are calibrated), so AI confidences are left as the AI gives
+ * them (decision D). The suggestion is compared with
+ * every history rendering, and the best {@link scoreSuggestionFromHistory} wins. Against a rendering it
+ * is verbatim when it is the rendering's words, adjacent and in order; it is in order with gaps when it is
+ * the rendering's words with verse words between them; partial when it has some of the rendering's
+ * words; fuzzy when it has none but similar forms (`wordSimilarity`). Words of the suggestion that are
+ * not the rendering's count as `extraWords`.
+ *
+ * @param {Array<string>} wordList - verse words in reading order
+ * @param {Array<{text: string, occurrence: number}>} selections - the suggestion's words
+ * @param {string} glPhrase - gateway-language phrase
+ * @param {string} glLangCode - gateway-language code
+ * @param {object} previousTranslationData - the selection history, as for the algorithm
+ * @param {object} [weights] - for measuring: `extraWordFactor` (default `HISTORY_SCORE.extraWord`)
+ * @returns {{confidence: number, features: object}|null} - the best score and its features, or null when
+ *   the history is empty or no rendering shares a word (or a similar form) with the suggestion
+ */
+export function scoreSelectionsFromHistory(wordList, selections, glPhrase, glLangCode, previousTranslationData, weights = {}) {
+  const words = wordList || [];
+  const countEntries = poolRenderings(rankGlKeys(previousTranslationData, glPhrase, glLangCode));
+  const positions = positionsOfSelections(words, selections);
+
+  if (!countEntries.length || !positions) {
+    return null;
+  }
+
+  const normalizedWordList = words.map(word => normalizeForCompare(word));
+  const optionWords = positions.map(position => normalizedWordList[position]);
+  const span = positions[positions.length - 1] - positions[0];
+  const isContiguous = span === positions.length - 1;
+  const exactKeyWords = new Set(countEntries.filter(({ isExact }) => isExact).flatMap(({ rendering }) => rendering.split(/\s+/)));
+  const neighbours = [normalizedWordList[positions[0] - 1], normalizedWordList[positions[positions.length - 1] + 1]];
+  let runsInVerse = Math.min(...optionWords.map(word => normalizedWordList.filter(verseWord => verseWord === word).length));
+
+  if (isContiguous) {
+    runsInVerse = 0;
+
+    for (let start = 0; start <= normalizedWordList.length - optionWords.length; start++) {
+      if (optionWords.every((word, offset) => normalizedWordList[start + offset] === word)) {
+        runsInVerse++;
+        start += optionWords.length - 1; // runs may not overlap
+      }
+    }
+  }
+
+  const verbatimRenderings = countEntries.filter(({ rendering }) => findContiguousMatchPositions(normalizedWordList, rendering.split(/\s+/))).length;
+  const shared = {
+    runsInVerse,
+    neighbourInExactKeyHistory: neighbours.filter(word => word && exactKeyWords.has(word)).length,
+    verbatimRenderings,
+    gap: span + 1 - positions.length,
+  };
+  let best = null;
+
+  for (const entry of countEntries) {
+    const renderingWords = entry.rendering.split(/\s+/).filter(Boolean);
+    const unused = [...optionWords];
+    let matchedWords = 0;
+
+    for (const word of renderingWords) {
+      const index = unused.indexOf(word);
+
+      if (index >= 0) {
+        unused.splice(index, 1);
+        matchedWords++;
+      }
+    }
+
+    let path;
+
+    if (matchedWords === renderingWords.length) {
+      const inOrder = renderingWords.join(' ') === optionWords.filter(word => renderingWords.includes(word)).join(' ');
+      path = inOrder ? 'ordered' : 'unordered';
+
+      if (isContiguous && inOrder) {
+        path = 'verbatim';
+      }
+    } else if (matchedWords) {
+      path = 'partial';
+    } else {
+      matchedWords = renderingWords.filter(word => optionWords.some(optionWord => wordSimilarity(word, optionWord) > 0)).length;
+      path = 'fuzzy';
+      unused.splice(0, unused.length, ...optionWords.filter(optionWord => !renderingWords.some(word => wordSimilarity(word, optionWord) > 0)));
+    }
+
+    if (!matchedWords) {
+      continue;
+    }
+
+    const features = {
+      ...shared,
+      path,
+      exactKey: entry.isExact,
+      relatedness: entry.relatedness,
+      count: entry.count,
+      renderingWords: renderingWords.length,
+      matchedWords,
+      extraWords: unused.length,
+      gap: path === 'verbatim' ? 0 : shared.gap,
+    };
+    const confidence = scoreSuggestionFromHistory(features, weights);
+
+    if (!best || confidence > best.confidence) {
+      best = { confidence, features };
+    }
+  }
+
+  return best;
+}
+
+/**
+ * Scores how good a match is, 0-100. Used to choose between candidates for the same words, to decide
+ * whether the fuzzy pass runs, and to order the options; the confidence reported for an option is
+ * {@link scoreSuggestionFromHistory}.
  *
  * Only a complete rendering found adjacently and in order scores 100 - that is the exact match.
  * Every weaker match is capped at 99 so a caller applying a confidence threshold can tell an
@@ -1642,8 +2060,9 @@ function levenshteinDistance(a, b) {
  * phrase was rendered before is the only evidence available. The history holds one translationWords
  * group, so every history key is scored against `glPhrase` (`rankGlKeys`) and the renderings of all
  * keys are pooled (`poolRenderings`). Each pooled rendering is looked for in the verse, strongest
- * usage count first:
- * - found adjacently and in order through the exact GL key: 100 (the only way to reach 100)
+ * usage count first, and each candidate gets a match score (`scoreAlgorithmicMatch`) that chooses
+ * between candidates for the same words and breaks ties in the order:
+ * - found adjacently and in order through the exact GL key: 100
  * - found adjacently and in order through a related GL key: 82-95, higher the more weighted GL words
  *   the key shares with the phrase (`capForRendering`)
  * - found in order with other verse words in between: below 100, by compactness (and under the key's cap)
@@ -1652,11 +2071,19 @@ function levenshteinDistance(a, b) {
  *   still, by how much of the rendering they cover (discounted when the verse repeats those words)
  *   and how tightly they sit together
  * - found only by fuzzy word matching (inflection, compound, accent): at most 90, scaled by average
- *   word similarity (`wordSimilarity`); this pass runs only when nothing above scored over 80
+ *   word similarity (`wordSimilarity`); this pass runs only when no candidate above has a confidence of
+ *   `FUZZY_PASS_BELOW_CONFIDENCE` (50) or more
  *
  * The same verse words can be reached from more than one rendering (`iglesia` is both its own
  * rendering and part of `de la iglesia`), so a candidate keeps the best score any rendering
  * earns for it rather than whichever was examined first.
+ *
+ * The confidence reported for each of the (up to 3) options, which also orders them, is not the match
+ * score but {@link scoreSuggestionFromHistory}: closeness to the history rendering x GL-key weight x verse checks,
+ * fitted on the training data (plans/algorithm-confidence.md). It is 100 (certain, so the app does not
+ * ask the AI) only for a verbatim match through the exact GL key that occurs once in the verse, has no
+ * history word next to it, is the only history rendering in the verse, and was chosen at least
+ * {@link CERTAIN_MIN_HISTORY_COUNT} times.
  *
  * @param {Array<string>} wordList - target-language verse words in reading order
  * @param {string} targetLangCode - language code of the verse, e.g. 'es-419'; unused, kept so this
@@ -1666,8 +2093,36 @@ function levenshteinDistance(a, b) {
  *   {@link rankGlKeys} for locale-aware lowercasing of the GL phrase and history keys
  * @param {object} previousTranslationData - prior translation counts, nested `{glPhrase: {target: count}}`
  *   or flat `{target: count}`
- * @returns {Promise<Array<{selections: Array<{text: string, occurrence: number}>, confidence: number}>>} -
- *   up to 3 options, best first; empty when this phrase has no history or nothing in it fits the verse
+ * @param {object} [options]
+ * @param {boolean} [options.explain=false] - also return each option's `features`: how it was found
+ *   and the evidence for it, for measuring and calibrating the confidence
+ *   (plans/algorithm-confidence.md, `npm run calibrate:algorithm`). The options and confidences are the
+ *   same either way.
+ * @param {number} [options.fuzzyPassBelow=FUZZY_PASS_BELOW_CONFIDENCE] - run the fuzzy pass when no
+ *   candidate's confidence reaches this; for measuring (plans/algorithm-confidence.md, Step 5)
+ * @returns {Promise<Array<{selections: Array<{text: string, occurrence: number}>, confidence: number, features?: object}>>} -
+ *   up to 3 options, best first; empty when this phrase has no history or nothing in it fits the verse.
+ *   With `explain`, each option's `features` are:
+ *   - `path`: how its words were found: 'verbatim' (adjacent and in order), 'ordered' (in order with
+ *     gaps), 'unordered' (slightly out of order), 'partial' (only some of the rendering's words),
+ *     'slice' (a contiguous slice of the rendering), or 'fuzzy' (similar word forms)
+ *   - `exactKey`, `relatedness`: whether its rendering came from the exact GL key, else how related
+ *     the key is (0-1)
+ *   - `count`, `share`, `usageRank`, `renderings`: the rendering's history count, its share of all
+ *     pooled counts, its rank among them (0 = most used), and how many renderings were pooled
+ *   - `renderingWords`, `matchedWords`, `gap`: words in the rendering, words found, and verse words
+ *     between the first and last found word that are not part of it
+ *   - `similarity`: mean word similarity (1 unless fuzzy matched)
+ *   - `runsInVerse`: how many times its words occur in the verse (as separate adjacent runs when they
+ *     are adjacent, else the fewest times any of its words occurs)
+ *   - `neighbourInHistory`: how many of the verse words just before and after it (0-2) are words of
+ *     a history rendering; `neighbourInExactKeyHistory` counts only renderings of the exact GL key (the
+ *     one the confidence uses), `neighbourInRelatedHistory` those of the exact or a closely related key
+ *     (relatedness 0.5 or more), and `neighbourExtendsRendering` renderings that also hold one of its words
+ *   - `pointScore`, `cap`: the score before the GL-key cap, and the cap
+ *   - `verbatimRenderings`: how many history renderings were found verbatim in this verse
+ *   - `candidates`, `rank`: how many candidates were found, and this option's place among them
+ *   - `matchScore`: the candidate's match score (see above)
  * @example
  * await getBestTWordSelectionWithConfidenceAlgorithm(
  *   ['para', 'la', 'iglesia', 'de', 'Éfeso'],
@@ -1688,6 +2143,7 @@ export async function getBestTWordSelectionWithConfidenceAlgorithm(
   glPhrase,
   glLangCode,
   previousTranslationData,
+  { explain = false, fuzzyPassBelow = FUZZY_PASS_BELOW_CONFIDENCE } = {},
 ) {
   // Initialize wordList, defaulting to empty array if null/undefined
   const words = wordList || [];
@@ -1717,10 +2173,70 @@ export async function getBestTWordSelectionWithConfidenceAlgorithm(
 
   // Map to store candidates, keyed by position string (e.g. "2:3:5") to deduplicate same words
   const candidates = new Map(); // keyed by matched positions, so the same words appear once
+  // the evidence behind each candidate, for its confidence (`scoreSuggestionFromHistory`) and `explain`
+  const totalCount = countEntries.reduce((total, { count }) => total + count, 0);
+  const historyWords = new Set(countEntries.flatMap(({ rendering }) => rendering.split(/\s+/)));
+  // words of renderings from the exact or a closely related GL key (plans/algorithm-confidence.md, Step 4)
+  const relatedHistoryWords = new Set(countEntries
+    .filter(({ isExact, relatedness }) => isExact || relatedness >= 0.5)
+    .flatMap(({ rendering }) => rendering.split(/\s+/)));
+  const renderingWordSets = countEntries.map(({ rendering }) => new Set(rendering.split(/\s+/)));
+  const exactKeyHistoryWords = new Set(countEntries.filter(({ isExact }) => isExact)
+    .flatMap(({ rendering }) => rendering.split(/\s+/)));
+  let verbatimRenderings = 0;
+
+  /**
+   * Features of a candidate (see the function's doc comment); `verbatimRenderings`, `candidates` and
+   * `rank` are added once every candidate is known.
+   * @returns {object}
+   */
+  function describeCandidate({
+    positions, phraseWordCount, entry, path, isContiguous, span, totalSimilarity, score,
+  }) {
+    const matchedWords = positions.map(position => normalizedWordList[position]);
+    let runsInVerse = Math.min(...matchedWords.map(word => verseWordCounts.get(word)));
+
+    if (isContiguous) {
+      runsInVerse = 0;
+
+      for (let start = 0; start <= normalizedWordList.length - matchedWords.length; start++) {
+        if (matchedWords.every((word, offset) => normalizedWordList[start + offset] === word)) {
+          runsInVerse++;
+          start += matchedWords.length - 1; // runs may not overlap
+        }
+      }
+    }
+
+    const neighbours = [normalizedWordList[positions[0] - 1], normalizedWordList[positions[positions.length - 1] + 1]];
+
+    return {
+      path,
+      exactKey: entry.isExact,
+      relatedness: Math.round(entry.relatedness * 1000) / 1000,
+      count: entry.count,
+      share: Math.round(entry.count / totalCount * 1000) / 1000,
+      usageRank: countEntries.indexOf(entry),
+      renderings: countEntries.length,
+      renderingWords: phraseWordCount,
+      matchedWords: positions.length,
+      gap: span - (positions.length - 1),
+      similarity: totalSimilarity === null ? 1 : Math.round(totalSimilarity / phraseWordCount * 1000) / 1000,
+      runsInVerse,
+      neighbourInHistory: neighbours.filter(word => word && historyWords.has(word)).length,
+      neighbourInRelatedHistory: neighbours.filter(word => word && relatedHistoryWords.has(word)).length,
+      neighbourInExactKeyHistory: neighbours.filter(word => word && exactKeyHistoryWords.has(word)).length,
+      // a history rendering holds the neighbour and one of these words: a longer selection may be meant
+      neighbourExtendsRendering: neighbours.filter(word => word && renderingWordSets.some(set => set.has(word)
+        && matchedWords.some(matched => set.has(matched)))).length,
+      pointScore: score,
+      cap: capForRendering(entry),
+    };
+  }
 
   // Helper function to evaluate and store a candidate match; `inOrder` is false for an out-of-order
-  // placement, and `totalSimilarity` is set (sum of word similarities) when words were fuzzy matched
-  function considerCandidate(positions, phraseWordCount, entry, inOrder = true, totalSimilarity = null) {
+  // placement, and `totalSimilarity` is set (sum of word similarities) when words were fuzzy matched;
+  // `path` names how the words were found, for `explain`
+  function considerCandidate(positions, phraseWordCount, entry, inOrder = true, totalSimilarity = null, path = '') {
     // Skip if no positions found
     if (!positions?.length) {
       return;
@@ -1746,26 +2262,30 @@ export async function getBestTWordSelectionWithConfidenceAlgorithm(
       score = Math.max(1, Math.min(FUZZY_TARGET_MAX_CONFIDENCE, Math.round(score * (totalSimilarity / phraseWordCount))));
     }
 
-    // capped here, before candidates are compared, so ordering reflects the reported confidence
-    const confidence = Math.min(score, capForRendering(entry));
+    // capped by how closely the GL key matched; this match score chooses and orders candidates, the
+    // reported confidence comes from `scoreSuggestionFromHistory` once every candidate is known
+    const matchScore = Math.min(score, capForRendering(entry));
     // Create unique key from positions for deduplication
     const key = positions.join(':');
     const existing = candidates.get(key);
 
-    // Keep only the best match for these positions (highest confidence, then highest count)
+    // Keep only the best match for these positions (highest match score, then highest count)
     // These words may already have been matched by another rendering - keep the stronger reading
-    if (existing && (existing.confidence > confidence
-      || (existing.confidence === confidence && existing.count >= count))) {
+    if (existing && (existing.matchScore > matchScore
+      || (existing.matchScore === matchScore && existing.count >= count))) {
       return;
     }
 
     // Store or update the candidate with its metadata
     candidates.set(key, {
       selections: buildSelectionsFromPositions(words, positions),
-      confidence,
+      matchScore,
       count,
       span,
       matchedWordCount: positions.length,
+      features: describeCandidate({
+        positions, phraseWordCount, entry, path, isContiguous, span, totalSimilarity, score,
+      }),
     });
   }
 
@@ -1783,7 +2303,8 @@ export async function getBestTWordSelectionWithConfidenceAlgorithm(
     const exactPositions = findContiguousMatchPositions(normalizedWordList, phraseWords);
 
     if (exactPositions) { // verbatim match, nothing weaker from this rendering can beat it
-      considerCandidate(exactPositions, phraseWords.length, entry);
+      verbatimRenderings++;
+      considerCandidate(exactPositions, phraseWords.length, entry, true, null, 'verbatim');
       continue;
     }
 
@@ -1802,7 +2323,8 @@ export async function getBestTWordSelectionWithConfidenceAlgorithm(
     const placement = placeWords(positionsPerWord);
 
     if (placement) {
-      considerCandidate(placement.positions, phraseWords.length, entry, placement.inOrder);
+      considerCandidate(placement.positions, phraseWords.length, entry, placement.inOrder, null,
+        placement.inOrder ? 'ordered' : 'unordered');
       continue;
     }
 
@@ -1815,19 +2337,19 @@ export async function getBestTWordSelectionWithConfidenceAlgorithm(
       const presentPlacement = placeWords(presentPositions);
 
       if (presentPlacement) {
-        considerCandidate(presentPlacement.positions, phraseWords.length, entry, presentPlacement.inOrder);
+        considerCandidate(presentPlacement.positions, phraseWords.length, entry, presentPlacement.inOrder, null, 'partial');
         continue;
       }
     }
 
     // Fallback: the best ordered contiguous slice of the rendering that exists in the verse
     const availablePositions = findBestAvailableOrderedMatchPositions(normalizedWordList, phraseWords);
-    considerCandidate(availablePositions, phraseWords.length, entry);
+    considerCandidate(availablePositions, phraseWords.length, entry, true, null, 'slice');
   }
 
-  const minimumConfidenceLevel = 80;
-  const haveConfidentCandidate = [...candidates.values()]
-    .some(candidate => candidate.confidence > minimumConfidenceLevel);
+  const haveConfidentCandidate = [...candidates.values()].some(candidate => scoreSuggestionFromHistory({
+    ...candidate.features, verbatimRenderings, candidates: candidates.size,
+  }) >= fuzzyPassBelow);
 
   if (!haveConfidentCandidate) {
     // Fuzzy pass: match each rendering word to similar verse words (inflected, compound or accent-variant
@@ -1868,7 +2390,7 @@ export async function getBestTWordSelectionWithConfidenceAlgorithm(
       if (placement) {
         const totalSimilarity = placement.positions.reduce((total, position) => total +
           Math.max(...presentWords.map(phraseWord => getSimilarity(phraseWord, normalizedWordList[position]))), 0);
-        considerCandidate(placement.positions, phraseWords.length, entry, placement.inOrder, totalSimilarity);
+        considerCandidate(placement.positions, phraseWords.length, entry, placement.inOrder, totalSimilarity, 'fuzzy');
       }
     }
 
@@ -1883,17 +2405,34 @@ export async function getBestTWordSelectionWithConfidenceAlgorithm(
     }
   }
 
-  // Sort all candidates by quality (confidence, count, matched word count, compactness)
-  // and take the top 3 results
+  // Give every candidate the confidence of its evidence (`scoreSuggestionFromHistory`), order them by
+  // it (ties by match score, count, matched word count, compactness), and take the top 3. Ordering by
+  // the confidence raised top-1 on the tune projects and kept it on the held-out ones (Step 4), and
+  // keeps the confidences shown falling from first to last.
   const bestSelections = [...candidates.values()]
+    .map(candidate => ({
+      ...candidate,
+      confidence: scoreSuggestionFromHistory({
+        ...candidate.features, verbatimRenderings, candidates: candidates.size,
+      }),
+    }))
     .sort((a, b) => (
       b.confidence - a.confidence
+      || b.matchScore - a.matchScore
       || b.count - a.count
       || b.matchedWordCount - a.matchedWordCount
       || a.span - b.span
     ))
     .slice(0, 3)
-    .map(({ selections, confidence }) => ({ selections, confidence }));
+    .map(({
+      selections, confidence, matchScore, features,
+    }, rank) => (explain ? {
+      selections,
+      confidence,
+      features: {
+        ...features, verbatimRenderings, candidates: candidates.size, rank, matchScore,
+      },
+    } : { selections, confidence }));
 
   // // Log the results for debugging
   // console.log('algorithm response:', {
@@ -2282,6 +2821,30 @@ export function parseLlmSelectionOptions(answer, wordList, requestIndex = 0) {
 }
 
 /**
+ * Prompt builder that replaces `buildTranslationOptionsPrompt` for single AI requests while set;
+ * for prompt experiments only (plans/improve-single-prompt.md). See
+ * {@link setSinglePromptOverrideForEval}.
+ */
+let singlePromptOverrideForEval = null;
+
+/**
+ * **For evaluation only** (plans/improve-single-prompt.md): makes single AI requests (one request
+ * per query) use `builder` to build the chat messages instead of the app's prompt, so prompt
+ * variants go through the same code path as the app. Batched requests are not affected. The app
+ * never calls it.
+ *
+ * @param {function(object): {messages: Array<{role: string, content: string}>}|null} builder -
+ *   called with the request given to {@link getBestTWordSelectionWithConfidenceFromLlm} (`wordList`,
+ *   `targetLangCode`, `glPhrase`, `glLangCode`, `previousTranslationData`, `contextId`,
+ *   `algorithmBestSelections`, `glVerseText`, `lmOptions`); it returns the messages without `/no_think`, which
+ *   `queryAiAPI` adds. `null` goes back to the app's prompt.
+ * @returns {void}
+ */
+export function setSinglePromptOverrideForEval(builder) {
+  singlePromptOverrideForEval = typeof builder === 'function' ? builder : null;
+}
+
+/**
  * Translates a gateway language phrase to target-language word(s) within a verse
  * using an AI model, returning an array of selection objects with confidence scores.
  *
@@ -2322,7 +2885,7 @@ export function parseLlmSelectionOptions(answer, wordList, requestIndex = 0) {
  * @param {number} [request.lmOptions.maxTokens] - max response tokens; defaults to
  *   `LLM_DEFAULT_MAX_TOKENS` when thinking is off
  * @param {string} [request.lmOptions.apiToken] - bearer token for servers that require one
- * @returns {Promise<{error: boolean, bestSelections: Array<{selections: Array<{text: string, occurrence: number}>, confidence: number}>, elapsedStr: string, model: string}|Array<object>>} -
+ * @returns {Promise<{error: boolean, bestSelections: Array<{selections: Array<{text: string, occurrence: number}>, confidence: number}>, elapsedStr: string, model: string, rawAnswer?: string}|Array<object>>} -
  *   an array of these results, in request order, when `request` is an array.
  *   `bestSelections` holds up to 3 options sorted by confidence, each containing:
  *   - selections: array of {text, occurrence} objects representing matched words
@@ -2333,7 +2896,9 @@ export function parseLlmSelectionOptions(answer, wordList, requestIndex = 0) {
  *   `error` is true only when the AI request itself failed. If the answer could not be parsed,
  *   `error` is false and `bestSelections` is empty. `elapsedStr` is the query time in seconds
  *   (e.g. '2.35'). `model` is the model name the server reported, or '' on failure or when
- *   nothing could be parsed.
+ *   nothing could be parsed. For a single request answered by the server, `rawAnswer` is the
+ *   answer text as received, before parsing; the app does not use it, the evaluation results keep
+ *   it (plans/improve-single-prompt.md).
  * @throws Does not throw for AI or parsing failures: they are logged and an empty
  *   `bestSelections` is returned. Throws if `wordList` is missing.
  * @example
@@ -2368,14 +2933,32 @@ export async function getBestTWordSelectionWithConfidenceFromLlm(request) {
     previousTranslationData,
     lmOptions = { enable_thinking: false },
   } = request;
-  const { systemPrompt, input } = buildTranslationOptionsPrompt(
-    wordList.join(' '),
-    targetLangCode,
-    glPhrase,
-    glLangCode,
-    previousTranslationData,
-  );
+  let systemPrompt;
+  let input;
+  let messages;
+
+  if (singlePromptOverrideForEval) {
+    ({ messages } = singlePromptOverrideForEval(request));
+    input = '';
+
+    if (!getValidChatMessages(messages)) {
+      throw new Error('setSinglePromptOverrideForEval - the prompt builder returned invalid messages');
+    }
+  } else {
+    ({ systemPrompt, input } = buildTranslationOptionsPrompt(
+      wordList.join(' '),
+      targetLangCode,
+      glPhrase,
+      glLangCode,
+      previousTranslationData,
+    ));
+  }
+
   const options = buildLlmQueryOptions(lmOptions, systemPrompt, LLM_DEFAULT_MAX_TOKENS);
+
+  if (messages) {
+    options.messages = messages;
+  }
 
   let answer = '';
   let elapsedStr = '0';
@@ -2405,6 +2988,7 @@ export async function getBestTWordSelectionWithConfidenceFromLlm(request) {
       bestSelections,
       elapsedStr,
       model,
+      rawAnswer: answer,
     };
   }
 
@@ -2419,6 +3003,7 @@ export async function getBestTWordSelectionWithConfidenceFromLlm(request) {
     bestSelections: [],
     elapsedStr,
     model: '',
+    rawAnswer: answer,
   };
 }
 
@@ -3853,10 +4438,43 @@ export function updatedPreviousSelectionsData(
 
 /**
  * The algorithm's answer is used without asking the AI when its top option has at least this
- * confidence, which `capForRendering` allows only for the exact GL key's rendering found word for
- * word in the verse. A job's `algorithmCertainConfidence` option overrides it.
+ * confidence (`scoreSuggestionFromHistory`). 95 rather than 100: 100 is given only to matches right 95%
+ * of the time, but the 95-99 band (mostly exact-key verbatim matches chosen fewer than
+ * `CERTAIN_MIN_HISTORY_COUNT` times) was right 91% of the time by the algorithm against 86% by the
+ * fine-tuned model, so with 100 the app's first suggestion was right 0.5-1.3 points less often; with 95 it
+ * is as before, and the answers given without the AI are right ~92.5% of the time, against 86% for the old
+ * algorithm (plans/algorithm-confidence.md, Step 6). A job's `algorithmCertainConfidence` option, from
+ * the `llmAlgorithmCertainConfidence` setting, overrides it.
  */
-export const ALGORITHM_CERTAIN_CONFIDENCE = 100;
+export const ALGORITHM_CERTAIN_CONFIDENCE = 95;
+
+/**
+ * Highest confidence shown for an AI suggestion made with no selection history. Without history the
+ * stock models' answers were right 20-28% (Qwen3-1.7B) and 22-51% (Qwen3-4B) of the time whatever
+ * confidence they gave, mostly 90 or more (plans/improve-single-prompt.md, Step 5, N5), so a guess
+ * is not shown as certain. Only lowers confidences, so the order of the options does not change.
+ */
+export const LLM_NO_HISTORY_MAX_CONFIDENCE = 70;
+
+/**
+ * Caps the confidences of an AI result for a request with no selection history at
+ * `LLM_NO_HISTORY_MAX_CONFIDENCE`; other results are returned unchanged.
+ * @param {object} result - from `getBestTWordSelectionWithConfidenceFromLlm`
+ * @param {object} previousTranslationData - the request's history, `{ glKey: { rendering: count } }`
+ * @returns {object} - a copy with capped confidences, or `result`
+ */
+export function capConfidenceWithoutHistory(result, previousTranslationData) {
+  const hasHistory = Object.values(previousTranslationData || {})
+    .some(renderings => Object.keys(renderings || {}).length);
+
+  if (hasHistory || !result?.bestSelections?.length) {
+    return result;
+  }
+  return {
+    ...result,
+    bestSelections: result.bestSelections.map(option => ({ ...option, confidence: Math.min(option.confidence, LLM_NO_HISTORY_MAX_CONFIDENCE) })),
+  };
+}
 
 /**
  * Runs the algorithm path for one `getBestSelections` job.
@@ -3880,6 +4498,8 @@ async function getAlgorithmResultForJob(job) {
       alignedGLText,
       gatewayLanguageCode,
       selectionsData?.selections,
+      // for measuring the confidences: `explain`, and any other options of the algorithm
+      { ...job.algorithmOptions, explain: !!job.explainAlgorithm },
     );
 
     return {
@@ -3907,8 +4527,8 @@ async function getAlgorithmResultForJob(job) {
  * - Returns immediately with `elapsedStr: '0'` and `model: ALGORITHM`
  *
  * **2. AI-assisted mode** (when `llmQueryUrl` is provided):
- * - The algorithm runs first; a job whose top option has confidence 100 (the exact GL key's
- *   rendering found word for word) gets the algorithm's answer, marked `algorithmFirst: true`,
+ * - The algorithm runs first; a job whose top option has confidence `ALGORITHM_CERTAIN_CONFIDENCE`
+ *   (95) or more (see `scoreSuggestionFromHistory`) gets the algorithm's answer, marked `algorithmFirst: true`,
  *   and is not sent to the AI
  * - The other jobs are sent to the AI in one query
  * - Queries a locally-running LM Studio server
@@ -4020,10 +4640,12 @@ export async function getBestSelections(options = {}) {
       // answer is used and the job is not sent: it saves a request, and the AI is not more right
       // there (plans/improve-llm-suggestions.md, Step 10)
       const aiJobIndexes = [];
+      const algorithmResults = [];
 
       for (let i = 0; i < jobs.length; i++) {
         // eslint-disable-next-line no-await-in-loop
         const algorithmResult = await getAlgorithmResultForJob(jobs[i]);
+        algorithmResults[i] = algorithmResult;
         const certainConfidence = Number.isFinite(jobs[i].algorithmCertainConfidence) ?
           jobs[i].algorithmCertainConfidence : ALGORITHM_CERTAIN_CONFIDENCE;
 
@@ -4038,8 +4660,10 @@ export async function getBestSelections(options = {}) {
         const {
           alignedGLText,
           apiToken,
+          contextId,
           currentModel,
           gatewayLanguageCode,
+          glVerseText,
           key,
           llmExtraParams,
           llmTemperature,
@@ -4055,6 +4679,12 @@ export async function getBestSelections(options = {}) {
           glPhrase: alignedGLText,
           glLangCode: gatewayLanguageCode,
           previousTranslationData: selectionsData?.selections,
+          // not sent to the AI by the app's prompt; for prompt experiments
+          // (`setSinglePromptOverrideForEval`)
+          contextId,
+          algorithmBestSelections: algorithmResults[i]?.bestSelections || [],
+          // the gateway-language verse, when the job has it (prompt experiments only, for now)
+          glVerseText,
           lmOptions: {
             apiToken,
             baseUrl: llmQueryUrl,
@@ -4074,7 +4704,8 @@ export async function getBestSelections(options = {}) {
         const resultList = Array.isArray(results) ? results : [results];
 
         aiJobIndexes.forEach((jobIndex, i) => {
-          jobResults[jobIndex] = resultList[i];
+          // without history the AI's confidence says little (N5 of plans/improve-single-prompt.md)
+          jobResults[jobIndex] = capConfidenceWithoutHistory(resultList[i], llmRequests[i].previousTranslationData);
         });
       }
     }

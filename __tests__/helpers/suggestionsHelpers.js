@@ -22,7 +22,8 @@ import { normalizer } from 'string-punctuation-tokenizer';
 import usfmjs from 'usfm-js';
 import path from 'path-extra';
 import {
-  getBestSelections, getExtraParams, getWordList, normalizeForCompare, wordSimilarity,
+  buildChatMessages, getBestSelections, getExtraParams, getValidChatMessages, getWordList,
+  normalizeForCompare, wordSimilarity,
 } from '../../src/utils/checkingSuggestionsUtils';
 import { isNT } from '../../src/common/booksOfTheBible';
 import { NT_ORIG_LANG, OT_ORIG_LANG } from '../../src/common/constants';
@@ -199,6 +200,7 @@ export function testCaseToSelectionOptions(testCase, settings = {}) {
     targetLanguageDetails: { id: testCase.targetLang },
     alignedGLText: testCase.glPhrase,
     gatewayLanguageCode: testCase.glLang,
+    glVerseText: testCase.glVerse,
     selectionsData: { selections: testCase.history || {} },
     contextId: { ...contextId, occurrence: contextId.occurrence || testCase.occurrence || 1 },
     key,
@@ -215,7 +217,8 @@ export function testCaseToSelectionOptions(testCase, settings = {}) {
  * {@link testCaseToSelectionOptions}; only the call itself is timed, not building the options.
  *
  * With no `settings.llmQueryUrl` this is the algorithm path and makes no network call. With one,
- * a case whose algorithm answer is certain (confidence 100) is answered without asking the AI
+ * a case whose algorithm answer is certain (confidence `ALGORITHM_CERTAIN_CONFIDENCE`, 95, or more)
+ * is answered without asking the AI
  * (`result.algorithmFirst`), as in the app.
  * @param {object} testCase - a training or evaluation case (see {@link testCaseToSelectionOptions})
  * @param {object} [settings] - suggestion settings, passed to {@link testCaseToSelectionOptions}
@@ -457,6 +460,8 @@ export function percentile(sorted, fraction) {
  *
  * @param {string} testDataPath - path to a JSON file holding an array of cases
  * @param {object} [settings] - suggestion settings, passed to {@link runTestCasesFromJson}
+ * @param {string} [settings.runLabel] - for an AI run, added to the file names after the model
+ *   name, e.g. `prompt-X1` gives `<file>_<model>_prompt-X1.results.json`
  * @returns {Promise<{results: Array<object>, summary: object}>} the results and summary that were
  *   saved, as {@link runTestCasesFromJson} returns them
  */
@@ -466,7 +471,9 @@ export async function runTestCasesFromJsonAndSaveResults(testDataPath, settings 
   const baseFileName_ = path.basename(testDataPath, '.json');
   // a model id such as `qwen/qwen3-4b` has characters that cannot be in a file name
   const modelName = settings?.llmQueryUrl ? String(settings.currentModel).replace(/[^\w.-]+/g, '-') : 'Algorithm';
-  const baseFileName = `${baseFileName_}_${modelName}`;
+  // e.g. `_prompt-X1` for a prompt variant (plans/improve-single-prompt.md)
+  const runLabel = settings?.llmQueryUrl && settings.runLabel ? `_${settings.runLabel}` : '';
+  const baseFileName = `${baseFileName_}_${modelName}${runLabel}`;
   const destFolder = path.join(path.dirname(testDataPath), 'results');
   fs.mkdirSync(destFolder, { recursive: true });
 
@@ -492,9 +499,8 @@ export async function runTestCasesFromJsonAndSaveResults(testDataPath, settings 
 /**
  * Bands of the algorithm's top confidence used by {@link summarizeByAlgorithmConfidence}, highest
  * first. A case is in the first band whose `min` its confidence reaches; a case the algorithm gave
- * no option is in `none`. 100 is what `ALGORITHM_CERTAIN_CONFIDENCE` in
- * `checkingSuggestionsUtils.js` answers without the AI; 82-95 is the cap for a rendering reached
- * through a related GL key (`capForRendering`).
+ * no option is in `none`. The 100 and 95-99 bands are what `ALGORITHM_CERTAIN_CONFIDENCE` (95) in
+ * `checkingSuggestionsUtils.js` answers without the AI (see `scoreSuggestionFromHistory`).
  */
 export const ALGORITHM_CONFIDENCE_BANDS = [
   { band: '100', min: 100 },
@@ -515,8 +521,9 @@ export const ALGORITHM_CONFIDENCE_BANDS = [
  * {@link summarizeTestResults} scores them. Cases are matched to the algorithm results by `id`;
  * a case missing from either is counted in `unmatched`.
  *
- * In an AI run, `getBestSelections` answers a case with algorithm confidence 100 without the AI
- * (`algorithmFirst`), so the `100` band shows the algorithm on both sides. `getBestSelections` does
+ * In an AI run, `getBestSelections` answers a case with algorithm confidence
+ * `ALGORITHM_CERTAIN_CONFIDENCE` (95) or more without the AI (`algorithmFirst`), so the `100` and
+ * `95-99` bands show the algorithm on both sides. `getBestSelections` does
  * not fall back to the algorithm when the AI gives no option, but the app does (`LlmRequestQueue`
  * marks those `algorithmFallback`), so `appTop1` scores the run with that fallback: it is what the
  * user sees, and the number to compare with `algorithmTop1`. Pass the bands to
@@ -898,7 +905,8 @@ const NODE_AI_REQUEST_TIMEOUT_MS = 5 * 60 * 1000;
  */
 export function installNodeAiApis() {
   const previous = window.AiAPIs;
-  window.AiAPIs = { query: nodeAiApisQuery };
+  // `features` as translationCore declares them (`electronite/preloadAiApi.js`)
+  window.AiAPIs = { query: nodeAiApisQuery, features: { messages: true } };
   return () => {
     if (previous === undefined) {
       delete window.AiAPIs;
@@ -910,9 +918,12 @@ export function installNodeAiApis() {
 
 /**
  * The `window.AiAPIs.query` stand-in of {@link installNodeAiApis}.
- * @param {string} query - user message (with `/no_think` already added by `queryAiAPI`)
+ * Builds the messages as translationCore's main process does
+ * (`electronite/queryAiApisFromMainProcess.js`): `options.messages` when valid, otherwise a system
+ * message (left out when `systemPrompt` is empty) and `query` as the user message.
+ * @param {string} query - user message, as `queryAiAPI` passes it
  * @param {object} options - the options `queryAiAPI` passes: `baseUrl`, `apiToken`, `model`,
- *   `systemPrompt`, `temperature`, `maxTokens`, `enable_thinking`, `extraParams`
+ *   `systemPrompt`, `temperature`, `maxTokens`, `enable_thinking`, `extraParams`, `messages`
  * @returns {Promise<{replyText: string, reasoningText: string, actualModel: string}>}
  */
 async function nodeAiApisQuery(query, options) {
@@ -922,10 +933,7 @@ async function nodeAiApisQuery(query, options) {
     chat_template_kwargs: { enable_thinking: options.enable_thinking },
     ...getExtraParams(options.extraParams), // merged as translationCore's main process does
     model: options.model,
-    messages: [
-      { role: 'system', content: options.systemPrompt },
-      { role: 'user', content: query },
-    ],
+    messages: getValidChatMessages(options.messages) || buildChatMessages(options.systemPrompt, query),
     stream: false,
   }, options.apiToken);
   const message = reply?.choices?.[0]?.message || {};

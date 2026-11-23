@@ -1,7 +1,7 @@
 {
   "name": "checking-tool-wrapper",
   "description": "Checking tool wrapper for translationCore App",
-  "version": "7.4.12-beta.243",
+  "version": "7.4.12-beta.245",
   "main": "lib/index.js",
   "files": [
     "lib",
@@ -27,6 +27,8 @@
     "run:llm-training-data": "cross-env LLM_TRAINING_RUN=1 jest __tests__/runLlmTrainingData.test.js",
     "check:llm-training-data": "cross-env LLM_TRAINING_CHECK=1 jest __tests__/findUnhelpfulTrainingCases.test.js",
     "build:finetune-data": "cross-env LLM_FINETUNE_BUILD=1 jest __tests__/buildFineTuneData.test.js",
+    "build:prompt-eval-cases": "cross-env LLM_PROMPT_EVAL_BUILD=1 jest __tests__/buildPromptEvalCases.test.js",
+    "calibrate:algorithm": "cross-env LLM_ALGO_CALIBRATE=1 jest __tests__/calibrateAlgorithm.test.js",
     "fix": "eslint ./src --fix",
     "bump:beta": "npm version prerelease --preid=beta --no-git-tag-version",
     "prebuild": "node -e \"require('fs').rmSync('lib', { recursive: true, force: true })\"",
@@ -38,7 +40,11 @@
   "jest": {
     "testPathIgnorePatterns": [
       "/node_modules/",
-      "<rootDir>/__tests__/helpers/"
+      "<rootDir>/__tests__/helpers/",
+      "<rootDir>/llmTraining/"
+    ],
+    "modulePathIgnorePatterns": [
+      "<rootDir>/llmTraining/"
     ],
     "setupFilesAfterEnv": [
       "<rootDir>/jest.setup.js"
