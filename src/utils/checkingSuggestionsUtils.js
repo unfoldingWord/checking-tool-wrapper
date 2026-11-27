@@ -816,6 +816,22 @@ export function toLowerCaseForLang(text, langId) {
 }
 
 /**
+ * The target-language key a rendering is counted under in the selection history
+ * (`{ glPhrase: { key: count } }`): the selected text lowercased with {@link toLowerCaseForLang},
+ * so 'Đức tin' at the start of a verse and 'đức tin' are one rendering. Matching a rendering to
+ * the verse ignores case (`normalizeForCompare`), so the suggestion still selects the verse's own
+ * words.
+ * @param {string} text - selected target-language words, joined by spaces
+ * @param {string} [langId] - target language code
+ * @returns {string}
+ * @example
+ * getSelectionHistoryKey('Bởi đức tin', 'vi'); // 'bởi đức tin'
+ */
+export function getSelectionHistoryKey(text, langId) {
+  return toLowerCaseForLang(text || '', langId);
+}
+
+/**
  * Normalizes a word for loose comparison. `normalizer` leaves case alone, and matching a
  * rendering against a verse word has to survive that word being capitalized at the start
  * of the verse, so lowercasing is added. Accents stay significant: a rendering differing by
@@ -866,6 +882,15 @@ export function normalizeForCompare(word, langId = '') {
  * @param {boolean} [options.markOtherKey=false] - **prompt experiments only** (variant C3 of
  *   plans/prompt-span-experiments.md; the app's prompt does not use it): end each line whose GL
  *   key is not the exact phrase (`isExact` false in {@link rankGlKeys}) with ` - for another phrase`
+ * @param {{keys: {lemma: string, form: string}, lemma: object, form: object}|null} [options.olHistory=null] -
+ *   **prompt experiments only** (variants O1 and O2 of plans/original-language-history.md, Step 5;
+ *   the app's prompt does not use it): the check's original-language history (`getOlHistoryForCheck`).
+ *   Renderings counted under the check's OL form key, then under its lemma key, move up: after the
+ *   verse fit, the order is OL form match, exact key, OL lemma match, relatedness, count (the order
+ *   Step 2 of that plan found for the algorithm). The line format does not change
+ * @param {boolean} [options.addOlRenderings=false] - **prompt experiments only** (variant O2): with
+ *   `olHistory`, renderings only the OL history has are added too, shown as chosen for `glPhrase`
+ *   with their OL count (the form key's count, else the lemma key's)
  * @returns {string} - the lines joined by `\n`, or '' when there is no history
  * @example
  * formatPreviousTranslations(
@@ -875,7 +900,9 @@ export function normalizeForCompare(word, langId = '') {
  * // '"các nơi thánh" (chosen 1 time for "of the holy places")\n"Nơi Thánh" (chosen 1 time for "Holy")'
  */
 export function formatPreviousTranslations(previousTranslationData, glPhrase, glLangCode, verseContent, targetLangCode = '', options = {}) {
-  const { markVerseFit = false, markOtherKey = false } = options;
+  const {
+    markVerseFit = false, markOtherKey = false, olHistory = null, addOlRenderings = false,
+  } = options;
   // renderings are split like the verse words (getWordList), which verseContent already holds
   const normalizeWords = text => splitIntoWords(text)
     .map(word => normalizeForCompare(word, targetLangCode));
@@ -914,6 +941,31 @@ export function formatPreviousTranslations(previousTranslationData, glPhrase, gl
     }
   }
 
+  // OL counts by normalized rendering, for the experiments only (`olHistory` option)
+  const olCounts = { form: new Map(), lemma: new Map() };
+
+  for (const { kind, counts } of getOlEntries(olHistory)) {
+    for (const [rendering, count] of Object.entries(counts)) {
+      const normalized = normalizeWords(rendering).join(' ');
+
+      if (normalized && count > 0) {
+        olCounts[kind].set(normalized, (olCounts[kind].get(normalized) || 0) + count);
+
+        if (addOlRenderings && !byRendering.has(normalized)) {
+          byRendering.set(normalized, {
+            rendering, phrase: glPhrase, count: 0, relatedness: 0, isExact: false, olOnly: true,
+          });
+        }
+      }
+    }
+  }
+
+  for (const [normalized, entry] of byRendering) {
+    if (entry.olOnly) {
+      entry.count = olCounts.form.get(normalized) || olCounts.lemma.get(normalized);
+    }
+  }
+
   const entries = [...byRendering.entries()].map(([normalized, entry]) => {
     const words = normalized.split(' ');
     let verseFit = 0;
@@ -923,11 +975,15 @@ export function formatPreviousTranslations(previousTranslationData, glPhrase, gl
     } else if (words.every(word => verseWordSet.has(word) || verseWords.some(verseWord => wordSimilarity(word, verseWord) > 0))) {
       verseFit = 1;
     }
-    return { ...entry, verseFit };
+    return {
+      ...entry, verseFit, olForm: olCounts.form.has(normalized), olLemma: olCounts.lemma.has(normalized),
+    };
   });
 
-  // Array.prototype.sort is stable, so ties keep the order of the history
-  entries.sort((a, b) => (b.verseFit - a.verseFit) || (Number(b.isExact) - Number(a.isExact)) ||
+  // Array.prototype.sort is stable, so ties keep the order of the history; without `olHistory`
+  // olForm and olLemma are false for every entry
+  entries.sort((a, b) => (b.verseFit - a.verseFit) || (Number(b.olForm) - Number(a.olForm)) ||
+    (Number(b.isExact) - Number(a.isExact)) || (Number(b.olLemma) - Number(a.olLemma)) ||
     (b.relatedness - a.relatedness) || (b.count - a.count));
 
   const fitting = entries.filter(entry => entry.verseFit > 0);
@@ -1118,11 +1174,69 @@ const LLM_SINGLE_SYSTEM_PROMPT = buildLlmSystemPrompt(LLM_PREVIOUS_TRANSLATION_R
 const LLM_BATCH_BASE_SYSTEM_PROMPT = buildLlmSystemPrompt(LLM_PREVIOUS_TRANSLATION_RULE_BATCH);
 
 /**
+ * System prompt for one request per query when the request has no previous translations (variant N3
+ * of plans/improve-single-prompt.md, adopted 2026-11-25 in plans/prompt-span-experiments.md): nothing
+ * about previous translations, rule 3 a meaning match, confidence 0 to 70, examples without history.
+ * Without history it raised top-1 for Qwen3-4B on every set measured (TEST-NOHIST 314 -> 376 of 835),
+ * and no model, the fine-tunes included, was significantly worse. A second constant, so the server
+ * caches it too. Batched requests keep `LLM_BATCH_BASE_SYSTEM_PROMPT` (not measured).
+ */
+const LLM_SINGLE_NO_HISTORY_SYSTEM_PROMPT = `You find the words in a Bible verse that translate a phrase.
+
+You are given:
+TARGET VERSE - the words of the verse, in order.
+GATEWAY PHRASE - the phrase to find in the verse.
+
+Rules:
+1. Answer only with words copied from TARGET VERSE, spelled exactly as written there.
+2. Choose the fewest words that carry the meaning of GATEWAY PHRASE, kept in verse order.
+3. Find the verse words with the same meaning as GATEWAY PHRASE. They may be another form of the word, or a different word with that meaning.
+4. Give 1 to 3 options, best first, one per line, written as: "words",confidence
+5. confidence is a whole number from 0 to 70: 60 to 70 for a clear meaning match, below 60 for a guess.
+6. If no words in TARGET VERSE fit, answer: "",0
+7. Do not include reasoning in answer.
+8. Answer only as CSV rows: no header, no explanation, no markdown fences.
+
+Required output format:
+"word word",confidence
+
+Example 1:
+TARGET VERSE (es-419): para la iglesia de Éfeso
+
+GATEWAY PHRASE (en): church
+
+Answer:
+"iglesia",70
+"la iglesia",55
+
+Example 2:
+TARGET VERSE (de): alle Gläubigen waren zusammen
+
+GATEWAY PHRASE (en): believers
+
+Answer:
+"Gläubigen",65
+
+Example 3:
+TARGET VERSE (sw): Yesu aliwaponya wagonjwa wengi
+
+GATEWAY PHRASE (en): the sick
+
+Answer:
+"wagonjwa",65
+
+Wrong answer for Example 1:
+"church",70 - gateway words are not in TARGET VERSE
+"congregación",70 - word is not in TARGET VERSE
+iglesia,70 - missing the quotes`;
+
+/**
  * Builds the AI prompt for selecting the best target-language translation option(s)
  * for a gateway-language phrase, using only words found in the target-language verse.
  *
- * The system prompt holds no per-call data, so its text is identical on every call (one constant
- * for single requests, one for batches) and the server can reuse its cached prompt prefix.
+ * The system prompt holds no per-call data, so the server can reuse its cached prompt prefix: one
+ * constant for single requests with history lines, one for single requests without
+ * (`LLM_SINGLE_NO_HISTORY_SYSTEM_PROMPT`), and one for batches.
  *
  * @param {string} verseContent - the target-language verse text without punctuation
  * @param {string} targetLangCode - language code of the target words, e.g. 'es-419'
@@ -1141,9 +1255,10 @@ export function buildTranslationOptionsPrompt(
   previousTranslationData = {},
   forBatch = false,
 ) {
-  const systemPrompt = forBatch ? LLM_BATCH_BASE_SYSTEM_PROMPT : LLM_SINGLE_SYSTEM_PROMPT;
-
   const previousTranslations = formatPreviousTranslations(previousTranslationData, glPhrase, glLangCode, verseContent, targetLangCode);
+  // a single request with no history lines gets the prompt written for that case
+  const singleSystemPrompt = previousTranslations ? LLM_SINGLE_SYSTEM_PROMPT : LLM_SINGLE_NO_HISTORY_SYSTEM_PROMPT;
+  const systemPrompt = forBatch ? LLM_BATCH_BASE_SYSTEM_PROMPT : singleSystemPrompt;
   // console.log(`previousTranslations string length= ${previousTranslations.length}`);
 
   // one labeled field per line, in the same order as the examples above
@@ -1295,7 +1410,7 @@ function rankGlKeys(previousTranslationData, glPhrase, glLangId = '') {
  * @param {Array<{counts: object, relatedness: number, isExact: boolean}>} rankedKeys - from `rankGlKeys`
  * @returns {Array<{rendering: string, count: number, relatedness: number, isExact: boolean}>} - most used first
  */
-function poolRenderings(rankedKeys) {
+function poolRenderings(rankedKeys, olEntries = []) {
   const pool = new Map();
 
   for (const {
@@ -1317,7 +1432,50 @@ function poolRenderings(rankedKeys) {
     }
   }
 
+  // OL evidence (plans/original-language-history.md): mark the renderings chosen for the check's OL
+  // form or lemma. A rendering only the OL history has joins the pool with no GL relatedness. Both
+  // histories count the same checks, so a rendering's count is the larger of its counts, not their sum.
+  for (const { kind, counts } of olEntries) {
+    for (const [rendering, count] of Object.entries(counts || {})) {
+      const normalizedRendering = splitIntoWords(rendering)
+        .map(word => normalizeForCompare(word)).join(' ');
+
+      if (normalizedRendering && count > 0) {
+        let entry = pool.get(normalizedRendering);
+
+        if (!entry) {
+          entry = {
+            rendering: normalizedRendering, count: 0, relatedness: 0, isExact: false,
+          };
+          pool.set(normalizedRendering, entry);
+        }
+
+        entry.count = Math.max(entry.count, count);
+        entry.olKey = entry.olKey === 'form' ? 'form' : kind;
+      }
+    }
+  }
+
   return [...pool.values()].sort((a, b) => b.count - a.count);
+}
+
+/**
+ * The OL entries for {@link poolRenderings}: the renderings counted under the check's OL form key and
+ * under its lemma key.
+ * @param {{keys: {lemma: string, form: string}, lemma: object, form: object}|null} olHistory - the
+ *   check's OL keys (`getOlKeys` in `originalLanguageUtils.js`) and the history tallied under such keys
+ * @returns {Array<{kind: string, counts: object}>} - form first
+ */
+function getOlEntries(olHistory) {
+  const keys = olHistory?.keys;
+
+  if (!keys) {
+    return [];
+  }
+  return [
+    { kind: 'form', counts: olHistory.form?.[keys.form] },
+    { kind: 'lemma', counts: olHistory.lemma?.[keys.lemma] },
+  ].filter(({ counts }) => counts && Object.keys(counts).length);
 }
 
 /**
@@ -1732,6 +1890,20 @@ const HISTORY_SCORE = {
 };
 
 /**
+ * Key weights from the original-language (OL) history (plans/original-language-history.md, Step 2), used
+ * only when the job has an OL history. A rendering chosen before for the check's OL form gets `form`,
+ * one chosen for its lemma only gets `lemma`; the GL-key weight is used when it is higher. With an OL
+ * history, an exact-GL-key rendering never chosen for the check's OL form is multiplied by
+ * `exactWithoutForm`. Fitted on the training data's tune projects (Step 2 sweep): a form weight of 0.8
+ * or more put form-only matches at 80+ and raised the wrong answers shown there by about half.
+ */
+const OL_KEY_SCORE = {
+  form: 0.7,
+  lemma: 0.5,
+  exactWithoutForm: 0.85,
+};
+
+/**
  * Times a rendering must have been chosen before for a match to be certain (confidence 100), with the
  * other conditions of {@link scoreSuggestionFromHistory}. With 5, certain answers were right 95.0% of
  * the time on the held-out projects and 95.2% on tune (3: 94.2% and 94.2%; 4: 94.5% and 95.0%),
@@ -1761,7 +1933,8 @@ const FUZZY_PASS_BELOW_CONFIDENCE = 50;
  *   key); each gap word multiplies by `gapFactor`.
  *   Word similarity of a fuzzy match is not used: on the training data it did not predict whether the
  *   match was right.
- * - GL-key weight: 1 for the exact GL key, else 0.36-0.6 by relatedness.
+ * - GL-key weight: 1 for the exact GL key, else 0.36-0.6 by relatedness. With an OL history, the
+ *   larger of that and the OL-key weight ({@link OL_KEY_SCORE}).
  * - verse checks: `repeatedInVerse`, `historyNeighbour`, `competingRendering`.
  *
  * How often the rendering was chosen is not a factor: on the training data it did not predict the right
@@ -1772,13 +1945,17 @@ const FUZZY_PASS_BELOW_CONFIDENCE = 50;
  *
  * @param {object} features - how the suggestion was found, as `explain` reports them in
  *   {@link getBestTWordSelectionWithConfidenceAlgorithm}: `path`, `exactKey`, `relatedness`, `count`,
- *   `renderingWords`, `matchedWords`, `gap`, `runsInVerse`, `neighbourInExactKeyHistory`, `verbatimRenderings`
+ *   `renderingWords`, `matchedWords`, `gap`, `runsInVerse`, `neighbourInExactKeyHistory`, `verbatimRenderings`,
+ *   and with an OL history `olKey` ('form', 'lemma' or '') and `olFormInHistory`
+ * @param {object} [weights] - for measuring: `extraWordFactor`, and `olKeyWeights` overriding
+ *   {@link OL_KEY_SCORE}
  * @returns {number} - 100 when certain, else 1-99
  */
-function scoreSuggestionFromHistory(features, { extraWordFactor = HISTORY_SCORE.extraWord } = {}) {
+function scoreSuggestionFromHistory(features, { extraWordFactor = HISTORY_SCORE.extraWord, olKeyWeights } = {}) {
   const {
     path, exactKey, relatedness = 0, count = 0, renderingWords = 1, matchedWords = 1, gap = 0,
     runsInVerse = 1, neighbourInExactKeyHistory = 0, verbatimRenderings = 1, extraWords = 0,
+    olKey = '', olFormInHistory = false,
   } = features;
   const repeated = runsInVerse > 1;
   const neighbour = neighbourInExactKeyHistory > 0;
@@ -1799,8 +1976,12 @@ function scoreSuggestionFromHistory(features, { extraWordFactor = HISTORY_SCORE.
     slice: HISTORY_SCORE.partial * coverage,
     fuzzy: (exactKey ? HISTORY_SCORE.fuzzyExactKey : 1) * coverage * gapWeight,
   }[path] ?? HISTORY_SCORE.partial * coverage;
-  const keyWeight = exactKey ? 1 :
+  const glKeyWeight = exactKey ? 1 :
     HISTORY_SCORE.relatedKeyMax * (HISTORY_SCORE.relatedKeyBase + (1 - HISTORY_SCORE.relatedKeyBase) * relatedness);
+  const olWeights = { ...OL_KEY_SCORE, ...olKeyWeights };
+  const olKeyWeight = { form: olWeights.form, lemma: olWeights.lemma }[olKey] || 0;
+  const keyWeight = Math.max(glKeyWeight, olKeyWeight)
+    * (exactKey && olFormInHistory && olKey !== 'form' ? olWeights.exactWithoutForm : 1);
   const verseWeight = (repeated ? HISTORY_SCORE.repeatedInVerse : 1)
     * (neighbour ? HISTORY_SCORE.historyNeighbour : 1)
     * (competing ? HISTORY_SCORE.competingRendering : 1);
@@ -2154,6 +2335,12 @@ function levenshteinDistance(a, b) {
  *   same either way.
  * @param {number} [options.fuzzyPassBelow=FUZZY_PASS_BELOW_CONFIDENCE] - run the fuzzy pass when no
  *   candidate's confidence reaches this; for measuring (plans/algorithm-confidence.md, Step 5)
+ * @param {{keys: {lemma: string, form: string}, lemma: object, form: object}|null} [options.olHistory] -
+ *   the original-language history (plans/original-language-history.md): the check's OL keys and
+ *   `{ key: { rendering: count } }` tallies under lemma keys and form keys. Renderings counted under
+ *   the check's keys join the pool and get an OL-key weight ({@link OL_KEY_SCORE}). Without it the
+ *   results are as before.
+ * @param {object} [options.olKeyWeights] - overrides {@link OL_KEY_SCORE}, for measuring
  * @returns {Promise<Array<{selections: Array<{text: string, occurrence: number}>, confidence: number, features?: object}>>} -
  *   up to 3 options, best first; empty when this phrase has no history or nothing in it fits the verse.
  *   With `explain`, each option's `features` are:
@@ -2197,15 +2384,21 @@ export async function getBestTWordSelectionWithConfidenceAlgorithm(
   glPhrase,
   glLangCode,
   previousTranslationData,
-  { explain = false, fuzzyPassBelow = FUZZY_PASS_BELOW_CONFIDENCE } = {},
+  {
+    explain = false, fuzzyPassBelow = FUZZY_PASS_BELOW_CONFIDENCE, olHistory = null, olKeyWeights,
+  } = {},
 ) {
   // Initialize wordList, defaulting to empty array if null/undefined
   const words = wordList || [];
+  const olEntries = getOlEntries(olHistory);
+  const olFormInHistory = olEntries.some(({ kind }) => kind === 'form');
+  const scoreWeights = { olKeyWeights };
   // Score every history key against the GL phrase and pool their renderings, most used first, so the
   // strongest evidence claims its words before weaker renderings. Each rendering remembers how closely
   // its GL key matched, which caps its confidence.
   const countEntries = poolRenderings(
-    rankGlKeys(previousTranslationData, glPhrase, glLangCode)
+    rankGlKeys(previousTranslationData, glPhrase, glLangCode),
+    olEntries,
   );
 
   // Early exit if no previous translations exist or verse has no words
@@ -2284,6 +2477,7 @@ export async function getBestTWordSelectionWithConfidenceAlgorithm(
         && matchedWords.some(matched => set.has(matched)))).length,
       pointScore: score,
       cap: capForRendering(entry),
+      ...(olEntries.length ? { olKey: entry.olKey || '', olFormInHistory } : {}),
     };
   }
 
@@ -2403,7 +2597,7 @@ export async function getBestTWordSelectionWithConfidenceAlgorithm(
 
   const haveConfidentCandidate = [...candidates.values()].some(candidate => scoreSuggestionFromHistory({
     ...candidate.features, verbatimRenderings, candidates: candidates.size,
-  }) >= fuzzyPassBelow);
+  }, scoreWeights) >= fuzzyPassBelow);
 
   if (!haveConfidentCandidate) {
     // Fuzzy pass: match each rendering word to similar verse words (inflected, compound or accent-variant
@@ -2468,7 +2662,7 @@ export async function getBestTWordSelectionWithConfidenceAlgorithm(
       ...candidate,
       confidence: scoreSuggestionFromHistory({
         ...candidate.features, verbatimRenderings, candidates: candidates.size,
-      }),
+      }, scoreWeights),
     }))
     .sort((a, b) => (
       b.confidence - a.confidence
@@ -2892,7 +3086,7 @@ let singlePromptOverrideForEval = null;
  *
  * @param {function(object): {messages: Array<{role: string, content: string}>}|null} builder -
  *   called with the request given to {@link getBestTWordSelectionWithConfidenceFromLlm} (`wordList`,
- *   `targetLangCode`, `glPhrase`, `glLangCode`, `previousTranslationData`, `contextId`,
+ *   `targetLangCode`, `glPhrase`, `glLangCode`, `previousTranslationData`, `contextId`, `olHistory`,
  *   `algorithmBestSelections`, `glVerseText`, `lmOptions`); it returns the messages without `/no_think`, which
  *   `queryAiAPI` adds. `null` goes back to the app's prompt.
  * @returns {void}
@@ -3010,6 +3204,11 @@ export async function getBestTWordSelectionWithConfidenceFromLlm(request) {
       previousTranslationData,
     ));
   }
+
+  // console.log('getBestTWordSelectionWithConfidenceFromLlm - prompt', {
+  //   systemPrompt,
+  //   input,
+  // });
 
   const options = buildLlmQueryOptions(lmOptions, systemPrompt, LLM_DEFAULT_MAX_TOKENS);
 
@@ -3836,7 +4035,8 @@ export function cleanGlQuote(glText) {
  * @param {Array<{contextId: ContextId, selections: Array<{text: string, occurrence: number}>}>} checks
  *   - checking-tool check records, e.g. the contents of
  *   `.apps/translationCore/index/{toolName}/{bookId}/{groupId}.json`; may be null or empty
- * @param {string} gatewayLanguageCode - gateway language code (currently unused)
+ * @param {string} gatewayLanguageCode - gateway language code, for lowercasing the GL keys when
+ *   `targetLangId` is given
  * @param {object} tsvRelation - TSV relation data (currently unused)
  * @param {object} bible - gateway-language book used to find the aligned text for each check
  * @param {Object<string, Object<string, number>>} selectionsForGlQuote - accumulator in the same
@@ -3849,13 +4049,18 @@ export function cleanGlQuote(glText) {
  *   found. Omit or pass null to skip.
  * @param {string} [origLangId=NT_ORIG_LANG] - original-language code used to lowercase the
  *   quote string: `NT_ORIG_LANG` for New Testament books, `OT_ORIG_LANG` for Old Testament
+ * @param {string} [targetLangId] - target language code; when given, each selected text is
+ *   counted under {@link getSelectionHistoryKey} (lowercased), and so is each GL quote (with
+ *   `gatewayLanguageCode`), as the app's history is. When omitted, as by the training data
+ *   builders, both are counted as they are
  * @returns {Object<string, Object<string, number>>} the same `selectionsForGlQuote` object, nested
  *   two levels:
  *   - **outer key** (`glQuote`): the check's aligned gateway-language text, with punctuation
- *     removed and passed through `normalizer` (e.g. 'faith', 'by faith')
+ *     removed and passed through `normalizer` (e.g. 'faith', 'by faith'), lowercased when
+ *     `targetLangId` is given
  *   - **inner key** (`selectedText`): the `text` of each of the check's selections, joined by
- *     single spaces (e.g. 'fe', 'la fe'). It is not normalized. A check whose `selections` is an
- *     empty array is counted under the key `''`.
+ *     single spaces (e.g. 'fe', 'la fe'), lowercased when `targetLangId` is given and otherwise not
+ *     normalized. A check whose `selections` is an empty array is counted under the key `''`.
  *   - **value**: how many checks so far had that selection for that gateway-language text
  *     (always 1 or more), including counts already in `selectionsForGlQuote` when it was passed in
  * @example
@@ -3874,7 +4079,7 @@ export function cleanGlQuote(glText) {
  * // and selectionsForQuoteString is:
  * // { 'πίστεως': { 'fe': 1, 'la fe': 1 } }
  */
-export function getSelectionsForBook(checks, gatewayLanguageCode, tsvRelation, bible, selectionsForGlQuote, selectionsForQuoteString = null, origLangId = NT_ORIG_LANG) {
+export function getSelectionsForBook(checks, gatewayLanguageCode, tsvRelation, bible, selectionsForGlQuote, selectionsForQuoteString = null, origLangId = NT_ORIG_LANG, targetLangId = undefined) {
   if (checks?.length) {
     for (const check of checks) {
       const contextId = check?.contextId;
@@ -3891,14 +4096,19 @@ export function getSelectionsForBook(checks, gatewayLanguageCode, tsvRelation, b
 
           if (glText) {
             glQuote = cleanGlQuote(glText);
+
+            if (targetLangId !== undefined) { // the app's history: GL keys lowercased too
+              glQuote = getSelectionHistoryKey(glQuote, gatewayLanguageCode);
+            }
           }
         }
 
         const quoteString = getQuoteStringKey(contextId, origLangId);
 
-        const selectedText = selectionsForCheck
+        const joinedText = selectionsForCheck
           ?.map(word => word?.text)
           ?.join(' ');
+        const selectedText = targetLangId === undefined ? joinedText : getSelectionHistoryKey(joinedText, targetLangId);
 
         if (glQuote) {
           incrementSelectionCount(selectionsForGlQuote, glQuote, selectedText);
@@ -4338,6 +4548,89 @@ export function getProjectInfo(projectSaveLocation) {
 }
 
 /**
+ * Clears `glBiblesCache` when the project's target language or resource id is not the one it was
+ * filled for.
+ * @param {{targetLangId: string|null, resourceId: string|null, glBibleId: string|null,
+ *   bibles: Object<string, object>}} glBiblesCache - changed in place
+ * @param {string} languageId - the current project's target language id
+ * @param {string} resourceId - the current project's resource id
+ * @returns {void}
+ */
+export function resetGlBiblesCacheForProject(glBiblesCache, languageId, resourceId) {
+  if (
+    glBiblesCache?.targetLangId !== languageId ||
+    glBiblesCache?.resourceId !== resourceId
+  ) {
+    // if targetLangId or resourceId has changed, clear cache
+    glBiblesCache.targetLangId = languageId;
+    glBiblesCache.resourceId = resourceId;
+    glBiblesCache.glBibleId = null;
+    glBiblesCache.bibles = {};
+  }
+}
+
+/**
+ * The gateway-language bible id the suggestion history uses: the first of `glBibles` in
+ * `bibleIdSort` order.
+ * @param {object} glBibles - available gateway-language bibles keyed by bible id
+ * @returns {string|undefined}
+ */
+export function getFirstGlBibleId(glBibles) {
+  return Object.keys(glBibles || {}).sort(gatewayLanguageHelpers.bibleIdSort)[0];
+}
+
+/**
+ * Loads one book of the gateway-language bible `glBibleId` (its newest version for `glOwnerStr`
+ * in the resources folder next to the projects folder), using and filling `glBiblesCache`.
+ * @param {string} projectsFolder - the translationCore projects folder
+ * @param {string} bookId - e.g. 'tit'
+ * @param {string} glBibleId - e.g. 'ult' (see {@link getFirstGlBibleId})
+ * @param {string} gatewayLanguageCode - e.g. 'en'
+ * @param {string} glOwnerStr - owner of the gateway-language bible, e.g. 'unfoldingWord'
+ * @param {object} glBiblesCache - see {@link fetchPreviousSelectionData}; changed in place
+ * @returns {object|null} - the book keyed by chapter then verse, or null when the bible has no
+ *   version for the owner or no such book
+ */
+export function loadGlBookForSuggestions(projectsFolder, bookId, glBibleId, gatewayLanguageCode, glOwnerStr, glBiblesCache) {
+  const resourcesFolder = path.join(
+    projectsFolder,
+    '../resources',
+    gatewayLanguageCode,
+    'bibles',
+    glBibleId
+  );
+  const mostRecent = getMostRecentVersionInFolderMajor(
+    resourcesFolder,
+    glOwnerStr
+  );
+
+  if (!mostRecent) {
+    return null;
+  }
+
+  let foundBible = null;
+
+  if ( glBiblesCache?.glBibleId === glBibleId) {
+    foundBible = glBiblesCache?.bibles[bookId];
+  }
+
+  if (!foundBible) {
+    const glBibleFolder = path.join(resourcesFolder, mostRecent, bookId);
+    foundBible = readHelpsFolder(glBibleFolder);
+
+    if (foundBible) {
+      if (glBiblesCache?.glBibleId !== glBibleId) { // if bibleId has changed, clear cache
+        glBiblesCache.glBibleId = glBibleId;
+        glBiblesCache.bibles = {};
+      }
+
+      glBiblesCache.bibles[bookId] = foundBible;
+    }
+  }
+  return foundBible || null;
+}
+
+/**
  * Scans sibling projects on disk for the same language/resource/testament combination and
  * aggregates their previous target-language selections for `groupId`, using and updating
  * `glBiblesCache` to avoid re-reading the gateway-language bible for each project.
@@ -4370,6 +4663,11 @@ export function getProjectInfo(projectSaveLocation) {
  *   be an object (not null). `bibles` maps book id to a loaded gateway-language book. The cache
  *   is cleared when `targetLangId`, `resourceId` or `glBibleId` no longer match the current
  *   project.
+ * @param {object} [options]
+ * @param {function(Array<object>, string, string): void} [options.onBookChecks] - called with
+ *   `(checks, bookId, projectsFolder)` for each included project that has checks for `groupId`,
+ *   whether or not its gateway-language bible was found; the app counts the original-language
+ *   history with it (`countOlSelections`, plans/original-language-history.md, Step 3)
  * @returns {{selectionsForGlQuote: Object<string, Object<string, number>>,
  *   selectionsForQuoteString: Object<string, Object<string, number>>}} previous selections,
  *   tallied two ways (see {@link getSelectionsForBook}):
@@ -4412,6 +4710,7 @@ export function fetchPreviousSelectionData(
   glOwnerStr,
   data,
   glBiblesCache,
+  { onBookChecks } = {},
 ) {
   const {
     parsed,
@@ -4423,16 +4722,7 @@ export function fetchPreviousSelectionData(
 
   const projects = fs.readdirSync(projectsFolder);
 
-  if (
-    glBiblesCache?.targetLangId !== currentLanguageId ||
-    glBiblesCache?.resourceId !== currentResourceId
-  ) {
-    // if targetLangId or resourceId has changed, clear cache
-    glBiblesCache.targetLangId = currentLanguageId;
-    glBiblesCache.resourceId = currentResourceId;
-    glBiblesCache.glBibleId = null;
-    glBiblesCache.bibles = {};
-  }
+  resetGlBiblesCacheForProject(glBiblesCache, currentLanguageId, currentResourceId);
 
   // eslint-disable-next-line no-unused-vars
   let { bible: foundBible } = gatewayLanguageHelpers.getAlignedGLTextHelperMajor(
@@ -4442,9 +4732,7 @@ export function fetchPreviousSelectionData(
     currentLanguageId
   );
 
-  const bibleIds = Object.keys(glBibles);
-  const sortedBibleIds = bibleIds.sort(gatewayLanguageHelpers.bibleIdSort);
-  const glBibleId = sortedBibleIds[0];
+  const glBibleId = getFirstGlBibleId(glBibles);
 
   const usingNT = isNT(currentBookId);
   let selectionsForGlQuote = {};
@@ -4482,40 +4770,10 @@ export function fetchPreviousSelectionData(
     console.log('selectionsPath', selectionsPath);
 
     const checks = readJsonFile(selectionsPath);
-    const resourcesFolder = path.join(
-      projectsFolder,
-      '../resources',
-      gatewayLanguageCode,
-      'bibles',
-      glBibleId
-    );
-    const mostRecent = getMostRecentVersionInFolderMajor(
-      resourcesFolder,
-      glOwnerStr
-    );
+    const foundBible = loadGlBookForSuggestions(projectsFolder, bookId, glBibleId, gatewayLanguageCode, glOwnerStr, glBiblesCache);
 
-    if (!mostRecent) {
-      continue;
-    }
-
-    let foundBible = null;
-
-    if ( glBiblesCache?.glBibleId === glBibleId) {
-      foundBible = glBiblesCache?.bibles[bookId];
-    }
-
-    if (!foundBible) {
-      const glBibleFolder = path.join(resourcesFolder, mostRecent, bookId);
-      foundBible = readHelpsFolder(glBibleFolder);
-
-      if (foundBible) {
-        if (glBiblesCache?.glBibleId !== glBibleId) { // if bibleId has changed, clear cache
-          glBiblesCache.glBibleId = glBibleId;
-          glBiblesCache.bibles = {};
-        }
-
-        glBiblesCache.bibles[bookId] = foundBible;
-      }
+    if (onBookChecks && checks?.length) {
+      onBookChecks(checks, bookId, projectsFolder);
     }
 
     if (foundBible) {
@@ -4526,7 +4784,8 @@ export function fetchPreviousSelectionData(
         foundBible,
         selectionsForGlQuote,
         selectionsForQuoteString,
-        (isNt ? NT_ORIG_LANG : OT_ORIG_LANG)
+        (isNt ? NT_ORIG_LANG : OT_ORIG_LANG),
+        currentLanguageId, // history keys are lowercased (getSelectionHistoryKey)
       );
     }
   }
@@ -4562,9 +4821,13 @@ export function fetchPreviousSelectionData(
  * @param {object} savedSelections - the nested selection-count object being updated in place;
  *   structure: `{glPhrase: {targetRendering: count}}`
  * @param {string} alignedGLText - the outer key these selections are for: the gateway-language
- *   phrase
+ *   phrase; lowercased with {@link getSelectionHistoryKey} when `glLangId` is given
  * @param {Array<{text: string, occurrence: number}>} newSelections - the new word selections
  *   being saved; same structure as `oldSelections`
+ * @param {string} [targetLangId] - target language code; both selections are counted under
+ *   {@link getSelectionHistoryKey} (lowercased), as {@link fetchPreviousSelectionData} counts them
+ * @param {string} [glLangId] - gateway language code; when given, `alignedGLText` is lowercased
+ *   with {@link getSelectionHistoryKey}, as {@link fetchPreviousSelectionData} keys the history
  * @returns {void} - mutates `savedSelections` in place
  * @example
  * const savedSelections = { 'church': { 'iglesia': 5, 'la iglesia': 2 } };
@@ -4578,13 +4841,19 @@ export function updatedPreviousSelectionsData(
   oldSelections,
   savedSelections,
   alignedGLText,
-  newSelections
+  newSelections,
+  targetLangId,
+  glLangId,
 ) {
+  if (glLangId !== undefined) {
+    alignedGLText = getSelectionHistoryKey(alignedGLText, glLangId);
+  }
+
   if (oldSelections?.length) {
     let savedSelectionForGL = savedSelections?.[alignedGLText];
 
     if (savedSelectionForGL) {
-      const oldSelectionsStr = oldSelections.map(s => s.text).join(' ');
+      const oldSelectionsStr = getSelectionHistoryKey(oldSelections.map(s => s.text).join(' '), targetLangId);
       let savedSelectionForTarget = savedSelectionForGL[oldSelectionsStr];
 
       if (savedSelectionForTarget) {
@@ -4605,7 +4874,7 @@ export function updatedPreviousSelectionsData(
       savedSelections[alignedGLText] = savedSelectionForGL;
     }
 
-    const newSelectionsStr = newSelections.map(s => s.text).join(' ');
+    const newSelectionsStr = getSelectionHistoryKey(newSelections.map(s => s.text).join(' '), targetLangId);
     const translation = savedSelectionForGL[newSelectionsStr];
 
     if (!translation) {
@@ -4637,9 +4906,26 @@ export function updatedPreviousSelectionsData(
  * fine-tuned model, so with 100 the app's first suggestion was right 0.5-1.3 points less often; with 95 it
  * is as before, and the answers given without the AI are right ~92.5% of the time, against 86% for the old
  * algorithm (plans/algorithm-confidence.md, Step 6). A job's `algorithmCertainConfidence` option, from
- * the `llmAlgorithmCertainConfidence` setting, overrides it.
+ * the checking settings (see {@link getAlgorithmCertainConfidenceSetting}), overrides it.
  */
 export const ALGORITHM_CERTAIN_CONFIDENCE = 95;
+
+/**
+ * The algorithm certain confidence saved in the checking settings: `algorithmCertainConfidence`,
+ * which tc-ui-toolkit's configure AI dialog saves, else the older `llmAlgorithmCertainConfidence`
+ * (set by hand before the dialog had the field).
+ * @param {object|null} settings - the saved checking settings
+ * @returns {number|undefined} - undefined when neither is a number, so `ALGORITHM_CERTAIN_CONFIDENCE`
+ *   is used
+ */
+export function getAlgorithmCertainConfidenceSetting(settings) {
+  for (const value of [settings?.algorithmCertainConfidence, settings?.llmAlgorithmCertainConfidence]) {
+    if (Number.isFinite(value)) {
+      return value;
+    }
+  }
+  return undefined;
+}
 
 /**
  * Highest confidence shown for an AI suggestion made with no selection history. Without history the
@@ -4691,8 +4977,11 @@ async function getAlgorithmResultForJob(job) {
       alignedGLText,
       gatewayLanguageCode,
       selectionsData?.selections,
+      // the original-language history the app sends (plans/original-language-history.md, Step 3);
       // for measuring the confidences: `explain`, and any other options of the algorithm
-      { ...job.algorithmOptions, explain: !!job.explainAlgorithm },
+      {
+        olHistory: selectionsData?.olHistory, ...job.algorithmOptions, explain: !!job.explainAlgorithm,
+      },
     );
 
     return {
@@ -4748,6 +5037,8 @@ async function getAlgorithmResultForJob(job) {
  * @param {object} options.selectionsData - Historical translation data from previous user selections
  * @param {object} options.selectionsData.selections - Nested mapping of gateway phrases to target renderings with usage counts:
  *   `{glPhrase: {targetRendering: count}}`, or flat format `{targetRendering: count}` if pre-filtered
+ * @param {object} [options.selectionsData.olHistory] - the check's original-language history, passed to the
+ *   algorithm as its `olHistory` option (`getOlHistoryForCheck`); the AI prompt does not use it
  * @param {string} [options.model='local-model'] - AI model identifier to use (only relevant when `llmQueryUrl` is provided);
  *   the actual model used may differ and is reported in the response
  * @param {number} [options.llmTemperature=0.1] - Sampling temperature for AI model (0.0-1.0); higher values increase
@@ -4883,6 +5174,7 @@ export async function getBestSelections(options = {}) {
           // not sent to the AI by the app's prompt; for prompt experiments
           // (`setSinglePromptOverrideForEval`)
           contextId,
+          olHistory: selectionsData?.olHistory,
           algorithmBestSelections: algorithmResults[i]?.bestSelections || [],
           // the gateway-language verse, when the job has it (prompt experiments only, for now)
           glVerseText,

@@ -1,7 +1,8 @@
 /**
  * Test helpers for checking suggestions (`src/utils/checkingSuggestionsUtils.js`):
- *  - `getAlignedTargetWords` and `getQuoteWords` find the target-language words a translator
- *    aligned to a check's original-language quote. Used by the builders of AI evaluation cases
+ *  - `getAlignedTargetWords` and `getQuoteWords` (re-exported from
+ *    `src/utils/alignmentHistoryUtils.js`) find the target-language words a translator aligned to
+ *    a check's original-language quote. Used by the builders of AI evaluation cases
  *    (`buildLlmEvalRealCases.test.js`) and AI training data (`buildLlmTrainingData.test.js`);
  *  - `testCaseToSelectionOptions` turns a training or evaluation case into the options
  *    `getBestSelections` takes;
@@ -22,114 +23,45 @@ import { normalizer } from 'string-punctuation-tokenizer';
 import usfmjs from 'usfm-js';
 import path from 'path-extra';
 import {
-  buildChatMessages, getBestSelections, getExtraParams, getValidChatMessages, getWordList,
+  buildChatMessages, getBestSelections, getExtraParams, getSelectionHistoryKey, getValidChatMessages, getWordList,
   normalizeForCompare, wordSimilarity,
 } from '../../src/utils/checkingSuggestionsUtils';
-import { isNT } from '../../src/common/booksOfTheBible';
-import { NT_ORIG_LANG, OT_ORIG_LANG } from '../../src/common/constants';
 import { normalizeString } from '../../src/helpers/stringHelpers';
+import { buildRunOlHistories } from './olHistoryHelpers';
+
+// moved to src (plans/alignment-history.md, Step 1); exported here for the builders that use them
+export { getAlignedTargetWords, getQuoteWords } from '../../src/utils/alignmentHistoryUtils';
 
 /** how many wrong answers `formatSummary` lists */
 export const MAX_MISSES_SHOWN = 10;
 
 /**
- * Finds the target words aligned to a check's original-language quote, in verse order.
- * @param {object} contextId - the check's context; `quote` is a string or `[{word, occurrence}]`
- * @param {string} verseText - target verse text
- * @param {Array<{topWords: Array, bottomWords: Array}>} alignments - the verse's alignments, from
- *   `.apps/translationCore/alignmentData/<book>/<chapter>.json`
- * @param {string} languageId - target language code
- * @param {number} [maxWords=Infinity] - longest answer kept, in words
- * @returns {{text: string, words: string, selections: Array<{text: string, occurrence: number,
- *   occurrences: number}>}|null} - `text` as in the eval cases' `expected` (`word:2` for a later
- *   occurrence), `words` as a history rendering (plain words), `selections` as translationCore
- *   saves a selection (one per word); null when the quote is not aligned, is aligned together
- *   with other original words, a word cannot be found in the verse, or the answer is too long
+ * A selection history `{ glPhrase: { rendering: count } }` counted as the app counts it since
+ * 2026-11-26 (`getSelectionsForBook` with the target language): GL phrases lowercased for the GL and
+ * renderings for the target language (`getSelectionHistoryKey`), with the counts of entries that
+ * become the same added together. Keys keep the order in which they first appear. Used to bring the
+ * case files built before that change in line with the app.
+ * @param {object} history
+ * @param {string} glLangCode
+ * @param {string} targetLangCode
+ * @returns {object} - a new history
+ * @example
+ * toAppSelectionHistory({ Church: { Iglesia: 2 }, church: { iglesia: 3 } }, 'en', 'es-419');
+ * // { church: { iglesia: 5 } }
  */
-export function getAlignedTargetWords(contextId, verseText, alignments, languageId, maxWords = Infinity) {
-  const quoteWords = getQuoteWords(contextId);
+export function toAppSelectionHistory(history, glLangCode, targetLangCode) {
+  const result = {};
 
-  if (!quoteWords || !Array.isArray(alignments)) {
-    return null;
-  }
+  for (const [glPhrase, renderings] of Object.entries(history || {})) {
+    const glKey = getSelectionHistoryKey(glPhrase, glLangCode);
+    const counts = result[glKey] || (result[glKey] = {});
 
-  const origLangId = isNT(contextId.reference?.bookId) ? NT_ORIG_LANG : OT_ORIG_LANG;
-  const topKey = (word, occurrence) => `${normalizeForCompare(word, origLangId)}:${occurrence}`;
-  const wanted = new Set(quoteWords.map(({ word, occurrence }) => topKey(word, occurrence)));
-  const matched = alignments.filter(alignment =>
-    (alignment.topWords || []).some(top => wanted.has(topKey(top.word, top.occurrence))));
-  const found = new Set(matched.flatMap(alignment => alignment.topWords.map(top => topKey(top.word, top.occurrence))));
-
-  // the quote must be aligned, and only to itself: an alignment that also holds other original
-  // words (e.g. "will be" merged with "God") covers more than a checker would select
-  if (!matched.length || found.size !== wanted.size || [...wanted].some(key => !found.has(key))) {
-    return null;
-  }
-
-  const wordList = getWordList(verseText);
-  const normalized = wordList.map(word => normalizeForCompare(word, languageId));
-  const positions = [];
-
-  for (const bottom of matched.flatMap(alignment => alignment.bottomWords || [])) {
-    const target = normalizeForCompare(bottom.word, languageId);
-    let seen = 0;
-    const index = normalized.findIndex(word => word === target && ++seen === (bottom.occurrence || 1));
-
-    if (index < 0) {
-      return null;
+    for (const [rendering, count] of Object.entries(renderings || {})) {
+      const key = getSelectionHistoryKey(rendering, targetLangCode);
+      counts[key] = (counts[key] || 0) + count;
     }
-    positions.push(index);
   }
-
-  const sorted = [...new Set(positions)].sort((a, b) => a - b);
-
-  if (!sorted.length || sorted.length > maxWords) {
-    return null;
-  }
-
-  const selections = sorted.map(index => ({
-    text: wordList[index],
-    occurrence: wordList.slice(0, index + 1).filter(word => word === wordList[index]).length,
-    occurrences: wordList.filter(word => word === wordList[index]).length,
-  }));
-  const text = selections
-    .map(({ text: word, occurrence }) => (occurrence > 1 ? `${word}:${occurrence}` : word))
-    .join(' ');
-  return {
-    text,
-    words: selections.map(selection => selection.text).join(' '),
-    selections,
-  };
-}
-
-/**
- * The original-language words of a check's quote, each with its occurrence in the verse.
- * @param {object} contextId
- * @returns {Array<{word: string, occurrence: number}>|null} - null for a quote that cannot be
- *   placed (a multi-word string quote whose phrase occurrence is above 1)
- */
-export function getQuoteWords(contextId) {
-  const quote = contextId.quote;
-
-  if (Array.isArray(quote)) {
-    return quote.filter(item => item?.word).map(({ word, occurrence }) => ({ word, occurrence: occurrence || 1 }));
-  }
-
-  const words = (quote || '').split(/[\s&]+/).filter(Boolean);
-
-  if (words.length === 1) {
-    return [{ word: words[0], occurrence: contextId.occurrence || 1 }];
-  }
-
-  if ((contextId.occurrence || 1) !== 1) {
-    return null;
-  }
-
-  const counts = {};
-  return words.map(word => {
-    counts[word] = (counts[word] || 0) + 1;
-    return { word, occurrence: counts[word] };
-  });
+  return result;
 }
 
 /**
@@ -173,6 +105,9 @@ export function getQuoteWords(contextId) {
  * @param {boolean} [settings.llmEnableThinking] - let the AI think (experiments only)
  * @param {string} [settings.apiToken] - bearer token for the AI server
  * @param {string} [settings.toolName='translationWords'] - used in the cache `key`
+ * @param {Map<string, object>} [settings.olHistories] - original-language history by case id
+ *   (`buildRunOlHistories`); a case's entry becomes `selectionsData.olHistory`, which goes to the
+ *   algorithm and, for prompt experiments, on the AI request
  * @returns {object} - options for `getBestSelections`; pass an array of them for a batched query
  * @example
  * const [result] = await getBestSelections(testCaseToSelectionOptions(trainingCase));
@@ -187,8 +122,10 @@ export function testCaseToSelectionOptions(testCase, settings = {}) {
     llmEnableThinking,
     apiToken,
     toolName = 'translationWords',
+    olHistories,
   } = settings;
   const contextId = testCase.contextId || { occurrence: testCase.occurrence || 1 };
+  const olHistory = olHistories?.get(testCase.id);
   const {
     bookId, chapter, verse,
   } = contextId.reference || {};
@@ -203,7 +140,9 @@ export function testCaseToSelectionOptions(testCase, settings = {}) {
     alignedGLText: testCase.glPhrase,
     gatewayLanguageCode: testCase.glLang,
     glVerseText: testCase.glVerse,
-    selectionsData: { selections: testCase.history || {} },
+    selectionsData: olHistory ?
+      { selections: testCase.history || {}, olHistory } :
+      { selections: testCase.history || {} },
     contextId: { ...contextId, occurrence: contextId.occurrence || testCase.occurrence || 1 },
     key,
     llmQueryUrl,
@@ -289,6 +228,11 @@ export async function runTestCases(testCases, settings = {}) {
  *   `llmTrainingData/en_ult_tit_book_ru_gl_ru.json`; a relative path is resolved from the
  *   current folder (the repo folder when run with jest)
  * @param {object} [settings] - suggestion settings, passed to {@link testCaseToSelectionOptions}
+ * @param {string} [settings.olHistoryMode] - 'same' gives each case its same-project
+ *   original-language history (`buildRunOlHistories`, unless `settings.olHistories` is given)
+ * @param {string} [settings.olSourceDir] - folder of the training files that cases with
+ *   `sourceFile` come from (default: the folder of `testDataPath`)
+ * @param {Map} [settings.olHistoryCache] - built histories by source file, shared between files
  * @returns {Promise<Array<{id: string, result: object, options: object, elapsedMs: number}>|null>}
  *   - one element per case, as {@link runTestCases} returns them; `null` when the file does not
  *   exist. Throws if the file is not valid JSON
@@ -298,7 +242,14 @@ export async function runTestCases(testCases, settings = {}) {
 export async function runTestCasesFromJson(testDataPath, settings = {}) {
   if (fs.existsSync(testDataPath)) {
     const testCases = JSON.parse(fs.readFileSync(testDataPath, 'utf8'));
-    const results = await runTestCases(testCases, settings);
+    const runSettings = settings.olHistoryMode === 'same' && !settings.olHistories ?
+      {
+        ...settings,
+        olHistories: buildRunOlHistories(testCases, settings.olSourceDir || path.dirname(testDataPath),
+          settings.olHistoryCache),
+      } :
+      settings;
+    const results = await runTestCases(testCases, runSettings);
     const summary = summarizeTestResults(testCases, results);
     console.log(`runTestCasesFromJson ran test cases from ${testDataPath} and got ${results?.length} results`);
     return { results, summary };
@@ -454,6 +405,17 @@ export function percentile(sorted, fraction) {
 }
 
 /**
+ * The part of a run's file names that says what data it had, for algorithm and AI runs alike:
+ * `_ol-same` when each case had its same-project original-language history
+ * (`settings.olHistoryMode` 'same'), else ''.
+ * @param {object} [settings] - the run's settings
+ * @returns {string}
+ */
+export function getRunDataLabel(settings = {}) {
+  return settings?.olHistoryMode ? `_ol-${settings.olHistoryMode}` : '';
+}
+
+/**
  * Runs test cases from a JSON file, then saves both the raw results and summary beside the source
  * file in a `results` folder.
  *
@@ -465,6 +427,9 @@ export function percentile(sorted, fraction) {
  * @param {object} [settings] - suggestion settings, passed to {@link runTestCasesFromJson}
  * @param {string} [settings.runLabel] - for an AI run, added to the file names after the model
  *   name, e.g. `prompt-X1` gives `<file>_<model>_prompt-X1.results.json`
+ * @param {string} [settings.olHistoryMode] - 'same' gives each case its original-language history
+ *   (see {@link runTestCasesFromJson}); the file names get `_ol-same` after the model name, and an AI
+ *   run is compared with `<file>_Algorithm_ol-same.results.json`
  * @returns {Promise<{results: Array<object>, summary: object}>} the results and summary that were
  *   saved, as {@link runTestCasesFromJson} returns them
  */
@@ -476,12 +441,14 @@ export async function runTestCasesFromJsonAndSaveResults(testDataPath, settings 
   const modelName = settings?.llmQueryUrl ? String(settings.currentModel).replace(/[^\w.-]+/g, '-') : 'Algorithm';
   // e.g. `_prompt-X1` for a prompt variant (plans/improve-single-prompt.md)
   const runLabel = settings?.llmQueryUrl && settings.runLabel ? `_${settings.runLabel}` : '';
-  const baseFileName = `${baseFileName_}_${modelName}${runLabel}`;
+  // the data a run had, for algorithm and AI runs alike, e.g. `_ol-same` with original-language history
+  const dataLabel = getRunDataLabel(settings);
+  const baseFileName = `${baseFileName_}_${modelName}${dataLabel}${runLabel}`;
   const destFolder = path.join(path.dirname(testDataPath), 'results');
   fs.mkdirSync(destFolder, { recursive: true });
 
-  // for an AI run, compare with the algorithm's saved results, band by band of its confidence
-  const algorithmResultsPath = path.join(destFolder, `${baseFileName_}_Algorithm.results.json`);
+  // for an AI run, compare with the algorithm's saved results for the same data, band by band of its confidence
+  const algorithmResultsPath = path.join(destFolder, `${baseFileName_}_Algorithm${dataLabel}.results.json`);
 
   if (settings?.llmQueryUrl && fs.existsSync(algorithmResultsPath)) {
     const testCases = JSON.parse(fs.readFileSync(testDataPath, 'utf8'));

@@ -45,6 +45,15 @@
       "quoteString": "καιροῖς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καιροῖς",
+        "occurrence": 1,
+        "lemma": "καιρός",
+        "strong": "G25400",
+        "morph": "Gr,N,,,,,DMP,"
+      }
+    ],
     "tags": [
       "training",
       "age"
@@ -91,6 +100,15 @@
       "quoteString": "αἰῶνι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "αἰῶνι",
+        "occurrence": 1,
+        "lemma": "αἰών",
+        "strong": "G01650",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "age"
@@ -107,8 +125,8 @@
     "verse": "Gửi cho Tít, con thật của ta trong đức tin chung. Nguyện ân điển và sự bình an từ Thiên Chúa, là Cha, và Chúa Cứu Thế Giê-xu, Cứu Chúa của chúng ta, đến trên con.\n\\p",
     "glPhrase": "Christ",
     "history": {
-      "Christ": {
-        "của Chúa Cứu Thế": 1
+      "christ": {
+        "của chúa cứu thế": 1
       }
     },
     "expected": [
@@ -144,6 +162,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -160,9 +187,9 @@
     "verse": "đang khi trông đợi niềm hy vọng phước hạnh và sự hiện đến vinh quang của Thiên Chúa cao cả và Cứu Chúa chúng ta là Chúa Cứu Thế Giê-xu,",
     "glPhrase": "Christ",
     "history": {
-      "Christ": {
-        "của Chúa Cứu Thế": 1,
-        "Chúa Cứu Thế": 1
+      "christ": {
+        "của chúa cứu thế": 1,
+        "chúa cứu thế": 1
       }
     },
     "expected": [
@@ -198,6 +225,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -214,9 +250,9 @@
     "verse": "là Đấng mà Thiên Chúa đã tuôn đổ cách dư dật trên chúng ta qua Cứu Chúa chúng ta là Chúa Cứu Thế Giê-xu,",
     "glPhrase": "Christ",
     "history": {
-      "Christ": {
-        "của Chúa Cứu Thế": 1,
-        "Chúa Cứu Thế": 2
+      "christ": {
+        "của chúa cứu thế": 1,
+        "chúa cứu thế": 2
       }
     },
     "expected": [
@@ -252,6 +288,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -305,6 +350,15 @@
       "quoteString": "διδασκαλίᾳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "διδασκαλίᾳ",
+        "occurrence": 1,
+        "lemma": "διδασκαλία",
+        "strong": "G13190",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "doctrine"
@@ -359,6 +413,15 @@
       "quoteString": "διδασκαλίαν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "διδασκαλίαν",
+        "occurrence": 1,
+        "lemma": "διδασκαλία",
+        "strong": "G13190",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "doctrine"
@@ -407,6 +470,15 @@
       "quoteString": "φαῦλον",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "φαῦλον",
+        "occurrence": 1,
+        "lemma": "φαῦλος",
+        "strong": "G53370",
+        "morph": "Gr,NS,,,,ANS,"
+      }
+    ],
     "tags": [
       "training",
       "evil"
@@ -463,6 +535,15 @@
       "quoteString": "κακίᾳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "κακίᾳ",
+        "occurrence": 1,
+        "lemma": "κακία",
+        "strong": "G25490",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "evil"
@@ -511,6 +592,15 @@
       "quoteString": "πίστιν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστιν",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -562,6 +652,15 @@
       "quoteString": "πίστει",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστει",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -630,6 +729,22 @@
       "quoteString": "τῇ πίστει",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "τῇ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,DFS,"
+      },
+      {
+        "word": "πίστει",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -687,6 +802,15 @@
       "quoteString": "πίστιν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστιν",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -745,6 +869,15 @@
       "quoteString": "πίστει",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστει",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -798,6 +931,15 @@
       "quoteString": "πιστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πιστοῦ",
+        "occurrence": 1,
+        "lemma": "πιστός",
+        "strong": "G41030",
+        "morph": "Gr,AA,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "faithful"
@@ -859,6 +1001,15 @@
       "quoteString": "πιστὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πιστὸς",
+        "occurrence": 1,
+        "lemma": "πιστός",
+        "strong": "G41030",
+        "morph": "Gr,NP,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "faithful"
@@ -876,8 +1027,8 @@
     "glPhrase": "of God",
     "occurrence": 2,
     "history": {
-      "of God": {
-        "của Thiên Chúa": 1
+      "of god": {
+        "của thiên chúa": 1
       }
     },
     "expected": [
@@ -908,6 +1059,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 2,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -924,9 +1084,9 @@
     "verse": "với hy vọng chắc chắn về sự sống đời đời mà Thiên Chúa, Đấng không nói dối, đã hứa từ trước mọi thời đại.",
     "glPhrase": "God",
     "history": {
-      "of God": {
-        "của Thiên Chúa": 1,
-        "Thiên Chúa": 1
+      "of god": {
+        "của thiên chúa": 1,
+        "thiên chúa": 1
       }
     },
     "expected": [
@@ -957,6 +1117,15 @@
       "quoteString": "Θεὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεὸς",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -973,12 +1142,12 @@
     "verse": "Nhưng vào đúng thời điểm, Ngài đã mạc khải lời Ngài qua việc công bố sứ điệp mà ta đã được giao phó theo mệnh lệnh của Thiên Chúa, Cứu Chúa của chúng ta.",
     "glPhrase": "God",
     "history": {
-      "of God": {
-        "của Thiên Chúa": 1,
-        "Thiên Chúa": 1
+      "of god": {
+        "của thiên chúa": 1,
+        "thiên chúa": 1
       },
-      "God": {
-        "Thiên Chúa": 1
+      "god": {
+        "thiên chúa": 1
       }
     },
     "expected": [
@@ -1014,6 +1183,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -1030,13 +1208,13 @@
     "verse": "Vì người chăn bầy bắt buộc phải không chỗ chê trách, như là người quản lý nhà của Thiên Chúa, không kiêu ngạo, không nhạy giận, không nghiện rượu, không gây gổ, và không tham lam,",
     "glPhrase": "of God",
     "history": {
-      "of God": {
-        "của Thiên Chúa": 1,
-        "Thiên Chúa": 1
+      "of god": {
+        "của thiên chúa": 1,
+        "thiên chúa": 1
       },
-      "God": {
-        "Thiên Chúa": 1,
-        "của Thiên Chúa": 1
+      "god": {
+        "thiên chúa": 1,
+        "của thiên chúa": 1
       }
     },
     "expected": [
@@ -1072,6 +1250,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -1088,13 +1275,13 @@
     "verse": "Họ tuyên bố mình biết Thiên Chúa, tuy nhiên, trong việc làm của họ, họ chối bỏ Ngài, trở nên đáng ghê tởm, không vâng lời, và không xứng với bất kỳ việc thiện lành nào.",
     "glPhrase": "God",
     "history": {
-      "of God": {
-        "của Thiên Chúa": 2,
-        "Thiên Chúa": 1
+      "of god": {
+        "của thiên chúa": 2,
+        "thiên chúa": 1
       },
-      "God": {
-        "Thiên Chúa": 1,
-        "của Thiên Chúa": 1
+      "god": {
+        "thiên chúa": 1,
+        "của thiên chúa": 1
       }
     },
     "expected": [
@@ -1125,6 +1312,15 @@
       "quoteString": "Θεὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεὸν",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -1141,13 +1337,13 @@
     "verse": "không ăn cắp, mà thay vào đó phải chứng tỏ hoàn toàn đáng tín nhiệm, để trong mọi cách, họ có thể đem lại tiếng thơm cho việc dạy dỗ về Thiên Chúa, Cứu Chúa chúng ta.",
     "glPhrase": "God",
     "history": {
-      "of God": {
-        "của Thiên Chúa": 2,
-        "Thiên Chúa": 1
+      "of god": {
+        "của thiên chúa": 2,
+        "thiên chúa": 1
       },
-      "God": {
-        "Thiên Chúa": 2,
-        "của Thiên Chúa": 1
+      "god": {
+        "thiên chúa": 2,
+        "của thiên chúa": 1
       }
     },
     "expected": [
@@ -1178,6 +1374,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -1194,13 +1399,13 @@
     "verse": "Vì ân điển của Thiên Chúa để cứu rỗi mọi người đã được bày tỏ,",
     "glPhrase": "of God",
     "history": {
-      "of God": {
-        "của Thiên Chúa": 2,
-        "Thiên Chúa": 1
+      "of god": {
+        "của thiên chúa": 2,
+        "thiên chúa": 1
       },
-      "God": {
-        "Thiên Chúa": 3,
-        "của Thiên Chúa": 1
+      "god": {
+        "thiên chúa": 3,
+        "của thiên chúa": 1
       }
     },
     "expected": [
@@ -1245,6 +1450,22 @@
       "quoteString": "τοῦ Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -1261,13 +1482,13 @@
     "verse": "Nhưng khi sự tốt lành và lòng nhân ái của Thiên Chúa, Cứu Chúa chúng ta, được tỏ bày,",
     "glPhrase": "God",
     "history": {
-      "of God": {
-        "của Thiên Chúa": 3,
-        "Thiên Chúa": 1
+      "of god": {
+        "của thiên chúa": 3,
+        "thiên chúa": 1
       },
-      "God": {
-        "Thiên Chúa": 3,
-        "của Thiên Chúa": 1
+      "god": {
+        "thiên chúa": 3,
+        "của thiên chúa": 1
       }
     },
     "expected": [
@@ -1303,6 +1524,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -1319,13 +1549,13 @@
     "verse": "Sứ điệp này là đáng tin cậy, và ta muốn con nhấn mạnh vào những điều ấy, sao cho những ai đã tin Thiên Chúa sẽ cẩn thận lưu ý để dấn thân vào việc thiện lành. Những việc đó là tốt lành và hữu ích cho nhiều người.",
     "glPhrase": "God",
     "history": {
-      "of God": {
-        "của Thiên Chúa": 3,
-        "Thiên Chúa": 1
+      "of god": {
+        "của thiên chúa": 3,
+        "thiên chúa": 1
       },
-      "God": {
-        "Thiên Chúa": 3,
-        "của Thiên Chúa": 2
+      "god": {
+        "thiên chúa": 3,
+        "của thiên chúa": 2
       }
     },
     "expected": [
@@ -1356,6 +1586,15 @@
       "quoteString": "Θεῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεῷ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -1373,7 +1612,7 @@
     "glPhrase": "godlessness",
     "history": {
       "godliness": {
-        "lòng tin kính Chúa": 1
+        "lòng tin kính chúa": 1
       }
     },
     "expected": [
@@ -1418,6 +1657,22 @@
       "quoteString": "τὴν ἀσέβειαν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "τὴν",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,AFS,"
+      },
+      {
+        "word": "ἀσέβειαν",
+        "occurrence": 1,
+        "lemma": "ἀσέβεια",
+        "strong": "G07630",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "godly"
@@ -1435,7 +1690,7 @@
     "glPhrase": "godly way",
     "history": {
       "godliness": {
-        "lòng tin kính Chúa": 1
+        "lòng tin kính chúa": 1
       },
       "godlessness": {
         "sự bất kính": 1
@@ -1469,6 +1724,15 @@
       "quoteString": "εὐσεβῶς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εὐσεβῶς",
+        "occurrence": 1,
+        "lemma": "εὐσεβῶς",
+        "strong": "G21530",
+        "morph": "Gr,D,,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "godly"
@@ -1512,6 +1776,15 @@
       "quoteString": "ἀγαθὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθὸν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,AA,,,,ANS,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1558,6 +1831,15 @@
       "quoteString": "ἀγαθάς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθάς",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1605,6 +1887,15 @@
       "quoteString": "καλῶν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλῶν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1653,6 +1944,15 @@
       "quoteString": "ἀγαθήν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθήν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,NS,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1702,6 +2002,15 @@
       "quoteString": "καλῶν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλῶν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1751,6 +2060,15 @@
       "quoteString": "ἀγαθὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθὸν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,AA,,,,ANS,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1805,6 +2123,15 @@
       "quoteString": "καλῶν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλῶν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1860,6 +2187,15 @@
       "quoteString": "καλὰ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλὰ",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,NP,,,,NNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1916,6 +2252,15 @@
       "quoteString": "καλῶν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλῶν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1932,7 +2277,7 @@
     "verse": "Vì ân điển của Thiên Chúa để cứu rỗi mọi người đã được bày tỏ,",
     "glPhrase": "grace",
     "history": {
-      "Grace": {
+      "grace": {
         "ân điển": 1
       }
     },
@@ -1964,6 +2309,15 @@
       "quoteString": "χάρις",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "χάρις",
+        "occurrence": 1,
+        "lemma": "χάρις",
+        "strong": "G54850",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "grace"
@@ -1980,11 +2334,8 @@
     "verse": "Tất cả những người ở với ta gửi lời chào thăm con. Hãy chào thăm những người yêu mến chúng ta trong đức tin. Nguyện ân điển ở với tất cả anh chị em.",
     "glPhrase": "Grace",
     "history": {
-      "Grace": {
-        "ân điển": 1
-      },
       "grace": {
-        "ân điển": 1
+        "ân điển": 2
       }
     },
     "expected": [
@@ -2024,6 +2375,22 @@
       "quoteString": "ἡ χάρις",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἡ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,NFS,"
+      },
+      {
+        "word": "χάρις",
+        "occurrence": 1,
+        "lemma": "χάρις",
+        "strong": "G54850",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "grace"
@@ -2077,6 +2444,15 @@
       "quoteString": "ἐλπίδα",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐλπίδα",
+        "occurrence": 1,
+        "lemma": "ἐλπίς",
+        "strong": "G16800",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "hope"
@@ -2143,6 +2519,15 @@
       "quoteString": "ἐλπίδα",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐλπίδα",
+        "occurrence": 1,
+        "lemma": "ἐλπίς",
+        "strong": "G16800",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "hope"
@@ -2159,8 +2544,8 @@
     "verse": "Gửi cho Tít, con thật của ta trong đức tin chung. Nguyện ân điển và sự bình an từ Thiên Chúa, là Cha, và Chúa Cứu Thế Giê-xu, Cứu Chúa của chúng ta, đến trên con.\n\\p",
     "glPhrase": "Jesus",
     "history": {
-      "of Jesus": {
-        "Giê xu": 1
+      "of jesus": {
+        "giê xu": 1
       }
     },
     "expected": [
@@ -2191,6 +2576,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -2207,11 +2601,11 @@
     "verse": "đang khi trông đợi niềm hy vọng phước hạnh và sự hiện đến vinh quang của Thiên Chúa cao cả và Cứu Chúa chúng ta là Chúa Cứu Thế Giê-xu,",
     "glPhrase": "Jesus",
     "history": {
-      "of Jesus": {
-        "Giê xu": 1
+      "of jesus": {
+        "giê xu": 1
       },
-      "Jesus": {
-        "Giê xu": 1
+      "jesus": {
+        "giê xu": 1
       }
     },
     "expected": [
@@ -2242,6 +2636,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -2258,11 +2661,11 @@
     "verse": "là Đấng mà Thiên Chúa đã tuôn đổ cách dư dật trên chúng ta qua Cứu Chúa chúng ta là Chúa Cứu Thế Giê-xu,",
     "glPhrase": "Jesus",
     "history": {
-      "of Jesus": {
-        "Giê xu": 1
+      "of jesus": {
+        "giê xu": 1
       },
-      "Jesus": {
-        "Giê xu": 2
+      "jesus": {
+        "giê xu": 2
       }
     },
     "expected": [
@@ -2293,6 +2696,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -2336,6 +2748,15 @@
       "quoteString": "εἰδέναι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰδέναι",
+        "occurrence": 1,
+        "lemma": "εἴδω",
+        "strong": "G14920",
+        "morph": "Gr,V,NEA,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -2387,6 +2808,15 @@
       "quoteString": "εἰδὼς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰδὼς",
+        "occurrence": 1,
+        "lemma": "εἴδω",
+        "strong": "G14920",
+        "morph": "Gr,V,PEA,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -2445,6 +2875,15 @@
       "quoteString": "φιλάνδρους",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "φιλάνδρους",
+        "occurrence": 1,
+        "lemma": "φίλανδρος",
+        "strong": "G53620",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -2496,6 +2935,15 @@
       "quoteString": "φιλοτέκνους",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "φιλοτέκνους",
+        "occurrence": 1,
+        "lemma": "φιλότεκνος",
+        "strong": "G53880",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -2555,6 +3003,15 @@
       "quoteString": "φιλανθρωπία",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "φιλανθρωπία",
+        "occurrence": 1,
+        "lemma": "φιλανθρωπία",
+        "strong": "G53630",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -2612,6 +3069,15 @@
       "quoteString": "φιλοῦντας",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "φιλοῦντας",
+        "occurrence": 1,
+        "lemma": "φιλέω",
+        "strong": "G53680",
+        "morph": "Gr,V,PPA,AMP,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -2660,6 +3126,15 @@
       "quoteString": "καθαροῖς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καθαροῖς",
+        "occurrence": 1,
+        "lemma": "καθαρός",
+        "strong": "G25130",
+        "morph": "Gr,NS,,,,DMP,"
+      }
+    ],
     "tags": [
       "training",
       "purify"
@@ -2711,6 +3186,15 @@
       "quoteString": "καθαρόν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καθαρόν",
+        "occurrence": 1,
+        "lemma": "καθαρός",
+        "strong": "G25130",
+        "morph": "Gr,NP,,,,NNS,"
+      }
+    ],
     "tags": [
       "training",
       "purify"
@@ -2765,6 +3249,15 @@
       "quoteString": "ἁγνάς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἁγνάς",
+        "occurrence": 1,
+        "lemma": "ἁγνός",
+        "strong": "G00530",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
     "tags": [
       "training",
       "purify"
@@ -2824,6 +3317,15 @@
       "quoteString": "καθαρίσῃ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καθαρίσῃ",
+        "occurrence": 1,
+        "lemma": "καθαρίζω",
+        "strong": "G25110",
+        "morph": "Gr,V,SAA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "purify"
@@ -2877,6 +3379,15 @@
       "quoteString": "ἔλεγχε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἔλεγχε",
+        "occurrence": 1,
+        "lemma": "ἐλέγχω",
+        "strong": "G16510",
+        "morph": "Gr,V,MPA2,,S,"
+      }
+    ],
     "tags": [
       "training",
       "rebuke"
@@ -2928,6 +3439,15 @@
       "quoteString": "ἔλεγχε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἔλεγχε",
+        "occurrence": 1,
+        "lemma": "ἐλέγχω",
+        "strong": "G16510",
+        "morph": "Gr,V,MPA2,,S,"
+      }
+    ],
     "tags": [
       "training",
       "rebuke"
@@ -2976,6 +3496,15 @@
       "quoteString": "δικαίως",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δικαίως",
+        "occurrence": 1,
+        "lemma": "δικαίως",
+        "strong": "G13460",
+        "morph": "Gr,D,,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "righteous"
@@ -3053,6 +3582,29 @@
       "quoteString": "τῶν ἐν δικαιοσύνῃ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "τῶν",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GNP,"
+      },
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "δικαιοσύνῃ",
+        "occurrence": 1,
+        "lemma": "δικαιοσύνη",
+        "strong": "G13430",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "righteous"
@@ -3069,8 +3621,8 @@
     "verse": "Gửi cho Tít, con thật của ta trong đức tin chung. Nguyện ân điển và sự bình an từ Thiên Chúa, là Cha, và Chúa Cứu Thế Giê-xu, Cứu Chúa của chúng ta, đến trên con.\n\\p",
     "glPhrase": "Savior",
     "history": {
-      "of Savior": {
-        "Cứu Chúa": 1
+      "of savior": {
+        "cứu chúa": 1
       }
     },
     "expected": [
@@ -3110,6 +3662,22 @@
       "quoteString": "τοῦ Σωτῆρος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "Σωτῆρος",
+        "occurrence": 1,
+        "lemma": "σωτήρ",
+        "strong": "G49900",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "savior"
@@ -3126,11 +3694,11 @@
     "verse": "không ăn cắp, mà thay vào đó phải chứng tỏ hoàn toàn đáng tín nhiệm, để trong mọi cách, họ có thể đem lại tiếng thơm cho việc dạy dỗ về Thiên Chúa, Cứu Chúa chúng ta.",
     "glPhrase": "Savior",
     "history": {
-      "of Savior": {
-        "Cứu Chúa": 1
+      "of savior": {
+        "cứu chúa": 1
       },
-      "Savior": {
-        "Cứu Chúa": 1
+      "savior": {
+        "cứu chúa": 1
       }
     },
     "expected": [
@@ -3161,6 +3729,15 @@
       "quoteString": "Σωτῆρος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Σωτῆρος",
+        "occurrence": 1,
+        "lemma": "σωτήρ",
+        "strong": "G49900",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "savior"
@@ -3177,11 +3754,11 @@
     "verse": "đang khi trông đợi niềm hy vọng phước hạnh và sự hiện đến vinh quang của Thiên Chúa cao cả và Cứu Chúa chúng ta là Chúa Cứu Thế Giê-xu,",
     "glPhrase": "Savior",
     "history": {
-      "of Savior": {
-        "Cứu Chúa": 1
+      "of savior": {
+        "cứu chúa": 1
       },
-      "Savior": {
-        "Cứu Chúa": 2
+      "savior": {
+        "cứu chúa": 2
       }
     },
     "expected": [
@@ -3212,6 +3789,15 @@
       "quoteString": "Σωτῆρος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Σωτῆρος",
+        "occurrence": 1,
+        "lemma": "σωτήρ",
+        "strong": "G49900",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "savior"
@@ -3228,11 +3814,11 @@
     "verse": "Nhưng khi sự tốt lành và lòng nhân ái của Thiên Chúa, Cứu Chúa chúng ta, được tỏ bày,",
     "glPhrase": "of Savior",
     "history": {
-      "of Savior": {
-        "Cứu Chúa": 1
+      "of savior": {
+        "cứu chúa": 1
       },
-      "Savior": {
-        "Cứu Chúa": 3
+      "savior": {
+        "cứu chúa": 3
       }
     },
     "expected": [
@@ -3272,6 +3858,22 @@
       "quoteString": "τοῦ Σωτῆρος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "Σωτῆρος",
+        "occurrence": 1,
+        "lemma": "σωτήρ",
+        "strong": "G49900",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "savior"
@@ -3288,11 +3890,11 @@
     "verse": "là Đấng mà Thiên Chúa đã tuôn đổ cách dư dật trên chúng ta qua Cứu Chúa chúng ta là Chúa Cứu Thế Giê-xu,",
     "glPhrase": "Savior",
     "history": {
-      "of Savior": {
-        "Cứu Chúa": 2
+      "of savior": {
+        "cứu chúa": 2
       },
-      "Savior": {
-        "Cứu Chúa": 3
+      "savior": {
+        "cứu chúa": 3
       }
     },
     "expected": [
@@ -3332,6 +3934,22 @@
       "quoteString": "τοῦ Σωτῆρος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "Σωτῆρος",
+        "occurrence": 1,
+        "lemma": "σωτήρ",
+        "strong": "G49900",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "savior"
@@ -3385,6 +4003,15 @@
       "quoteString": "βλασφημῆται",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "βλασφημῆται",
+        "occurrence": 1,
+        "lemma": "βλασφημέω",
+        "strong": "G09870",
+        "morph": "Gr,V,SPP3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "slander"
@@ -3436,6 +4063,15 @@
       "quoteString": "βλασφημεῖν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "βλασφημεῖν",
+        "occurrence": 1,
+        "lemma": "βλασφημέω",
+        "strong": "G09870",
+        "morph": "Gr,V,NPA,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "slander"
@@ -3489,6 +4125,15 @@
       "quoteString": "ὑποτάσσεσθαι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὑποτάσσεσθαι",
+        "occurrence": 1,
+        "lemma": "ὑποτάσσω",
+        "strong": "G52930",
+        "morph": "Gr,V,NPM,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "subject"
@@ -3540,6 +4185,15 @@
       "quoteString": "ὑποτάσσεσθαι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὑποτάσσεσθαι",
+        "occurrence": 1,
+        "lemma": "ὑποτάσσω",
+        "strong": "G52930",
+        "morph": "Gr,V,NPM,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "subject"

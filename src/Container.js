@@ -8,6 +8,7 @@ import PropTypes from 'prop-types';
 import { createTcuiTheme, TcuiThemeProvider } from 'tc-ui-toolkit';
 import { connect } from 'react-redux';
 import isEqual from 'deep-equal';
+import path from 'path-extra';
 // helpers
 import * as settingsHelper from './helpers/settingsHelper';
 import { getThelpsManifestRelation } from './helpers/resourcesHelpers';
@@ -37,6 +38,7 @@ import {
   cleanQuote,
   compareUnicodeStrings,
   fetchPreviousSelectionData,
+  getAlgorithmCertainConfidenceSetting,
   getLocalAiServerStatus,
   normalizeForCompare,
   queryAiAPIModels,
@@ -49,6 +51,19 @@ import {
   usesAiServer,
 } from './utils/checkingSuggestionsUtils';
 import { LlmRequestQueue } from './utils/LlmRequestQueue';
+import {
+  fetchAlignmentHistoryEntries,
+  getSuggestionHistory,
+  getSuggestionOlHistory,
+  updateAlignmentEntrySelection,
+} from './utils/alignmentHistoryUtils';
+import {
+  countOlSelections,
+  getCheckOlKeys,
+  getOlHistoryForCheck,
+  loadOlBookForSuggestions,
+  newOlSelections,
+} from './utils/originalLanguageUtils';
 import delay from './utils/delay';
 import { getVerseText } from './helpers/verseHelpers';
 import { getQuoteAsString } from './helpers/checkAreaHelpers';
@@ -81,7 +96,18 @@ const styles = {
 const selectionsData = {
   groupId: null,
   selections: {},
+  // alignment history of the group `alignmentGroupId` (plans/alignment-history.md), or null when
+  // the `llmUseAlignmentHistory` setting is off
+  alignmentEntries: null,
+  alignmentGroupId: null,
+  // the group's history keyed by the original-language quote, `{ lemma: {}, form: {} }`
+  // (plans/original-language-history.md, Step 3); not saved, and sent to the algorithm only as
+  // each check's `olHistory`
+  olSelections: null,
 };
+
+/** books of the original-language bibles read for the history, by book id */
+const olBooksCache = {};
 
 const glBiblesCache = {
   glBibleId: null,
@@ -92,6 +118,15 @@ const glBiblesCache = {
 
 const __suggestionsCache = {};
 const __previousSelectionsCache = {};
+
+/**
+ * The project folder name of a project path.
+ * @param {string} projectSaveLocation
+ * @returns {string}
+ */
+function getProjectName(projectSaveLocation) {
+  return projectSaveLocation ? path.parse(projectSaveLocation).base : '';
+}
 
 /** number of suggestion requests bundled into each AI query */
 const DEFAULT_SUGGESTION_REQUESTS_PER_CALL = 1;
@@ -334,7 +369,7 @@ function Container({
                 const llmUseLocalServer_ = !!(settingsForSuggestionsRef.current.llmSuggestionsEnabled &&
                   settingsForSuggestionsRef.current.llmUseLocalServer);
                 const data = {
-                  algorithmCertainConfidence: settingsForSuggestionsRef.current.llmAlgorithmCertainConfidence,
+                  algorithmCertainConfidence: getAlgorithmCertainConfidenceSetting(settingsForSuggestionsRef.current),
                   apiToken: settingsForSuggestionsRef.current.llmApiToken,
                   alignedGLText: gatewayLanguageQuote_,
                   contextId,
@@ -352,27 +387,13 @@ function Container({
                   verseText,
                 };
 
-                const selectionsForWord = fetchPreviousSelectionData(
-                  projectSaveLocation,
-                  contextId,
-                  glBibles,
-                  tsvRelation,
-                  toolName,
-                  groupId,
-                  gatewayLanguageCode,
-                  glOwnerStr,
-                  data,
-                  glBiblesCache
-                );
-
-                selectionsData.quoteString = contextId?.quoteString || getQuoteAsString(contextId?.quote);
-                selectionsData.groupId = groupId;
-                selectionsData.selections = selectionsForWord;
+                loadSelectionHistory(projectSaveLocation, contextId, groupId, glOwnerStr, data);
+                updateAlignmentHistory(projectSaveLocation, groupId, glOwnerStr);
 
                 // eslint-disable-next-line no-await-in-loop
                 await delay(1);
 
-                saveAlignmentData(projectSaveLocation, __previousSelectionsCache, selectionsData);
+                saveAlignmentData(projectSaveLocation, __previousSelectionsCache, getSelectionsDataToSave());
 
                 // eslint-disable-next-line no-await-in-loop
                 await delay(1);
@@ -381,7 +402,8 @@ function Container({
 
                 const request = {
                   ...data,
-                  selectionsData: { ...selectionsData }, // copy - selectionsData is reused for each check
+                  // copy - selectionsData is reused for each check
+                  selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId),
                 };
 
                 // eslint-disable-next-line no-await-in-loop
@@ -427,6 +449,10 @@ function Container({
   // 2. Restart suggestion generation if settings were previously loaded
   // 3. Clean up by stopping suggestion generation and clearing pending requests on unmount
   useEffect(() => {
+    // alignments may have changed in another tool since the group's alignment history was read
+    selectionsData.alignmentGroupId = null;
+    selectionsData.alignmentEntries = null;
+
     settingsHelper.loadCorrectPaneSettings(
       setToolSettings,
       bibles,
@@ -469,6 +495,7 @@ function Container({
         generateSuggestionsRestartRef.current = true;
       }
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [triggerGenerateSuggestionsStart]);
 
   // Effect hook that clears verse edit mode when the check context changes.
@@ -517,6 +544,119 @@ function Container({
 
 
   /**
+   * Reads the alignment history of `groupId` into `selectionsData` when the
+   * `llmUseAlignmentHistory` setting is on and it was not read yet for that group; clears it when
+   * the setting is off (plans/alignment-history.md, Step 2).
+   * @param {string} projectSaveLocation - path to the current project folder
+   * @param {string} groupId_ - the group the history is for
+   * @param {string} glOwnerStr - owner of the gateway-language bible
+   */
+  function updateAlignmentHistory(projectSaveLocation, groupId_, glOwnerStr) {
+    if (!settingsForSuggestionsRef.current?.llmUseAlignmentHistory) {
+      selectionsData.alignmentEntries = null;
+      selectionsData.alignmentGroupId = null;
+      return;
+    }
+
+    if (selectionsData.alignmentGroupId !== groupId_) {
+      selectionsData.alignmentEntries = fetchAlignmentHistoryEntries(
+        projectSaveLocation,
+        glBibles,
+        toolName,
+        groupId_,
+        gatewayLanguageCode,
+        glOwnerStr,
+        glBiblesCache,
+        {
+          olKeysForCheck: (contextId, bookId, projectsFolder) => getCheckOlKeys(contextId,
+            loadOlBookForSuggestions(projectsFolder, bookId, olBooksCache)),
+        },
+      );
+      selectionsData.alignmentGroupId = groupId_;
+    }
+  }
+
+  /**
+   * Reads the selection history of `groupId` from the projects into `selectionsData`: keyed by GL
+   * phrase (`selections`) and by the original-language quote (`olSelections`, counted in the same
+   * scan, also in books whose GL bible is missing).
+   * @param {string} projectSaveLocation - path to the current project folder
+   * @param {object} contextId - the check the history is read for
+   * @param {string} groupId - the group the history is for
+   * @param {string} glOwnerStr - owner of the gateway-language bible
+   * @param {object} data - for logging
+   */
+  function loadSelectionHistory(projectSaveLocation, contextId, groupId, glOwnerStr, data) {
+    const olSelections = newOlSelections();
+    const targetLanguageId = manifest?.target_language?.id;
+
+    selectionsData.selections = fetchPreviousSelectionData(
+      projectSaveLocation,
+      contextId,
+      glBibles,
+      tsvRelation,
+      toolName,
+      groupId,
+      gatewayLanguageCode,
+      glOwnerStr,
+      data,
+      glBiblesCache,
+      {
+        onBookChecks: (checks, bookId, projectsFolder) => countOlSelections(checks,
+          loadOlBookForSuggestions(projectsFolder, bookId, olBooksCache), olSelections, targetLanguageId),
+      },
+    );
+    selectionsData.olSelections = olSelections;
+    selectionsData.quoteString = contextId?.quoteString || getQuoteAsString(contextId?.quote);
+    selectionsData.groupId = groupId;
+  }
+
+  /**
+   * The book of the original-language bible a check of the current project is in.
+   * @param {string} projectSaveLocation - path to the current project folder
+   * @param {object} checkContextId - the check
+   * @returns {object|null} - keyed by chapter then verse; null when not found
+   */
+  function getOlBookForCheck(projectSaveLocation, checkContextId) {
+    const bookId = checkContextId?.reference?.bookId;
+    return projectSaveLocation && bookId ?
+      loadOlBookForSuggestions(path.dirname(projectSaveLocation), bookId, olBooksCache) : null;
+  }
+
+  /**
+   * `selectionsData` without the alignment and original-language histories, for
+   * `saveAlignmentData` (they can be large and are read again from the projects).
+   * @returns {object}
+   */
+  function getSelectionsDataToSave() {
+    const {
+      alignmentEntries, olSelections, ...rest // eslint-disable-line no-unused-vars
+    } = selectionsData;
+    return rest;
+  }
+
+  /**
+   * The history data sent with a check's suggestion request: a copy of `selectionsData` whose
+   * `selections` also hold the group's alignment history, without the check's own verse.
+   * @param {string} projectSaveLocation - path to the current project folder
+   * @param {object} checkContextId - the check the request is for
+   * @returns {object}
+   */
+  function getSelectionsDataForCheck(projectSaveLocation, checkContextId) {
+    const {
+      alignmentEntries, olSelections, ...rest
+    } = selectionsData;
+    return {
+      ...rest,
+      selections: getSuggestionHistory(selectionsData.selections, alignmentEntries,
+        getProjectName(projectSaveLocation), checkContextId),
+      olHistory: getOlHistoryForCheck(
+        getSuggestionOlHistory(olSelections, alignmentEntries, getProjectName(projectSaveLocation), checkContextId),
+        checkContextId, getOlBookForCheck(projectSaveLocation, checkContextId)),
+    };
+  }
+
+  /**
    * Updates the cached previous-selection history when a check's selections change.
    * @param {object} data
    * @param {object} data.contextId - context of the changed check
@@ -534,8 +674,26 @@ function Container({
       oldSelections,
       savedSelections,
       alignedGLText,
-      newSelections
+      newSelections,
+      manifest?.target_language?.id,
+      gatewayLanguageCode,
     );
+
+    const olKeys = selectionsData.olSelections &&
+      getCheckOlKeys(data?.contextId, getOlBookForCheck(tc?.projectSaveLocation, data?.contextId));
+
+    if (olKeys) { // the keys are already lowercased, so no GL code
+      updatedPreviousSelectionsData(oldSelections, selectionsData.olSelections.lemma, olKeys.lemma,
+        newSelections, manifest?.target_language?.id);
+      updatedPreviousSelectionsData(oldSelections, selectionsData.olSelections.form, olKeys.form,
+        newSelections, manifest?.target_language?.id);
+    }
+
+    if (selectionsData.alignmentEntries) {
+      // a saved selection wins over the check's alignment, which comes back if it is cleared
+      updateAlignmentEntrySelection(selectionsData.alignmentEntries, getProjectName(tc?.projectSaveLocation),
+        data?.contextId, newSelections);
+    }
 
     if (settingsForSuggestionsRef.current?.suggestionsEnabled) {
       // only regenerate right away if using llm suggestions - algorithm suggestions are cheap to
@@ -578,11 +736,22 @@ function Container({
     saveSettingsForChecking_(projectSaveLocation, data);
 
     if (!isEqual(data, settingsForSuggestionsRef.current)) {
+      const historyChanged = !!data?.llmUseAlignmentHistory !==
+        !!settingsForSuggestionsRef.current?.llmUseAlignmentHistory;
       // save current settings
       settingsForSuggestionsRef.current = data;
 
-      // only regenerate if using llm suggestions
-      if (data.llmSuggestionsEnabled && !noRestart) {
+      const suggestionsRequestQueue = suggestionsRequestQueueRef.current;
+
+      if (historyChanged && suggestionsRequestQueue) {
+        // the cached AI suggestions were made from the other history (plans/alignment-history.md)
+        suggestionsRequestQueue.clearSuggestionsMemoryForKeyPrefix(
+          generateLanguageKeyPrefix(manifest?.target_language?.id));
+      }
+
+      // only regenerate if using llm suggestions; the configure AI dialog saves with noRestart,
+      // so a history change remakes the current group here
+      if (data.llmSuggestionsEnabled && (!noRestart || historyChanged)) {
         // force resuggest current group
         generateSuggestionsForGroups(true, true, true).then(() => {
           if (settingsForSuggestionsRef.current.llmMaximizeRequests) {
@@ -705,7 +874,17 @@ function Container({
    * @returns {string} - key prefix for the group
    */
   function generateGroupKeyPrefix(targetLanguageId, groupId) {
-    return `${toolName}_${gatewayLanguageCode}_${targetLanguageId}_${groupId}_`;
+    return `${generateLanguageKeyPrefix(targetLanguageId)}${groupId}_`;
+  }
+
+  /**
+   * Generates the start shared by the suggestion cache keys of every check of this tool, gateway
+   * language and target language (see {@link generateKey}).
+   * @param {string} targetLanguageId - target language code
+   * @returns {string} - key prefix
+   */
+  function generateLanguageKeyPrefix(targetLanguageId) {
+    return `${toolName}_${gatewayLanguageCode}_${targetLanguageId}_`;
   }
 
   /**
@@ -722,7 +901,7 @@ function Container({
    *   `llmExtraParams` from the saved settings is used
    * @param {number} [data.algorithmCertainConfidence] - with AI suggestions, the algorithm's answer is
    *   used without asking the AI when its top option has at least this confidence; when missing,
-   *   `llmAlgorithmCertainConfidence` from the saved settings is used, else `ALGORITHM_CERTAIN_CONFIDENCE`
+   *   the saved setting is used (`getAlgorithmCertainConfidenceSetting`), else `ALGORITHM_CERTAIN_CONFIDENCE`
    * @param {string} data.llmQueryUrl - URL for LLM query endpoint
    * @param {boolean} [data.llmEnableThinking] - true to have the AI reason before answering; when missing,
    *   `llmEnableThinking` from the saved settings is used
@@ -754,7 +933,7 @@ function Container({
     // the caller (tc-ui-toolkit) may not know about extra params, so fall back to the saved settings
     const llmExtraParams = data?.llmExtraParams ?? settingsForSuggestionsRef.current?.llmExtraParams;
     const algorithmCertainConfidence = data?.algorithmCertainConfidence ??
-      settingsForSuggestionsRef.current?.llmAlgorithmCertainConfidence;
+      getAlgorithmCertainConfidenceSetting(settingsForSuggestionsRef.current);
 
     const alignedGLText = cleanQuote(_alignedGLText);
     const groupId = contextId?.groupId || '';
@@ -766,23 +945,9 @@ function Container({
       (data?.llmUseLocalServer ?? settingsForSuggestionsRef.current?.llmUseLocalServer));
 
     if (selectionsData?.groupId !== groupId) {
-      const selectionsForWord = fetchPreviousSelectionData(
-        projectSaveLocation,
-        contextId,
-        glBibles,
-        tsvRelation,
-        toolName,
-        groupId,
-        gatewayLanguageCode,
-        glOwnerStr,
-        data,
-        glBiblesCache
-      );
-
-      selectionsData.quoteString = contextId?.quoteString || getQuoteAsString(contextId?.quote);
-      selectionsData.groupId = groupId;
-      selectionsData.selections = selectionsForWord;
+      loadSelectionHistory(projectSaveLocation, contextId, groupId, glOwnerStr, data);
     }
+    updateAlignmentHistory(projectSaveLocation, groupId, glOwnerStr);
 
     const reference = contextId?.reference;
     const {
@@ -796,7 +961,7 @@ function Container({
 
     await delay(1);
 
-    saveAlignmentData(projectSaveLocation, __previousSelectionsCache, selectionsData);
+    saveAlignmentData(projectSaveLocation, __previousSelectionsCache, getSelectionsDataToSave());
 
     await delay(1);
 
@@ -814,7 +979,7 @@ function Container({
       llmQueryUrl: llmQueryUrl_,
       llmUseLocalServer: llmUseLocalServer_,
       llmTemperature,
-      selectionsData,
+      selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId),
       targetLanguageDetails,
       verseText,
     });

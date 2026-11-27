@@ -8,7 +8,7 @@
     "verse": "మన ఉమ్మడి విశ్వాసంలో ఒక నిజమైన కుమారుడు తీతుకు తండ్రియైన దేవుడు, మరియు మన రక్షకుడు క్రీస్తు యేసు నుండి కృప, మరియు సమాధానం. \n\\p",
     "glPhrase": "de Cristo",
     "history": {
-      "de Jesucristo": {
+      "de jesucristo": {
         "క్రీస్తు యొక్క": 1
       }
     },
@@ -35,6 +35,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -51,10 +60,10 @@
     "verse": "శుభప్రదమైన నిరీక్షణ మరియు  మన మహా దేవుడు, మరియు రక్షకుడు యేసు క్రీస్తు యొక్క  మహిమ యొక్క ప్రత్యక్షత పొందడానికి మనం ఎదురుచూస్తూఉండగా,\n\\p",
     "glPhrase": "Jesucristo",
     "history": {
-      "de Jesucristo": {
+      "de jesucristo": {
         "క్రీస్తు యొక్క": 1
       },
-      "de Cristo": {
+      "de cristo": {
         "క్రీస్తు": 1
       }
     },
@@ -81,6 +90,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -97,13 +115,13 @@
     "verse": "ఆయనను దేవుడు మన రక్షకుడు యేసు క్రీస్తు ద్వారా మన మీద సమృద్ధిగా కుమ్మరించాడు,",
     "glPhrase": "Jesucristo",
     "history": {
-      "de Jesucristo": {
+      "de jesucristo": {
         "క్రీస్తు యొక్క": 1
       },
-      "de Cristo": {
+      "de cristo": {
         "క్రీస్తు": 1
       },
-      "Jesucristo": {
+      "jesucristo": {
         "క్రీస్తు": 1
       }
     },
@@ -130,6 +148,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -147,7 +174,7 @@
     "glPhrase": "de Dios",
     "occurrence": 2,
     "history": {
-      "de Dios": {
+      "de dios": {
         "దేవునియొక్క": 1
       }
     },
@@ -174,6 +201,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 2,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -190,7 +226,7 @@
     "verse": "యదార్ధవంతుడైన దేవుడు అన్ని కాలాల యుగాలకు ముందే శాశ్వత జీవం యొక్క నిశ్చిత నిరీక్షణతో కూడిన వాగ్దానంచేసాడు.",
     "glPhrase": "Dios",
     "history": {
-      "de Dios": {
+      "de dios": {
         "దేవునియొక్క": 1,
         "దేవుని": 1
       }
@@ -218,6 +254,15 @@
       "quoteString": "Θεὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεὸς",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -234,11 +279,11 @@
     "verse": "అయితే సరైన సమయంలో మన రక్షకుడు దేవుని ఆజ్ఞ ప్రకారం నాకు అప్పగించబడినటువంటి ప్రకటన వలన తన వాక్కును ఆయన వెల్లడిచేశాడు. \n\\p",
     "glPhrase": "de Dios",
     "history": {
-      "de Dios": {
+      "de dios": {
         "దేవునియొక్క": 1,
         "దేవుని": 1
       },
-      "Dios": {
+      "dios": {
         "దేవుడు": 1
       }
     },
@@ -265,6 +310,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -281,11 +335,11 @@
     "verse": "ఎందుకనగా అధ్యక్షుడు నిందారహితుడు వలే దేవుని ఇంటి సేవ నిర్వహించే వాడుగా ఉండాలి. అహంకారి కాక, త్వరగా కోపపడేవాడు కాక, మద్యానికి అలవాటు పడినవాడు కాక, దెబ్బలాడేవాడు కాక, దురాశపరుడు కాక,",
     "glPhrase": "de Dios",
     "history": {
-      "de Dios": {
+      "de dios": {
         "దేవునియొక్క": 1,
         "దేవుని": 2
       },
-      "Dios": {
+      "dios": {
         "దేవుడు": 1
       }
     },
@@ -312,6 +366,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -328,11 +391,11 @@
     "verse": "దేవుడు తెలుసు అని వారు చెప్పుకొంటారు అయితే వారి పనుల వలన ఆయనను నిరాకరించారు. వారు అసహ్యులు, మరియు అవిధేయులు, మరియు ఎలాంటి మంచి పని విషయంలోనూ పనికి రానివారు.",
     "glPhrase": "a Dios",
     "history": {
-      "de Dios": {
+      "de dios": {
         "దేవునియొక్క": 1,
         "దేవుని": 3
       },
-      "Dios": {
+      "dios": {
         "దేవుడు": 1
       }
     },
@@ -359,6 +422,15 @@
       "quoteString": "Θεὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεὸν",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -375,14 +447,14 @@
     "verse": "దొంగతనం చేయకుండా అయితే బదులుగా  సమస్త మంచి విశ్వాసం కనుపరచుము. తద్వారా మన రక్షకుడు అయిన దేవుని గురించిన ఉపదేశానికి అన్ని విధాలుగా వారు కీర్తి తెస్తారు. \n\\p",
     "glPhrase": "de Dios",
     "history": {
-      "de Dios": {
+      "de dios": {
         "దేవునియొక్క": 1,
         "దేవుని": 3
       },
-      "Dios": {
+      "dios": {
         "దేవుడు": 1
       },
-      "a Dios": {
+      "a dios": {
         "దేవుడు": 1
       }
     },
@@ -409,6 +481,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -425,14 +506,14 @@
     "verse": "శుభప్రదమైన నిరీక్షణ మరియు  మన మహా దేవుడు, మరియు రక్షకుడు యేసు క్రీస్తు యొక్క  మహిమ యొక్క ప్రత్యక్షత పొందడానికి మనం ఎదురుచూస్తూఉండగా,\n\\p",
     "glPhrase": "Dios",
     "history": {
-      "de Dios": {
+      "de dios": {
         "దేవునియొక్క": 1,
         "దేవుని": 4
       },
-      "Dios": {
+      "dios": {
         "దేవుడు": 1
       },
-      "a Dios": {
+      "a dios": {
         "దేవుడు": 1
       }
     },
@@ -459,6 +540,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -475,14 +565,14 @@
     "verse": "అయితే మన రక్షకుడు దేవుని దయ, మరియు మానవుల కోసం ఆయన ప్రేమ ప్రత్యక్షం అయినప్పుడు",
     "glPhrase": "Dios",
     "history": {
-      "de Dios": {
+      "de dios": {
         "దేవునియొక్క": 1,
         "దేవుని": 4
       },
-      "Dios": {
+      "dios": {
         "దేవుడు": 2
       },
-      "a Dios": {
+      "a dios": {
         "దేవుడు": 1
       }
     },
@@ -509,6 +599,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -525,15 +624,15 @@
     "verse": "ఈ సందేశం నమ్మదగినది, మరియు దేవుని విశ్వసించినవారు మంచిపనులలో తాము పాల్గొనడానికి జాగ్రత్తగా ఉండేలా నీవు ఈ సంగతుల మీద నొక్కిచెప్పాలని నేను కోరుతున్నాను. ఈ సంగతులు మంచివి, మరియు ప్రతిఒక్కరికోసం ప్రయోజనకరం.\n\\p",
     "glPhrase": "en Dios",
     "history": {
-      "de Dios": {
+      "de dios": {
         "దేవునియొక్క": 1,
         "దేవుని": 4
       },
-      "Dios": {
+      "dios": {
         "దేవుడు": 2,
         "దేవుని": 1
       },
-      "a Dios": {
+      "a dios": {
         "దేవుడు": 1
       }
     },
@@ -560,6 +659,15 @@
       "quoteString": "Θεῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεῷ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -603,6 +711,15 @@
       "quoteString": "ἀγαθὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθὸν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,AA,,,,ANS,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -649,6 +766,15 @@
       "quoteString": "ἀγαθάς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθάς",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -698,6 +824,15 @@
       "quoteString": "καλῶν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλῶν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -750,6 +885,15 @@
       "quoteString": "ἀγαθήν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθήν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,NS,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -802,6 +946,15 @@
       "quoteString": "ἀγαθὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθὸν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,AA,,,,ANS,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -818,7 +971,7 @@
     "verse": "మన ఉమ్మడి విశ్వాసంలో ఒక నిజమైన కుమారుడు తీతుకు తండ్రియైన దేవుడు, మరియు మన రక్షకుడు క్రీస్తు యేసు నుండి కృప, మరియు సమాధానం. \n\\p",
     "glPhrase": "Jesús",
     "history": {
-      "de Jesucristo": {
+      "de jesucristo": {
         "యేసు": 1
       }
     },
@@ -845,6 +998,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -861,10 +1023,10 @@
     "verse": "శుభప్రదమైన నిరీక్షణ మరియు  మన మహా దేవుడు, మరియు రక్షకుడు యేసు క్రీస్తు యొక్క  మహిమ యొక్క ప్రత్యక్షత పొందడానికి మనం ఎదురుచూస్తూఉండగా,\n\\p",
     "glPhrase": "Jesucristo",
     "history": {
-      "de Jesucristo": {
+      "de jesucristo": {
         "యేసు": 1
       },
-      "Jesús": {
+      "jesús": {
         "యేసు": 1
       }
     },
@@ -891,6 +1053,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -907,13 +1078,13 @@
     "verse": "ఆయనను దేవుడు మన రక్షకుడు యేసు క్రీస్తు ద్వారా మన మీద సమృద్ధిగా కుమ్మరించాడు,",
     "glPhrase": "Jesucristo",
     "history": {
-      "de Jesucristo": {
+      "de jesucristo": {
         "యేసు": 1
       },
-      "Jesús": {
+      "jesús": {
         "యేసు": 1
       },
-      "Jesucristo": {
+      "jesucristo": {
         "యేసు": 1
       }
     },
@@ -940,6 +1111,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -988,6 +1168,15 @@
       "quoteString": "εἰδέναι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰδέναι",
+        "occurrence": 1,
+        "lemma": "εἴδω",
+        "strong": "G14920",
+        "morph": "Gr,V,NEA,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -1034,6 +1223,15 @@
       "quoteString": "εἰδὼς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰδὼς",
+        "occurrence": 1,
+        "lemma": "εἴδω",
+        "strong": "G14920",
+        "morph": "Gr,V,PEA,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -1092,6 +1290,15 @@
       "quoteString": "φιλοτέκνους",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "φιλοτέκνους",
+        "occurrence": 1,
+        "lemma": "φιλότεκνος",
+        "strong": "G53880",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -1138,6 +1345,15 @@
       "quoteString": "φιλοῦντας",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "φιλοῦντας",
+        "occurrence": 1,
+        "lemma": "φιλέω",
+        "strong": "G53680",
+        "morph": "Gr,V,PPA,AMP,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -1181,6 +1397,15 @@
       "quoteString": "καθαρόν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καθαρόν",
+        "occurrence": 1,
+        "lemma": "καθαρός",
+        "strong": "G25130",
+        "morph": "Gr,NP,,,,NNS,"
+      }
+    ],
     "tags": [
       "training",
       "purify"
@@ -1227,6 +1452,15 @@
       "quoteString": "ἁγνάς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἁγνάς",
+        "occurrence": 1,
+        "lemma": "ἁγνός",
+        "strong": "G00530",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
     "tags": [
       "training",
       "purify"
@@ -1276,6 +1510,15 @@
       "quoteString": "καθαρίσῃ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καθαρίσῃ",
+        "occurrence": 1,
+        "lemma": "καθαρίζω",
+        "strong": "G25110",
+        "morph": "Gr,V,SAA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "purify"
@@ -1319,6 +1562,15 @@
       "quoteString": "ἔλεγχε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἔλεγχε",
+        "occurrence": 1,
+        "lemma": "ἐλέγχω",
+        "strong": "G16510",
+        "morph": "Gr,V,MPA2,,S,"
+      }
+    ],
     "tags": [
       "training",
       "rebuke"
@@ -1365,6 +1617,15 @@
       "quoteString": "ἔλεγχε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἔλεγχε",
+        "occurrence": 1,
+        "lemma": "ἐλέγχω",
+        "strong": "G16510",
+        "morph": "Gr,V,MPA2,,S,"
+      }
+    ],
     "tags": [
       "training",
       "rebuke"
@@ -1408,6 +1669,15 @@
       "quoteString": "δικαίως",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δικαίως",
+        "occurrence": 1,
+        "lemma": "δικαίως",
+        "strong": "G13460",
+        "morph": "Gr,D,,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "righteous"
@@ -1454,6 +1724,15 @@
       "quoteString": "δικαιοσύνῃ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δικαιοσύνῃ",
+        "occurrence": 1,
+        "lemma": "δικαιοσύνη",
+        "strong": "G13430",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "righteous"
@@ -1497,6 +1776,15 @@
       "quoteString": "σώφρονας",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "σώφρονας",
+        "occurrence": 1,
+        "lemma": "σώφρων",
+        "strong": "G49980",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
     "tags": [
       "training",
       "selfcontrol"
@@ -1548,6 +1836,15 @@
       "quoteString": "σωφρονεῖν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "σωφρονεῖν",
+        "occurrence": 1,
+        "lemma": "σωφρονέω",
+        "strong": "G49930",
+        "morph": "Gr,V,NPA,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "selfcontrol"
@@ -1591,6 +1888,15 @@
       "quoteString": "βλασφημῆται",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "βλασφημῆται",
+        "occurrence": 1,
+        "lemma": "βλασφημέω",
+        "strong": "G09870",
+        "morph": "Gr,V,SPP3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "slander"
@@ -1637,6 +1943,15 @@
       "quoteString": "βλασφημεῖν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "βλασφημεῖν",
+        "occurrence": 1,
+        "lemma": "βλασφημέω",
+        "strong": "G09870",
+        "morph": "Gr,V,NPA,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "slander"
@@ -1685,6 +2000,15 @@
       "quoteString": "ὑποτάσσεσθαι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὑποτάσσεσθαι",
+        "occurrence": 1,
+        "lemma": "ὑποτάσσω",
+        "strong": "G52930",
+        "morph": "Gr,V,NPM,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "subject"
@@ -1704,7 +2028,7 @@
       "sujetas": {
         "లోబడుతూ ఉండాలని": 1
       },
-      "Que se sometan": {
+      "que se sometan": {
         "విధేయులై ఉండాలి": 1
       }
     },
@@ -1731,6 +2055,15 @@
       "quoteString": "ὑποτάσσεσθαι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὑποτάσσεσθαι",
+        "occurrence": 1,
+        "lemma": "ὑποτάσσω",
+        "strong": "G52930",
+        "morph": "Gr,V,NPM,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "subject"

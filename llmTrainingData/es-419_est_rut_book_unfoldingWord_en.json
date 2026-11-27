@@ -45,6 +45,15 @@
       "quoteString": "יְלָדַ֔תּ⁠וּ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְלָדַ֔תּ⁠וּ",
+        "occurrence": 1,
+        "lemma": "יָלַד",
+        "strong": "H3205",
+        "morph": "He,Vqp3fs:Sp3ms"
+      }
+    ],
     "tags": [
       "training",
       "bear"
@@ -61,8 +70,8 @@
     "verse": "Y el nombre del hombre era Elimelec y el nombre de su esposa era Noemí y los nombres de sus dos hijos eran Mahlón y Quelión, efrateos de Belén de Judá. Entonces ellos llegaron a la región de Moab y vivieron allí. \n\\p",
     "glPhrase": "from Bethlehem of",
     "history": {
-      "from Bethlehem of": {
-        "de Belén": 1
+      "from bethlehem of": {
+        "de belén": 1
       }
     },
     "expected": [
@@ -102,6 +111,22 @@
       "quoteString": "מִ⁠בֵּ֥ית לֶ֖חֶם",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מִ⁠בֵּ֥ית",
+        "occurrence": 1,
+        "lemma": "בֵּית לֶחֶם",
+        "strong": "m:H1035",
+        "morph": "He,R:Np"
+      },
+      {
+        "word": "לֶ֖חֶם",
+        "occurrence": 1,
+        "lemma": "בֵּית לֶחֶם",
+        "strong": "H1035",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "bethlehem"
@@ -118,8 +143,8 @@
     "verse": "Así que las dos viajaron hasta que llegaron a Belén. Y sucedió que, tan pronto como llegaron a Belén, el pueblo entero estaba muy conmocionado por causa de ellas. Y ellas dijeron: \"¿Es esta Noemí?\" \n\\p",
     "glPhrase": "Bethlehem",
     "history": {
-      "from Bethlehem of": {
-        "de Belén": 2
+      "from bethlehem of": {
+        "de belén": 2
       }
     },
     "expected": [
@@ -159,6 +184,22 @@
       "quoteString": "בֵּ֣ית לָ֑חֶם",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "בֵּ֣ית",
+        "occurrence": 1,
+        "lemma": "בֵּית לֶחֶם",
+        "strong": "H1035",
+        "morph": "He,Np"
+      },
+      {
+        "word": "לָ֑חֶם",
+        "occurrence": 1,
+        "lemma": "בֵּית לֶחֶם",
+        "strong": "H1035",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "bethlehem"
@@ -175,11 +216,11 @@
     "verse": "Así que Noemí regresó con Rut la Moabita, su nuera, quien regresó con ella desde los campos de Moab. Y ellas llegaron a Belén al inicio de la cosecha de cebada.",
     "glPhrase": "Bethlehem",
     "history": {
-      "from Bethlehem of": {
-        "de Belén": 2
+      "from bethlehem of": {
+        "de belén": 2
       },
-      "Bethlehem": {
-        "a Belén": 1
+      "bethlehem": {
+        "a belén": 1
       }
     },
     "expected": [
@@ -219,6 +260,22 @@
       "quoteString": "בֵּ֣ית לֶ֔חֶם",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "בֵּ֣ית",
+        "occurrence": 1,
+        "lemma": "בֵּית לֶחֶם",
+        "strong": "H1035",
+        "morph": "He,Np"
+      },
+      {
+        "word": "לֶ֔חֶם",
+        "occurrence": 1,
+        "lemma": "בֵּית לֶחֶם",
+        "strong": "H1035",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "bethlehem"
@@ -235,11 +292,11 @@
     "verse": "¡Y he aquí, Booz viniendo de Belén! Y dijo a los segadores: \"Jehová esté con ustedes\". Y le\n\\p\ndijeron: \"Jehová te bendiga\". \n\\p",
     "glPhrase": "from Bethlehem",
     "history": {
-      "from Bethlehem of": {
-        "de Belén": 2
+      "from bethlehem of": {
+        "de belén": 2
       },
-      "Bethlehem": {
-        "a Belén": 2
+      "bethlehem": {
+        "a belén": 2
       }
     },
     "expected": [
@@ -279,6 +336,22 @@
       "quoteString": "מִ⁠בֵּ֣ית לֶ֔חֶם",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מִ⁠בֵּ֣ית",
+        "occurrence": 1,
+        "lemma": "בֵּית לֶחֶם",
+        "strong": "m:H1035",
+        "morph": "He,R:Np"
+      },
+      {
+        "word": "לֶ֔חֶם",
+        "occurrence": 1,
+        "lemma": "בֵּית לֶחֶם",
+        "strong": "H1035",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "bethlehem"
@@ -295,14 +368,14 @@
     "verse": "Y toda la gente que estaba en la puerta y los ancianos dijieron: \"Somos testigos. ¡Que Jehová haga a esta mujer quien está entrando a tu casa como a Raquel y a Lea, las dos que construyeron la casa de Israel, y alcanza honor en Efrata y sé renombrado en Belén!",
     "glPhrase": "in Bethlehem",
     "history": {
-      "from Bethlehem of": {
-        "de Belén": 2
+      "from bethlehem of": {
+        "de belén": 2
       },
-      "Bethlehem": {
-        "a Belén": 2
+      "bethlehem": {
+        "a belén": 2
       },
-      "from Bethlehem": {
-        "de Belén": 1
+      "from bethlehem": {
+        "de belén": 1
       }
     },
     "expected": [
@@ -342,6 +415,22 @@
       "quoteString": "בְּ⁠בֵ֥ית לָֽחֶם",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "בְּ⁠בֵ֥ית",
+        "occurrence": 1,
+        "lemma": "בֵּית לֶחֶם",
+        "strong": "b:H1035",
+        "morph": "He,R:Np"
+      },
+      {
+        "word": "לָֽחֶם",
+        "occurrence": 1,
+        "lemma": "בֵּית לֶחֶם",
+        "strong": "H1035",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "bethlehem"
@@ -358,8 +447,8 @@
     "verse": "¡Y he aquí, Booz viniendo de Belén! Y dijo a los segadores: \"Jehová esté con ustedes\". Y le\n\\p\ndijeron: \"Jehová te bendiga\". \n\\p",
     "glPhrase": "Boaz",
     "history": {
-      "belonging to Boaz": {
-        "perteneciente a Booz": 1
+      "belonging to boaz": {
+        "perteneciente a booz": 1
       }
     },
     "expected": [
@@ -385,6 +474,15 @@
       "quoteString": "בֹ֗עַז",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "בֹ֗עַז",
+        "occurrence": 1,
+        "lemma": "בֹּעַז",
+        "strong": "H1162",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "boaz"
@@ -401,11 +499,11 @@
     "verse": "Entonces, a la hora de la comida, Booz le dijo a ella: \"Ven aquí, y come del pan, y sumerge tu pedazo en el vinagre\". Entonces ella se sentó al lado de los segadores, y él le ofreció grano tostado. Y ella comió, y estuvo satisfecha y le quedaron sobras.",
     "glPhrase": "Boaz",
     "history": {
-      "belonging to Boaz": {
-        "perteneciente a Booz": 1
+      "belonging to boaz": {
+        "perteneciente a booz": 1
       },
-      "Boaz": {
-        "Booz": 1
+      "boaz": {
+        "booz": 1
       }
     },
     "expected": [
@@ -431,6 +529,15 @@
       "quoteString": "בֹ֜עַז",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "בֹ֜עַז",
+        "occurrence": 1,
+        "lemma": "בֹּעַז",
+        "strong": "H1162",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "boaz"
@@ -447,11 +554,11 @@
     "verse": "¿Ahora, no es Booz nuestro pariente, con cuyas jóvenes trabajadoras tú has estado? Mira, él estará aventando la cebada en el patio de trillar esta noche.",
     "glPhrase": "Boaz",
     "history": {
-      "belonging to Boaz": {
-        "perteneciente a Booz": 1
+      "belonging to boaz": {
+        "perteneciente a booz": 1
       },
-      "Boaz": {
-        "Booz": 2
+      "boaz": {
+        "booz": 2
       }
     },
     "expected": [
@@ -482,6 +589,15 @@
       "quoteString": "בֹ֨עַז֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "בֹ֨עַז֙",
+        "occurrence": 1,
+        "lemma": "בֹּעַז",
+        "strong": "H1162",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "boaz"
@@ -498,12 +614,12 @@
     "verse": "Ahora Booz había subido a la puerta y se sentó ahí. Y he aquí, que el pariente redentor estaba pasando por ahí, aquel de quien Booz había hablado anteriormente. Y él dijo: \"Desvíate y siéntate aquí, fulano\". Así que se desvió y se sentó.",
     "glPhrase": "Now Boaz",
     "history": {
-      "belonging to Boaz": {
-        "perteneciente a Booz": 1
+      "belonging to boaz": {
+        "perteneciente a booz": 1
       },
-      "Boaz": {
-        "Booz": 2,
-        "es Booz": 1
+      "boaz": {
+        "booz": 2,
+        "es booz": 1
       }
     },
     "expected": [
@@ -534,6 +650,15 @@
       "quoteString": "וּ⁠בֹ֨עַז",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וּ⁠בֹ֨עַז",
+        "occurrence": 1,
+        "lemma": "בֹּעַז",
+        "strong": "c:H1162",
+        "morph": "He,C:Np"
+      }
+    ],
     "tags": [
       "training",
       "boaz"
@@ -550,15 +675,15 @@
     "verse": "Así que el pariente redentor dijo a Booz: \"Cómpralo para ti mismo\", y se quitó su sandalia. \n\\p",
     "glPhrase": "to Boaz",
     "history": {
-      "belonging to Boaz": {
-        "perteneciente a Booz": 1
+      "belonging to boaz": {
+        "perteneciente a booz": 1
       },
-      "Boaz": {
-        "Booz": 2,
-        "es Booz": 1
+      "boaz": {
+        "booz": 2,
+        "es booz": 1
       },
-      "Now Boaz": {
-        "Ahora Booz": 1
+      "now boaz": {
+        "ahora booz": 1
       }
     },
     "expected": [
@@ -589,6 +714,15 @@
       "quoteString": "לְ⁠בֹ֖עַז",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לְ⁠בֹ֖עַז",
+        "occurrence": 1,
+        "lemma": "בֹּעַז",
+        "strong": "l:H1162",
+        "morph": "He,R:Np"
+      }
+    ],
     "tags": [
       "training",
       "boaz"
@@ -605,18 +739,18 @@
     "verse": "Y Salmón engendró a Booz, y Booz engendró a Obed;",
     "glPhrase": "and Boaz",
     "history": {
-      "belonging to Boaz": {
-        "perteneciente a Booz": 1
+      "belonging to boaz": {
+        "perteneciente a booz": 1
       },
-      "Boaz": {
-        "Booz": 2,
-        "es Booz": 1
+      "boaz": {
+        "booz": 2,
+        "es booz": 1
       },
-      "Now Boaz": {
-        "Ahora Booz": 1
+      "now boaz": {
+        "ahora booz": 1
       },
-      "to Boaz": {
-        "a Booz": 1
+      "to boaz": {
+        "a booz": 1
       }
     },
     "expected": [
@@ -647,6 +781,15 @@
       "quoteString": "וּ⁠בֹ֖עַז",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וּ⁠בֹ֖עַז",
+        "occurrence": 1,
+        "lemma": "בֹּעַז",
+        "strong": "c:H1162",
+        "morph": "He,C:Np"
+      }
+    ],
     "tags": [
       "training",
       "boaz"
@@ -695,6 +838,15 @@
       "quoteString": "חַסְדּ֔⁠וֹ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חַסְדּ֔⁠וֹ",
+        "occurrence": 1,
+        "lemma": "חֶסֶד",
+        "strong": "H2617a",
+        "morph": "He,Ncmsc:Sp3ms"
+      }
+    ],
     "tags": [
       "training",
       "covenantfaith"
@@ -738,6 +890,15 @@
       "quoteString": "חֵ֤ן",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֵ֤ן",
+        "occurrence": 1,
+        "lemma": "חֵן",
+        "strong": "H2580",
+        "morph": "He,Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "favor"
@@ -781,6 +942,15 @@
       "quoteString": "חֵ֨ן",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֵ֨ן",
+        "occurrence": 1,
+        "lemma": "חֵן",
+        "strong": "H2580",
+        "morph": "He,Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "favor"
@@ -829,6 +999,15 @@
       "quoteString": "לִ⁠לְקֹט֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לִ⁠לְקֹט֙",
+        "occurrence": 1,
+        "lemma": "לָקַט",
+        "strong": "l:H3950",
+        "morph": "He,R:Vqc"
+      }
+    ],
     "tags": [
       "training",
       "glean"
@@ -845,8 +1024,8 @@
     "verse": "Pero Rut dijo: \"No me presiones a abandonarte o que deje de seguirte. Ya que iré al lugar donde tú vayas y me quedaré en el lugar donde tú te quedes, tu pueblo será mi pueblo y tu Dios será mi Dios.",
     "glPhrase": "is my God",
     "history": {
-      "and your God": {
-        "y tu Dios": 1
+      "and your god": {
+        "y tu dios": 1
       }
     },
     "expected": [
@@ -882,6 +1061,15 @@
       "quoteString": "אֱלֹהָֽ⁠י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "אֱלֹהָֽ⁠י",
+        "occurrence": 1,
+        "lemma": "אֱלֹהִים",
+        "strong": "H0430",
+        "morph": "He,Ncmpc:Sp1cs"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -898,11 +1086,11 @@
     "verse": "Que Jehová recompense tu trabajo, y que tus salarios completos vengan de Jehová, el Dios de Israel, bajo cuyas alas tú has venido por refugio\". \n\\p",
     "glPhrase": "the God of",
     "history": {
-      "and your God": {
-        "y tu Dios": 1
+      "and your god": {
+        "y tu dios": 1
       },
-      "is my God": {
-        "será mi Dios": 1
+      "is my god": {
+        "será mi dios": 1
       }
     },
     "expected": [
@@ -938,6 +1126,15 @@
       "quoteString": "אֱלֹהֵ֣י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "אֱלֹהֵ֣י",
+        "occurrence": 1,
+        "lemma": "אֱלֹהִים",
+        "strong": "H0430",
+        "morph": "He,Ncmpc"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -954,8 +1151,8 @@
     "verse": "Entonces Noemí, su suegra, le dijo: \"Hija mía, ¿No debería yo buscar un lugar de descanso para ti, que sea bueno para ti?",
     "glPhrase": "will be good",
     "history": {
-      "It is good": {
-        "Es bueno": 1
+      "it is good": {
+        "es bueno": 1
       }
     },
     "expected": [
@@ -986,6 +1183,15 @@
       "quoteString": "יִֽיטַב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יִֽיטַב",
+        "occurrence": 1,
+        "lemma": "יָטַב",
+        "strong": "H3190",
+        "morph": "He,Vqi3ms"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1002,8 +1208,8 @@
     "verse": "Quédate aquí esta noche. Y cuando sea de mañana, si él te redimiere, bien, que te redima. Pero si él no te quiere redimir, entonces yo mismo te redimiré, tal como Jehová vive. Acuéstate hasta la mañana\".\n\\p",
     "glPhrase": "good",
     "history": {
-      "It is good": {
-        "Es bueno": 1
+      "it is good": {
+        "es bueno": 1
       },
       "will be good": {
         "sea bueno": 1
@@ -1032,6 +1238,15 @@
       "quoteString": "טוֹב֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "טוֹב֙",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "H2896a",
+        "morph": "He,Aamsa"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1048,8 +1263,8 @@
     "verse": "Ahora, él será para ti un restaurador de vida y un sustentador de tu vejez, porque tu nuera que te ama, ella que es mejor para ti que siete hijos, lo ha parido\".\n\\p",
     "glPhrase": "is better",
     "history": {
-      "It is good": {
-        "Es bueno": 1
+      "it is good": {
+        "es bueno": 1
       },
       "will be good": {
         "sea bueno": 1
@@ -1086,6 +1301,15 @@
       "quoteString": "ט֣וֹבָה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ט֣וֹבָה",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "H2896a",
+        "morph": "He,Aafsa"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1134,6 +1358,15 @@
       "quoteString": "קָלִ֔י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "קָלִ֔י",
+        "occurrence": 1,
+        "lemma": "קָלִי",
+        "strong": "H7039",
+        "morph": "He,Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "grain"
@@ -1195,6 +1428,15 @@
       "quoteString": "הָ⁠עֲרֵמָ֑ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הָ⁠עֲרֵמָ֑ה",
+        "occurrence": 1,
+        "lemma": "עָרֵם",
+        "strong": "d:H6194",
+        "morph": "He,Td:Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "grain"
@@ -1248,6 +1490,15 @@
       "quoteString": "לַ⁠קּוֹצְרִ֖ים",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לַ⁠קּוֹצְרִ֖ים",
+        "occurrence": 1,
+        "lemma": "קָצַר",
+        "strong": "l:H7114b",
+        "morph": "He,Rd:Vqrmpa"
+      }
+    ],
     "tags": [
       "training",
       "harvest"
@@ -1299,6 +1550,15 @@
       "quoteString": "הַ⁠קּֽוֹצְרִ֑ים",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הַ⁠קּֽוֹצְרִ֑ים",
+        "occurrence": 1,
+        "lemma": "קָצַר",
+        "strong": "d:H7114b",
+        "morph": "He,Td:Vqrmpa"
+      }
+    ],
     "tags": [
       "training",
       "harvest"
@@ -1353,6 +1613,15 @@
       "quoteString": "הַ⁠קּוֹצְרִ֖ים",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הַ⁠קּוֹצְרִ֖ים",
+        "occurrence": 1,
+        "lemma": "קָצַר",
+        "strong": "d:H7114b",
+        "morph": "He,Td:Vqrmpa"
+      }
+    ],
     "tags": [
       "training",
       "harvest"
@@ -1407,6 +1676,15 @@
       "quoteString": "הַ⁠קּוֹצְרִ֑ים",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הַ⁠קּוֹצְרִ֑ים",
+        "occurrence": 1,
+        "lemma": "קָצַר",
+        "strong": "d:H7114b",
+        "morph": "He,Td:Vqrmpa"
+      }
+    ],
     "tags": [
       "training",
       "harvest"
@@ -1461,6 +1739,15 @@
       "quoteString": "יִקְצֹרוּ⁠ן֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יִקְצֹרוּ⁠ן֙",
+        "occurrence": 1,
+        "lemma": "קָצַר",
+        "strong": "H7114b",
+        "morph": "He,Vqi3mp:Sn"
+      }
+    ],
     "tags": [
       "training",
       "harvest"
@@ -1518,6 +1805,15 @@
       "quoteString": "הַ⁠קּֽוֹצְרִ֔ים",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הַ⁠קּֽוֹצְרִ֔ים",
+        "occurrence": 1,
+        "lemma": "קָצַר",
+        "strong": "d:H7114b",
+        "morph": "He,Td:Vqrmpa"
+      }
+    ],
     "tags": [
       "training",
       "harvest"
@@ -1580,6 +1876,15 @@
       "quoteString": "קְצִֽיר",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "קְצִֽיר",
+        "occurrence": 1,
+        "lemma": "קָצִיר",
+        "strong": "H7105a",
+        "morph": "He,Ncmsc"
+      }
+    ],
     "tags": [
       "training",
       "harvest"
@@ -1648,6 +1953,15 @@
       "quoteString": "וּ⁠קְצִ֣יר",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וּ⁠קְצִ֣יר",
+        "occurrence": 1,
+        "lemma": "קָצִיר",
+        "strong": "c:H7105a",
+        "morph": "He,C:Ncmsc"
+      }
+    ],
     "tags": [
       "training",
       "harvest"
@@ -1664,8 +1978,8 @@
     "verse": "Y el nombre del hombre era Elimelec y el nombre de su esposa era Noemí y los nombres de sus dos hijos eran Mahlón y Quelión, efrateos de Belén de Judá. Entonces ellos llegaron a la región de Moab y vivieron allí. \n\\p",
     "glPhrase": "Judah",
     "history": {
-      "Judah": {
-        "de Judá": 1
+      "judah": {
+        "de judá": 1
       }
     },
     "expected": [
@@ -1696,6 +2010,15 @@
       "quoteString": "יְהוּדָ֑ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוּדָ֑ה",
+        "occurrence": 1,
+        "lemma": "יְהוּדָה",
+        "strong": "H3063",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "judea"
@@ -1712,8 +2035,8 @@
     "verse": "Así que salió del lugar donde había estado  viviendo, y sus dos nueras estaban con ella. Y viajaron por el camino para volver a la tierra de Judá. \n\\p",
     "glPhrase": "Judah",
     "history": {
-      "Judah": {
-        "de Judá": 2
+      "judah": {
+        "de judá": 2
       }
     },
     "expected": [
@@ -1744,6 +2067,15 @@
       "quoteString": "יְהוּדָֽה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוּדָֽה",
+        "occurrence": 1,
+        "lemma": "יְהוּדָה",
+        "strong": "H3063",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "judea"
@@ -1797,6 +2129,15 @@
       "quoteString": "גֹאֵ֖ל",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "גֹאֵ֖ל",
+        "occurrence": 1,
+        "lemma": "גָּאַל",
+        "strong": "H1350a",
+        "morph": "He,Vqrmsa"
+      }
+    ],
     "tags": [
       "training",
       "kin"
@@ -1845,6 +2186,15 @@
       "quoteString": "ו⁠אדע",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ו⁠אדע",
+        "occurrence": 1,
+        "lemma": "יָדַע",
+        "strong": "c:H3045",
+        "morph": "He,C:Vqi1cs"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -1861,8 +2211,8 @@
     "verse": "Y el nombre del hombre era Elimelec y el nombre de su esposa era Noemí y los nombres de sus dos hijos eran Mahlón y Quelión, efrateos de Belén de Judá. Entonces ellos llegaron a la región de Moab y vivieron allí. \n\\p",
     "glPhrase": "Moab",
     "history": {
-      "Moab": {
-        "de Moab": 1
+      "moab": {
+        "de moab": 1
       }
     },
     "expected": [
@@ -1888,6 +2238,15 @@
       "quoteString": "מוֹאָ֖ב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מוֹאָ֖ב",
+        "occurrence": 1,
+        "lemma": "מוֹאָב",
+        "strong": "H4124",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "moab"
@@ -1904,9 +2263,9 @@
     "verse": "Y ellos tomaron esposas moabitas para sí mismos; el nombre de la primera era Orfa y el nombre de la segunda era Rut. Y vivieron allí por alrededor de diez años.",
     "glPhrase": "from the women of Moab",
     "history": {
-      "Moab": {
-        "de Moab": 1,
-        "Moab": 1
+      "moab": {
+        "de moab": 1,
+        "moab": 1
       }
     },
     "expected": [
@@ -1932,6 +2291,15 @@
       "quoteString": "מֹֽאֲבִיּ֔וֹת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מֹֽאֲבִיּ֔וֹת",
+        "occurrence": 1,
+        "lemma": "מוֹאָבִי",
+        "strong": "H4125",
+        "morph": "He,Ngfpa"
+      }
+    ],
     "tags": [
       "training",
       "moab"
@@ -1948,11 +2316,11 @@
     "verse": "Entonces ella y sus nueras se levantaron para volver de los campos de Moab, ya que había oído en un campo de Moab que Jehová había atendido a su pueblo al darles pan.",
     "glPhrase": "Moab",
     "history": {
-      "Moab": {
-        "de Moab": 1,
-        "Moab": 1
+      "moab": {
+        "de moab": 1,
+        "moab": 1
       },
-      "from the women of Moab": {
+      "from the women of moab": {
         "moabitas": 1
       }
     },
@@ -1984,6 +2352,15 @@
       "quoteString": "מוֹאָ֑ב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מוֹאָ֑ב",
+        "occurrence": 1,
+        "lemma": "מוֹאָב",
+        "strong": "H4124",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "moab"
@@ -2000,11 +2377,11 @@
     "verse": "Entonces ella y sus nueras se levantaron para volver de los campos de Moab, ya que había oído en un campo de Moab que Jehová había atendido a su pueblo al darles pan.",
     "glPhrase": "Moab",
     "history": {
-      "Moab": {
-        "de Moab": 2,
-        "Moab": 1
+      "moab": {
+        "de moab": 2,
+        "moab": 1
       },
-      "from the women of Moab": {
+      "from the women of moab": {
         "moabitas": 1
       }
     },
@@ -2036,6 +2413,15 @@
       "quoteString": "מוֹאָ֔ב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מוֹאָ֔ב",
+        "occurrence": 1,
+        "lemma": "מוֹאָב",
+        "strong": "H4124",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "moab"
@@ -2052,11 +2438,11 @@
     "verse": "Así que Noemí regresó con Rut la Moabita, su nuera, quien regresó con ella desde los campos de Moab. Y ellas llegaron a Belén al inicio de la cosecha de cebada.",
     "glPhrase": "Moab",
     "history": {
-      "Moab": {
-        "de Moab": 3,
-        "Moab": 1
+      "moab": {
+        "de moab": 3,
+        "moab": 1
       },
-      "from the women of Moab": {
+      "from the women of moab": {
         "moabitas": 1
       }
     },
@@ -2088,6 +2474,15 @@
       "quoteString": "מוֹאָ֑ב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מוֹאָ֑ב",
+        "occurrence": 1,
+        "lemma": "מוֹאָב",
+        "strong": "H4124",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "moab"
@@ -2104,11 +2499,11 @@
     "verse": "Entonces el sirviente, quien fue puesto sobre los segadores respondió y dijo: \"Ella es una joven moabita, la que regresó con Noemí de la tierra de Moab.",
     "glPhrase": "Moab",
     "history": {
-      "Moab": {
-        "de Moab": 4,
-        "Moab": 1
+      "moab": {
+        "de moab": 4,
+        "moab": 1
       },
-      "from the women of Moab": {
+      "from the women of moab": {
         "moabitas": 1
       }
     },
@@ -2135,6 +2530,15 @@
       "quoteString": "מוֹאָֽב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מוֹאָֽב",
+        "occurrence": 1,
+        "lemma": "מוֹאָב",
+        "strong": "H4124",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "moab"
@@ -2151,11 +2555,11 @@
     "verse": "Entonces él dijo al pariente redentor: \"Noemí, la que ha regresado del campo de Moab, está vendiendo la porción del campo que pertenecía a nuestro hermano Elimelec.",
     "glPhrase": "Moab",
     "history": {
-      "Moab": {
-        "de Moab": 4,
-        "Moab": 2
+      "moab": {
+        "de moab": 4,
+        "moab": 2
       },
-      "from the women of Moab": {
+      "from the women of moab": {
         "moabitas": 1
       }
     },
@@ -2187,6 +2591,15 @@
       "quoteString": "מוֹאָֽב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מוֹאָֽב",
+        "occurrence": 1,
+        "lemma": "מוֹאָב",
+        "strong": "H4124",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "moab"
@@ -2240,6 +2653,15 @@
       "quoteString": "גֹאֵ֖ל",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "גֹאֵ֖ל",
+        "occurrence": 1,
+        "lemma": "גָּאַל",
+        "strong": "H1350a",
+        "morph": "He,Vqrmsa"
+      }
+    ],
     "tags": [
       "training",
       "redeem"
@@ -2293,6 +2715,15 @@
       "quoteString": "יִגְאָלֵ֥⁠ךְ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יִגְאָלֵ֥⁠ךְ",
+        "occurrence": 1,
+        "lemma": "גָּאַל",
+        "strong": "H1350a",
+        "morph": "He,Vqi3ms:Sp2fs"
+      }
+    ],
     "tags": [
       "training",
       "redeem"
@@ -2349,6 +2780,15 @@
       "quoteString": "יִגְאָ֔ל",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יִגְאָ֔ל",
+        "occurrence": 1,
+        "lemma": "גָּאַל",
+        "strong": "H1350a",
+        "morph": "He,Vqi3ms"
+      }
+    ],
     "tags": [
       "training",
       "redeem"
@@ -2398,6 +2838,15 @@
       "quoteString": "לְ⁠גָֽאֳלֵ֛⁠ךְ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לְ⁠גָֽאֳלֵ֛⁠ךְ",
+        "occurrence": 1,
+        "lemma": "גָּאַל",
+        "strong": "l:H1350a",
+        "morph": "He,R:Vqc:Sp2fs"
+      }
+    ],
     "tags": [
       "training",
       "redeem"
@@ -2465,6 +2914,15 @@
       "quoteString": "יִגְאַ֜ל",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יִגְאַ֜ל",
+        "occurrence": 1,
+        "lemma": "גָּאַל",
+        "strong": "H1350a",
+        "morph": "He,Vqi3ms"
+      }
+    ],
     "tags": [
       "training",
       "redeem"
@@ -2525,6 +2983,15 @@
       "quoteString": "לִ⁠גְא֔וֹל",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לִ⁠גְא֔וֹל",
+        "occurrence": 1,
+        "lemma": "גָּאַל",
+        "strong": "l:H1350a",
+        "morph": "He,R:Vqc"
+      }
+    ],
     "tags": [
       "training",
       "redeem"
@@ -2588,6 +3055,15 @@
       "quoteString": "אֶגְאָֽל",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "אֶגְאָֽל",
+        "occurrence": 1,
+        "lemma": "גָּאַל",
+        "strong": "H1350a",
+        "morph": "He,Vqi1cs"
+      }
+    ],
     "tags": [
       "training",
       "redeem"
@@ -2622,7 +3098,7 @@
       "to redeem it": {
         "para redimirla": 1
       },
-      "I will redeem it": {
+      "i will redeem it": {
         "la redimiré": 1
       }
     },
@@ -2649,6 +3125,15 @@
       "quoteString": "ל⁠גאול",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ל⁠גאול",
+        "occurrence": 1,
+        "lemma": "גָּאַל",
+        "strong": "l:H1350a",
+        "morph": "He,R:Vqc"
+      }
+    ],
     "tags": [
       "training",
       "redeem"
@@ -2684,7 +3169,7 @@
         "para redimirla": 1,
         "redimirlo": 1
       },
-      "I will redeem it": {
+      "i will redeem it": {
         "la redimiré": 1
       }
     },
@@ -2711,6 +3196,15 @@
       "quoteString": "לִ⁠גְאֹֽל",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לִ⁠גְאֹֽל",
+        "occurrence": 1,
+        "lemma": "גָּאַל",
+        "strong": "l:H1350a",
+        "morph": "He,R:Vqc"
+      }
+    ],
     "tags": [
       "training",
       "redeem"
@@ -2727,8 +3221,8 @@
     "verse": "Entonces alzaron sus voces y lloraron de nuevo. Luego Orfa besó a su suegra, pero Rut se aferró a ella. \n\\p",
     "glPhrase": "but Ruth",
     "history": {
-      "Ruth": {
-        "era Rut": 1
+      "ruth": {
+        "era rut": 1
       }
     },
     "expected": [
@@ -2759,6 +3253,15 @@
       "quoteString": "וְ⁠ר֖וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠ר֖וּת",
+        "occurrence": 1,
+        "lemma": "רוּת",
+        "strong": "c:H7327",
+        "morph": "He,C:Np"
+      }
+    ],
     "tags": [
       "training",
       "ruth"
@@ -2775,11 +3278,11 @@
     "verse": "Pero Rut dijo: \"No me presiones a abandonarte o que deje de seguirte. Ya que iré al lugar donde tú vayas y me quedaré en el lugar donde tú te quedes, tu pueblo será mi pueblo y tu Dios será mi Dios.",
     "glPhrase": "Ruth",
     "history": {
-      "Ruth": {
-        "era Rut": 1
+      "ruth": {
+        "era rut": 1
       },
-      "but Ruth": {
-        "pero Rut": 1
+      "but ruth": {
+        "pero rut": 1
       }
     },
     "expected": [
@@ -2805,6 +3308,15 @@
       "quoteString": "רוּת֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "רוּת֙",
+        "occurrence": 1,
+        "lemma": "רוּת",
+        "strong": "H7327",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "ruth"
@@ -2821,12 +3333,12 @@
     "verse": "Así que Noemí regresó con Rut la Moabita, su nuera, quien regresó con ella desde los campos de Moab. Y ellas llegaron a Belén al inicio de la cosecha de cebada.",
     "glPhrase": "with Ruth",
     "history": {
-      "Ruth": {
-        "era Rut": 1,
-        "Rut": 1
+      "ruth": {
+        "era rut": 1,
+        "rut": 1
       },
-      "but Ruth": {
-        "pero Rut": 1
+      "but ruth": {
+        "pero rut": 1
       }
     },
     "expected": [
@@ -2857,6 +3369,15 @@
       "quoteString": "וְ⁠ר֨וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠ר֨וּת",
+        "occurrence": 1,
+        "lemma": "רוּת",
+        "strong": "c:H7327",
+        "morph": "He,C:Np"
+      }
+    ],
     "tags": [
       "training",
       "ruth"
@@ -2873,15 +3394,15 @@
     "verse": "Y Rut, la moabita, le dijo a Noemí: \"Te ruego, permíteme ir al campo y recoger espigas de grano después de aquel en cuyos ojos encuentre gracia\".\n\\p\nY dijo a ella: \"Ve, hija mía\". \n\\p",
     "glPhrase": "Ruth",
     "history": {
-      "Ruth": {
-        "era Rut": 1,
-        "Rut": 1
+      "ruth": {
+        "era rut": 1,
+        "rut": 1
       },
-      "but Ruth": {
-        "pero Rut": 1
+      "but ruth": {
+        "pero rut": 1
       },
-      "with Ruth": {
-        "con Rut": 1
+      "with ruth": {
+        "con rut": 1
       }
     },
     "expected": [
@@ -2907,6 +3428,15 @@
       "quoteString": "ר֨וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ר֨וּת",
+        "occurrence": 1,
+        "lemma": "רוּת",
+        "strong": "H7327",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "ruth"
@@ -2923,15 +3453,15 @@
     "verse": "Entonces Booz le dijo a Rut: \"¿No me escucharás, hija mía? No vayas a espigar en otro campo y ni siquiera te alejes de aquí. Más bien quédate cerca de mis sirvientas jóvenes.",
     "glPhrase": "Ruth",
     "history": {
-      "Ruth": {
-        "era Rut": 1,
-        "Rut": 2
+      "ruth": {
+        "era rut": 1,
+        "rut": 2
       },
-      "but Ruth": {
-        "pero Rut": 1
+      "but ruth": {
+        "pero rut": 1
       },
-      "with Ruth": {
-        "con Rut": 1
+      "with ruth": {
+        "con rut": 1
       }
     },
     "expected": [
@@ -2957,6 +3487,15 @@
       "quoteString": "ר֜וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ר֜וּת",
+        "occurrence": 1,
+        "lemma": "רוּת",
+        "strong": "H7327",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "ruth"
@@ -2973,15 +3512,15 @@
     "verse": "Entonces Rut la Moabita dijo: \"Además, él me dijo: 'Deberías permanecer cerca de los sirvientes jóvenes que me pertenecen hasta el momento cuando ellos hayan terminado toda la cosecha que me pertenece'\". \n\\p",
     "glPhrase": "Ruth",
     "history": {
-      "Ruth": {
-        "era Rut": 1,
-        "Rut": 3
+      "ruth": {
+        "era rut": 1,
+        "rut": 3
       },
-      "but Ruth": {
-        "pero Rut": 1
+      "but ruth": {
+        "pero rut": 1
       },
-      "with Ruth": {
-        "con Rut": 1
+      "with ruth": {
+        "con rut": 1
       }
     },
     "expected": [
@@ -3007,6 +3546,15 @@
       "quoteString": "ר֣וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ר֣וּת",
+        "occurrence": 1,
+        "lemma": "רוּת",
+        "strong": "H7327",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "ruth"
@@ -3023,15 +3571,15 @@
     "verse": "Entonces Noemí le dijo a Rut, su nuera: \"Es bueno, hija mía, que tú salgas con sus sirvientas jóvenes, para que no te maltraten en algún otro campo\". \n\\p",
     "glPhrase": "Ruth",
     "history": {
-      "Ruth": {
-        "era Rut": 1,
-        "Rut": 4
+      "ruth": {
+        "era rut": 1,
+        "rut": 4
       },
-      "but Ruth": {
-        "pero Rut": 1
+      "but ruth": {
+        "pero rut": 1
       },
-      "with Ruth": {
-        "con Rut": 1
+      "with ruth": {
+        "con rut": 1
       }
     },
     "expected": [
@@ -3057,6 +3605,15 @@
       "quoteString": "ר֣וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ר֣וּת",
+        "occurrence": 1,
+        "lemma": "רוּת",
+        "strong": "H7327",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "ruth"
@@ -3073,15 +3630,15 @@
     "verse": "Y él dijo: \"¿Quién eres tú?\"\n\\p\nEntonces ella dijo: \"Soy Rut, tu sierva. Y tú puedes extender el borde de tu manto sobre tu sierva, ya que tú eres un pariente redentor\". \n\\p",
     "glPhrase": "Ruth",
     "history": {
-      "Ruth": {
-        "era Rut": 1,
-        "Rut": 5
+      "ruth": {
+        "era rut": 1,
+        "rut": 5
       },
-      "but Ruth": {
-        "pero Rut": 1
+      "but ruth": {
+        "pero rut": 1
       },
-      "with Ruth": {
-        "con Rut": 1
+      "with ruth": {
+        "con rut": 1
       }
     },
     "expected": [
@@ -3107,6 +3664,15 @@
       "quoteString": "ר֣וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ר֣וּת",
+        "occurrence": 1,
+        "lemma": "רוּת",
+        "strong": "H7327",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "ruth"
@@ -3123,15 +3689,15 @@
     "verse": "Entonces Booz dijo: \"En el día que compres el campo de la mano de Noemí, también adquieres a Rut, la moabita, la esposa del hombre muerto, para levantar el nombre del muerto sobre su herencia\". \n\\p",
     "glPhrase": "Ruth",
     "history": {
-      "Ruth": {
-        "era Rut": 1,
-        "Rut": 6
+      "ruth": {
+        "era rut": 1,
+        "rut": 6
       },
-      "but Ruth": {
-        "pero Rut": 1
+      "but ruth": {
+        "pero rut": 1
       },
-      "with Ruth": {
-        "con Rut": 1
+      "with ruth": {
+        "con rut": 1
       }
     },
     "expected": [
@@ -3157,6 +3723,15 @@
       "quoteString": "ר֣וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ר֣וּת",
+        "occurrence": 1,
+        "lemma": "רוּת",
+        "strong": "H7327",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "ruth"
@@ -3210,6 +3785,15 @@
       "quoteString": "נַעֲרֹתָֽ⁠י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "נַעֲרֹתָֽ⁠י",
+        "occurrence": 1,
+        "lemma": "נַעֲרָה",
+        "strong": "H5291",
+        "morph": "He,Ncfpc:Sp1cs"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -3266,6 +3850,15 @@
       "quoteString": "נַ֣עֲרוֹתָ֔י⁠ו",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "נַ֣עֲרוֹתָ֔י⁠ו",
+        "occurrence": 1,
+        "lemma": "נַעֲרָה",
+        "strong": "H5291",
+        "morph": "He,Ncfpc:Sp3ms"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -3320,6 +3913,15 @@
       "quoteString": "אֲמָתֶ֔⁠ךָ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "אֲמָתֶ֔⁠ךָ",
+        "occurrence": 1,
+        "lemma": "אָמָה",
+        "strong": "H0519",
+        "morph": "He,Ncfsc:Sp2ms"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -3377,6 +3979,15 @@
       "quoteString": "אֲמָ֣תְ⁠ךָ֔",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "אֲמָ֣תְ⁠ךָ֔",
+        "occurrence": 1,
+        "lemma": "אָמָה",
+        "strong": "H0519",
+        "morph": "He,Ncfsc:Sp2ms"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -3420,6 +4031,15 @@
       "quoteString": "עֵדִ֤ים",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "עֵדִ֤ים",
+        "occurrence": 1,
+        "lemma": "עֵד",
+        "strong": "H5707",
+        "morph": "He,Ncmpa"
+      }
+    ],
     "tags": [
       "training",
       "testimony"
@@ -3466,6 +4086,15 @@
       "quoteString": "עֵדִ֥ים",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "עֵדִ֥ים",
+        "occurrence": 1,
+        "lemma": "עֵד",
+        "strong": "H5707",
+        "morph": "He,Ncmpa"
+      }
+    ],
     "tags": [
       "training",
       "testimony"
@@ -3517,6 +4146,15 @@
       "quoteString": "עֵדִ֑ים",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "עֵדִ֑ים",
+        "occurrence": 1,
+        "lemma": "עֵד",
+        "strong": "H5707",
+        "morph": "He,Ncmpa"
+      }
+    ],
     "tags": [
       "training",
       "testimony"
@@ -3533,8 +4171,8 @@
     "verse": "Entonces, Noemí dijo a sus dos nueras: \"Vayan, regresen, cada mujer a la casa de su madre. Que Jehová actúe con ustedes con misericordia, así como ustedes han actuado con los muertos y conmigo.",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 1
+      "yahweh": {
+        "jehová": 1
       }
     },
     "expected": [
@@ -3560,6 +4198,15 @@
       "quoteString": "יְהוָ֤ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָ֤ה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -3576,8 +4223,8 @@
     "verse": "Que Jehová les conceda que encuentren descanso, cada mujer en la casa de su esposo\". Luego las besó, y alzaron sus voces y lloraron. \n\\p",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 2
+      "yahweh": {
+        "jehová": 2
       }
     },
     "expected": [
@@ -3603,6 +4250,15 @@
       "quoteString": "יְהוָה֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָה֙",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -3619,8 +4275,8 @@
     "verse": "¿Esperarían entonces hasta el momento cuando ellos hayan crecido? ¿Por esta razón se abstendrían de pertenecer a un esposo? ¡No, mis hijas! Pues es excesivamente amargo para mí, más que para ustedes, porque la mano de Jehová ha salido contra mí\".\n\\p",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 3
+      "yahweh": {
+        "jehová": 3
       }
     },
     "expected": [
@@ -3646,6 +4302,15 @@
       "quoteString": "יְהוָֽה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָֽה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -3662,8 +4327,8 @@
     "verse": "En donde tú mueras, yo moriré, y allí seré enterrada. Que Jehová haga así conmigo, y aún más, que solo la muerte separe entre tu y yo. \n\\p",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 4
+      "yahweh": {
+        "jehová": 4
       }
     },
     "expected": [
@@ -3689,6 +4354,15 @@
       "quoteString": "יְהוָ֥ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָ֥ה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -3705,8 +4379,8 @@
     "verse": "Yo salí llena, pero Jehová me ha regresado vacía. ¿Por qué me llaman Noemí? Pues Jehová ha testificado contra mí, y el Todopoderoso me ha hecho mal\" \n\\p",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 5
+      "yahweh": {
+        "jehová": 5
       }
     },
     "expected": [
@@ -3732,6 +4406,15 @@
       "quoteString": "יְהוָ֑ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָ֑ה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -3748,8 +4431,8 @@
     "verse": "Yo salí llena, pero Jehová me ha regresado vacía. ¿Por qué me llaman Noemí? Pues Jehová ha testificado contra mí, y el Todopoderoso me ha hecho mal\" \n\\p",
     "glPhrase": "But as for Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 6
+      "yahweh": {
+        "jehová": 6
       }
     },
     "expected": [
@@ -3780,6 +4463,15 @@
       "quoteString": "וַֽ⁠יהוָה֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וַֽ⁠יהוָה֙",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "c:H3068",
+        "morph": "He,C:Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -3796,11 +4488,11 @@
     "verse": "¡Y he aquí, Booz viniendo de Belén! Y dijo a los segadores: \"Jehová esté con ustedes\". Y le\n\\p\ndijeron: \"Jehová te bendiga\". \n\\p",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 6
+      "yahweh": {
+        "jehová": 6
       },
-      "But as for Yahweh": {
-        "Pues Jehová": 1
+      "but as for yahweh": {
+        "pues jehová": 1
       }
     },
     "expected": [
@@ -3826,6 +4518,15 @@
       "quoteString": "יְהוָ֣ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָ֣ה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -3842,11 +4543,11 @@
     "verse": "¡Y he aquí, Booz viniendo de Belén! Y dijo a los segadores: \"Jehová esté con ustedes\". Y le\n\\p\ndijeron: \"Jehová te bendiga\". \n\\p",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 7
+      "yahweh": {
+        "jehová": 7
       },
-      "But as for Yahweh": {
-        "Pues Jehová": 1
+      "but as for yahweh": {
+        "pues jehová": 1
       }
     },
     "expected": [
@@ -3872,6 +4573,15 @@
       "quoteString": "יְהוָֽה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָֽה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -3888,11 +4598,11 @@
     "verse": "Que Jehová recompense tu trabajo, y que tus salarios completos vengan de Jehová, el Dios de Israel, bajo cuyas alas tú has venido por refugio\". \n\\p",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 8
+      "yahweh": {
+        "jehová": 8
       },
-      "But as for Yahweh": {
-        "Pues Jehová": 1
+      "but as for yahweh": {
+        "pues jehová": 1
       }
     },
     "expected": [
@@ -3918,6 +4628,15 @@
       "quoteString": "יְהוָ֖ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָ֖ה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -3934,11 +4653,11 @@
     "verse": "Que Jehová recompense tu trabajo, y que tus salarios completos vengan de Jehová, el Dios de Israel, bajo cuyas alas tú has venido por refugio\". \n\\p",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 9
+      "yahweh": {
+        "jehová": 9
       },
-      "But as for Yahweh": {
-        "Pues Jehová": 1
+      "but as for yahweh": {
+        "pues jehová": 1
       }
     },
     "expected": [
@@ -3964,6 +4683,15 @@
       "quoteString": "יְהוָה֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָה֙",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -3980,11 +4708,11 @@
     "verse": "Entonces Noemí le dijo a su nuera: \"Que él sea bendecido por Jehová, quien no ha olvidado su fidelidad tanto con los vivos como con los muertos\". Noemí también le dijo: \"Ese hombre está cercanamente relacionado con nosotras. Él es uno de nuestros parientes redentores\". \n\\p",
     "glPhrase": "by Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 10
+      "yahweh": {
+        "jehová": 10
       },
-      "But as for Yahweh": {
-        "Pues Jehová": 1
+      "but as for yahweh": {
+        "pues jehová": 1
       }
     },
     "expected": [
@@ -4015,6 +4743,15 @@
       "quoteString": "לַ⁠יהוָ֔ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לַ⁠יהוָ֔ה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "l:H3068",
+        "morph": "He,R:Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -4031,14 +4768,14 @@
     "verse": "Entonces él dijo: \"¡Que seas bendecida por Jehová, hija mía! Has hecho tu fidelidad  mejor al final que al principio al no ir tras los hombres jóvenes, ni pobres ni ricos.",
     "glPhrase": "by Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 10
+      "yahweh": {
+        "jehová": 10
       },
-      "But as for Yahweh": {
-        "Pues Jehová": 1
+      "but as for yahweh": {
+        "pues jehová": 1
       },
-      "by Yahweh": {
-        "por Jehová": 1
+      "by yahweh": {
+        "por jehová": 1
       }
     },
     "expected": [
@@ -4069,6 +4806,15 @@
       "quoteString": "לַֽ⁠יהוָה֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לַֽ⁠יהוָה֙",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "l:H3068",
+        "morph": "He,R:Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -4085,14 +4831,14 @@
     "verse": "Quédate aquí esta noche. Y cuando sea de mañana, si él te redimiere, bien, que te redima. Pero si él no te quiere redimir, entonces yo mismo te redimiré, tal como Jehová vive. Acuéstate hasta la mañana\".\n\\p",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 10
+      "yahweh": {
+        "jehová": 10
       },
-      "But as for Yahweh": {
-        "Pues Jehová": 1
+      "but as for yahweh": {
+        "pues jehová": 1
       },
-      "by Yahweh": {
-        "por Jehová": 2
+      "by yahweh": {
+        "por jehová": 2
       }
     },
     "expected": [
@@ -4118,6 +4864,15 @@
       "quoteString": "יְהוָ֑ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָ֑ה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -4134,14 +4889,14 @@
     "verse": "Y toda la gente que estaba en la puerta y los ancianos dijieron: \"Somos testigos. ¡Que Jehová haga a esta mujer quien está entrando a tu casa como a Raquel y a Lea, las dos que construyeron la casa de Israel, y alcanza honor en Efrata y sé renombrado en Belén!",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 11
+      "yahweh": {
+        "jehová": 11
       },
-      "But as for Yahweh": {
-        "Pues Jehová": 1
+      "but as for yahweh": {
+        "pues jehová": 1
       },
-      "by Yahweh": {
-        "por Jehová": 2
+      "by yahweh": {
+        "por jehová": 2
       }
     },
     "expected": [
@@ -4167,6 +4922,15 @@
       "quoteString": "יְהוָ֨ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָ֨ה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -4183,14 +4947,14 @@
     "verse": "Y que tu casa sea como la casa de Fares, a quien Tamar dió a luz para Judá, de la descendencia que Jehová te da de esta mujer joven\". \n\\p",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 12
+      "yahweh": {
+        "jehová": 12
       },
-      "But as for Yahweh": {
-        "Pues Jehová": 1
+      "but as for yahweh": {
+        "pues jehová": 1
       },
-      "by Yahweh": {
-        "por Jehová": 2
+      "by yahweh": {
+        "por jehová": 2
       }
     },
     "expected": [
@@ -4216,6 +4980,15 @@
       "quoteString": "יְהוָה֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָה֙",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -4232,14 +5005,14 @@
     "verse": "Entonces Booz tomó a Rut, y ella se convirtió en su esposa y él se llegó a ella. Entonces Jehová le dio a ella concepción y parió un hijo. \n\\p",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 13
+      "yahweh": {
+        "jehová": 13
       },
-      "But as for Yahweh": {
-        "Pues Jehová": 1
+      "but as for yahweh": {
+        "pues jehová": 1
       },
-      "by Yahweh": {
-        "por Jehová": 2
+      "by yahweh": {
+        "por jehová": 2
       }
     },
     "expected": [
@@ -4265,6 +5038,15 @@
       "quoteString": "יְהוָ֥ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָ֥ה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"
@@ -4281,14 +5063,14 @@
     "verse": "Entonces, las mujeres dijeron a Noemí: \"Bendito sea Jehová, que no te ha dejado hoy sin un pariente redentor. ¡Que su nombre sea renombrado en Israel!",
     "glPhrase": "Yahweh",
     "history": {
-      "Yahweh": {
-        "Jehová": 14
+      "yahweh": {
+        "jehová": 14
       },
-      "But as for Yahweh": {
-        "Pues Jehová": 1
+      "but as for yahweh": {
+        "pues jehová": 1
       },
-      "by Yahweh": {
-        "por Jehová": 2
+      "by yahweh": {
+        "por jehová": 2
       }
     },
     "expected": [
@@ -4314,6 +5096,15 @@
       "quoteString": "יְהוָ֔ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְהוָ֔ה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "yahweh"

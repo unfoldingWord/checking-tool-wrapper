@@ -35,6 +35,15 @@
       "quoteString": "φαῦλον",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "φαῦλον",
+        "occurrence": 1,
+        "lemma": "φαῦλος",
+        "strong": "G53370",
+        "morph": "Gr,NS,,,,ANS,"
+      }
+    ],
     "tags": [
       "training",
       "evil"
@@ -86,6 +95,15 @@
       "quoteString": "κακίᾳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "κακίᾳ",
+        "occurrence": 1,
+        "lemma": "κακία",
+        "strong": "G25490",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "evil"
@@ -129,6 +147,15 @@
       "quoteString": "πίστιν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστιν",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -184,6 +211,22 @@
       "quoteString": "τῇ πίστει",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "τῇ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,DFS,"
+      },
+      {
+        "word": "πίστει",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -238,6 +281,15 @@
       "quoteString": "πίστιν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστιν",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -255,7 +307,7 @@
     "glPhrase": "of God",
     "occurrence": 2,
     "history": {
-      "of God": {
+      "of god": {
         "ঈশ্বরের": 1
       }
     },
@@ -282,6 +334,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 2,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -298,7 +359,7 @@
     "verse": "কিন্তু সঠিক সময়ে, তিনি তাঁর বাক্যকে এই ঘোষণার মধ্যে দিয়ে প্রকাশ করলেন যে, আমি ভারপ্রাপ্ত ঈশ্বর আমাদের ত্রাণকর্তার আদেশ দ্বারা।",
     "glPhrase": "God",
     "history": {
-      "of God": {
+      "of god": {
         "ঈশ্বরের": 2
       }
     },
@@ -325,6 +386,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -341,10 +411,10 @@
     "verse": "কারণ উপদর্শককে অবশ্যই নির্দোষ হতে হবে, ঈশ্বরের গৃহের পরিচালক হিসাবে, অহংকারী না, সহজে রেগে যায় না, মদ্যপানে আসক্ত না, ঝগড়াবাজ নয়, {এবং} লোভী মানুষ না।",
     "glPhrase": "of God",
     "history": {
-      "of God": {
+      "of god": {
         "ঈশ্বরের": 2
       },
-      "God": {
+      "god": {
         "ঈশ্বর": 1
       }
     },
@@ -371,6 +441,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -387,10 +466,10 @@
     "verse": "তারা ঈশ্বরকে চেনে বলে দাবি করে, কিন্তু {তাদের} কার্য দ্বারা তারা তাঁকে অস্বীকার করে, ঘৃণ্য এবং অবাধ্য হয় এবং কোন ভাল কাজের জন্য অযোগ্য।",
     "glPhrase": "God",
     "history": {
-      "of God": {
+      "of god": {
         "ঈশ্বরের": 3
       },
-      "God": {
+      "god": {
         "ঈশ্বর": 1
       }
     },
@@ -417,6 +496,15 @@
       "quoteString": "Θεὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεὸν",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -433,10 +521,10 @@
     "verse": "চুরি করার জন্য না, বরং সমস্ত ভাল বিশ্বাস প্রদর্শন করার জন্য, যাতে তারা সমস্ত কিছুতে আমাদের ত্রাণকর্তা ঈশ্বরের বিষয়ে শিক্ষার কৃতিত্ব দিতে পারে ৷",
     "glPhrase": "God",
     "history": {
-      "of God": {
+      "of god": {
         "ঈশ্বরের": 3
       },
-      "God": {
+      "god": {
         "ঈশ্বর": 1,
         "ঈশ্বরকে": 1
       }
@@ -464,6 +552,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -480,10 +577,10 @@
     "verse": "কারণ ঈশ্বরের অনুগ্রহ সকল পুরুষদের পরিত্রাণের জন্য আবির্ভূত হয়েছে,",
     "glPhrase": "of God",
     "history": {
-      "of God": {
+      "of god": {
         "ঈশ্বরের": 3
       },
-      "God": {
+      "god": {
         "ঈশ্বর": 1,
         "ঈশ্বরকে": 1,
         "ঈশ্বরের": 1
@@ -521,6 +618,22 @@
       "quoteString": "τοῦ Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -537,10 +650,10 @@
     "verse": "কিন্তু যখন ঈশ্বর আমাদের ত্রানকর্তার দয়া ও ভালবাসা মানবজাতির প্রতি প্রকাশিত হয়েছিল,",
     "glPhrase": "God",
     "history": {
-      "of God": {
+      "of god": {
         "ঈশ্বরের": 4
       },
-      "God": {
+      "god": {
         "ঈশ্বর": 1,
         "ঈশ্বরকে": 1,
         "ঈশ্বরের": 1
@@ -569,6 +682,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -585,10 +707,10 @@
     "verse": "এই বাক্যটি বিশ্বাসযোগ্য, এবং আমি চাই তুমি এই বিষয়গুলির উপর জোর দাও, যাতে যারা ঈশ্বরকে বিশ্বাস করে তারা ভালো কাজে নিজেকে নিয়োজিত করতে পারে। এই বিষয়গুলি পুরুষদের জন্য ভাল এবং প্রয়োজনীয়।",
     "glPhrase": "God",
     "history": {
-      "of God": {
+      "of god": {
         "ঈশ্বরের": 4
       },
-      "God": {
+      "god": {
         "ঈশ্বর": 2,
         "ঈশ্বরকে": 1,
         "ঈশ্বরের": 1
@@ -617,6 +739,15 @@
       "quoteString": "Θεῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεῷ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -669,6 +800,22 @@
       "quoteString": "τὴν ἀσέβειαν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "τὴν",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,AFS,"
+      },
+      {
+        "word": "ἀσέβειαν",
+        "occurrence": 1,
+        "lemma": "ἀσέβεια",
+        "strong": "G07630",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "godly"
@@ -720,6 +867,15 @@
       "quoteString": "εὐσεβῶς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εὐσεβῶς",
+        "occurrence": 1,
+        "lemma": "εὐσεβῶς",
+        "strong": "G21530",
+        "morph": "Gr,D,,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "godly"
@@ -763,6 +919,15 @@
       "quoteString": "ἀγαθήν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθήν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,NS,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -809,6 +974,15 @@
       "quoteString": "καλῶν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλῶν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -856,6 +1030,15 @@
       "quoteString": "καλὰ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλὰ",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,NP,,,,NNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -903,6 +1086,15 @@
       "quoteString": "καλῶν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλῶν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -951,6 +1143,15 @@
       "quoteString": "ἔλεγχε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἔλεγχε",
+        "occurrence": 1,
+        "lemma": "ἐλέγχω",
+        "strong": "G16510",
+        "morph": "Gr,V,MPA2,,S,"
+      }
+    ],
     "tags": [
       "training",
       "rebuke"
@@ -1002,6 +1203,15 @@
       "quoteString": "ἔλεγχε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἔλεγχε",
+        "occurrence": 1,
+        "lemma": "ἐλέγχω",
+        "strong": "G16510",
+        "morph": "Gr,V,MPA2,,S,"
+      }
+    ],
     "tags": [
       "training",
       "rebuke"
@@ -1045,6 +1255,15 @@
       "quoteString": "δικαίως",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δικαίως",
+        "occurrence": 1,
+        "lemma": "δικαίως",
+        "strong": "G13460",
+        "morph": "Gr,D,,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "righteous"
@@ -1101,6 +1320,29 @@
       "quoteString": "τῶν ἐν δικαιοσύνῃ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "τῶν",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GNP,"
+      },
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "δικαιοσύνῃ",
+        "occurrence": 1,
+        "lemma": "δικαιοσύνη",
+        "strong": "G13430",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "righteous"
@@ -1117,7 +1359,7 @@
     "verse": "তীতের প্রতি, সাধারণ বিশ্বাসে একজন প্রকৃত পুত্র ৷ পিতা ঈশ্বর এবং খ্রীষ্ট যীশু আমাদের ত্রানকর্তার কাছ থেকে অনুগ্রহ ও শান্তি ৷\n\\p",
     "glPhrase": "Savior",
     "history": {
-      "of Savior": {
+      "of savior": {
         "ত্রাণকর্তার": 1
       }
     },
@@ -1153,6 +1395,22 @@
       "quoteString": "τοῦ Σωτῆρος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "Σωτῆρος",
+        "occurrence": 1,
+        "lemma": "σωτήρ",
+        "strong": "G49900",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "savior"
@@ -1169,10 +1427,10 @@
     "verse": "কিন্তু যখন ঈশ্বর আমাদের ত্রানকর্তার দয়া ও ভালবাসা মানবজাতির প্রতি প্রকাশিত হয়েছিল,",
     "glPhrase": "of Savior",
     "history": {
-      "of Savior": {
+      "of savior": {
         "ত্রাণকর্তার": 1
       },
-      "Savior": {
+      "savior": {
         "ত্রানকর্তার": 1
       }
     },
@@ -1208,6 +1466,22 @@
       "quoteString": "τοῦ Σωτῆρος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "Σωτῆρος",
+        "occurrence": 1,
+        "lemma": "σωτήρ",
+        "strong": "G49900",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "savior"

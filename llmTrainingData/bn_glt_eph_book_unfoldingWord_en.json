@@ -8,7 +8,7 @@
     "verse": "আমাদের পিতা ঈশ্বর এবং প্রভু যীশু খ্রীষ্টের থেকে অনুগ্রহ ও শান্তি তোমাদের প্রতি বর্তুক। \\ts*\n\\p",
     "glPhrase": "Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 1
       }
     },
@@ -35,6 +35,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -51,10 +60,10 @@
     "verse": "ধন্য ঈশ্বর ও আমাদের প্রভু যীশু খ্রীষ্টের পিতা, যিনি আমাদের সমস্ত আত্মিক আশীর্বাদে স্বর্গীয় স্থানে খ্রীষ্টে আশীর্বাদ করেছেন,",
     "glPhrase": "Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 1
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 1
       }
     },
@@ -81,6 +90,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -97,10 +115,10 @@
     "verse": "তিনি আমাদেরকে যীশু খ্রীষ্টের মাধ্যমে তাঁর মঙ্গলময় ইচ্ছা অনুসারে নিজের কাছে দত্তকের জন্য পূর্বনির্ধারিত করেছেন,",
     "glPhrase": "Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 1
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 2
       }
     },
@@ -127,6 +145,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -143,10 +170,10 @@
     "verse": "যেন আমাদের প্রভু যীশু খ্রীষ্টের ঈশ্বর, মহিমার পিতা, তাঁর জ্ঞানে প্রজ্ঞার ও প্রকাশের একটি আত্মা তোমাদেরকে দেন,",
     "glPhrase": "Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 1
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 3
       }
     },
@@ -173,6 +200,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -189,10 +225,10 @@
     "verse": "এবং আমাদেরকে তাঁর সঙ্গে তুলে ধরলেন ও খ্রীষ্ট যীশুতে আমাদেরকে তাঁর সঙ্গে স্বর্গীয় স্থানে বসালেন,",
     "glPhrase": "Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 1
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 4
       }
     },
@@ -219,6 +255,15 @@
       "quoteString": "Χριστῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -235,10 +280,10 @@
     "verse": "যাতে সেই যে যুগ আসছে, খ্রীষ্ট যীশুতে আমাদের প্রতি তাঁর উদারতা দিয়ে তিনি নিজের অপরিমেয় মহান অনুগ্রহ-ধন প্রকাশ করেন। \\ts*",
     "glPhrase": "Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 1
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 4,
         "খ্রীষ্ট": 1
       }
@@ -266,6 +311,15 @@
       "quoteString": "Χριστῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -282,10 +336,10 @@
     "verse": "সেই দিনের জন্য তোমরা খ্রীষ্ট থেকে পৃথক ছিলে, ইস্রায়েল জাতির বাইরে এবং প্রতিজ্ঞার চুক্তিগুলির অপরিচিত ছিলে, কোন আশা ছিল না, আর জগতের মাঝে ঈশ্বরবিহীন ছিলে। \\ts*",
     "glPhrase": "Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 1
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 4,
         "খ্রীষ্ট": 2
       }
@@ -313,6 +367,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -329,10 +392,10 @@
     "verse": "কিন্তু একসময় অনেক দূরে ছিলে যে তোমরা, এখন খ্রীষ্টের রক্তের দ্বারা খ্রীষ্ট যীশুতে কাছে এসেছ।",
     "glPhrase": "Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 1
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 4,
         "খ্রীষ্ট": 3
       }
@@ -360,6 +423,15 @@
       "quoteString": "Χριστῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -376,10 +448,10 @@
     "verse": "তোমাদেরকে প্রেরিত ও ভাববাদীদের ভিতের ওপর গেঁথে তোলা হয়েছে, তার কোনের প্রধান পাথর খ্রীষ্ট যীশু নিজেই,",
     "glPhrase": "Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 1
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 4,
         "খ্রীষ্ট": 4
       }
@@ -407,6 +479,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -423,10 +504,10 @@
     "verse": "এই জন্য আমি, পৌল, অযিহুদী তোমাদের তরফে খ্রীষ্ট যীশুতে বন্দি,",
     "glPhrase": "of Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 1
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 4,
         "খ্রীষ্ট": 5
       }
@@ -454,6 +535,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -470,10 +560,10 @@
     "verse": "বরং, প্রেমে সত্য বলি, (এমনকি) যিনি খ্রীষ্টের মস্তক তাঁর সমস্ত কিছুতে বেড়ে উঠি,",
     "glPhrase": "even Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 2
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 4,
         "খ্রীষ্ট": 5
       }
@@ -506,6 +596,15 @@
       "quoteString": "Χριστός",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστός",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -522,14 +621,14 @@
     "verse": "সর্বদা সব বিষয়ের জন্য আমাদের প্রভু যীশু খ্রীষ্টের নামে পিতা ঈশ্বরের ধন্যবাদ কর,",
     "glPhrase": "Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 2
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 4,
         "খ্রীষ্ট": 5
       },
-      "even Christ": {
+      "even christ": {
         "এমনকি খ্রীষ্টের": 1
       }
     },
@@ -556,6 +655,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -572,14 +680,14 @@
     "verse": "খ্রীষ্টের জন্য সম্মানে নিজেদেরকে একে অন্যের বশীভূত কর। \\ts*\n\\p",
     "glPhrase": "for Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 2
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 5,
         "খ্রীষ্ট": 5
       },
-      "even Christ": {
+      "even christ": {
         "এমনকি খ্রীষ্টের": 1
       }
     },
@@ -611,6 +719,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -627,17 +744,17 @@
     "verse": "মানুষের আনন্দদায়ক হিসাবে দেখিয়ে দেখিয়ে সেবা না করে, বরং খ্রীষ্টের দাসের মত প্রাণ থেকে ঈশ্বরের ইচ্ছা পালন কর,",
     "glPhrase": "of Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 2
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 5,
         "খ্রীষ্ট": 5
       },
-      "even Christ": {
+      "even christ": {
         "এমনকি খ্রীষ্টের": 1
       },
-      "for Christ": {
+      "for christ": {
         "খ্রীষ্টের জন্য": 1
       }
     },
@@ -664,6 +781,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -680,18 +806,18 @@
     "verse": "পিতা ঈশ্বর এবং প্রভু যীশু খ্রীষ্ট থেকে ভাইদের প্রতি \n শান্তি এবং বিশ্বাসের সঙ্গে ভালবাসা আসুক।",
     "glPhrase": "Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 2,
         "খ্রীষ্টের": 1
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 5,
         "খ্রীষ্ট": 5
       },
-      "even Christ": {
+      "even christ": {
         "এমনকি খ্রীষ্টের": 1
       },
-      "for Christ": {
+      "for christ": {
         "খ্রীষ্টের জন্য": 1
       }
     },
@@ -718,6 +844,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -734,18 +869,18 @@
     "verse": "আমাদের প্রভু যীশু খ্রীষ্টকে যারা অক্ষয়তার সাথে ভালবাসে, সেই সকলের সঙ্গে অনুগ্রহ (থাকুক)।",
     "glPhrase": "Christ",
     "history": {
-      "of Christ": {
+      "of christ": {
         "খ্রীষ্ট": 2,
         "খ্রীষ্টের": 1
       },
-      "Christ": {
+      "christ": {
         "খ্রীষ্টের": 5,
         "খ্রীষ্ট": 6
       },
-      "even Christ": {
+      "even christ": {
         "এমনকি খ্রীষ্টের": 1
       },
-      "for Christ": {
+      "for christ": {
         "খ্রীষ্টের জন্য": 1
       }
     },
@@ -772,6 +907,15 @@
       "quoteString": "Χριστὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστὸν",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -815,6 +959,15 @@
       "quoteString": "πίστεως",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστεως",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -859,6 +1012,15 @@
       "quoteString": "πίστις",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστις",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -904,6 +1066,15 @@
       "quoteString": "πίστεως",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστεως",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -947,6 +1118,15 @@
       "quoteString": "δόξα",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δόξα",
+        "occurrence": 1,
+        "lemma": "δόξα",
+        "strong": "G13910",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "glory"
@@ -998,6 +1178,15 @@
       "quoteString": "ἔνδοξον",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἔνδοξον",
+        "occurrence": 1,
+        "lemma": "ἔνδοξος",
+        "strong": "G17410",
+        "morph": "Gr,AA,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "glory"
@@ -1014,7 +1203,7 @@
     "verse": "কেননা অনুগ্রহের দ্বারা, বিশ্বাসের মাধ্যমে তোমরা উদ্ধার পেয়েছ; এবং এটা তোমাদের থেকে নয়; (এটি) ঈশ্বরেরই উপহার,",
     "glPhrase": "of God",
     "history": {
-      "of God": {
+      "of god": {
         "ঈশ্বরের": 1
       }
     },
@@ -1041,6 +1230,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -1057,7 +1255,7 @@
     "verse": "প্রকৃতপক্ষে, এই বিষয়ে নিশ্চিত হও যে, প্রত্যেক বেশ্যাগামী বা অশুচি বা লোভী ব্যক্তি - সে একজন প্রতিমা পূজারী - খ্রীষ্টের ও ঈশ্বরের রাজ্যে অধিকার পায় না।",
     "glPhrase": "of God",
     "history": {
-      "of God": {
+      "of god": {
         "ঈশ্বরের": 1,
         "ঈশ্বরেরই": 1
       }
@@ -1085,6 +1283,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -1101,7 +1308,7 @@
     "verse": "যেন আমাদের প্রভু যীশু খ্রীষ্টের ঈশ্বর, মহিমার পিতা, তাঁর জ্ঞানে প্রজ্ঞার ও প্রকাশের একটি আত্মা তোমাদেরকে দেন,",
     "glPhrase": "the Father",
     "history": {
-      "God Father": {
+      "god father": {
         "পিতা ঈশ্বর": 1
       }
     },
@@ -1137,6 +1344,22 @@
       "quoteString": "ὁ Πατὴρ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὁ",
+        "occurrence": 2,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,NMS,"
+      },
+      {
+        "word": "Πατὴρ",
+        "occurrence": 1,
+        "lemma": "πατήρ",
+        "strong": "G39620",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "godthefather"
@@ -1153,10 +1376,10 @@
     "verse": "সবার ঈশ্বর ও পিতা এক, যিনি সবার উপরে, সবার মাধ্যমে ও সবার মধ্যে আছেন। \\ts*",
     "glPhrase": "God and Father",
     "history": {
-      "God Father": {
+      "god father": {
         "পিতা ঈশ্বর": 1
       },
-      "the Father": {
+      "the father": {
         "পিতা": 1
       }
     },
@@ -1206,6 +1429,29 @@
       "quoteString": "Θεὸς καὶ Πατὴρ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεὸς",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,NMS,"
+      },
+      {
+        "word": "καὶ",
+        "occurrence": 1,
+        "lemma": "καί",
+        "strong": "G25320",
+        "morph": "Gr,CC,,,,,,,,"
+      },
+      {
+        "word": "Πατὴρ",
+        "occurrence": 1,
+        "lemma": "πατήρ",
+        "strong": "G39620",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "godthefather"
@@ -1222,13 +1468,13 @@
     "verse": "পিতা ঈশ্বর এবং প্রভু যীশু খ্রীষ্ট থেকে ভাইদের প্রতি \n শান্তি এবং বিশ্বাসের সঙ্গে ভালবাসা আসুক।",
     "glPhrase": "God the Father",
     "history": {
-      "God Father": {
+      "god father": {
         "পিতা ঈশ্বর": 1
       },
-      "the Father": {
+      "the father": {
         "পিতা": 1
       },
-      "God and Father": {
+      "god and father": {
         "ঈশ্বর ও পিতা": 1
       }
     },
@@ -1269,6 +1515,22 @@
       "quoteString": "Θεοῦ Πατρὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      },
+      {
+        "word": "Πατρὸς",
+        "occurrence": 1,
+        "lemma": "πατήρ",
+        "strong": "G39620",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "godthefather"
@@ -1285,7 +1547,7 @@
     "verse": "যা তিনি মুক্ত ভাবে প্রিয় একজনের মধ্যে দিয়ে তাঁর মহিমার অনুগ্রহে প্রশংসিত হতে আমাদেরকে দিয়েছেন, \\ts*",
     "glPhrase": "of grace",
     "history": {
-      "Grace": {
+      "grace": {
         "অনুগ্রহ বর্তুক": 1
       }
     },
@@ -1312,6 +1574,15 @@
       "quoteString": "χάριτος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "χάριτος",
+        "occurrence": 1,
+        "lemma": "χάρις",
+        "strong": "G54850",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
     "tags": [
       "training",
       "grace"
@@ -1328,7 +1599,7 @@
     "verse": "এবং পাপে মৃত আমাদের, তিনি আমাদেরকে একসঙ্গে খ্রীষ্টে জীবিত করলেন - অনুগ্রহ দ্বারা তোমরা উদ্ধার পেয়েছ -",
     "glPhrase": "by grace",
     "history": {
-      "Grace": {
+      "grace": {
         "অনুগ্রহ বর্তুক": 1
       },
       "of grace": {
@@ -1363,6 +1634,15 @@
       "quoteString": "χάριτί",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "χάριτί",
+        "occurrence": 1,
+        "lemma": "χάρις",
+        "strong": "G54850",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "grace"
@@ -1379,7 +1659,7 @@
     "verse": "তোমাদের মুখ থেকে কোন রকম বাজে কথা বের না হোক, কিন্তু প্রয়োজনে গেঁথে তোলার জন্য ভালো কথা বের হোক, যাতে শ্রোতাদের এটি অনুগ্রহ দান করতে পারে,",
     "glPhrase": "grace",
     "history": {
-      "Grace": {
+      "grace": {
         "অনুগ্রহ বর্তুক": 1
       },
       "of grace": {
@@ -1412,6 +1692,15 @@
       "quoteString": "χάριν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "χάριν",
+        "occurrence": 1,
+        "lemma": "χάρις",
+        "strong": "G54850",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "grace"
@@ -1455,6 +1744,15 @@
       "quoteString": "ἅγιον",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἅγιον",
+        "occurrence": 1,
+        "lemma": "ἅγιος",
+        "strong": "G00400",
+        "morph": "Gr,AA,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "holy"
@@ -1498,6 +1796,15 @@
       "quoteString": "ἁγίοις",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἁγίοις",
+        "occurrence": 1,
+        "lemma": "ἅγιος",
+        "strong": "G00400",
+        "morph": "Gr,AA,,,,DMP,"
+      }
+    ],
     "tags": [
       "training",
       "holy"
@@ -1541,6 +1848,15 @@
       "quoteString": "ὁσιότητι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὁσιότητι",
+        "occurrence": 1,
+        "lemma": "ὁσιότης",
+        "strong": "G37420",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "holy"
@@ -1587,6 +1903,15 @@
       "quoteString": "ἁγία",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἁγία",
+        "occurrence": 1,
+        "lemma": "ἅγιος",
+        "strong": "G00400",
+        "morph": "Gr,NS,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "holy"
@@ -1603,7 +1928,7 @@
     "verse": "ধন্য ঈশ্বর ও আমাদের প্রভু যীশু খ্রীষ্টের পিতা, যিনি আমাদের সমস্ত আত্মিক আশীর্বাদে স্বর্গীয় স্থানে খ্রীষ্টে আশীর্বাদ করেছেন,",
     "glPhrase": "in Christ",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1
       }
     },
@@ -1639,6 +1964,22 @@
       "quoteString": "ἐν Χριστῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 3,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -1655,10 +1996,10 @@
     "verse": "এক প্রশাসনের দৃষ্টিতে সময়ের পূর্ণতায়, স্বর্গের সবকিছু ও পৃথিবীর উপরের সবকিছু খ্রীষ্টে একসঙ্গে মিলিত করলেন, তাঁতে, \\ts*",
     "glPhrase": "in Christ",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 1
       }
     },
@@ -1698,6 +2039,29 @@
       "quoteString": "ἐν τῷ Χριστῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "τῷ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,DMS,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -1714,10 +2078,10 @@
     "verse": "সুতরাং, আমরা যারা খ্রীষ্টে প্রথম আশা করেছি, তাঁর মহিমার প্রশংসার জন্য তা হোক। \\ts*\n\\p",
     "glPhrase": "in Christ",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 2
       }
     },
@@ -1757,6 +2121,29 @@
       "quoteString": "ἐν τῷ Χριστῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "τῷ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,DMS,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -1773,10 +2160,10 @@
     "verse": "এই জন্য, প্রভু যীশুতে তোমাদের যে বিশ্বাস এবং সব পবিত্রজনের জন্য যে ভালবাসার কথা আমি শুনেছি,",
     "glPhrase": "in the Lord Jesus",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 3
       }
     },
@@ -1825,6 +2212,36 @@
       "quoteString": "ἐν τῷ Κυρίῳ Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "τῷ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,DMS,"
+      },
+      {
+        "word": "Κυρίῳ",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,DMS,"
+      },
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -1841,13 +2258,13 @@
     "verse": "যা তিনি খ্রীষ্টে কার্যকারী করেছেন যখন তিনি তাঁকে মৃতদের মধ্য থেকে উঠিয়েছেন এবং স্বর্গীয় স্থানে নিজের ডান পাশে তাঁকে বসিয়েছেন,",
     "glPhrase": "in Christ",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 3
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       }
     },
@@ -1887,6 +2304,29 @@
       "quoteString": "ἐν τῷ Χριστῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "τῷ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,DMS,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -1903,13 +2343,13 @@
     "verse": "এবং পাপে মৃত আমাদের, তিনি আমাদেরকে একসঙ্গে খ্রীষ্টে জীবিত করলেন - অনুগ্রহ দ্বারা তোমরা উদ্ধার পেয়েছ -",
     "glPhrase": "in Christ",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 4
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       }
     },
@@ -1945,6 +2385,22 @@
       "quoteString": "ἐν Χριστῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -1961,13 +2417,13 @@
     "verse": "এবং আমাদেরকে তাঁর সঙ্গে তুলে ধরলেন ও খ্রীষ্ট যীশুতে আমাদেরকে তাঁর সঙ্গে স্বর্গীয় স্থানে বসালেন,",
     "glPhrase": "in Christ Jesus",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 5
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       }
     },
@@ -2012,6 +2468,29 @@
       "quoteString": "ἐν Χριστῷ Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 2,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      },
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2028,14 +2507,14 @@
     "verse": "যাতে সেই যে যুগ আসছে, খ্রীষ্ট যীশুতে আমাদের প্রতি তাঁর উদারতা দিয়ে তিনি নিজের অপরিমেয় মহান অনুগ্রহ-ধন প্রকাশ করেন। \\ts*",
     "glPhrase": "in Christ Jesus",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 1
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 5
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       }
     },
@@ -2080,6 +2559,29 @@
       "quoteString": "ἐν Χριστῷ Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 3,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      },
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2096,14 +2598,14 @@
     "verse": "কারণ আমরা তাঁর কারিগর, ভালো কাজের জন্য খ্রীষ্ট যীশুতে সৃষ্ট যা ঈশ্বর আগেই প্রস্তুত করে রেখেছেন, যেন আমরা তাতে চলি। \\ts*\n\\p",
     "glPhrase": "in Christ Jesus",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 2
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 5
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       }
     },
@@ -2148,6 +2650,29 @@
       "quoteString": "ἐν Χριστῷ Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      },
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2164,14 +2689,14 @@
     "verse": "কিন্তু একসময় অনেক দূরে ছিলে যে তোমরা, এখন খ্রীষ্টের রক্তের দ্বারা খ্রীষ্ট যীশুতে কাছে এসেছ।",
     "glPhrase": "in Christ Jesus",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 3
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 5
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       }
     },
@@ -2216,6 +2741,29 @@
       "quoteString": "ἐν Χριστῷ Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      },
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2232,14 +2780,14 @@
     "verse": "তাঁতেই সম্পূর্ণ গাঁথনি, একসঙ্গে যুক্ত হয়, প্রভুতে একটি পবিত্র মন্দিরের মধ্যে বৃদ্ধি পায়,",
     "glPhrase": "in the Lord",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 4
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 5
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       }
     },
@@ -2275,6 +2823,22 @@
       "quoteString": "ἐν Κυρίῳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 2,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Κυρίῳ",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2291,17 +2855,17 @@
     "verse": "যা সুসমাচারের মাধ্যমে খ্রীষ্ট যীশুতে অযিহূদীরা সহ উত্তরাধিকারী, এবং দেহের সহ সদস্য ও প্রতিজ্ঞার সহভাগী হয়,",
     "glPhrase": "in Christ Jesus",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 4
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 5
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       },
-      "in the Lord": {
+      "in the lord": {
         "প্রভুতে": 1
       }
     },
@@ -2346,6 +2910,29 @@
       "quoteString": "ἐν Χριστῷ Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      },
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2362,17 +2949,17 @@
     "verse": "চিরকালের সেই উদ্দেশ্যে অনুসারে যা তিনি আমাদের প্রভু খ্রীষ্ট যীশুতে সম্পন্ন করেছেন, \\ts*",
     "glPhrase": "in Christ Jesus",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 5
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 5
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       },
-      "in the Lord": {
+      "in the lord": {
         "প্রভুতে": 1
       }
     },
@@ -2421,6 +3008,36 @@
       "quoteString": "ἐν τῷ Χριστῷ Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "τῷ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,DMS,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      },
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2437,17 +3054,17 @@
     "verse": "মণ্ডলীতে এবং খ্রীষ্ট যীশুতে সমস্ত বংশপরম্পরায় যুগপর্য্যায়ের যুগে যুগে তাঁরই মহিমা হোক। আমেন। \\ts*",
     "glPhrase": "in Christ Jesus",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 6
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 5
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       },
-      "in the Lord": {
+      "in the lord": {
         "প্রভুতে": 1
       }
     },
@@ -2492,6 +3109,29 @@
       "quoteString": "ἐν Χριστῷ Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 2,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      },
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2508,17 +3148,17 @@
     "verse": "অতএব প্রভুর জন্য বন্দি আমি তোমাদেরকে আবেদন করছি, তোমরা যে আহ্বানে আহূত হয়েছ, তার উপযুক্ত হয়ে চল,",
     "glPhrase": "for the Lord",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 7
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 5
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       },
-      "in the Lord": {
+      "in the lord": {
         "প্রভুতে": 1
       }
     },
@@ -2559,6 +3199,22 @@
       "quoteString": "ἐν Κυρίῳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Κυρίῳ",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2575,20 +3231,20 @@
     "verse": "অতএব, আমি এটা বলছি ও তোমাকে প্রভুতে দৃঢ়রূপে আদেশ করছি, আর অযিহূদীদের মত পথ চলো না, তারা নিজের মনের অসারতায় চলে।",
     "glPhrase": "in the Lord",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 7
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 5
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       },
-      "in the Lord": {
+      "in the lord": {
         "প্রভুতে": 1
       },
-      "for the Lord": {
+      "for the lord": {
         "প্রভুর জন্য": 1
       }
     },
@@ -2624,6 +3280,22 @@
       "quoteString": "ἐν Κυρίῳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Κυρίῳ",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2640,20 +3312,20 @@
     "verse": "যদি সত্যিই তোমরা তাঁর সম্মন্ধে শুনেছ এবং তাঁতে শিক্ষা পেয়েছ, যে যীশুতে সত্য আছে,",
     "glPhrase": "in Jesus",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 7
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 5
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       },
-      "in the Lord": {
+      "in the lord": {
         "প্রভুতে": 2
       },
-      "for the Lord": {
+      "for the lord": {
         "প্রভুর জন্য": 1
       }
     },
@@ -2693,6 +3365,29 @@
       "quoteString": "ἐν τῷ Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 2,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "τῷ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,DMS,"
+      },
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2709,23 +3404,23 @@
     "verse": "পরিবর্তে, একে অপরের প্রতি দয়ালু হও, নরম হৃদয়ের হও, একে অপরকে ক্ষমা কর, যেমন ঈশ্বরও খ্রীষ্টে তোমাদেরকে ক্ষমা করেছেন। \\ts*",
     "glPhrase": "in Christ",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 7
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 5
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       },
-      "in the Lord": {
+      "in the lord": {
         "প্রভুতে": 2
       },
-      "for the Lord": {
+      "for the lord": {
         "প্রভুর জন্য": 1
       },
-      "in Jesus": {
+      "in jesus": {
         "যীশুতে": 1
       }
     },
@@ -2761,6 +3456,22 @@
       "quoteString": "ἐν Χριστῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2777,23 +3488,23 @@
     "verse": "কারণ তোমরা পূর্বে অন্ধকারে ছিলে, কিন্তু এখন প্রভুতে আলোকিত (হয়েছ)। আলোর সন্তানদের মত চল",
     "glPhrase": "in the Lord",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 7
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 6
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       },
-      "in the Lord": {
+      "in the lord": {
         "প্রভুতে": 2
       },
-      "for the Lord": {
+      "for the lord": {
         "প্রভুর জন্য": 1
       },
-      "in Jesus": {
+      "in jesus": {
         "যীশুতে": 1
       }
     },
@@ -2829,6 +3540,22 @@
       "quoteString": "ἐν Κυρίῳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Κυρίῳ",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2845,23 +3572,23 @@
     "verse": "সন্তানেরা, তোমরা প্রভুতে পিতামাতাকে মান্য কর,  কেননা এটাই ন্যায়নিষ্ট।",
     "glPhrase": "in the Lord",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 7
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 6
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       },
-      "in the Lord": {
+      "in the lord": {
         "প্রভুতে": 3
       },
-      "for the Lord": {
+      "for the lord": {
         "প্রভুর জন্য": 1
       },
-      "in Jesus": {
+      "in jesus": {
         "যীশুতে": 1
       }
     },
@@ -2897,6 +3624,22 @@
       "quoteString": "ἐν Κυρίῳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Κυρίῳ",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2913,23 +3656,23 @@
     "verse": "অবশেষে, প্রভুতে ও তাঁর শক্তির প্রতাপে শক্তিশালী হও।",
     "glPhrase": "in the Lord",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 7
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 6
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       },
-      "in the Lord": {
+      "in the lord": {
         "প্রভুতে": 4
       },
-      "for the Lord": {
+      "for the lord": {
         "প্রভুর জন্য": 1
       },
-      "in Jesus": {
+      "in jesus": {
         "যীশুতে": 1
       }
     },
@@ -2965,6 +3708,22 @@
       "quoteString": "ἐν Κυρίῳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Κυρίῳ",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -2981,23 +3740,23 @@
     "verse": "কিন্তু আমার উদ্বেগের বিষয় তোমরাও যাতে জানতে পার, আমার কিরকম চলছে,  প্রভুতে প্রিয় ভাই ও বিশ্বস্ত দাস তুখিক, তোমাদেরকে সবই জানাবেন,",
     "glPhrase": "in the Lord",
     "history": {
-      "in Christ Jesus": {
+      "in christ jesus": {
         "খ্রীষ্ট যীশুর": 1,
         "খ্রীষ্ট যীশুতে": 7
       },
-      "in Christ": {
+      "in christ": {
         "খ্রীষ্টে": 6
       },
-      "in the Lord Jesus": {
+      "in the lord jesus": {
         "প্রভু যীশুতে": 1
       },
-      "in the Lord": {
+      "in the lord": {
         "প্রভুতে": 5
       },
-      "for the Lord": {
+      "for the lord": {
         "প্রভুর জন্য": 1
       },
-      "in Jesus": {
+      "in jesus": {
         "যীশুতে": 1
       }
     },
@@ -3033,6 +3792,22 @@
       "quoteString": "ἐν Κυρίῳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Κυρίῳ",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -3050,7 +3825,7 @@
     "glPhrase": "Jesus",
     "occurrence": 2,
     "history": {
-      "Jesus": {
+      "jesus": {
         "যীশুতে": 1
       }
     },
@@ -3077,6 +3852,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 2,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3093,7 +3877,7 @@
     "verse": "আমাদের পিতা ঈশ্বর এবং প্রভু যীশু খ্রীষ্টের থেকে অনুগ্রহ ও শান্তি তোমাদের প্রতি বর্তুক। \\ts*\n\\p",
     "glPhrase": "Jesus",
     "history": {
-      "Jesus": {
+      "jesus": {
         "যীশুতে": 1,
         "যীশুর": 1
       }
@@ -3121,6 +3905,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3137,7 +3930,7 @@
     "verse": "ধন্য ঈশ্বর ও আমাদের প্রভু যীশু খ্রীষ্টের পিতা, যিনি আমাদের সমস্ত আত্মিক আশীর্বাদে স্বর্গীয় স্থানে খ্রীষ্টে আশীর্বাদ করেছেন,",
     "glPhrase": "Jesus",
     "history": {
-      "Jesus": {
+      "jesus": {
         "যীশুতে": 1,
         "যীশুর": 1,
         "যীশু": 1
@@ -3166,6 +3959,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3182,7 +3984,7 @@
     "verse": "তিনি আমাদেরকে যীশু খ্রীষ্টের মাধ্যমে তাঁর মঙ্গলময় ইচ্ছা অনুসারে নিজের কাছে দত্তকের জন্য পূর্বনির্ধারিত করেছেন,",
     "glPhrase": "Jesus",
     "history": {
-      "Jesus": {
+      "jesus": {
         "যীশুতে": 1,
         "যীশুর": 1,
         "যীশু": 2
@@ -3211,6 +4013,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3227,7 +4038,7 @@
     "verse": "যেন আমাদের প্রভু যীশু খ্রীষ্টের ঈশ্বর, মহিমার পিতা, তাঁর জ্ঞানে প্রজ্ঞার ও প্রকাশের একটি আত্মা তোমাদেরকে দেন,",
     "glPhrase": "Jesus",
     "history": {
-      "Jesus": {
+      "jesus": {
         "যীশুতে": 1,
         "যীশুর": 1,
         "যীশু": 3
@@ -3256,6 +4067,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3272,7 +4092,7 @@
     "verse": "তোমাদেরকে প্রেরিত ও ভাববাদীদের ভিতের ওপর গেঁথে তোলা হয়েছে, তার কোনের প্রধান পাথর খ্রীষ্ট যীশু নিজেই,",
     "glPhrase": "Jesus",
     "history": {
-      "Jesus": {
+      "jesus": {
         "যীশুতে": 1,
         "যীশুর": 1,
         "যীশু": 4
@@ -3301,6 +4121,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3317,7 +4146,7 @@
     "verse": "সর্বদা সব বিষয়ের জন্য আমাদের প্রভু যীশু খ্রীষ্টের নামে পিতা ঈশ্বরের ধন্যবাদ কর,",
     "glPhrase": "Jesus",
     "history": {
-      "Jesus": {
+      "jesus": {
         "যীশুতে": 1,
         "যীশুর": 1,
         "যীশু": 5
@@ -3346,6 +4175,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3362,7 +4200,7 @@
     "verse": "পিতা ঈশ্বর এবং প্রভু যীশু খ্রীষ্ট থেকে ভাইদের প্রতি \n শান্তি এবং বিশ্বাসের সঙ্গে ভালবাসা আসুক।",
     "glPhrase": "Jesus",
     "history": {
-      "Jesus": {
+      "jesus": {
         "যীশুতে": 1,
         "যীশুর": 1,
         "যীশু": 6
@@ -3391,6 +4229,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3407,7 +4254,7 @@
     "verse": "আমাদের প্রভু যীশু খ্রীষ্টকে যারা অক্ষয়তার সাথে ভালবাসে, সেই সকলের সঙ্গে অনুগ্রহ (থাকুক)।",
     "glPhrase": "Jesus",
     "history": {
-      "Jesus": {
+      "jesus": {
         "যীশুতে": 1,
         "যীশুর": 1,
         "যীশু": 7
@@ -3436,6 +4283,15 @@
       "quoteString": "Ἰησοῦν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦν",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3484,6 +4340,15 @@
       "quoteString": "γνωρισθῇ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "γνωρισθῇ",
+        "occurrence": 1,
+        "lemma": "γνωρίζω",
+        "strong": "G11070",
+        "morph": "Gr,V,SAP3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -3530,6 +4395,15 @@
       "quoteString": "γνῶναί",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "γνῶναί",
+        "occurrence": 1,
+        "lemma": "γινώσκω",
+        "strong": "G10970",
+        "morph": "Gr,V,NAA,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -3584,6 +4458,15 @@
       "quoteString": "εἰδότες",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰδότες",
+        "occurrence": 1,
+        "lemma": "εἴδω",
+        "strong": "G14920",
+        "morph": "Gr,V,PEA,NMP,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -3646,6 +4529,15 @@
       "quoteString": "εἰδότες",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰδότες",
+        "occurrence": 1,
+        "lemma": "εἴδω",
+        "strong": "G14920",
+        "morph": "Gr,V,PEA,NMP,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -3674,7 +4566,7 @@
       "knowing": {
         "জেনে রেখো": 1
       },
-      "You know": {
+      "you know": {
         "তোমরা জেনে রেখো": 1
       }
     },
@@ -3701,6 +4593,15 @@
       "quoteString": "γνωρίσαι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "γνωρίσαι",
+        "occurrence": 1,
+        "lemma": "γνωρίζω",
+        "strong": "G11070",
+        "morph": "Gr,V,NAA,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -3729,7 +4630,7 @@
       "knowing": {
         "জেনে রেখো": 1
       },
-      "You know": {
+      "you know": {
         "তোমরা জেনে রেখো": 1
       },
       "to make known": {
@@ -3764,6 +4665,15 @@
       "quoteString": "εἰδῆτε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰδῆτε",
+        "occurrence": 1,
+        "lemma": "εἴδω",
+        "strong": "G14920",
+        "morph": "Gr,V,SEA2,,P,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -3792,7 +4702,7 @@
       "knowing": {
         "জেনে রেখো": 1
       },
-      "You know": {
+      "you know": {
         "তোমরা জেনে রেখো": 1
       },
       "to make known": {
@@ -3825,6 +4735,15 @@
       "quoteString": "γνωρίσει",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "γνωρίσει",
+        "occurrence": 1,
+        "lemma": "γνωρίζω",
+        "strong": "G11070",
+        "morph": "Gr,V,IFA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -3853,7 +4772,7 @@
       "knowing": {
         "জেনে রেখো": 1
       },
-      "You know": {
+      "you know": {
         "তোমরা জেনে রেখো": 1
       },
       "to make known": {
@@ -3899,6 +4818,15 @@
       "quoteString": "γνῶτε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "γνῶτε",
+        "occurrence": 1,
+        "lemma": "γινώσκω",
+        "strong": "G10970",
+        "morph": "Gr,V,SAA2,,P,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -3915,7 +4843,7 @@
     "verse": "প্রভু এক, বিশ্বাস এক, বাপ্তিষ্ম এক,",
     "glPhrase": "Lord",
     "history": {
-      "the Lord": {
+      "the lord": {
         "প্রভু": 1
       }
     },
@@ -3942,6 +4870,15 @@
       "quoteString": "Κύριος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Κύριος",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "lord"
@@ -3958,10 +4895,10 @@
     "verse": "আর বাবারা, তোমাদের ছেলেমেয়েদেরকে রাগিয়ে তুলো না। পরিবর্তে, প্রভুর শাসনে ও শৃঙ্খলায় তাদেরকে মানুষ করে তোলো। \\ts*\n\\p",
     "glPhrase": "of the Lord",
     "history": {
-      "the Lord": {
+      "the lord": {
         "প্রভু": 1
       },
-      "Lord": {
+      "lord": {
         "প্রভু": 1
       }
     },
@@ -3988,6 +4925,15 @@
       "quoteString": "Κυρίου",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Κυρίου",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "lord"
@@ -4004,13 +4950,13 @@
     "verse": "জেনে রেখো যে প্রতিটি ব্যক্তি, দাস কি বা স্বাধীন, যদি সে ভাল কিছু করে, প্রভুর থেকে সে তা গ্রহণ করবে। \\ts*\n\\p",
     "glPhrase": "the Lord",
     "history": {
-      "the Lord": {
+      "the lord": {
         "প্রভু": 1
       },
-      "Lord": {
+      "lord": {
         "প্রভু": 1
       },
-      "of the Lord": {
+      "of the lord": {
         "প্রভুর": 1
       }
     },
@@ -4037,6 +4983,15 @@
       "quoteString": "Κυρίου",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Κυρίου",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "lord"
@@ -4053,14 +5008,14 @@
     "verse": "পিতা ঈশ্বর এবং প্রভু যীশু খ্রীষ্ট থেকে ভাইদের প্রতি \n শান্তি এবং বিশ্বাসের সঙ্গে ভালবাসা আসুক।",
     "glPhrase": "the Lord",
     "history": {
-      "the Lord": {
+      "the lord": {
         "প্রভু": 1,
         "প্রভুর": 1
       },
-      "Lord": {
+      "lord": {
         "প্রভু": 1
       },
-      "of the Lord": {
+      "of the lord": {
         "প্রভুর": 1
       }
     },
@@ -4087,6 +5042,15 @@
       "quoteString": "Κυρίου",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Κυρίου",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "lord"
@@ -4130,6 +5094,15 @@
       "quoteString": "ἀγάπην",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγάπην",
+        "occurrence": 1,
+        "lemma": "ἀγάπη",
+        "strong": "G00260",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -4181,6 +5154,15 @@
       "quoteString": "ἠγάπησεν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἠγάπησεν",
+        "occurrence": 1,
+        "lemma": "ἀγαπάω",
+        "strong": "G00250",
+        "morph": "Gr,V,IAA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -4230,6 +5212,15 @@
       "quoteString": "ἀγαπᾶτε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαπᾶτε",
+        "occurrence": 1,
+        "lemma": "ἀγαπάω",
+        "strong": "G00250",
+        "morph": "Gr,V,MPA2,,P,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -4280,6 +5271,15 @@
       "quoteString": "ἠγάπησεν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἠγάπησεν",
+        "occurrence": 1,
+        "lemma": "ἀγαπάω",
+        "strong": "G00250",
+        "morph": "Gr,V,IAA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -4331,6 +5331,15 @@
       "quoteString": "ἀγαπᾶν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαπᾶν",
+        "occurrence": 1,
+        "lemma": "ἀγαπάω",
+        "strong": "G00250",
+        "morph": "Gr,V,NPA,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -4385,6 +5394,15 @@
       "quoteString": "ἀγαπῶν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαπῶν",
+        "occurrence": 1,
+        "lemma": "ἀγαπάω",
+        "strong": "G00250",
+        "morph": "Gr,V,PPA,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -4442,6 +5460,15 @@
       "quoteString": "ἀγαπᾷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαπᾷ",
+        "occurrence": 1,
+        "lemma": "ἀγαπάω",
+        "strong": "G00250",
+        "morph": "Gr,V,IPA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -4502,6 +5529,15 @@
       "quoteString": "ἀγάπη",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγάπη",
+        "occurrence": 1,
+        "lemma": "ἀγάπη",
+        "strong": "G00260",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "love"
@@ -4545,6 +5581,15 @@
       "quoteString": "εἰρήνην",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰρήνην",
+        "occurrence": 1,
+        "lemma": "εἰρήνη",
+        "strong": "G15150",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "peace"
@@ -4589,6 +5634,15 @@
       "quoteString": "εἰρήνην",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "εἰρήνην",
+        "occurrence": 2,
+        "lemma": "εἰρήνη",
+        "strong": "G15150",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "peace"
@@ -4637,6 +5691,15 @@
       "quoteString": "εἰρήνη",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰρήνη",
+        "occurrence": 1,
+        "lemma": "εἰρήνη",
+        "strong": "G15150",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "peace"
@@ -4680,6 +5743,15 @@
       "quoteString": "δεήσεως",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δεήσεως",
+        "occurrence": 1,
+        "lemma": "δέησις",
+        "strong": "G11620",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
     "tags": [
       "training",
       "pray"
@@ -4731,6 +5803,15 @@
       "quoteString": "προσευχόμενοι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "προσευχόμενοι",
+        "occurrence": 1,
+        "lemma": "προσεύχομαι",
+        "strong": "G43360",
+        "morph": "Gr,V,PPM,NMP,"
+      }
+    ],
     "tags": [
       "training",
       "pray"
@@ -4779,6 +5860,15 @@
       "quoteString": "δουλεύοντες",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δουλεύοντες",
+        "occurrence": 1,
+        "lemma": "δουλεύω",
+        "strong": "G13980",
+        "morph": "Gr,V,PPA,NMP,"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -4825,6 +5915,15 @@
       "quoteString": "δοῦλος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δοῦλος",
+        "occurrence": 1,
+        "lemma": "δοῦλος",
+        "strong": "G14010",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -4873,6 +5972,15 @@
       "quoteString": "πνεῦμα",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πνεῦμα",
+        "occurrence": 1,
+        "lemma": "πνεῦμα",
+        "strong": "G41510",
+        "morph": "Gr,N,,,,,ANS,"
+      }
+    ],
     "tags": [
       "training",
       "spirit"
@@ -4919,6 +6027,15 @@
       "quoteString": "πνευματικαῖς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πνευματικαῖς",
+        "occurrence": 1,
+        "lemma": "πνευματικός",
+        "strong": "G41520",
+        "morph": "Gr,AA,,,,DFP,"
+      }
+    ],
     "tags": [
       "training",
       "spirit"
@@ -4962,6 +6079,15 @@
       "quoteString": "νοῆσαι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "νοῆσαι",
+        "occurrence": 1,
+        "lemma": "νοέω",
+        "strong": "G35390",
+        "morph": "Gr,V,NAA,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "understand"
@@ -5013,6 +6139,15 @@
       "quoteString": "νοοῦμεν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "νοοῦμεν",
+        "occurrence": 1,
+        "lemma": "νοέω",
+        "strong": "G35390",
+        "morph": "Gr,V,IPA1,,P,"
+      }
+    ],
     "tags": [
       "training",
       "understand"
@@ -5067,6 +6202,15 @@
       "quoteString": "συνίετε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "συνίετε",
+        "occurrence": 1,
+        "lemma": "συνίημι",
+        "strong": "G49200",
+        "morph": "Gr,V,MPA2,,P,"
+      }
+    ],
     "tags": [
       "training",
       "understand"
@@ -5110,6 +6254,15 @@
       "quoteString": "σοφίας",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "σοφίας",
+        "occurrence": 1,
+        "lemma": "σοφία",
+        "strong": "G46780",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
     "tags": [
       "training",
       "wise"
@@ -5156,6 +6309,15 @@
       "quoteString": "σοφία",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "σοφία",
+        "occurrence": 1,
+        "lemma": "σοφία",
+        "strong": "G46780",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "wise"

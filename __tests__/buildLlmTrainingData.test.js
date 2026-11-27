@@ -14,7 +14,7 @@
  *    in the order of that file (the order of the group menu);
  *  - a check's correct answer is the target words the translator aligned to the check's
  *    original-language quote (from `.apps/translationCore/alignmentData/<book>/<chapter>.json`),
- *    in verse order, found by `getAlignedTargetWords` in `helpers/suggestionsHelpers.js`. Checks
+ *    in verse order, found by `getAlignedTargetWords` in `src/utils/alignmentHistoryUtils.js`. Checks
  *    whose quote is not aligned, or is aligned together with other original words, or whose
  *    answer is longer than `LLM_TRAINING_MAX_WORDS`, have no correct answer, so they are neither
  *    saved nor used as history. Selections saved in translationCore are not used;
@@ -30,8 +30,10 @@
  *
  * Each entry has the fields of the `llmEval` cases (`id`, `targetLang`, `glLang`, `verse`,
  * `glPhrase`, `occurrence`, `history`, `expected`, `tags`, `madeUp`, `source`) plus `glOwner`,
- * `groupId`, `contextId` and `selections` (the correct answer in the form translationCore saves a
- * selection, one per word). The `id` is unique within a file:
+ * `groupId`, `contextId`, `olWords` (the quote's original-language words with lemma, Strong's
+ * number and morphology, from the newest unfoldingWord `ugnt`/`uhb` in the resources; null when not
+ * found; see plans/original-language-history.md) and `selections` (the correct answer in the form
+ * translationCore saves a selection, one per word). The `id` is unique within a file:
  * `train-<targetLang>-<book>-<chapter>-<verse>-<groupId>-<checkId>[-<occurrence>]`.
  *
  * To rebuild every file already in the output folder, use `scripts/rebuild-llm-training-data.sh`.
@@ -46,6 +48,15 @@
  *   LLM_TRAINING_TC_HOME    translationCore folder (default ~/translationCore)
  *   LLM_TRAINING_OUT_DIR    output folder (default <repo>/llmTrainingData)
  *   LLM_TRAINING_MAX_WORDS  longest answer kept, in words (default: no limit)
+ *   LLM_TRAINING_GL_BIBLE   GL bible id to use, e.g. avd (default: the first aligned one, see
+ *                           `loadGlBook`). For a GL bible whose book has the wrong text: Arabic
+ *                           `arst` v4.9_BSOJ has English (UST-like) text aligned in most books
+ *                           (Titus and 1 Timothy are Arabic), so use `avd` for those
+ *   LLM_TRAINING_LOWERCASE_HISTORY  set to 1 to only convert the `history` of every case file already
+ *                           in `LLM_TRAINING_LOWERCASE_DIRS` (space-separated, default llmTrainingData
+ *                           and llmTrainingData/promptEval) to the app's lowercase keys
+ *                           (`toAppSelectionHistory`), for files built before 2026-11-26; ids and
+ *                           everything else are kept. Rerun the algorithm on them afterwards
  *   LLM_TRAINING_ALLOW_GL_MISMATCH  set to 1 to build for a GL other than the project's translationWords
  *                           GL in its manifest. Normally refused: the project's check index is
  *                           written by translationCore for the GL last selected there, and other
@@ -59,7 +70,9 @@ import os from 'os';
 import path from 'path';
 import { bibleIdSort, getAlignedTextFromBible } from '../src/helpers/gatewayLanguageHelpers';
 import { cleanGlQuote, getSelectionsForBook } from '../src/utils/checkingSuggestionsUtils';
-import { getAlignedTargetWords } from './helpers/suggestionsHelpers';
+import { getAlignedTargetWords, getVerseAlignments } from '../src/utils/alignmentHistoryUtils';
+import { toAppSelectionHistory } from './helpers/suggestionsHelpers';
+import { getCaseOlWords, makeOlBibleLoader } from './helpers/olHistoryHelpers';
 
 const env = process.env;
 const BUILD = env.LLM_TRAINING_BUILD === '1';
@@ -80,6 +93,56 @@ console.log('buildLlmTrainingData.test.js - environment data:', {
 });
 
 const describeIfBuild = BUILD ? describe : describe.skip;
+const LOWERCASE_HISTORY = env.LLM_TRAINING_LOWERCASE_HISTORY === '1';
+const describeIfLowercaseHistory = LOWERCASE_HISTORY ? describe : describe.skip;
+
+describeIfLowercaseHistory('convert case files to the app\'s lowercase history keys', () => {
+  test('rewrites the history of every case, keeping ids and the other fields', () => {
+    const repo = path.join(__dirname, '..');
+    const dirs = (env.LLM_TRAINING_LOWERCASE_DIRS || 'llmTrainingData llmTrainingData/promptEval').split(/\s+/).filter(Boolean);
+    let files = 0;
+    let cases = 0;
+    let changed = 0;
+
+    for (const dir of dirs) {
+      const folder = path.resolve(repo, dir);
+
+      for (const name of fs.readdirSync(folder).filter(file => file.endsWith('.json')).sort()) {
+        const file = path.join(folder, name);
+        const entries = JSON.parse(fs.readFileSync(file, 'utf8'));
+
+        if (!Array.isArray(entries)) {
+          continue;
+        }
+
+        let fileChanged = 0;
+        const converted = entries.map(entry => {
+          if (!entry || typeof entry !== 'object' || !('history' in entry)) {
+            return entry;
+          }
+
+          const history = toAppSelectionHistory(entry.history, entry.glLang, entry.targetLang);
+
+          if (JSON.stringify(history) === JSON.stringify(entry.history)) {
+            return entry;
+          }
+          fileChanged++;
+          return { ...entry, history };
+        });
+
+        files++;
+        cases += entries.length;
+        changed += fileChanged;
+
+        if (fileChanged) {
+          fs.writeFileSync(file, `${JSON.stringify(converted, null, 2)}\n`);
+        }
+        expect(converted.map(entry => entry?.id)).toEqual(entries.map(entry => entry?.id));
+      }
+    }
+    console.log(`lowercase history: ${changed} of ${cases} cases changed in ${files} files (${dirs.join(', ')})`);
+  });
+});
 
 describeIfBuild('build llm training data', () => {
   test('LLM_TRAINING_PROJECTS is set', () => {
@@ -131,6 +194,7 @@ function buildProject(name) {
   }
 
   const { glBook, glBibleName } = loadGlBook(glLang, glOwner, bookId);
+  const { getBook: getOlBook } = makeOlBibleLoader(TC_HOME);
   const indexFolder = path.join(projectPath, '.apps', 'translationCore', 'index', TOOL_NAME, bookId);
   const chapters = {};
   const alignmentChapters = {};
@@ -144,7 +208,7 @@ function buildProject(name) {
     total += groupChecks.length;
     const checks = groupChecks.map(({ contextId }) => {
       const verseText = getVerseText(projectPath, bookId, contextId.reference, chapters);
-      const alignments = getVerseAlignments(projectPath, bookId, contextId.reference, alignmentChapters);
+      const alignments = getVerseAlignments(projectPath, bookId, contextId.reference, alignmentChapters, readJsonIfExists);
       const answer = verseText && alignments ?
         getAlignedTargetWords(contextId, verseText, alignments, targetLang, MAX_WORDS) : null;
       return answer && {
@@ -164,14 +228,16 @@ function buildProject(name) {
         return null;
       }
 
-      // only the correct answers of the checks before this one in the group
-      const history = getSelectionsForBook(checks.slice(0, index), glLang, null, glBook, {});
+      // only the correct answers of the checks before this one in the group, counted as the app counts
+      // them: GL keys and renderings lowercased (`getSelectionHistoryKey`)
+      const history = getSelectionsForBook(checks.slice(0, index), glLang, null, glBook, {}, null, undefined, targetLang);
 
       if (!Object.keys(history).length) {
         return null;
       }
       return toEntry(name, check, {
         targetLang, glLang, glOwner, glPhrase: cleanGlQuote(glText), history, glBibleName,
+        olWords: getCaseOlWords(check.contextId, getOlBook),
       });
     }).filter(Boolean);
 
@@ -200,7 +266,7 @@ function buildProject(name) {
  * @returns {object}
  */
 function toEntry(projectName, check, {
-  targetLang, glLang, glOwner, glPhrase, history, glBibleName,
+  targetLang, glLang, glOwner, glPhrase, history, glBibleName, olWords,
 }) {
   const {
     contextId, verseText, answer, selections,
@@ -232,6 +298,7 @@ function toEntry(projectName, check, {
       quoteString: contextId.quoteString,
       occurrence,
     },
+    olWords,
     tags: ['training', contextId.groupId],
     madeUp: false,
     source: `${projectName} ${chapter}:${verse}, tW ${contextId.groupId}, GL ${glLang} ${glBibleName}`,
@@ -256,24 +323,13 @@ function getVerseText(projectPath, bookId, { chapter, verse }, chapters) {
 }
 
 /**
- * Reads one verse's word alignments from the project, caching the chapter files.
- * @param {string} projectPath
- * @param {string} bookId
- * @param {{chapter: number|string, verse: number|string}} reference
- * @param {object} chapters - cache of alignment chapter files, changed in place
- * @returns {Array<{topWords: Array, bottomWords: Array}>|null}
- */
-function getVerseAlignments(projectPath, bookId, { chapter, verse }, chapters) {
-  if (!(chapter in chapters)) {
-    chapters[chapter] = readJsonIfExists(path.join(projectPath, '.apps', 'translationCore', 'alignmentData',
-      bookId, `${chapter}.json`)) || {};
-  }
-  return chapters[chapter][verse]?.alignments || null;
-}
-
-/**
  * Loads the book of the GL bible: the first bible id of the gateway language, in `bibleIdSort`
- * order, with a version folder for `glOwner`; the newest such version.
+ * order, with a version folder for `glOwner` (the newest such version) whose book is aligned to
+ * the original language; if none is aligned, the first with the book. `LLM_TRAINING_GL_BIBLE` names
+ * the bible id instead. A GL bible can be aligned
+ * for some books only (e.g. Arabic `arst` v4.9 has Titus aligned but not Galatians, which `avd`
+ * has), and the app finds a check's GL phrase in the first bible that gives aligned text
+ * (`getAlignedGLTextHelperMajor`), so an unaligned book is skipped here too.
  * @param {string} glLang - e.g. 'en'
  * @param {string} glOwner - e.g. 'unfoldingWord'
  * @param {string} bookId
@@ -281,17 +337,41 @@ function getVerseAlignments(projectPath, bookId, { chapter, verse }, chapters) {
  */
 function loadGlBook(glLang, glOwner, bookId) {
   const biblesFolder = path.join(TC_HOME, 'resources', glLang, 'bibles');
-  const bibleIds = fs.existsSync(biblesFolder) ? fs.readdirSync(biblesFolder).sort(bibleIdSort) : [];
+  const allBibleIds = fs.existsSync(biblesFolder) ? fs.readdirSync(biblesFolder).sort(bibleIdSort) : [];
+  const bibleIds = env.LLM_TRAINING_GL_BIBLE ? [env.LLM_TRAINING_GL_BIBLE] : allBibleIds;
+  let firstWithBook = null;
 
   for (const bibleId of bibleIds) {
     const version = getNewestVersion(path.join(biblesFolder, bibleId), glOwner);
     const bookFolder = version && path.join(biblesFolder, bibleId, version, bookId);
 
     if (bookFolder && fs.existsSync(bookFolder)) {
-      return { glBook: readBook(bookFolder), glBibleName: `${bibleId}/${version}` };
+      const found = { glBook: readBook(bookFolder), glBibleName: `${bibleId}/${version}` };
+
+      if (isBookAligned(found.glBook)) {
+        return found;
+      }
+      firstWithBook = firstWithBook || found;
     }
   }
+
+  if (firstWithBook) {
+    return firstWithBook;
+  }
   throw new Error(`no ${glLang} bible from ${glOwner} with book ${bookId} in ${biblesFolder}`);
+}
+
+/**
+ * Whether any verse of a GL book is aligned to the original language (has a `zaln` milestone).
+ * @param {object} book - chapters by number, each verses by number
+ * @returns {boolean}
+ */
+function isBookAligned(book) {
+  const hasAlignment = objects => (objects || []).some(object =>
+    object?.tag === 'zaln' || hasAlignment(object?.children));
+
+  return Object.values(book).some(chapter => Object.values(chapter || {})
+    .some(verse => hasAlignment(verse?.verseObjects)));
 }
 
 /**

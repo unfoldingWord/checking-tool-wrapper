@@ -971,6 +971,208 @@ data, 3,036 iters, 1.6 h; GGUF Q6_K; seed 42, as Step 6), against the released 0
 The 0.6B gains significantly with no history (+5.4 points; empty answers 104 → 17) and is not
 significantly worse with history (-1.1 points, p 0.36).
 
+### Step 8A. More training projects (2026-11-24)
+
+The training data had no English target, few non-English GLs (76% of train examples had the
+English GL), 70 Spanish-target examples, and its "Arabic GL" phrases were English: Arabic
+`arst` v4.9_BSOJ has English (UST-like) text aligned in most books (Arabic in Titus and 1
+Timothy), and the builder took the first bible with the book. Fixed in commit c804d99: the builder
+takes the first GL bible whose book is aligned (as the app's `getAlignedGLTextHelperMajor` does)
+and `LLM_TRAINING_GL_BIBLE` names one; `vi_glt_luk_book_BSOJ_ar` and `ru_rlob_luk_book_BSOJ_ar`
+were rebuilt from `avd` (Arabic). New files (each project's translationWords GL switched in
+translationCore first): `en_ult_gal_book_BSOJ_ar` (avd), `en_ult_luk_book_ru_gl_ru`,
+`en_ult_jos_book_ru_gl_ru`, `es-419_est_est_book_unfoldingWord_en`, `te_glt_luk_book_ru_gl_ru`,
+`vi_glt_1co_book_ru_gl_ru`, `fa_glt_1ti_book_ru_gl_ru`, `bn_glt_2co_book_BSOJ_ar` (avd). The test
+files are unchanged.
+
+**R0v2** = R0's settings on this data (`lora-r16-r0v2.yaml`): 17,380 train examples (R0 12,143);
+GL en 9,134 / ru 5,890 / ar 2,170 / es-419 186; English targets 3,021 (R0 none); 4,345 iters,
+4.8 h; final validation loss 0.061. Scored as Q5_K_M, app's prompt, seed 42.
+
+| Set | D3 → R0v2 (only D3 / only R0v2, p) | R0 → R0v2 (only R0 / only R0v2, p) | wrong ≥ 80 (D3 / R0 / R0v2) | no option | median ms |
+|---|---|---|---|---|---|
+| TEST | 67.4 → **72.3%**, 24 / 65, **p 2e-5** | 69.1 → 72.3%, 34 / 61, **p 0.007** | 99 / 77 / 83 | 3 / 3 / 3 | 77 / 80 / 80 |
+| TEST-NOHIST | 54.3 → **65.0%**, 31 / 121, **p 9e-14** | 56.0 → 65.0%, 40 / 115, **p 1e-9** | 0 (cap) | 34 / 9 / 1 | 109 / 105 / 108 |
+
+By test file (top-1 D3 / R0 / R0v2): the English-target `en_ult_tit` files gain the most, with
+every GL: with history ar 58 / 53 / 65, id 63 / 71 / 79, es-419 61 / 61 / 67, fa 60 / 60 / 69, ru
+65 / 67 / 76; with no history ar 25 / 29 / 45 (p 0.02 vs R0), id 33 / 38 / 69 (p 0.0001), es-419
+52 / 52 / 65 (p 0.02), fa 33 / 38 / 56 (p 0.05), ru 53 / 52 / 74 (p 0.002). The other test files
+are level with R0 with history (bn_glt_eph 87 → 86, es-419_est_rut 71 → 74, ne_glt_2co 70 → 70,
+ne_glt_tit 64 → 64) and level or better with none (bn_glt_eph 70 → 81, p 0.04).
+
+**R0v2 passes Step 7's rule against D3** (TEST better, p 2e-5; TEST-NOHIST better, p 9e-14; same
+speed) and is the best 1.7B so far. The gain comes from the data (English targets, more GLs,
+Arabic GL phrases), not the prompt; TEST's English-target files share their language pair with
+the new training projects (en target; ar, ru GLs), though not their books, so part of the gain
+there is that pairing. Before release: confirm without a seed (as Step 8), train the 0.6B on the
+same data.
+
+**Confirmed without a seed** (2 runs, as Step 8; logs in `llm-eval-results/step8/`), against D3's
+seedless runs: TEST 67.4 → 72.5% (24 / 66, p 1e-5) and 67.8 → 71.9% (27 / 61, p 0.0004);
+TEST-NOHIST 53.5 → 65.0% (p 1e-15) and 53.8 → 64.7% (p 1e-15); wrong at ≥ 80 99 → 80 and 97 → 83;
+median 80 ms. **Suite** (55 single cases x 3): R0v2 64% (35, 36, 35 of 55; hand-written 81%, real
+projects 44%), against D3 62% and R0 70% (39, 37, 39; real projects 51%); wrong at ≥ 80 10%. The
+suite is small (about 3 cases per run separate R0 and R0v2), and its real cases come from projects
+the training data also uses (their verses are left out of training), so TEST, which is held out
+by project, is the measure to trust; the drop from R0 is noted, not explained.
+
+**R0v2's data on the 0.6B** (`lora-r16-r0v2-0.6b.yaml`, 4,345 iters, 2.4 h, GGUF Q6_K, seed 42):
+
+| Set | released 0.6B → R0v2 0.6B (only A / only B, p) | R0 0.6B → R0v2 0.6B (p) | wrong ≥ 80 | no option | median ms |
+|---|---|---|---|---|---|
+| TEST | 64.0 → **67.7%**, 33 / 64, **p 0.002** | 62.9 → 67.7%, 27 / 67, **p 5e-5** | 96 → 89 | 4 → 6 | 50 → 48 |
+| TEST-NOHIST | 36.2 → **49.7%**, 45 / 158, **p 6e-16** | 41.6 → 49.7%, 60 / 128, **p 8e-7** | 0 (cap) | 104 → 9 | 67 → 63 |
+
+The 0.6B on the new data is better than the released 0.6B on both sets, significantly, at the same
+speed; with history it now scores what the released 1.7B did (67.7% vs 67.4%).
+
+**R0v2's data on Qwen3-4B-Instruct-2507** (`lora-r16-r0v2-4b.yaml`: the 1.7B's settings; this model
+has no thinking mode, and `check_data.py --model Qwen/Qwen3-4B-Instruct-2507` shows the trained part
+is the answer alone; 4,345 iters, 10.6 h, about 8 GB; final validation loss 0.067; the fused model
+is sharded, so `run-retrain.sh` now links every `*.safetensors`; GGUF Q5_K_M 2.9 GB; seed 42):
+
+| Set | 4B fine-tune | vs R0v2 1.7B (only 1.7B / only 4B, p) | vs stock 4B-2507 Q8_0 (p) | wrong ≥ 80 | median ms |
+|---|---|---|---|---|---|
+| TEST | 73.7% (Nepali 70.7%) | 72.3%, 39 / 50, p 0.29 | 58.6%, 32 / 158, p 3e-21 | 77 (1.7B 83) | 157 (1.7B 80) |
+| TEST-NOHIST | 69.2% (Nepali 66.9%) | 65.0%, 60 / 95, **p 0.006** | 36.0%, 41 / 318, p 3e-54 | 0 (cap) | 215 (1.7B 108) |
+
+The 4B fine-tune is level with the 1.7B fine-tune with history (+1.4 points, not significant) and
+better with none (+4.2, p 0.006), at twice the time per suggestion and 2.4 times the file size.
+Its MLX 5-bit build (2.8 GB, `mlx_lm.server`) scores the same: 73.8% / 69.8%. It is the first
+model to pass the suite: 74% top-1 (41, 41, 40 of 55), 5% wrong at ≥ 80, median 171 ms. Released
+as the large option (`llmTraining/model-card-4b/`); its files are over GitHub's 2 GiB release-file
+limit, so `make_release.sh` leaves them out of `github-release/` (Hugging Face only).
+
+**The r0v2 models with the app's N3 prompt** (commit c074e87, 2026-11-25: a single request with no
+history lines gets `LLM_SINGLE_NO_HISTORY_SYSTEM_PROMPT`; the models were trained with the previous
+prompt for every request). GGUF, seed 42, results with `-appn3` after the model name, logs in
+`llm-eval-results/app-n3/`. TEST is unchanged for every model (0 / 0 changed cases: requests with
+history are byte-identical). TEST-NOHIST, previous prompt → N3 (only previous / only N3, p):
+
+| Model | TEST-NOHIST | p | no option |
+|---|---|---|---|
+| 1.7B | 65.0 → 65.0% (16 / 16) | 1.0 | 1 → 1 |
+| 0.6B | 49.7 → 50.2% (16 / 20) | 0.62 | 9 → 6 |
+| 4B | 69.2 → 68.7% (14 / 10) | 0.54 | 2 → 0 |
+
+No model changes significantly; the answers differ on 2-4% of the checks, in both directions. The
+fine-tunes learned the task, so the no-history prompt matters little to them, and the released
+r0v2 builds can be used with the app's current prompt without retraining. A future retrain should
+build its data with the current prompt (the exporter uses `buildTranslationOptionsPrompt`, so it
+does that by itself), so training and use match again.
+
+**TEST extended, 2026-11-25.** TEST had no Arabic, Russian, Vietnamese, Telugu, Farsi or Indonesian
+target (79% of the training examples). `ar_avd_luk_book_unfoldingWord_en` (Arabic Luke, GL English
+ULT; 1,331 checks from 168 groups, never in training) is now a test file: in `FINETUNE_TEST_FILES`
+and `DEFAULT_TEST_PROJECTS`, appended to `test.json` and `test-nohist.json` with
+`LLM_PROMPT_EVAL_SETS=testadd` (835 → 2,166 cases each; DEV and the earlier TEST cases unchanged,
+so earlier results stay comparable on them). Then `ar_avd_luk_book_ru_gl_ru` (Arabic Luke, GL
+Russian RLOB; 1,313 checks from 185 groups; the project's translationWords GL switched in
+translationCore): TEST and TEST-NOHIST are now 3,479 cases each. Caveat: the Arabic-GL Luke training files take their
+GL phrases from the same AVD text, so the models have seen these Arabic words for these key terms
+as input, never as answers; Arabic Luke will score above an unseen Arabic book. `ar_avd_jer` was
+not usable: no English bible here has Jeremiah aligned (ULT/UST v88-91 lack it), `avd`'s Jeremiah
+is the project's own text and `arst`'s is English.
+
+**Test split redrawn, 2026-11-25** (author's choices for Russian and Telugu). One project per main
+training language moved from training to test: `ru_rlob_gen` (4,900 checks; Genesis, whose RLOB
+text is no training file's GL), `vi_glt_heb` (727), `te_glt_tit` (74, both GLs; Telugu Luke stays
+in training), `fa_glt_1ti` (323, English and Russian GLs) and `id_glt_1ti` (112). They are in
+`DEFAULT_TEST_PROJECTS` and `FINETUNE_TEST_FILES` and were appended to TEST (`testadd`): TEST and
+TEST-NOHIST are now 9,615 checks each, with every training language but Indonesian above 300
+checks. Training (**R0v4**, `lora-r16-r0v4*.yaml`: R0v2's settings, the app's prompt after
+c074e87): 14,542 train examples (R0v2 17,380; Russian 4,152 → 2,044, Vietnamese 3,834 → 3,500,
+Telugu 2,340 → 2,261, Farsi 703 → 459, Indonesian 113 → 52), 868 valid, 3,636 iters.
+
+Comparisons: the models trained before this split (d3, r0, r0v2, r0v3 data) trained on the five
+moved projects, so they can be compared with R0v4 only on the earlier test files (the first 835
+TEST checks plus Arabic Luke). DEV holds 278 cases and FT-DEV 125 from the moved projects; those
+sets are for prompt experiments and were left as they are, so results on them stay comparable.
+
+**Added and rebalanced later on 2026-11-25** (author's choices). New training files:
+`es-419_glt_tit`, `es-419_glt_3jn`, `id_glt_3jn`, `te_glt_1co`, `bn_glt_luk`, `gu_glt_luk` (English
+and Russian GL); `te_glt_luk_book_unfoldingWord_en` rebuilt (1,393 → 1,670 cases). New test files:
+`ne_glt_eph`, `gu_glt_1co` (English and Russian GL). Rebalanced so every language has a fair test
+share: `te_glt_1co` to test in place of `te_glt_tit` (back in training; `testadd` now also drops
+files no longer listed), `bn_glt_2co` (English and Arabic GL) and `en_ult_gal` to test; training
+balance across languages kept as is (per-project and per-group caps only). TEST and TEST-NOHIST:
+12,907 checks each (by target: ru 4,900, ar 2,644, gu 1,476, te 771, vi 727, bn 726, en 589, ne 555,
+fa 323, id 112, es-419 84; by GL: en 9,720, ru 2,339, ar 639, es-419 105, id 52, fa 52). R0v4's
+training data: 16,280 examples (vi 3,525, en 2,784, ar 2,646, te 2,311, ru 2,035, gu 1,778, bn 499,
+fa 466, es-419 185, id 51), 4,070 iters. NEW-DEV holds 148 cases from `en_ult_gal`, DEV 28 and
+FT-DEV 3 from the newly moved projects; left as they are.
+
+**R0v4 measured 2026-11-25/26** (`lora-r16-r0v4.yaml` and `-0.6b.yaml`, 4,070 iters; 1.7B 4.7 h,
+final validation loss 0.066; 0.6B 2.4 h, 0.081; GGUF Q5_K_M and Q6_K; seed 42; logs in
+`llm-eval-results/step7/r0v4*/`). The 4B run (`lora-r16-r0v4-4b.yaml`) was stopped at step 2,600 of
+4,070 at the author's request; its step-2,600 adapter is in `llmTraining/outputs/lora-r16-r0v4-4b/`.
+
+Against R0v2 (with the app's N3 prompt) on the 835 checks both kept out of training:
+
+| Model | Set | R0v2 → R0v4 | only R0v2 / only R0v4, p |
+|---|---|---|---|
+| 1.7B | TEST | 72.3 → 70.2% | 45 / 27, **p 0.044** |
+| 1.7B | TEST-NOHIST | 65.0 → 65.5% | 57 / 61, p 0.78 |
+| 0.6B | TEST | 67.7 → 66.8% | 39 / 32, p 0.48 |
+| 0.6B | TEST-NOHIST | 50.2 → 44.4% | 118 / 70, **p 0.0006** |
+
+R0v4 is worse where the moved projects were close to a test file: the 1.7B loses most on Nepali 2
+Corinthians (70.0 → 65.3%, 24 / 9; Bengali 2 Corinthians, the same book in a related language, left
+training) and English Titus with the Arabic GL (65.5 → 56.4%; English Galatians, the only
+English-target project with an Arabic GL, left training). The 0.6B's no-history loss is spread over
+the files. This is a reading of the per-file counts, not tested. **Not adopted for release.**
+
+Full TEST by target (12,907 checks; top-1, with history / no history; the algorithm gives nothing
+without history):
+
+| Target | Checks | Algorithm | 1.7B | 0.6B | 1.7B no history | 0.6B no history |
+|---|---|---|---|---|---|---|
+| Arabic | 2,644 | 62.6% | 85.1% | 79.4% | 79.5% | 64.7% |
+| Spanish | 84 | 42.9% | 71.4% | 72.6% | 70.2% | 61.9% |
+| Indonesian | 112 | 57.1% | 70.5% | 68.8% | 66.1% | 51.8% |
+| Russian | 4,900 | 63.4% | 70.4% | 68.4% | 62.9% | 60.1% |
+| Nepali | 555 | 59.8% | 69.4% | 65.8% | 64.7% | 45.4% |
+| Vietnamese | 727 | 49.4% | 69.3% | 68.1% | 67.7% | 60.1% |
+| English | 589 | 53.7% | 68.8% | 65.7% | 58.4% | 41.8% |
+| Telugu | 771 | 48.2% | 64.9% | 59.1% | 58.2% | 44.1% |
+| Farsi | 323 | 46.1% | 64.1% | 57.3% | 52.6% | 38.1% |
+| Bengali | 726 | 54.0% | 62.8% | 63.2% | 59.1% | 39.8% |
+| Gujarati | 1,476 | 37.1% | 56.1% | 50.9% | 50.8% | 37.8% |
+| **All** | **12,907** | **56.8%** | **70.7%** | **67.3%** | **64.4%** | **54.3%** |
+
+The fine-tunes beat the algorithm in every language. Arabic is high partly because the models saw
+the same AVD Luke text as GL phrases in training. R0v4 is the first model with held-out results in
+every training language, so it is the baseline for judging future training data. For a release,
+the recipe is chosen on held-out data and the release model can then be trained on all of it (it
+cannot then be scored on those projects); R0v2's split with every other project in training is the
+proposed next run.
+
+**Lowercase history, 2026-11-26** (commit 183e65b). The app now counts selection history under
+lowercased GL phrases and renderings (`getSelectionHistoryKey`; commits c931389 and 0c3342a), and
+entries that differ only by case merge, with their counts added. The case files held the old keys:
+60% of all cases (27,238 of 45,237; TEST 7,793 of 12,907) had history the app would now send
+differently, and 7,504 had entries that merge. The files were converted in place
+(`LLM_TRAINING_LOWERCASE_HISTORY=1`, `toAppSelectionHistory`; ids kept; 36,824 of 76,379 cases
+changed in `llmTrainingData` and the evaluation sets, whose earlier copies are in
+`llm-eval-results/promptEval-backup-20261126/`), and the builder now passes the target language to
+`getSelectionsForBook`, so new files match. `getSelectionsForBook` lowercased GL keys whenever a GL
+code was given; it now does so only with the target language, as its docs and test say (the app
+always gives both, so the app is unchanged). The algorithm's results did not change (TEST 57%
+top-1). The R0v4 fine-tunes on TEST, previous history → lowercase (only previous / only lowercase,
+p), seed 42, logs in `llm-eval-results/lowercase-history/`:
+
+| Model | top-1 | paired | wrong ≥ 80 | no option | median ms |
+|---|---|---|---|---|---|
+| 1.7B | 70.7 → 70.7% | 70 / 64, p 0.67 | 1,813 → 1,721 | 96 → 97 | 92 → 99 |
+| 0.6B | 67.3 → 67.3% | 78 / 76, p 0.94 | 1,874 → 1,778 | 116 → 133 | 54 → 56 |
+
+TEST-NOHIST has no history and was not rerun. The models were trained on the old keys but are not
+affected: about 1% of answers change, in both directions, and confident wrong answers fall about 5%
+(not examined further). No retrain is needed for the change; fine-tune data built before it
+(`finetune-r0v2`, `-r0v3`, `-r0v4`) has the old keys, so rebuild it from the converted files
+before training again.
+
 ### Step 9. Put the result in the app (OFFLINE)
 
 1. Move the adopted variant from `promptVariants.js` into `buildLlmSystemPrompt` /

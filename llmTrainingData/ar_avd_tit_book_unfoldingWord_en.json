@@ -8,7 +8,7 @@
     "verse": "إِلَى تِيطُسَ، ٱلِٱبْنِ ٱلصَّرِيحِ حَسَبَ ٱلْإِيمَانِ ٱلْمُشْتَرَكِ: نِعْمَةٌ وَرَحْمَةٌ وَسَلَامٌ مِنَ ٱللهِ ٱلْآبِ وَٱلرَّبِّ يَسُوعَ ٱلْمَسِيحِ مُخَلِّصِنَا.",
     "glPhrase": "Christ",
     "history": {
-      "Christ": {
+      "christ": {
         "ٱلْمَسِيحِ": 1
       }
     },
@@ -35,6 +35,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -51,7 +60,7 @@
     "verse": "مُنْتَظِرِينَ ٱلرَّجَاءَ ٱلْمُبَارَكَ وَظُهُورَ مَجْدِ ٱللهِ ٱلْعَظِيمِ وَمُخَلِّصِنَا يَسُوعَ ٱلْمَسِيحِ،",
     "glPhrase": "Christ",
     "history": {
-      "Christ": {
+      "christ": {
         "ٱلْمَسِيحِ": 2
       }
     },
@@ -78,6 +87,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -94,7 +112,7 @@
     "verse": "ٱلَّذِي سَكَبَهُ بِغِنًى عَلَيْنَا بِيَسُوعَ ٱلْمَسِيحِ مُخَلِّصِنَا.",
     "glPhrase": "Christ",
     "history": {
-      "Christ": {
+      "christ": {
         "ٱلْمَسِيحِ": 3
       }
     },
@@ -121,6 +139,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -164,6 +191,15 @@
       "quoteString": "φαῦλον",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "φαῦλον",
+        "occurrence": 1,
+        "lemma": "φαῦλος",
+        "strong": "G53370",
+        "morph": "Gr,NS,,,,ANS,"
+      }
+    ],
     "tags": [
       "training",
       "evil"
@@ -210,6 +246,15 @@
       "quoteString": "κακίᾳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "κακίᾳ",
+        "occurrence": 1,
+        "lemma": "κακία",
+        "strong": "G25490",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "evil"
@@ -253,6 +298,15 @@
       "quoteString": "πίστιν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστιν",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -299,6 +353,15 @@
       "quoteString": "πίστιν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστιν",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -348,6 +411,15 @@
       "quoteString": "πίστει",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστει",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
     "tags": [
       "training",
       "faith"
@@ -391,6 +463,15 @@
       "quoteString": "πιστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πιστοῦ",
+        "occurrence": 1,
+        "lemma": "πιστός",
+        "strong": "G41030",
+        "morph": "Gr,AA,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "faithful"
@@ -442,6 +523,15 @@
       "quoteString": "πιστὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πιστὸς",
+        "occurrence": 1,
+        "lemma": "πιστός",
+        "strong": "G41030",
+        "morph": "Gr,NP,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "faithful"
@@ -459,7 +549,7 @@
     "glPhrase": "of God",
     "occurrence": 2,
     "history": {
-      "of God": {
+      "of god": {
         "ٱللهِ": 1
       }
     },
@@ -486,6 +576,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 2,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -502,7 +601,7 @@
     "verse": "عَلَى رَجَاءِ ٱلْحَيَاةِ ٱلْأَبَدِيَّةِ، ٱلَّتِي وَعَدَ بِهَا ٱللهُ ٱلْمُنَزَّهُ عَنِ ٱلْكَذِبِ، قَبْلَ ٱلْأَزْمِنَةِ ٱلْأَزَلِيَّةِ،",
     "glPhrase": "God",
     "history": {
-      "of God": {
+      "of god": {
         "ٱللهِ": 2
       }
     },
@@ -529,6 +628,15 @@
       "quoteString": "Θεὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεὸς",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -545,10 +653,10 @@
     "verse": "وَإِنَّمَا أَظْهَرَ كَلِمَتَهُ فِي أَوْقَاتِهَا ٱلْخَاصَّةِ، بِٱلْكِرَازَةِ ٱلَّتِي ٱؤْتُمِنْتُ أَنَا عَلَيْهَا، بِحَسَبِ أَمْرِ مُخَلِّصِنَا ٱللهِ،",
     "glPhrase": "God",
     "history": {
-      "of God": {
+      "of god": {
         "ٱللهِ": 2
       },
-      "God": {
+      "god": {
         "ٱللهُ": 1
       }
     },
@@ -575,6 +683,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -591,10 +708,10 @@
     "verse": "لِأَنَّهُ يَجِبُ أَنْ يَكُونَ ٱلْأُسْقُفُ: بِلَا لَوْمٍ كَوَكِيلِ ٱللهِ، غَيْرَ مُعْجِبٍ بِنَفْسِهِ، وَلَا غَضُوبٍ، وَلَا مُدْمِنِ ٱلْخَمْرِ، وَلَا ضَرَّابٍ، وَلَا طَامِعٍ فِي ٱلرِّبْحِ ٱلْقَبِيحِ،",
     "glPhrase": "of God",
     "history": {
-      "of God": {
+      "of god": {
         "ٱللهِ": 2
       },
-      "God": {
+      "god": {
         "ٱللهُ": 1,
         "ٱللهِ": 1
       }
@@ -622,6 +739,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -638,10 +764,10 @@
     "verse": "يَعْتَرِفُونَ بِأَنَّهُمْ يَعْرِفُونَ ٱللهَ، وَلَكِنَّهُمْ بِٱلْأَعْمَالِ يُنْكِرُونَهُ، إِذْ هُمْ رَجِسُونَ غَيْرُ طَائِعِينَ، وَمِنْ جِهَةِ كُلِّ عَمَلٍ صَالِحٍ مَرْفُوضُونَ.",
     "glPhrase": "God",
     "history": {
-      "of God": {
+      "of god": {
         "ٱللهِ": 3
       },
-      "God": {
+      "god": {
         "ٱللهُ": 1,
         "ٱللهِ": 1
       }
@@ -669,6 +795,15 @@
       "quoteString": "Θεὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεὸν",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -685,10 +820,10 @@
     "verse": "غَيْرَ مُخْتَلِسِينَ، بَلْ مُقَدِّمِينَ كُلَّ أَمَانَةٍ صَالِحَةٍ، لِكَيْ يُزَيِّنُوا تَعْلِيمَ مُخَلِّصِنَا ٱللهِ فِي كُلِّ شَيْءٍ.",
     "glPhrase": "God",
     "history": {
-      "of God": {
+      "of god": {
         "ٱللهِ": 3
       },
-      "God": {
+      "god": {
         "ٱللهُ": 1,
         "ٱللهِ": 1,
         "ٱللهَ": 1
@@ -717,6 +852,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -733,10 +877,10 @@
     "verse": "مُنْتَظِرِينَ ٱلرَّجَاءَ ٱلْمُبَارَكَ وَظُهُورَ مَجْدِ ٱللهِ ٱلْعَظِيمِ وَمُخَلِّصِنَا يَسُوعَ ٱلْمَسِيحِ،",
     "glPhrase": "of God",
     "history": {
-      "of God": {
+      "of god": {
         "ٱللهِ": 3
       },
-      "God": {
+      "god": {
         "ٱللهُ": 1,
         "ٱللهِ": 2,
         "ٱللهَ": 1
@@ -765,6 +909,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -781,10 +934,10 @@
     "verse": "وَلَكِنْ حِينَ ظَهَرَ لُطْفُ مُخَلِّصِنَا ٱللهِ وَإِحْسَانُهُ -",
     "glPhrase": "God",
     "history": {
-      "of God": {
+      "of god": {
         "ٱللهِ": 4
       },
-      "God": {
+      "god": {
         "ٱللهُ": 1,
         "ٱللهِ": 2,
         "ٱللهَ": 1
@@ -813,6 +966,15 @@
       "quoteString": "Θεοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -829,10 +991,10 @@
     "verse": "صَادِقَةٌ هِيَ ٱلْكَلِمَةُ. وَأُرِيدُ أَنْ تُقَرِّرَ هَذِهِ ٱلْأُمُورَ، لِكَيْ يَهْتَمَّ ٱلَّذِينَ آمَنُوا بِٱللهِ أَنْ يُمَارِسُوا أَعْمَالًا حَسَنَةً. فَإِنَّ هَذِهِ ٱلْأُمُورَ هِيَ ٱلْحَسَنَةُ وَٱلنَّافِعَةُ لِلنَّاسِ.",
     "glPhrase": "God",
     "history": {
-      "of God": {
+      "of god": {
         "ٱللهِ": 4
       },
-      "God": {
+      "god": {
         "ٱللهُ": 1,
         "ٱللهِ": 3,
         "ٱللهَ": 1
@@ -861,6 +1023,15 @@
       "quoteString": "Θεῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεῷ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -904,6 +1075,15 @@
       "quoteString": "ἀγαθὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθὸν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,AA,,,,ANS,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -950,6 +1130,15 @@
       "quoteString": "ἀγαθάς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθάς",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -997,6 +1186,15 @@
       "quoteString": "καλῶν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλῶν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1045,6 +1243,15 @@
       "quoteString": "ἀγαθήν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθήν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,NS,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1094,6 +1301,15 @@
       "quoteString": "καλῶν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλῶν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1144,6 +1360,15 @@
       "quoteString": "ἀγαθὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθὸν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,AA,,,,ANS,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1194,6 +1419,15 @@
       "quoteString": "καλῶν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλῶν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1245,6 +1479,15 @@
       "quoteString": "καλὰ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλὰ",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,NP,,,,NNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1297,6 +1540,15 @@
       "quoteString": "καλῶν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλῶν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -1340,6 +1592,15 @@
       "quoteString": "ἐλπίδα",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐλπίδα",
+        "occurrence": 1,
+        "lemma": "ἐλπίς",
+        "strong": "G16800",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "hope"
@@ -1386,6 +1647,15 @@
       "quoteString": "ἐλπίδα",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐλπίδα",
+        "occurrence": 1,
+        "lemma": "ἐλπίς",
+        "strong": "G16800",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "hope"
@@ -1402,7 +1672,7 @@
     "verse": "إِلَى تِيطُسَ، ٱلِٱبْنِ ٱلصَّرِيحِ حَسَبَ ٱلْإِيمَانِ ٱلْمُشْتَرَكِ: نِعْمَةٌ وَرَحْمَةٌ وَسَلَامٌ مِنَ ٱللهِ ٱلْآبِ وَٱلرَّبِّ يَسُوعَ ٱلْمَسِيحِ مُخَلِّصِنَا.",
     "glPhrase": "Jesus",
     "history": {
-      "of Jesus": {
+      "of jesus": {
         "يَسُوعَ": 1
       }
     },
@@ -1429,6 +1699,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -1445,10 +1724,10 @@
     "verse": "مُنْتَظِرِينَ ٱلرَّجَاءَ ٱلْمُبَارَكَ وَظُهُورَ مَجْدِ ٱللهِ ٱلْعَظِيمِ وَمُخَلِّصِنَا يَسُوعَ ٱلْمَسِيحِ،",
     "glPhrase": "Jesus",
     "history": {
-      "of Jesus": {
+      "of jesus": {
         "يَسُوعَ": 1
       },
-      "Jesus": {
+      "jesus": {
         "يَسُوعَ": 1
       }
     },
@@ -1475,6 +1754,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -1518,6 +1806,15 @@
       "quoteString": "ζήσωμεν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ζήσωμεν",
+        "occurrence": 1,
+        "lemma": "ζάω",
+        "strong": "G21980",
+        "morph": "Gr,V,SAA1,,P,"
+      }
+    ],
     "tags": [
       "training",
       "life"
@@ -1564,6 +1861,15 @@
       "quoteString": "διάγοντες",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "διάγοντες",
+        "occurrence": 1,
+        "lemma": "διάγω",
+        "strong": "G12360",
+        "morph": "Gr,V,PPA,NMP,"
+      }
+    ],
     "tags": [
       "training",
       "life"
@@ -1586,7 +1892,7 @@
       "we might live": {
         "وَنَعِيشَ": 1
       },
-      "We lived": {
+      "we lived": {
         "عَائِشِينَ": 1
       }
     },
@@ -1613,6 +1919,15 @@
       "quoteString": "ζωῆς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ζωῆς",
+        "occurrence": 1,
+        "lemma": "ζωή",
+        "strong": "G22220",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
     "tags": [
       "training",
       "life"
@@ -1656,6 +1971,15 @@
       "quoteString": "καθαρόν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καθαρόν",
+        "occurrence": 1,
+        "lemma": "καθαρός",
+        "strong": "G25130",
+        "morph": "Gr,NP,,,,NNS,"
+      }
+    ],
     "tags": [
       "training",
       "purify"
@@ -1702,6 +2026,15 @@
       "quoteString": "ἁγνάς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἁγνάς",
+        "occurrence": 1,
+        "lemma": "ἁγνός",
+        "strong": "G00530",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
     "tags": [
       "training",
       "purify"
@@ -1745,6 +2078,15 @@
       "quoteString": "σώφρονας",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "σώφρονας",
+        "occurrence": 1,
+        "lemma": "σώφρων",
+        "strong": "G49980",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
     "tags": [
       "training",
       "selfcontrol"
@@ -1801,6 +2143,15 @@
       "quoteString": "σωφρονεῖν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "σωφρονεῖν",
+        "occurrence": 1,
+        "lemma": "σωφρονέω",
+        "strong": "G49930",
+        "morph": "Gr,V,NPA,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "selfcontrol"
@@ -1850,6 +2201,15 @@
       "quoteString": "σωφρόνως",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "σωφρόνως",
+        "occurrence": 1,
+        "lemma": "σωφρόνως",
+        "strong": "G49960",
+        "morph": "Gr,D,,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "selfcontrol"
@@ -1893,6 +2253,15 @@
       "quoteString": "βλασφημῆται",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "βλασφημῆται",
+        "occurrence": 1,
+        "lemma": "βλασφημέω",
+        "strong": "G09870",
+        "morph": "Gr,V,SPP3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "slander"
@@ -1939,6 +2308,15 @@
       "quoteString": "βλασφημεῖν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "βλασφημεῖν",
+        "occurrence": 1,
+        "lemma": "βλασφημέω",
+        "strong": "G09870",
+        "morph": "Gr,V,NPA,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "slander"
@@ -1987,6 +2365,15 @@
       "quoteString": "ὑποτάσσεσθαι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὑποτάσσεσθαι",
+        "occurrence": 1,
+        "lemma": "ὑποτάσσω",
+        "strong": "G52930",
+        "morph": "Gr,V,NPM,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "subject"
@@ -2038,6 +2425,15 @@
       "quoteString": "ὑποτάσσεσθαι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὑποτάσσεσθαι",
+        "occurrence": 1,
+        "lemma": "ὑποτάσσω",
+        "strong": "G52930",
+        "morph": "Gr,V,NPM,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "subject"
@@ -2081,6 +2477,15 @@
       "quoteString": "ἔργων",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἔργων",
+        "occurrence": 1,
+        "lemma": "ἔργον",
+        "strong": "G20410",
+        "morph": "Gr,N,,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "works"
@@ -2132,6 +2537,15 @@
       "quoteString": "ἔργων",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἔργων",
+        "occurrence": 1,
+        "lemma": "ἔργον",
+        "strong": "G20410",
+        "morph": "Gr,N,,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "works"
@@ -2181,6 +2595,15 @@
       "quoteString": "ἔργον",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἔργον",
+        "occurrence": 1,
+        "lemma": "ἔργον",
+        "strong": "G20410",
+        "morph": "Gr,N,,,,,ANS,"
+      }
+    ],
     "tags": [
       "training",
       "works"
@@ -2230,6 +2653,15 @@
       "quoteString": "ἔργων",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἔργων",
+        "occurrence": 1,
+        "lemma": "ἔργον",
+        "strong": "G20410",
+        "morph": "Gr,N,,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "works"
@@ -2282,6 +2714,15 @@
       "quoteString": "ἔργων",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἔργων",
+        "occurrence": 1,
+        "lemma": "ἔργον",
+        "strong": "G20410",
+        "morph": "Gr,N,,,,,GNP,"
+      }
+    ],
     "tags": [
       "training",
       "works"
