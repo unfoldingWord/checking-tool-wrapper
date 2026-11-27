@@ -30,7 +30,11 @@ set -euo pipefail
 OUT=llmTraining/outputs
 REL=$OUT/release
 # the training run whose builds are released: uw-tw-qwen3-1.7b-$RUN-5bit, uw-tw-qwen3-1.7b-$RUN-GGUF, ...
-RUN=${RUN:-r0v2}
+RUN=${RUN:-r0v6}
+# the models to release (each needs its MLX and GGUF builds for RUN), e.g. MODELS="1.7b 0.6b" while the
+# 4B is still training
+MODELS=${MODELS:-1.7b 0.6b 4b}
+wants() { [[ " $MODELS " == *" $1 "* ]]; }
 
 # release NAME MLX_DIR MLX_TAG GGUF_FILE GGUF_TAG CARD BASE_REPO_DIR
 release() {
@@ -60,13 +64,13 @@ release() {
 }
 
 rm -rf "${REL:?}"
-release uw-tw-qwen3-1.7b "$OUT/uw-tw-qwen3-1.7b-$RUN-5bit" 5bit \
+wants 1.7b && release uw-tw-qwen3-1.7b "$OUT/uw-tw-qwen3-1.7b-$RUN-5bit" 5bit \
   "$OUT/uw-tw-qwen3-1.7b-$RUN-GGUF/uw-tw-qwen3-1.7b-$RUN-Q5_K_M.gguf" Q5_K_M \
   llmTraining/model-card/README.md models--Qwen--Qwen3-1.7B
-release uw-tw-qwen3-0.6b "$OUT/uw-tw-qwen3-0.6b-$RUN-6bit" 6bit \
+wants 0.6b && release uw-tw-qwen3-0.6b "$OUT/uw-tw-qwen3-0.6b-$RUN-6bit" 6bit \
   "$OUT/uw-tw-qwen3-0.6b-$RUN-GGUF/uw-tw-qwen3-0.6b-$RUN-Q6_K.gguf" Q6_K \
   llmTraining/model-card-0.6b/README.md models--Qwen--Qwen3-0.6B
-release uw-tw-qwen3-4b "$OUT/uw-tw-qwen3-4b-$RUN-5bit" 5bit \
+wants 4b && release uw-tw-qwen3-4b "$OUT/uw-tw-qwen3-4b-$RUN-5bit" 5bit \
   "$OUT/uw-tw-qwen3-4b-$RUN-GGUF/uw-tw-qwen3-4b-$RUN-Q5_K_M.gguf" Q5_K_M \
   llmTraining/model-card-4b/README.md models--Qwen--Qwen3-4B-Instruct-2507
 du -sh "$REL"/*
