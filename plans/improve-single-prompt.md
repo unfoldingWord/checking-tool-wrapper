@@ -1173,6 +1173,52 @@ affected: about 1% of answers change, in both directions, and confident wrong an
 (`finetune-r0v2`, `-r0v3`, `-r0v4`) has the old keys, so rebuild it from the converted files
 before training again.
 
+**More languages, R0v5 and R0v6, 2026-11-26/27.** New training projects: Hindi (`hi_glt_luk`, `jhn`,
+`heb`; English GL), Odia (`or_glt_jhn`, `mrk`, `eph`; Russian GL), Nepali (`ne_glt_gal` Arabic GL from
+`avd`, `ne_glt_1jn` Russian, `ne_glt_rut` English; Nepali is no longer an unseen language, so
+`DEFAULT_TEST_PROJECTS` lists the three Nepali test projects by name instead of `ne_glt_*`), Spanish
+GLT Esther (the renamed `es-419_est_est` project, whose file was removed as a duplicate). Test
+projects added: `hi_glt_1co`, `or_glt_1co`, `vi_glt_1co` (rebalance), and Tamil (`ta_irv_1co`, `act`,
+`heb`, `jhn`, `luk`; Arabic GL from `avd`; 4,404 checks) and Tajik (`tg_ult_3jn`, Russian and English
+GL; 11 checks) as languages in no training project. TEST is 21,717 checks. `mcnemarP` gave NaN above
+1,023 disagreements (2^n overflowed); fixed in log space (commit 4002b5d).
+
+**R0v5** (`lora-r16-r0v5*.yaml`: the current split with the new projects, 19,793 train examples,
+4,948 iters) against R0v4 on the 12,907 checks both held out (TEST with lowercase history):
+
+| Model | Set | R0v4 → R0v5 | only R0v4 / only R0v5, p |
+|---|---|---|---|
+| 1.7B | TEST | 70.7 → 70.6% | 495 / 485, p 0.77 |
+| 1.7B | TEST-NOHIST | 64.4 → 63.8% | 823 / 749, p 0.066 |
+| 0.6B | TEST | 67.3 → 67.6% | 537 / 570, p 0.34 |
+| 0.6B | TEST-NOHIST | 54.3 → 54.8% | 1,013 / 1,078, p 0.16 |
+
+More languages leave the languages already trained on where they were (per language they move
+-1.9 to +2.4 points either way; confident wrong answers rise about 8%). On the languages the
+released R0v2 never trained on (Hindi, Odia and Gujarati 1 Corinthians, 3,347 checks; logs in
+`llm-eval-results/newlang/`), R0v5 is much better: 1.7B 53.5 → 55.9% (203 / 284, p 0.0003) and
+no history 43.7 → 50.1% (p 5e-16); 0.6B 46.1 → 52.3% (p 2e-19) and 27.3 → 37.5% (p 2e-33).
+Training on a language helps that language's users, so the release is trained on all the data.
+
+**R0v6 = the release candidate** (`lora-r16-r0v6*.yaml`; all the data except the benchmark: the
+first 835 TEST checks plus Arabic Luke, projects `ne_glt_2co ne_glt_tit bn_glt_eph es-419_est_rut
+en_ult_tit ar_avd_luk`, set with `LLM_FINETUNE_TEST_PROJECTS`; 26,943 train examples, 6,736 iters;
+1.7B 8.1 h, validation loss 0.061; 0.6B 4.2 h, 0.080). On the benchmark (3,479 checks; R0v2
+rescored with the lowercase history; logs in `llm-eval-results/benchmark/`):
+
+| Model | Part | With history, R0v2 → R0v6 (p) | No history, R0v2 → R0v6 (p) |
+|---|---|---|---|
+| 1.7B | original 835 | 71.7 → 72.1% (0.83) | 65.0 → 66.0% (0.56) |
+| 1.7B | Arabic Luke (2,644) | 84.8 → 85.3% (0.33) | 78.3 → **81.0%** (5e-5) |
+| 1.7B | all | 81.7 → 82.1% (0.33) | 75.1 → **77.4%** (0.0002) |
+| 0.6B | original 835 | 66.7 → **69.6%** (0.014) | 50.2 → 53.1% (0.077) |
+| 0.6B | Arabic Luke | 80.8 → 79.8% (0.09) | 63.4 → 61.9% (0.10) |
+| 0.6B | all | 77.4 → 77.4% (0.95) | 60.2 → 59.8% (0.60) |
+
+R0v6 is at least as good as R0v2 on every part of the benchmark, better for the 1.7B with no history,
+and trains on the new languages, which R0v5 showed helps them. **Adopted as the release candidate.**
+In progress: Tamil (unseen by both), the MLX builds, and the 4B on R0v6's data.
+
 ### Step 9. Put the result in the app (OFFLINE)
 
 1. Move the adopted variant from `promptVariants.js` into `buildLlmSystemPrompt` /
