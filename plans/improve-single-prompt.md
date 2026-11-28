@@ -1217,7 +1217,18 @@ rescored with the lowercase history; logs in `llm-eval-results/benchmark/`):
 
 R0v6 is at least as good as R0v2 on every part of the benchmark, better for the 1.7B with no history,
 and trains on the new languages, which R0v5 showed helps them. **Adopted as the release candidate.**
-In progress: Tamil (unseen by both), the MLX builds, and the 4B on R0v6's data.
+On Tamil (4,404 checks, a language in no training project; logs in `llm-eval-results/r0v6-release/`)
+R0v6 is better too: 1.7B 76.0 → 76.8% (132 / 167, p 0.049), no history 59.6 → 61.9% (p 0.0003);
+0.6B 71.4 → 72.0% (p 0.07), no history 26.9 → 33.4% (p 2e-20). The MLX builds score the same as
+the GGUFs (1.7B 81.9%, 0.6B 77.6% on the benchmark).
+
+**R0v6 4B** (`lora-r16-r0v6-4b.yaml`, 18.4 h, validation loss 0.069): benchmark 83.0 → 84.1% against
+the R0v2 4B (104 / 142, p 0.018; Arabic Luke 86.0 → 87.6%, p 0.002; first 835 checks 73.7 → 73.3%,
+p 0.82), no history 79.9 → 80.8% (p 0.08); Tamil level (77.8 → 77.8%, no history 68.4 → 68.7%).
+Against the R0v6 1.7B it is better with history (84.1% against 82.1%, p 3e-5) and without (80.8%
+against 77.4%, p 4e-8; Tamil 68.7% against 61.9%, p 5e-23), at about twice the time (237 ms).
+MLX 5-bit 84.2% / 81.4%. **All three r0v6 models are built for release** (`RUN=r0v6
+llmTraining/make_release.sh`; the 4B files exceed GitHub's 2 GiB limit, so Hugging Face only).
 
 ### Step 9. Put the result in the app (OFFLINE)
 
