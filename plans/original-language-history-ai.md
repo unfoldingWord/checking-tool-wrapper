@@ -3,8 +3,12 @@
 Started 2026-11-26, split out of `plans/original-language-history.md` (its Step 5). Status: Part 1
 measured 2026-11-26: no rule preferring the algorithm by its OL evidence helps the shipped
 fine-tunes, and the H2 check shows that dropping other lemmas' renderings (2b) would remove about
-as many right answers as wrong ones, so 2b is not run. Next: 2a. Part 1 of that step (ordering the prompt's history lines by OL match, variant `O1`) was
-measured there and gave no gain; this plan holds what is left.
+as many right answers as wrong ones, so 2b is not run. Part 3a measured 2026-11-28: the ORIGINAL
+WORDS line with English glosses (OL2) helps both shipped fine-tunes without history (+3.0 and +3.7
+points on TEST-NOHIST) with no retrain; with history it is a wash. A run on 365 untrained cases
+goes the same way (not significant alone; pooled p 0.003 and 0.004). Next: the author's decision on
+OL2 for no-history requests in the app; 2a is still open. (In the other plan, Step 5's first part, ordering the prompt's
+history lines by OL match, variant `O1`, gave no gain; this plan holds what was left.)
 
 ## Scope: first area, word alignments off
 
@@ -153,6 +157,115 @@ Only worth starting if Part 2 shows the AI uses OL-derived history, or if the al
   how the no-history share should look;
 - the cost: rebuild `build:finetune-data`, retrain the 1.7B (and 0.6B, 4B), rescore on TEST, new
   release builds.
+
+### 3a: the OL words as a prompt variant, before any retrain (started 2026-11-28)
+
+The author asked to test it on the models as they are first. Never tested before:
+`plans/improve-single-prompt.md` left the OL quote out unmeasured (small models read Greek and
+Hebrew script poorly; the GL verse carries the position).
+
+- **Variants** (`withOlWords` in `__tests__/helpers/promptVariants.js`; the app's prompt unchanged):
+  an `ORIGINAL WORDS (Greek|Hebrew):` line under GATEWAY PHRASE, with the field described in both of
+  the app's system prompts (history and no-history) and shown in every example (ἐκκλησία G1577,
+  πιστεύω G4100, ἄρρωστος G732).
+  - `OL1`: each word's lemma and Strong's number, e.g. `ORIGINAL WORDS (Hebrew): אֲדֹנָי (H136)`.
+  - `OL2`: OL1 plus the lexicon's short English gloss, e.g. `ἐκκλησία (G1577) "an assembly,
+    congregation, church"`.
+- **Data:** every DEV, DEV-NOHIST, TEST and TEST-NOHIST case has `olWords`, so every request gets the
+  line; `testCaseToSelectionOptions` puts them on the job and `getBestSelections` on the AI request
+  (`olWords`, eval only, like `glVerseText`). The glosses are the `brief` of translationCore's English
+  lexicons (`~/translationCore/resources/en/lexicons/ugl`, `uhl`; `__tests__/helpers/olGlossHelpers.js`):
+  every word of the four sets has one, except the 170 of 4,393 Hebrew words with a lettered Strong's
+  number (`H5945b`, "Most High"), whose lexicon entry is the plain number's ("elevation"), so OL2
+  leaves their gloss out. Hebrew briefs are short (median 6 characters), Greek ones longer (median 17).
+- **Runs** (`llm-eval-results/ol-words-20261128/run.sh`): the span plan's server and settings
+  (bundled `llama-server` build 12651, router over `llmTraining/outputs/eval-models`, port 8080,
+  temperature 0.1, seed 42) and same-project OL history (`LLM_TRAINING_OL_HISTORY=same`, as the
+  app). Stock Qwen3-1.7B Q5_K_M, Qwen3-0.6B Q6_K and Qwen3-4B-2507 Q4_K_M on DEV and DEV-NOHIST; the
+  shipped fine-tunes `uw-tw-qwen3-1.7b-Q5_K_M` and `uw-tw-qwen3-0.6b-Q6_K` on TEST and TEST-NOHIST,
+  since DEV may hold cases they were trained on. Baselines rerun where no `_ol-same` one existed.
+- **Adopt** only as a retrain candidate (Part 3): a stock-model gain shows the models can use the
+  line; the fine-tunes were not trained on it.
+
+**Measured 2026-11-28** (25 runs, 04:46-06:45; logs, `compare.txt` and the server version in
+`llm-eval-results/ol-words-20261128/`). Top-1 as the app shows it (fallback to the algorithm), against
+the app's prompt, with the paired counts (right only in baseline / only in the variant) and exact
+McNemar p; then the split by the GL phrase's length:
+
+| model, set | OL1 | OL2 | 1-word phrases, OL1 / OL2 | 2+-word phrases, OL1 / OL2 |
+|---|---|---|---|---|
+| fine-tune 1.7B, TEST | 67.3 → 67.4% (17 / 18, p 1.0) | 67.3% (18 / 18, p 1.0) | 71.1 → 74.2% (0 / 12, **p 0.0005**) / 73.9% (1 / 12, **p 0.003**) | 64.0 → 61.5% (17 / 6, **p 0.035**) / 61.5% (17 / 6, **p 0.035**) |
+| fine-tune 1.7B, TEST-NOHIST | 53.4 → **56.0%** (27 / 49, **p 0.015**) | **56.4%** (34 / 59, **p 0.012**) | 56.0 → 60.6% (p 0.004) / 61.1% (p 0.002) | 51.1 → 52.0% / 52.3% (n.s.) |
+| fine-tune 0.6B, TEST | 63.8 → 62.8% (23 / 14, p 0.19) | 64.1% (15 / 17, p 0.86) | 69.1 → 67.8% / 70.1% | 59.2 → 58.3% / 58.8% |
+| fine-tune 0.6B, TEST-NOHIST | 37.4 → 37.0% (45 / 42, p 0.83) | **41.1%** (43 / 74, **p 0.005**) | 37.3 → 38.6% / **46.0%** (14 / 48, **p 2e-5**) | 37.4 → 35.6% / 36.7% |
+| stock 1.7B, DEV | 38.5 → **41.4%** (64 / 107, **p 0.001**) | **41.7%** (66 / 113, **p 0.0006**) | 45.8 → 45.8% / 46.8% | 34.6 → 39.0% (**p 0.0001**) / 38.9% (**p 0.0003**) |
+| stock 1.7B, DEV-NOHIST | 16.7 → **11.3%** (64 / 24, **p 2e-5 worse**) | **8.7%** (82 / 22, **p 3e-9 worse**) | 23.0 → 15.5% / 12.4% | 12.8 → 8.8% / 6.4% |
+| stock 0.6B, DEV | 39.3 → 38.9% (50 / 45, p 0.68) | 38.1% (56 / 39, p 0.10) | | |
+| stock 0.6B, DEV-NOHIST | 1.2 → 0.5% (p 0.27) | 0.9% (p 0.79) | | |
+| 4B, DEV | 53.7 → **55.5%** (57 / 85, **p 0.023**) | 54.6% (75 / 89, p 0.31) | 59.1 → 59.3% / 58.7% | 50.7 → 53.5% (**p 0.009**) / 52.4% |
+| 4B, DEV-NOHIST | 40.9 → **45.5%** (35 / 69, **p 0.001**) | **44.3%** (48 / 73, **p 0.029**) | 52.7 → 54.1% / 53.4% | 33.8 → 40.3% (**p 0.0004**) / 38.8% (**p 0.017**) |
+
+Other measures (baseline → OL1 / OL2):
+- **No option** (the AI gave none): fine-tune 1.7B TEST-NOHIST 29 → 20 / 16; fine-tune 0.6B
+  TEST-NOHIST 87 → 64 / **25**; stock 1.7B DEV 378 → 570 / 595 and DEV-NOHIST 158 → 326 / 430 (it
+  gives up far more often); 4B DEV-NOHIST 59 → 81 / 102.
+- **Wrong at ≥ 80** (with history; no-history answers are capped at 70): fine-tune 1.7B 99 → 98 / 97;
+  fine-tune 0.6B 95 → 102 / 100; stock 1.7B 576 → 385 / 410; 4B 440 → 428 / 453.
+- **Median time:** fine-tune 1.7B TEST 144 → 183 / 186 ms (+27%), TEST-NOHIST 188 → 197 / 206;
+  0.6B +3-5 ms; LM Studio and translationCore's own llama-server were running during the runs, so
+  the times are noisier than in the earlier plans.
+
+What it shows:
+- **Unlike every rewording tried before, the shipped fine-tunes use this line without a retrain**
+  (H4 of the span plan: rule text barely reached them). It is new information, not new wording.
+- **Without history it helps both shipped fine-tunes:** OL2 +3.0 points for the 1.7B (p 0.012) and
+  +3.7 for the 0.6B (p 0.005), mostly on one-word GL phrases (0.6B +8.7, p 2e-5), and they give up
+  less often. OL1 helps the 1.7B (+2.6, p 0.015) but not the 0.6B: for the small model the English
+  meaning is what matters.
+- **With history it is a wash for the fine-tunes:** the 1.7B gains on one-word phrases (+3.1, 0 / 12)
+  and loses as much on multi-word ones (−2.5, 17 / 6), so the total does not move. The multi-word
+  loss looks like a span effect: one Greek word for several GL words may pull the answer shorter
+  (too-short answers 136 → 153 with OL1). Not checked case by case yet.
+- **Stock models are mixed:** the stock 1.7B gains with history (+3 points, fewer confident wrong
+  answers) and loses badly without (it answers `"",0` far more often); the stock 0.6B does not change;
+  the 4B gains on both sets, most without history (+4.6 with OL1).
+- **Caveats:** 20 comparisons, so p 0.01-0.03 alone is weak (Bonferroni at 0.05 would need
+  p < 0.0025, which only the split rows reach); TEST has been used by several plans; the 4B's best
+  variant (OL1) differs from the fine-tunes' (OL2).
+
+**Candidates, not adopted yet:**
+- **OL2 for no-history requests only** (as N4 was built): a prompt change the shipped fine-tunes gain
+  from without a retrain (+3.0 and +3.7 points on TEST-NOHIST). Confirm on a set not used before
+  (e.g. `ftdev-nohist`/`newdev-nohist`, if the current fine-tunes were not trained on their cases)
+  before it goes in the app: the app would need the check's OL words on the job (`getCheckOlKeys`
+  already finds them in `Container.js`) and the lexicons.
+- **The ORIGINAL WORDS line in a retrain** (Part 3): with history the fine-tunes already gain on
+  one-word phrases; training could keep that and teach the multi-word spans.
+
+**Confirmation run 2026-11-28** (`llm-eval-results/ol-words-20261128/run-confirm.sh`,
+`compare-confirm.txt`): `llmTrainingData/promptEval/newdev-nohist-fresh.json`, the 365 cases of
+`newdev-nohist` that are not in the shipped fine-tunes' training or validation data
+(`finetune-r0v2/*.meta.jsonl`; TEST is the only set wholly outside it). Narrow: 4 projects, 342 of
+the cases with an English target (`en_ult_jos`, `en_ult_luk` with a Russian GL, `en_ult_gal` with an
+Arabic GL), where every model does poorly.
+
+| fine-tune | baseline | OL1 | OL2 | no option, baseline → OL1 / OL2 |
+|---|---|---|---|---|
+| 1.7B | 24.7% | 24.9% (11 / 12, p 1.0) | 27.1% (10 / 19, p 0.14) | 22 → 17 / **2** |
+| 0.6B | 15.6% | **12.6%** (18 / 7, **p 0.043 worse**) | 17.3% (17 / 23, p 0.43) | 105 → 109 / **57** |
+
+- **OL2 goes the same way, but not significantly** on this set alone (+2.4 and +1.7 points); the
+  0.6B's gain is again on one-word GL phrases (11.1 → 16.9%, 3 / 15, p 0.0075), and both give up far
+  less often. Pooled with TEST-NOHIST (paired counts summed): 1.7B 44 / 78, **p 0.003**; 0.6B 60 / 97,
+  **p 0.004**.
+- **OL1 does not hold up for the 0.6B** (worse here, p 0.043; pooled 63 / 49, p 0.22) and only weakly
+  for the 1.7B (pooled 38 / 61, p 0.027). The English meaning is the part that helps.
+- More answers are too short with OL2 (1.7B 138 → 156, 0.6B 102 → 151): answers it used to leave
+  empty now come back, often as one word of a multi-word expected answer.
+
+**Status:** OL2 for no-history requests is the candidate. The gain is about 2-4 points on two
+independent sets for both shipped fine-tunes, significant when pooled; it needs the check's OL words
+and translationCore's lexicons in the app. Not adopted yet: the author decides.
 
 ## Open questions
 

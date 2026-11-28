@@ -140,6 +140,8 @@ export function testCaseToSelectionOptions(testCase, settings = {}) {
     alignedGLText: testCase.glPhrase,
     gatewayLanguageCode: testCase.glLang,
     glVerseText: testCase.glVerse,
+    // the quote's original-language words; only prompt experiments read them (`olWords` on the AI request)
+    olWords: testCase.olWords,
     selectionsData: olHistory ?
       { selections: testCase.history || {}, olHistory } :
       { selections: testCase.history || {} },

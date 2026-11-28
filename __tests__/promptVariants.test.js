@@ -1073,19 +1073,23 @@ describe('OL history order (plans/original-language-history.md, Step 5)', () => 
   test('a rendering under the lemma key only breaks ties after the exact key', () => {
     expect(formatPreviousTranslations(history, 'God', 'en', verse, 'es', { olHistory: olHistory({}, { 'señor': 2 }) })).toBe(
       '"Dios" (chosen 3 times for "god")\n"Señor" (chosen 5 times for "lord")');
+
     const twoOther = { lord: { 'Señor': 5 }, deity: { paz: 1 } };
+
     expect(formatPreviousTranslations(twoOther, 'God', 'en', verse, 'es', { olHistory: olHistory({}, { paz: 1 }) })
       .split('\n')[0]).toBe('"paz" (chosen 1 time for "deity")');
   });
 
   test('the verse fit still comes first', () => {
     const notInVerse = { god: { Dios: 3 }, lord: { Jehová: 5 } };
+
     expect(formatPreviousTranslations(notInVerse, 'God', 'en', verse, 'es', { olHistory: olHistory({ 'jehová': 2 }) }))
       .toBe('"Dios" (chosen 3 times for "god")');
   });
 
   test('addOlRenderings adds renderings only the OL history has, as chosen for the GL phrase', () => {
-    const options = { olHistory: olHistory({ paz: 2 }, { paz: 4, 'señor': 1 }), addOlRenderings: true };
+    const options = { olHistory: olHistory({ paz: 2 }, { 'paz': 4, 'señor': 1 }), addOlRenderings: true };
+
     expect(formatPreviousTranslations({ god: { Dios: 3 } }, 'God', 'en', verse, 'es', options)).toBe(
       '"paz" (chosen 2 times for "God")\n"Dios" (chosen 3 times for "god")\n"señor" (chosen 1 time for "God")');
     // and with no GL history at all
@@ -1121,9 +1125,11 @@ describe('OL history order (plans/original-language-history.md, Step 5)', () => 
 
   test('getBestSelections puts the case\'s olHistory on the AI request', async () => {
     const originalFetch = global.fetch;
+
     global.fetch = jest.fn(() => Promise.resolve({
       ok: false, status: 500, text: () => Promise.resolve('recorded'),
     }));
+
     const builder = jest.fn(req => PROMPT_VARIANTS.baseline(req));
     setSinglePromptOverrideForEval(builder);
     const testCase = { ...realCases[0], history: {} };
@@ -1139,5 +1145,127 @@ describe('OL history order (plans/original-language-history.md, Step 5)', () => 
     }
     expect(builder.mock.calls[0][0].olHistory).toEqual(ol);
     expect(testCaseToSelectionOptions(testCase).selectionsData).toEqual({ selections: {} });
+  });
+});
+
+describe('OL-words variants OL1 and OL2 (plans/original-language-history-ai.md, Part 3)', () => {
+  /* eslint-disable global-require */
+  const {
+    formatOlWordsLine, formatStrong, makeGlossLookup, parseStrong,
+  } = require('./helpers/olGlossHelpers');
+  const {
+    APP_NO_HISTORY_SYSTEM_PROMPT, APP_SINGLE_SYSTEM_PROMPT, OL_SYSTEM_PROMPTS, withOlWords,
+  } = require('./helpers/promptVariants');
+  /* eslint-enable global-require */
+  const olWords = [{
+    word: 'ἐκκλησίᾳ', lemma: 'ἐκκλησία', strong: 'G15770', morph: 'Gr,N,,,,,DFS,',
+  }];
+  const request = extra => ({
+    wordList: ['para', 'la', 'iglesia', 'de', 'Éfeso'],
+    targetLangCode: 'es-419',
+    glPhrase: 'church',
+    glLangCode: 'en',
+    previousTranslationData: { church: { iglesia: 7 } },
+    olWords,
+    ...extra,
+  });
+  const getGloss = strong => ({ G15770: 'an assembly, congregation, church' }[strong] || '');
+
+  test('parseStrong and formatStrong read Greek sense digits and Hebrew prefixes', () => {
+    expect(parseStrong('G15770')).toEqual({ testament: 'G', number: 1577 });
+    expect(parseStrong('c:H5945b')).toEqual({ testament: 'H', number: 5945 });
+    expect(formatStrong('H0136')).toBe('H136');
+    expect(formatStrong('G09350')).toBe('G935');
+    expect(parseStrong('')).toBeNull();
+    expect(formatStrong('x')).toBe('');
+  });
+
+  test('formatOlWordsLine', () => {
+    expect(formatOlWordsLine(olWords)).toBe('ORIGINAL WORDS (Greek): ἐκκλησία (G1577)');
+    expect(formatOlWordsLine(olWords, getGloss))
+      .toBe('ORIGINAL WORDS (Greek): ἐκκλησία (G1577) "an assembly, congregation, church"');
+    expect(formatOlWordsLine([{
+      word: 'וַ⁠יֹּ֣אמֶר', lemma: 'אָמַר', strong: 'c:H0559',
+    }, { word: 'x', strong: 'H9999' }], () => ''))
+      .toBe('ORIGINAL WORDS (Hebrew): אָמַר (H559); x (H9999)');
+    expect(formatOlWordsLine([])).toBe('');
+    expect(formatOlWordsLine(undefined)).toBe('');
+  });
+
+  test('makeGlossLookup gives \'\' when the lexicons are missing', () => {
+    expect(makeGlossLookup('/no/such/folder')('G15770')).toBe('');
+  });
+
+  test('makeGlossLookup reads the brief, and gives none for a lettered Hebrew number', () => {
+    // eslint-disable-next-line global-require
+    const fs = require('fs');
+    const dir = fs.mkdtempSync(require('path').join(require('os').tmpdir(), 'lex-'));
+    const write = (id, number, brief) => {
+      fs.mkdirSync(`${dir}/${id}/v1/content`, { recursive: true });
+      fs.writeFileSync(`${dir}/${id}/v1/content/${number}.json`, JSON.stringify({ brief, long: 'x' }));
+    };
+    write('ugl', 1577, 'an assembly, congregation, church');
+    write('uhl', 5945, 'elevation');
+    const lookup = makeGlossLookup(dir);
+    expect(lookup('G15770')).toBe('an assembly, congregation, church');
+    expect(lookup('H5945')).toBe('elevation');
+    expect(lookup('l:H5945b')).toBe('');
+    expect(lookup('G99990')).toBe('');
+  });
+
+  test('OL1 adds the line under GATEWAY PHRASE and is the only change to the request text', () => {
+    const app = PROMPT_VARIANTS.baseline(request()).messages;
+    const ol1 = withOlWords('OL1')(request()).messages;
+
+    expect(ol1[1].content).toContain('GATEWAY PHRASE (en): church\nORIGINAL WORDS (Greek): ἐκκλησία (G1577)\n\nAnswer:');
+    expect(ol1[1].content.replace('\nORIGINAL WORDS (Greek): ἐκκλησία (G1577)', '')).toBe(app[1].content);
+    expect(ol1[0].content).toBe(OL_SYSTEM_PROMPTS.OL1.history);
+    // no olWords: the request text is the app's, the system prompt still the variant's (it is fixed)
+    expect(withOlWords('OL1')(request({ olWords: undefined })).messages[1].content).toBe(app[1].content);
+  });
+
+  test('OL2 adds the glosses; without history it uses the no-history prompt', () => {
+    const ol2 = withOlWords('OL2', getGloss)(request({ previousTranslationData: {} })).messages;
+    expect(ol2[0].content).toBe(OL_SYSTEM_PROMPTS.OL2.noHistory);
+    expect(ol2[1].content).toContain('ORIGINAL WORDS (Greek): ἐκκλησία (G1577) "an assembly, congregation, church"\n\nAnswer:');
+  });
+
+  test('the system prompts describe the field and show it in every example', () => {
+    expect(OL_SYSTEM_PROMPTS.OL1.history).toContain('ORIGINAL WORDS - the Greek or Hebrew words that GATEWAY PHRASE translates');
+    expect(OL_SYSTEM_PROMPTS.OL1.history).toContain('GATEWAY PHRASE (en): believers\nORIGINAL WORDS (Greek): πιστεύω (G4100)\n\nAnswer:');
+    expect(OL_SYSTEM_PROMPTS.OL2.noHistory).toContain(
+      'GATEWAY PHRASE (en): the sick\nORIGINAL WORDS (Greek): ἄρρωστος (G732) "infirm, sick, ill"\n\nAnswer:');
+    expect(OL_SYSTEM_PROMPTS.OL2.history).toContain('and English meanings');
+
+    for (const [id, prompts] of Object.entries(OL_SYSTEM_PROMPTS)) {
+      for (const [kind, app] of [['history', APP_SINGLE_SYSTEM_PROMPT], ['noHistory', APP_NO_HISTORY_SYSTEM_PROMPT]]) {
+        const examples = app.split('\nAnswer:').length - 1;
+        expect([id, kind, prompts[kind].split('\nORIGINAL WORDS (Greek): ').length - 1]).toEqual([id, kind, examples]);
+      }
+    }
+  });
+
+  test('getBestSelections puts the case\'s olWords on the AI request', async () => {
+    const originalFetch = global.fetch;
+
+    global.fetch = jest.fn(() => Promise.resolve({
+      ok: false, status: 500, text: () => Promise.resolve('recorded'),
+    }));
+
+    const builder = jest.fn(req => PROMPT_VARIANTS.baseline(req));
+    setSinglePromptOverrideForEval(builder);
+
+    try {
+      await quietly(() => getBestSelections(testCaseToSelectionOptions(
+        {
+          ...realCases[0], history: {}, olWords,
+        }, { llmQueryUrl: 'http://localhost:1234', currentModel: 'm' },
+      )));
+      expect(builder.mock.calls[0][0].olWords).toEqual(olWords);
+    } finally {
+      setSinglePromptOverrideForEval(null);
+      // eslint-disable-next-line require-atomic-updates
+      global.fetch = originalFetch;
+    }
   });
 });

@@ -3087,8 +3087,8 @@ let singlePromptOverrideForEval = null;
  * @param {function(object): {messages: Array<{role: string, content: string}>}|null} builder -
  *   called with the request given to {@link getBestTWordSelectionWithConfidenceFromLlm} (`wordList`,
  *   `targetLangCode`, `glPhrase`, `glLangCode`, `previousTranslationData`, `contextId`, `olHistory`,
- *   `algorithmBestSelections`, `glVerseText`, `lmOptions`); it returns the messages without `/no_think`, which
- *   `queryAiAPI` adds. `null` goes back to the app's prompt.
+ *   `algorithmBestSelections`, `glVerseText`, `olWords`, `lmOptions`); it returns the messages without
+ *   `/no_think`, which `queryAiAPI` adds. `null` goes back to the app's prompt.
  * @returns {void}
  */
 export function setSinglePromptOverrideForEval(builder) {
@@ -5159,6 +5159,7 @@ export async function getBestSelections(options = {}) {
           llmEnableThinking,
           llmExtraParams,
           llmTemperature,
+          olWords,
           selectionsData,
           targetLanguageDetails,
           verseText,
@@ -5178,6 +5179,9 @@ export async function getBestSelections(options = {}) {
           algorithmBestSelections: algorithmResults[i]?.bestSelections || [],
           // the gateway-language verse, when the job has it (prompt experiments only, for now)
           glVerseText,
+          // the check's original-language words (`{word, lemma, strong, morph}`), when the job has
+          // them; prompt experiments only (plans/original-language-history-ai.md, Part 3)
+          olWords,
           lmOptions: {
             apiToken,
             // with the local server translationCore supplies the URL and token
