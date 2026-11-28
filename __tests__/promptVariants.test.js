@@ -1200,6 +1200,7 @@ describe('OL-words variants OL1 and OL2 (plans/original-language-history-ai.md, 
     // eslint-disable-next-line global-require
     const fs = require('fs');
     const dir = fs.mkdtempSync(require('path').join(require('os').tmpdir(), 'lex-'));
+
     const write = (id, number, brief) => {
       fs.mkdirSync(`${dir}/${id}/v1/content`, { recursive: true });
       fs.writeFileSync(`${dir}/${id}/v1/content/${number}.json`, JSON.stringify({ brief, long: 'x' }));
@@ -1261,11 +1262,89 @@ describe('OL-words variants OL1 and OL2 (plans/original-language-history-ai.md, 
           ...realCases[0], history: {}, olWords,
         }, { llmQueryUrl: 'http://localhost:1234', currentModel: 'm' },
       )));
-      expect(builder.mock.calls[0][0].olWords).toEqual(olWords);
+      // with each word's gloss added, as Container.js sends them
+      expect(builder.mock.calls[0][0].olWords).toEqual([{
+        word: 'ἐκκλησίᾳ', lemma: 'ἐκκλησία', strong: 'G15770', gloss: expect.any(String),
+      }]);
     } finally {
       setSinglePromptOverrideForEval(null);
       // eslint-disable-next-line require-atomic-updates
       global.fetch = originalFetch;
     }
+  });
+});
+
+describe('OL2 in the app: ORIGINAL WORDS for single requests with no history (adopted 2026-11-28)', () => {
+  /* eslint-disable global-require */
+  const { buildTranslationOptionsPrompt, formatOriginalWordsLine } = require('../src/utils/checkingSuggestionsUtils');
+  const {
+    APP_NO_HISTORY_OL_SYSTEM_PROMPT, APP_NO_HISTORY_SYSTEM_PROMPT, APP_SINGLE_SYSTEM_PROMPT, OL_SYSTEM_PROMPTS,
+  } = require('./helpers/promptVariants');
+  const { buildSingleRequestMessages } = require('./helpers/fineTuneHelpers');
+  /* eslint-enable global-require */
+  const olWords = [{
+    word: 'ἐκκλησίᾳ', lemma: 'ἐκκλησία', strong: 'G15770', gloss: 'an assembly, congregation, church',
+  }];
+  const verse = 'para la iglesia de Éfeso';
+  const build = (history, words, forBatch = false) => buildTranslationOptionsPrompt(verse, 'es-419', 'church', 'en', history, forBatch, words);
+  const line = 'ORIGINAL WORDS (Greek): ἐκκλησία (G1577) "an assembly, congregation, church"';
+
+  test('formatOriginalWordsLine', () => {
+    expect(formatOriginalWordsLine(olWords)).toBe(line);
+    expect(formatOriginalWordsLine([{
+      word: 'עֶלְיוֹן', lemma: 'עֶלְיוֹן', strong: 'l:H5945b', gloss: '',
+    }])).toBe('ORIGINAL WORDS (Hebrew): עֶלְיוֹן (H5945)');
+    expect(formatOriginalWordsLine(null)).toBe('');
+  });
+
+  test('no history and OL words: the OL system prompt and the line under GATEWAY PHRASE', () => {
+    const { systemPrompt, input } = build({}, olWords);
+    expect(systemPrompt).toBe(APP_NO_HISTORY_OL_SYSTEM_PROMPT);
+    expect(input).toContain(`GATEWAY PHRASE (en): church\n${line}\n\nAnswer:`);
+    expect(input.replace(`\n${line}`, '')).toBe(build({}, null).input);
+  });
+
+  test('the prompt is unchanged with history, in a batch, or without OL words', () => {
+    const history = { church: { iglesia: 7 } };
+    expect(build(history, olWords)).toEqual(build(history, null));
+    expect(build(history, olWords).systemPrompt).toBe(APP_SINGLE_SYSTEM_PROMPT);
+    expect(build({}, olWords, true)).toEqual(build({}, null, true));
+    expect(build({}, null).systemPrompt).toBe(APP_NO_HISTORY_SYSTEM_PROMPT);
+    expect(build({}, []).systemPrompt).toBe(APP_NO_HISTORY_SYSTEM_PROMPT);
+  });
+
+  test('the app\'s OL prompt is the OL2 variant\'s, and baseline sends what OL2 sent without history', () => {
+    expect(APP_NO_HISTORY_OL_SYSTEM_PROMPT).toBe(OL_SYSTEM_PROMPTS.OL2.noHistory);
+    const request = {
+      wordList: verse.split(' '), targetLangCode: 'es-419', glPhrase: 'church', glLangCode: 'en', previousTranslationData: {}, olWords,
+    };
+    expect(PROMPT_VARIANTS.baseline(request)).toEqual(PROMPT_VARIANTS.OL2(request));
+    expect(PROMPT_VARIANTS.beforeOL(request).messages[0].content).toBe(APP_NO_HISTORY_SYSTEM_PROMPT);
+  });
+
+  test('the app sends the fine-tune exporter\'s prompt for a no-history case with OL words', async () => {
+    const originalFetch = global.fetch;
+    const bodies = [];
+
+    global.fetch = jest.fn((url, { body }) => {
+      bodies.push(JSON.parse(body));
+      return Promise.resolve({
+        ok: false, status: 500, text: () => Promise.resolve('recorded'),
+      });
+    });
+
+    const testCase = {
+      ...realCases[0], history: {}, olWords: olWords.map(({ gloss, ...word }) => word), // eslint-disable-line no-unused-vars
+    };
+
+    try {
+      await quietly(() => getBestSelections(testCaseToSelectionOptions(testCase, { llmQueryUrl: 'http://localhost:1234', currentModel: 'm' })));
+    } finally {
+      // eslint-disable-next-line require-atomic-updates
+      global.fetch = originalFetch;
+    }
+    expect(bodies).toHaveLength(1);
+    expect(bodies[0].messages).toEqual(buildSingleRequestMessages(testCase).messages);
+    expect(bodies[0].messages[1].content).toContain('ORIGINAL WORDS (Greek): ἐκκλησία (G1577)');
   });
 });

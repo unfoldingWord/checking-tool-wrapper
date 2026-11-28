@@ -28,6 +28,7 @@ import {
 } from '../../src/utils/checkingSuggestionsUtils';
 import { normalizeString } from '../../src/helpers/stringHelpers';
 import { buildRunOlHistories } from './olHistoryHelpers';
+import { addGlosses } from './olGlossHelpers';
 
 // moved to src (plans/alignment-history.md, Step 1); exported here for the builders that use them
 export { getAlignedTargetWords, getQuoteWords } from '../../src/utils/alignmentHistoryUtils';
@@ -140,8 +141,8 @@ export function testCaseToSelectionOptions(testCase, settings = {}) {
     alignedGLText: testCase.glPhrase,
     gatewayLanguageCode: testCase.glLang,
     glVerseText: testCase.glVerse,
-    // the quote's original-language words; only prompt experiments read them (`olWords` on the AI request)
-    olWords: testCase.olWords,
+    // the quote's original-language words with their glosses, as `Container.js` sends them
+    olWords: addGlosses(testCase.olWords),
     selectionsData: olHistory ?
       { selections: testCase.history || {}, olHistory } :
       { selections: testCase.history || {} },

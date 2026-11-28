@@ -326,6 +326,7 @@ export function buildSingleRequestMessages(testCase, verseText, prompt = {}) {
       contextId: options.contextId,
       algorithmBestSelections: prompt.algorithmBestSelections || [],
       glVerseText: options.glVerseText,
+      olWords: options.olWords,
     });
 
     return {
@@ -341,6 +342,8 @@ export function buildSingleRequestMessages(testCase, verseText, prompt = {}) {
     options.alignedGLText,
     options.gatewayLanguageCode,
     options.selectionsData?.selections,
+    false,
+    options.olWords,
   );
   const { systemPrompt, query } = applyThinkingDirective({ systemPrompt: appPrompt.systemPrompt, query: appPrompt.input }, false);
 

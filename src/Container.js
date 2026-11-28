@@ -60,6 +60,7 @@ import {
 import {
   countOlSelections,
   getCheckOlKeys,
+  getCheckOlWordsWithGlosses,
   getOlHistoryForCheck,
   loadOlBookForSuggestions,
   newOlSelections,
@@ -108,6 +109,9 @@ const selectionsData = {
 
 /** books of the original-language bibles read for the history, by book id */
 const olBooksCache = {};
+
+/** English glosses of Strong's numbers, read from the lexicons for the AI prompt (`getOlLexiconGloss`) */
+const olGlossCache = {};
 
 const glBiblesCache = {
   glBibleId: null,
@@ -404,6 +408,7 @@ function Container({
                   ...data,
                   // copy - selectionsData is reused for each check
                   selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId),
+                  olWords: getOlWordsForCheck(projectSaveLocation, contextId),
                 };
 
                 // eslint-disable-next-line no-await-in-loop
@@ -621,6 +626,19 @@ function Container({
     const bookId = checkContextId?.reference?.bookId;
     return projectSaveLocation && bookId ?
       loadOlBookForSuggestions(path.dirname(projectSaveLocation), bookId, olBooksCache) : null;
+  }
+
+  /**
+   * A check's original-language words with their English glosses, which the AI prompt shows when
+   * the check has no history (`buildTranslationOptionsPrompt`).
+   * @param {string} projectSaveLocation - path to the current project folder
+   * @param {object} checkContextId - the check
+   * @returns {Array<object>|null} - null when the OL bible or the quote's words are not found
+   */
+  function getOlWordsForCheck(projectSaveLocation, checkContextId) {
+    const olBook = getOlBookForCheck(projectSaveLocation, checkContextId);
+    return olBook ? getCheckOlWordsWithGlosses(checkContextId, olBook,
+      path.join(path.dirname(projectSaveLocation), '../resources'), olGlossCache) : null;
   }
 
   /**
@@ -980,6 +998,7 @@ function Container({
       llmUseLocalServer: llmUseLocalServer_,
       llmTemperature,
       selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId),
+      olWords: getOlWordsForCheck(projectSaveLocation, contextId),
       targetLanguageDetails,
       verseText,
     });

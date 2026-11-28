@@ -263,9 +263,32 @@ Arabic GL), where every model does poorly.
 - More answers are too short with OL2 (1.7B 138 → 156, 0.6B 102 → 151): answers it used to leave
   empty now come back, often as one word of a multi-word expected answer.
 
-**Status:** OL2 for no-history requests is the candidate. The gain is about 2-4 points on two
-independent sets for both shipped fine-tunes, significant when pooled; it needs the check's OL words
-and translationCore's lexicons in the app. Not adopted yet: the author decides.
+**Status: OL2 adopted for single requests with no history (author, 2026-11-28).** The gain is about
+2-4 points on two independent sets for both shipped fine-tunes, significant when pooled.
+
+**In the app (2026-11-28):**
+- `buildTranslationOptionsPrompt` takes the check's `olWords` (7th argument); for a single request
+  with no history lines and at least one word it uses `LLM_SINGLE_NO_HISTORY_OL_SYSTEM_PROMPT` (the
+  no-history prompt with the ORIGINAL WORDS field and example lines, byte for byte OL2's) and adds the
+  line under GATEWAY PHRASE (`formatOriginalWordsLine`). Requests with history lines, batches, and
+  checks whose OL words are not found send what they sent before (two fixed no-history prompts, both
+  cached by the server).
+- `Container.js` puts `olWords` on each job: `getCheckOlWordsWithGlosses` (`originalLanguageUtils.js`)
+  finds the quote's words in the OL book the history already loads, and `getOlLexiconGloss` reads
+  each gloss from `resources/en/lexicons/ugl|uhl/<newest>/content/<n>.json` (cached per session; no
+  gloss for a lettered Hebrew number or a missing lexicon, so the line falls back to word and number).
+- Eval and training data: `testCaseToSelectionOptions` adds the glosses the same way
+  (`addGlosses`), the fine-tuning exporter passes `olWords`, so its no-history examples get the line;
+  `beforeOL` keeps the earlier prompt for the variants built on it. Unit tests check that the app's OL
+  prompt equals OL2's, that baseline sends what OL2 sent without history, and that the app sends the
+  exporter's prompt.
+- **Gate run** (`llm-eval-results/ol-words-20261128/run-app.sh`, the app's code path with no prompt
+  override): both shipped fine-tunes give the same top answer as the OL2 runs on all 835
+  TEST-NOHIST checks (1.7B 56.4%, 0.6B 41.1%), and the same as the earlier baseline on all 835 TEST
+  checks (none of which has an empty history).
+- **Not changed:** stock Qwen3-1.7B did worse with OL2 without history (DEV-NOHIST 16.7% -> 8.7%):
+  users who point the app at the stock 1.7B instead of the fine-tunes lose on those checks. The 4B
+  gained (+3.4); the stock 0.6B did not change.
 
 ## Open questions
 
