@@ -16,3 +16,11 @@ llmTraining/.llama.cpp/
 
 # Output of 'npm pack'
 *.tgz
+
+# intelliJ environment settings
+.idea
+
+.claude
+.travis.yml
+.mcp.json
+CLAUDE.md
