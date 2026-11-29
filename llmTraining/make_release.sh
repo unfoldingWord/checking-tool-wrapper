@@ -15,8 +15,10 @@
 # It also writes llmTraining/outputs/github-release/, flat files for a GitHub release (release assets
 # cannot be folders): each MLX build zipped (it unpacks to the model folder LM Studio expects), each
 # GGUF file as is, the cards as <name>-README.md, the LICENSE and SHA256SUMS. GitHub allows up to
-# 2 GiB per file, so the 4B builds (~2.7 GiB each) are left out of it, with a note: publish the 4B on
-# Hugging Face. Use a draft release while the cards have TODOs:
+# 2 GiB per file, so a file over that (the 4B builds, ~2.7 GiB each) is split into parts of 1.5 GiB
+# (<file>.part-aa, .part-ab), with <file>.JOIN.txt telling how to join them back (cat on Mac and
+# Linux, copy /b on Windows) and the whole file's SHA-256 to check the result. Hugging Face takes
+# the 4B whole. Use a draft release while the cards have TODOs:
 #   gh release create models-test-YYYY-MM-DD llmTraining/outputs/github-release/* --draft \
 #     --title "translationWords suggestion models (test)" --notes "..."
 #
@@ -93,12 +95,34 @@ for dir in "$REL"/*-GGUF; do
   cp "$dir/README.md" "$GH/$name-README.md"
 done
 cp "$REL/uw-tw-qwen3-1.7b-GGUF/LICENSE" "$GH/LICENSE"
-# GitHub refuses release files over 2 GiB
+# GitHub refuses release files over 2 GiB: split them, with instructions to join them back
 GH_MAX=$((2 * 1024 * 1024 * 1024))
 for f in "$GH"/*; do
   if [ "$(stat -f %z "$f")" -gt "$GH_MAX" ]; then
-    echo "note: $(basename "$f") is over 2 GiB, too big for a GitHub release; left out (publish it on Hugging Face)"
+    base=$(basename "$f")
+    sum=$(shasum -a 256 "$f" | cut -d' ' -f1)
+    split -b 1536m "$f" "$f.part-"
     rm "$f"
+    parts=$(cd "$GH" && ls "$base".part-* | tr '\n' ' ')
+    cat > "$f.JOIN.txt" <<JOIN
+$base is over GitHub's 2 GiB limit per file, so it is uploaded in parts:
+  $parts
+Download all the parts into one folder, then join them in order.
+
+Mac or Linux (Terminal):
+  cat $base.part-* > $base
+
+Windows (Command Prompt, not PowerShell):
+  copy /b $(echo "$parts" | sed 's/ $//; s/ /+/g') $base
+
+Then check the joined file. Its SHA-256 must be:
+  $sum
+  Mac:     shasum -a 256 $base
+  Linux:   sha256sum $base
+  Windows: certutil -hashfile $base SHA256
+The parts can be deleted after that.
+JOIN
+    echo "note: $base is over 2 GiB; split into $parts(see $base.JOIN.txt)"
   fi
 done
 (cd "$GH" && shasum -a 256 -- * > SHA256SUMS)

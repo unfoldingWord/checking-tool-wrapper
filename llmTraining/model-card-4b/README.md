@@ -35,7 +35,8 @@ companion of uw-tw-qwen3-1.7b r0v6. Before publishing:
 - TODO: fill in the owners and source links in the attribution tables (see "Training data").
 The training data and attribution sections are the same as the 1.7B card (llmTraining/model-card);
 keep them in step. Figures are from plans/improve-single-prompt.md (Step 8A). The builds are over
-GitHub's 2 GiB limit per release file: publish them on Hugging Face.
+GitHub's 2 GiB limit per release file: make_release.sh splits them in two for a GitHub release;
+Hugging Face takes them whole.
 -->
 
 # uw-tw-qwen3-4b (translationWords suggestions, large)
@@ -63,6 +64,10 @@ choice always stays with the checker.
 |---|---|---|---|
 | MLX 5-bit | Mac (Apple silicon) | 2.8 GB | LM Studio (MLX engine) |
 | GGUF Q5_K_M | Windows, Linux | 2.9 GB | llama.cpp (`llama-server`) |
+
+In a GitHub release each build comes in two parts (`.part-aa`, `.part-ab`), since GitHub takes
+files of at most 2 GiB. Join them as the matching `.JOIN.txt` file says (`cat` on Mac and Linux,
+`copy /b` on Windows) and check the joined file's SHA-256 it gives.
 
 Both builds are 5-bit, as for the 1.7B model, and they score the same (84.2% and 84.1% top-1 on
 the benchmark below). Other bit widths were not tested for this model.
