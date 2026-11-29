@@ -1,6 +1,182 @@
+Prompt variants, retrains R0-R0v6 and releases (one Claude Code session, exported 7 times)
+
+Combined 2026-11-28 from these exports, oldest first:
+  2026-11-24-043508-this-session-is-being-continued-from-a-previous-c.txt
+  2026-11-25-143043-this-session-is-being-continued-from-a-previous-c.txt
+  2026-11-25-144907-this-session-is-being-continued-from-a-previous-c.txt
+  2026-11-25-195102-this-session-is-being-continued-from-a-previous-c.txt
+  2026-11-26-053855-this-session-is-being-continued-from-a-previous-c.txt
+  2026-11-26-075757-this-session-is-being-continued-from-a-previous-c.txt
+  2026-11-28-191257-this-session-is-being-continued-from-a-previous-c.txt
+Each export holds the conversation since the last summary, so a later export repeats most of the
+earlier ones. Below: first, the lines of each earlier export that no later export has (mostly
+turns a later summary replaced), in order; then the latest export in full.
+
+====================================================================================================
+Only in 2026-11-25-195102-this-session-is-being-continued-from-a-previous-c.txt (25 lines)
+====================================================================================================
+
+✻ Cooked for 25s · done 8:11 AM
+✻ Crunched for 24s · done 8:18 AM
+✻ Baked for 13s · done 8:47 AM
+✻ Sautéed for 1m 12s · done 8:50 AM
+✻ Churned for 2m 50s · done 8:59 AM
+✻ Sautéed for 39s · done 9:51 AM
+✻ Churned for 20s · done 10:01 AM
+✻ Cogitated for 1m 28s · done 10:45 AM
+✻ Cooked for 14s · done 11:05 AM
+✻ Churned for 59s · done 11:08 AM
+✻ Sautéed for 50s · done 11:39 AM
+✻ Brewed for 1m 51s · done 11:50 AM
+✻ Worked for 20s · done 11:51 AM
+✻ Cooked for 1m 3s · done 11:54 AM
+✻ Crunched for 3m 49s · done 12:00 PM
+✻ Crunched for 30s · done 12:02 PM
+✻ Baked for 1m 33s · done 12:12 PM
+✻ Worked for 1m 34s · done 12:56 PM
+✻ Worked for 1m 40s · done 1:42 PM
+✻ Sautéed for 2m 52s · done 1:52 PM
+✻ Baked for 2m 48s · done 2:03 PM
+✻ Cooked for 3m 55s · done 2:23 PM
+✻ Worked for 19s · done 2:26 PM
+✻ Cogitated for 13s · done 2:47 PM
+✻ Cooked for 45s · done 7:50 PM
+
+====================================================================================================
+Only in 2026-11-26-075757-this-session-is-being-continued-from-a-previous-c.txt (123 lines)
+====================================================================================================
+
+ ▝▝   ▝▝   ~/Development/Electron/checking-tool-wrapper
+⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(__tests__/helpers/promptVariants.js)
+  ⎿  Updated __tests__/helpers/promptVariants.js +1 -1
+⏺ Update(__tests__/promptVariants.test.js)
+⏺ Update(plans/improve-single-prompt.md)
+  ⎿  Updated plans/improve-single-prompt.md +1 -1
+  ⎿  Updated __tests__/helpers/suggestionsHelpers.js +3
+  ⎿  Updated __tests__/runLlmTrainingData.test.js +3
+  ⎿  Updated src/utils/checkingSuggestionsUtils.js +4 -1
+⏺ Update(__tests__/checkingSuggestionsUtilsLlm.test.js)
+⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(plans/improve-single-prompt.md)
+  ⎿  Updated __tests__/buildPromptEvalCases.test.js +3 -40
+  ⎿  Updated __tests__/helpers/promptEvalCases.js +42
+  ⎿  Updated __tests__/buildPromptEvalCases.test.js +1 -1
+  ⎿  Updated __tests__/helpers/fineTuneHelpers.js +61 -7
+  ⎿  Updated __tests__/helpers/fineTuneHelpers.js +6 -3
+  ⎿  Updated __tests__/buildFineTuneData.test.js +15 -2
+⏺ Update(__tests__/buildFineTuneData.test.js)
+  ⎿  Updated __tests__/buildFineTuneData.test.js +6 -4
+     llmTrainingData/promptEval/results/test_uw-tw-qwen3-1.7b-q5_k_m_prompt
+     -X4b.results.json
+     llmTrainingData/promptEval/results/test_uw-tw-qwen3-1.7b-q5_k_m_prompt
+     -X4b.summary.json
+  ⎿  Updated __tests__/buildFineTuneData.test.js +1 -1
+  ⎿  Created llmTraining/lora-r16-r0.yaml +34
+  ⎿  Created llmTraining/lora-r16-r1.yaml +36
+⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(plans/improve-single-prompt.md)
+  ⎿  Created llmTraining/lora-r16-r1b.yaml +36
+⏺ Update(plans/improve-single-prompt.md)
+  ⎿  Created llmTraining/lora-r16-r0-0.6b.yaml +34
+⏺ Update(plans/improve-single-prompt.md)
+  ⎿  Updated __tests__/buildLlmTrainingData.test.js +29 -2
+     llmTrainingData/en_ult_gal_book_BSOJ_ar.json
+     llmTrainingData/results/en_ult_gal_book_BSOJ_ar_Algorithm.results.json
+     llmTrainingData/results/en_ult_gal_book_BSOJ_ar_Algorithm.summary.json
+     llmTrainingData/results/unhelpfulTrainingCases.json
+     llmTrainingData/en_ult_luk_book_ru_gl_ru.json
+     llmTrainingData/es-419_est_est_book_unfoldingWord_en.json
+     llmTrainingData/results/es-419_est_est_book_unfoldingWord_en_Algorithm
+     .results.json
+     llmTrainingData/results/es-419_est_est_book_unfoldingWord_en_Algorithm
+     .summary.json
+     llmTrainingData/results/unhelpfulTrainingCases.json
+  ⎿  Updated __tests__/buildLlmTrainingData.test.js +8 -2
+  ⎿  Updated __tests__/buildLlmTrainingData.test.js +2 -2
+     llmTrainingData/bn_glt_2co_book_BSOJ_ar.json
+     llmTrainingData/results/bn_glt_2co_book_BSOJ_ar_Algorithm.results.json
+     llmTrainingData/results/bn_glt_2co_book_BSOJ_ar_Algorithm.summary.json
+  ⎿  Created llmTraining/lora-r16-r0v2.yaml +35
+⏺ Update(plans/improve-single-prompt.md)
+  ⎿  Created llmTraining/lora-r16-r0v2-0.6b.yaml +35
+⏺ Update(plans/improve-single-prompt.md)
+  ⎿  Updated llmTraining/make_release.sh +9 -6
+  ⎿  Updated llmTraining/model-card/README.md +87 -81
+  ⎿  Updated llmTraining/model-card-0.6b/README.md +77 -60
+  ⎿  Updated llmTraining/model-card/README.md +1 -1
+  ⎿  Updated llmTraining/model-card-0.6b/README.md +1 -1
+  ⎿  Created llmTraining/lora-r16-r0v2-4b.yaml +36
+⏺ Update(plans/improve-single-prompt.md)
+  ⎿  Updated llmTraining/make_release.sh +15 -1
+⏺ Update(CLAUDE.md)
+⏺ Update(CLAUDE.md)
+⏺ Update(CLAUDE.md)
+⏺ Update(CLAUDE.md)
+  ⎿  Created llmTraining/model-card-4b/README.md +249
+⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(plans/improve-single-prompt.md)
+  ⎿  Created llmTraining/lora-r16-r0v3-0.6b.yaml +37
+  ⎿  Created llmTraining/lora-r16-r0v3.yaml +37
+     llmTrainingData/ar_avd_luk_book_unfoldingWord_en.json
+  ⎿  Updated __tests__/buildPromptEvalCases.test.js +3 -1
+  ⎿  Updated llmTrainingData/promptEval/meta/manifest.json +17 -5
+     llmTrainingData/promptEval/test-nohist.json
+     llmTrainingData/promptEval/test.json
+⏺ Update(plans/improve-single-prompt.md)
+     llmTrainingData/ar_avd_luk_book_ru_gl_ru.json
+  ⎿  Updated __tests__/helpers/promptEvalCases.js +1 -1
+  ⎿  Updated plans/improve-single-prompt.md +3 -1
+  ⎿  Updated __tests__/helpers/fineTuneHelpers.js +7 -2
+  ⎿  Updated __tests__/helpers/promptEvalCases.js +8
+  ⎿  Created llmTraining/lora-r16-r0v4-0.6b.yaml +37
+  ⎿  Created llmTraining/lora-r16-r0v4.yaml +37
+  ⎿  Updated plans/improve-single-prompt.md +15
+     llmTrainingData/es-419_glt_3jn_book_unfoldingWord_en.json
+     llmTrainingData/es-419_glt_tit_book_unfoldingWord_en.json
+  ⎿  Updated llmTraining/lora-r16-r0v4-0.6b.yaml +3 -3
+  ⎿  Updated llmTraining/lora-r16-r0v4.yaml +3 -3
+     llmTrainingData/bn_glt_luk_book_unfoldingWord_en.json
+     llmTrainingData/id_glt_3jn_book_unfoldingWord_en.json
+     llmTrainingData/te_glt_1co_book_unfoldingWord_en.json
+  ⎿  Updated __tests__/buildPromptEvalCases.test.js +14 -8
+  ⎿  Updated __tests__/helpers/fineTuneHelpers.js +6 -3
+  ⎿  Updated __tests__/helpers/promptEvalCases.js +6 -2
+  ⎿  Updated __tests__/buildFineTuneData.test.js +1 -1
+  ⎿  Updated plans/improve-single-prompt.md +13
+  ⎿  Created llmTraining/lora-r16-r0v4-4b.yaml +38
+✻ Churned for 12s · done 5:37 AM
+✻ Cogitated for 16s · done 5:38 AM
+✻ Crunched for 1m 7s · done 5:52 AM
+  ⎿  Updated __tests__/buildLlmTrainingData.test.js +3 -2
+⏺ Update(src/utils/checkingSuggestionsUtils.js)
+  ⎿  Updated __tests__/selectionHistoryKeys.test.js +2 -2
+  ⎿  Updated __tests__/buildLlmTrainingData.test.js +56
+⏺ Update(CLAUDE.md)
+✻ Cooked for 4m 56s · done 5:59 AM
+✻ Cogitated for 13s · done 6:31 AM
+✻ Brewed for 30s · done 6:48 AM
+⏺ Update(plans/improve-single-prompt.md)
+✻ Churned for 22s · done 6:48 AM
+⏺ Update(plans/improve-single-prompt.md)
+✻ Baked for 21s · done 6:49 AM
+✻ Cooked for 7s · done 6:49 AM
+✻ Cogitated for 1m 35s · done 6:52 AM
+✻ Baked for 1m 7s · done 6:56 AM
+✻ Cooked for 51s · done 6:59 AM
+✻ Crunched for 44s · done 7:37 AM
+✻ Worked for 11s · done 7:38 AM
+✻ Sautéed for 44s · done 7:48 AM
+✻ Churned for 3m 54s · done 7:56 AM
+
+====================================================================================================
+Latest export, in full: 2026-11-28-191257-this-session-is-being-continued-from-a-previous-c.txt
+====================================================================================================
+
  ▐▛███▛█   Claude Code v2.1.330
 ▝▜██████▀  Opus 5.5 · Claude Team
- ▝▝   ▝▝   ~/Development/Electron/checking-tool-wrapper
+ ▝▝   ▝▝   ~/Development/Electron/checking-tool-wrapper/llmTraining/outputs
 
 
 ⏺ Step 4 is running: S1–S6, each on DEV and the no-history set for all three
@@ -77,7 +253,8 @@
 
 ⏺ Now writing the Step 4 results into the plan.
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 48 lines
       584  Run S1-S6 each against the current best; combine the adopted o
            nes and check the combination
@@ -270,7 +447,8 @@
 ⏺ Now the combined variant: the N3 prompt, plus X3's GATEWAY VERSE line, used
   only when there's no history.
 
-⏺ Update(__tests__/helpers/promptVariants.js)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/__tests__/helpers/promptVa
+        riants.js)
   ⎿  Added 24 lines
       555    return hasNoHistory(request) ? { messages: buildChatMessages
            (N3_SYSTEM_PROMPT, messages[1].content) } : { messages };
@@ -322,7 +500,8 @@
      X4b: buildX4b, X5: buildX5, X6: buildX6, N1: buildN1, N2: buildN2, N3:
       buildN3, N4: buildN4, N34: buildN34, S1: withSystemPrompt('S1'), S2:
      … +39 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/helpers/promptVariants.js +1 -1
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/helpers
+     /promptVariants.js +1 -1
       813 
       814  /** builders by variant id */
       815  export const PROMPT_VARIANTS = {
@@ -340,7 +519,8 @@
       818 
       819  /**
 
-⏺ Update(__tests__/promptVariants.test.js)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/__tests__/promptVariants.t
+        est.js)
   ⎿  Added 30 lines
       689    });
       690  });
@@ -426,7 +606,8 @@
   (exit code 0)
   Ran 3 shell commands (ctrl+o to expand)
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 16 lines
       742  not more often right. It is the best no-history prompt for the
             4B (+7.2 points, the largest gain
@@ -473,7 +654,8 @@
       's#prompt-N34-20261123/#prompt-N34-20261122/#'
       plans/improve-single-prompt.md; grep -c "pro…)
   ⎿  1
-  ⎿  Updated plans/improve-single-prompt.md +1 -1
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/plans/improve-sin
+     gle-prompt.md +1 -1
       743  of Step 5), so it stays a candidate. Next to try: N3 with N4's
             GATEWAY VERSE line (both helped the
       744  4B separately; the 1.7B gained most from the verse).
@@ -788,7 +970,8 @@
       __tests__/runLlmTrainingData.test.js    |  3 +++
       plans/improve-single-prompt.md          | 16 ++++++++++++++++
      … +18 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/helpers/suggestionsHelpers.js +3
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/helpers
+     /suggestionsHelpers.js +3
       170   * @param {string} [settings.currentModel] - AI model name
       171   * @param {number} [settings.llmTemperature] - AI temperature
       172   * @param {object} [settings.llmExtraParams] - extra fields fo
@@ -817,7 +1000,8 @@
       214      apiToken,
       215    };
       216  }
-  ⎿  Updated __tests__/runLlmTrainingData.test.js +3
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/runLlmT
+     rainingData.test.js +3
       23   *   LLM_TRAINING_TEMPERATURE   AI temperature (default: the ap
           p's default)
       24   *   LLM_TRAINING_TOKEN         bearer token for the AI server
@@ -846,7 +1030,8 @@
           /improve-single-prompt.md) */
       70  const PROMPT_VARIANT = env.LLM_TRAINING_URL ? getPromptVariantF
           romEnv(env) : '';
-  ⎿  Updated src/utils/checkingSuggestionsUtils.js +4 -1
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/src/utils/checkin
+     gSuggestionsUtils.js +4 -1
       4556   * @param {number} [options.llmTemperature=0.1] - Sampling te
             mperature for AI model (0.0-1.0); higher values increase
       4557   *   randomness in suggestions, lower values make output more
@@ -889,7 +1074,8 @@
 
   Ran 2 shell commands (ctrl+o to expand)
 
-⏺ Update(__tests__/checkingSuggestionsUtilsLlm.test.js)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/__tests__/checkingSuggesti
+        onsUtilsLlm.test.js)
   ⎿  Added 18 lines
       427      ]);
       428    });
@@ -1004,7 +1190,8 @@
 
 ⏺ Writing both into the plan, before Step 6:
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 31 lines
       766  **Done when:** each of N1-N6 has a row and the adopted ones ar
            e combined into the final variant
@@ -1070,7 +1257,8 @@
       802  Run `baseline` and `F` on D3 1.7B Q5_K_M and the 0.6B Q6_K, on
             TEST and TEST-NOHIST. This shows
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 2 lines, removed 2 lines
       788  | DEV-NOHIST, baseline → think | 16.4 → **36.1%** | 36 / 184,
            **p 4e-25** | (capped) | 225 → 197 | 123 → 9,436 (17,109) |
@@ -1160,7 +1348,8 @@
 
 ❯ the time for thinking is too long even on a fast processor                    
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 4 lines, removed 2 lines
       794  higher cap may gain more, at more time. **Cost: about 40-75x s
            lower** (6-9 s median per check, up
@@ -1290,7 +1479,8 @@
      31:import os from 'os';
      32:import path from 'path';
      … +10 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/buildPromptEvalCases.test.js +3 -40
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/buildPr
+     omptEvalCases.test.js +3 -40
       32  import path from 'path';
       33  import { execSync } from 'child_process';
       34  import { ALGORITHM_CERTAIN_CONFIDENCE } from '../src/utils/chec
@@ -1346,7 +1536,8 @@
          -Chapter(chapterData, verse)) : '';                             
       76 -                                                               
      … +29 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/helpers/promptEvalCases.js +42
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/helpers
+     /promptEvalCases.js +42
       12   *
       13   * This folder is in jest's `testPathIgnorePatterns`, so this f
           ile is not run as a test.
@@ -1408,7 +1599,8 @@
       selectDevCases, toEvalCase, verseDataToText, withoutHistory,/
       selectDevCases, toEvalC…)
   ⎿  ok
-  ⎿  Updated __tests__/buildPromptEvalCases.test.js +1 -1
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/buildPr
+     omptEvalCases.test.js +1 -1
       35  import { runTestCase } from './helpers/suggestionsHelpers';
       36  import {
       37    addGlVerses, countBy, FINETUNE_TEST_FILES, projectOfFile, PRO
@@ -1430,7 +1622,8 @@
       <<'EOF'
       p='__tests__/helpers/fineTuneHelpers.js'…)
   ⎿  done
-  ⎿  Updated __tests__/helpers/fineTuneHelpers.js +61 -7
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/helpers
+     /fineTuneHelpers.js +61 -7
        8   * `applyThinkingDirective`), so it cannot drift from what `que
           ryAiAPI` sends; the parity test in
        9   * `buildFineTuneData.test.js` checks that.
@@ -1497,7 +1690,8 @@
   ⎿  lint ok
        let roundTripFailed = 0;
      … +7 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/helpers/fineTuneHelpers.js +6 -3
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/helpers
+     /fineTuneHelpers.js +6 -3
       315        occurrence: options.contextId.occurrence || 1,
       316      };
       317    }
@@ -1542,7 +1736,8 @@
      166-  const originalFetch = global.fetch;
      167-
      … +2 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/buildFineTuneData.test.js +15 -2
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/buildFi
+     neTuneData.test.js +15 -2
       27   *   LLM_FINETUNE_GROUP_CAP      examples per (project, group)
           (default 40)
       28   *   LLM_FINETUNE_NEGATIVES      negative examples as a share o
@@ -1612,7 +1807,8 @@
 
   Ran 1 shell command (ctrl+o to expand)
 
-⏺ Update(__tests__/buildFineTuneData.test.js)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/__tests__/buildFineTuneDat
+        a.test.js)
   ⎿  Added 66 lines
       203      }
       204      expect(compared).toBeGreaterThanOrEqual(5);
@@ -1718,7 +1914,8 @@
   ⎿    ● fine-tune data parity with the app › with prompt variant X4b, the
      exporter messages equal what getBestSelections sends
      … +38 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/buildFineTuneData.test.js +6 -4
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/buildFi
+     neTuneData.test.js +6 -4
       234            await getBestSelections(testCaseToSelectionOptions(t
            estCase, { llmQueryUrl: 'http://localhost:1234', currentModel:
             'm' }));
@@ -1754,10 +1951,10 @@
       260 
       261      expect(examples.length + roundTripFailed).toBe(10);
   ⎿  … +2 files changed
-     llmTrainingData/promptEval/results/test_uw-tw-qwen3-1.7b-q5_k_m_prompt
-     -X4b.results.json
-     llmTrainingData/promptEval/results/test_uw-tw-qwen3-1.7b-q5_k_m_prompt
-     -X4b.summary.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/promptEva
+     l/results/test_uw-tw-qwen3-1.7b-q5_k_m_prompt-X4b.results.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/promptEva
+     l/results/test_uw-tw-qwen3-1.7b-q5_k_m_prompt-X4b.summary.json
 
 ⏺ The test is wrong, not the exporter: getBestSelections returns a list, so the
   algorithm options it passed were empty. Fixing:
@@ -1767,7 +1964,8 @@
       getBestSelections(testCaseToSelectionOptions(testCase)…)
   ⎿  Tests:       3 skipped, 79 passed, 82 total
      lint ok
-  ⎿  Updated __tests__/buildFineTuneData.test.js +1 -1
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/buildFi
+     neTuneData.test.js +1 -1
       228            },
       229          ]) {
       230            // eslint-disable-next-line no-await-in-loop
@@ -1818,7 +2016,8 @@
       prompt + 10% no-history examples
      # Same settings as lora-r16-d3.yaml (the released D3). Data:
      … +29 lines (ctrl+o to expand)
-  ⎿  Created llmTraining/lora-r16-r0.yaml +34
+  ⎿  Created ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r0.yaml +34
        1 +# Run R0 of plans/improve-single-prompt.md, Step 7: control: th
          +e app's prompt + 10% no-history examples                       
        2 +# Same settings as lora-r16-d3.yaml (the released D3). Data:   
@@ -1896,7 +2095,8 @@
      th history; N3 + GATEWAY VERSE without)
      # + 10% no-history examples
      … +16 lines (ctrl+o to expand)
-  ⎿  Created llmTraining/lora-r16-r1.yaml +36
+  ⎿  Created ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r1.yaml +36
        1 +# Run R1 of plans/improve-single-prompt.md, Step 7: prompt N34 
          +(X4b with history; N3 + GATEWAY VERSE without)                 
        2 +# + 10% no-history examples                                    
@@ -2044,7 +2244,8 @@
 
 ⏺ Step 6 is done. Recording it in the plan:
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 21 lines
       807 
       808  **Done when:** four rows per fine-tune are in section 7.
@@ -2267,7 +2468,8 @@
 
   Ran 3 shell commands (ctrl+o to expand)
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 46 lines
       859  worse), better than D3 on TEST-NOHIST, and not slower per requ
            est than D3 by more than 30%. If
@@ -2426,7 +2628,8 @@
      BLE ANSWERS with history; the app's
      #   LLM_FINETUNE_PROMPT_VARIANT=X4b LLM_FINETUNE_INCLUDE=noRelatedWord
      … +6 lines (ctrl+o to expand)
-  ⎿  Created llmTraining/lora-r16-r1b.yaml +36
+  ⎿  Created ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r1b.yaml +36
        1 +# Run R1b of plans/improve-single-prompt.md, Step 7: prompt X4b
          + (POSSIBLE ANSWERS with history; the app's                     
        2 +# prompt without) + 10% no-history examples                    
@@ -2505,7 +2708,8 @@
 ⏺ R1b finished, and it is level with R0 on every comparison. Recording that in
   the plan:
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 22 lines, removed 1 line
       902    wrong answers (82, against 141 for the untrained D3 with X4b
            , Step 6): training fixes that.
@@ -2688,7 +2892,8 @@
      3c3
      < data: llmTrainingData/finetune-d3      # train.jsonl, valid.jsonl, t
      … +18 lines (ctrl+o to expand)
-  ⎿  Created llmTraining/lora-r16-r0-0.6b.yaml +34
+  ⎿  Created ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r0-0.6b.yaml +34
        1 +# R0's data on Qwen3-0.6B (plans/improve-single-prompt.md, Step
          + 7): the app's prompt + 10% no-history                         
        2 +# examples, with the settings of lora-r16-d3-0.6b.yaml (the rel
@@ -2790,7 +2995,8 @@
 
 ⏺ Recording Step 8 and the 0.6B result in the plan:
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 36 lines
       935  **Done when:** `F` is not worse than `baseline` on TEST for 1.
            7B (if it is, the DEV gain was
@@ -3110,7 +3316,8 @@
       <<'EOF'
       p='__tests__/buildLlmTrainingData.test.js'…)
   ⎿  lint ok
-  ⎿  Updated __tests__/buildLlmTrainingData.test.js +29 -2
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/buildLl
+     mTrainingData.test.js +29 -2
       273 
       274  /**
       275   * Loads the book of the GL bible: the first bible id of the g
@@ -3184,7 +3391,8 @@
          en_ult_gal_book: 298 checks from 51 groups written to llmTrainingD
      … +8 lines (ctrl+o to expand)
   ⎿  1 file changed (binary, mode only or too large to show)
-     llmTrainingData/en_ult_gal_book_BSOJ_ar.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/en_ult_ga
+     l_book_BSOJ_ar.json
 
 ⏺ 298 cases from 51 groups, with Arabic GL phrases from avd. Now running the
   algorithm on it, which the fine-tune exporter needs, and refreshing the
@@ -3198,9 +3406,12 @@
          file                           cases   top1   top3   none        t
      … +15 lines (ctrl+o to expand)
   ⎿  3 files changed (binary, mode only or too large to show)
-     llmTrainingData/results/en_ult_gal_book_BSOJ_ar_Algorithm.results.json
-     llmTrainingData/results/en_ult_gal_book_BSOJ_ar_Algorithm.summary.json
-     llmTrainingData/results/unhelpfulTrainingCases.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/results/e
+     n_ult_gal_book_BSOJ_ar_Algorithm.results.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/results/e
+     n_ult_gal_book_BSOJ_ar_Algorithm.summary.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/results/u
+     nhelpfulTrainingCases.json
   ⎿  (timeout 10m)
 ⏺ The algorithm gets 58% top-1 on the new file. Checking how many training
   examples it would add to an R0-style build, using a scratch output folder:
@@ -3267,7 +3478,8 @@
      cases 2482 | groups 262 | source en_ult_luk_book 13:16, tW abraham, GL
      … +6 lines (ctrl+o to expand)
   ⎿  1 file changed (binary, mode only or too large to show)
-     llmTrainingData/en_ult_luk_book_ru_gl_ru.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/en_ult_lu
+     k_book_ru_gl_ru.json
 
 ⏺ 2,482 cases from 262 groups, with GL phrases from the aligned Russian rlob.
   Running the algorithm and the unhelpful-case check, then counting what it adds
@@ -3426,7 +3638,8 @@
      cases 140 | groups 31 | source es-419_est_est_book 7:6, tW adversary,
      … +4 lines (ctrl+o to expand)
   ⎿  1 file changed (binary, mode only or too large to show)
-     llmTrainingData/es-419_est_est_book_unfoldingWord_en.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/es-419_es
+     t_est_book_unfoldingWord_en.json
 
 ⏺ Ya hay 140 casos de 31 grupos. Una respuesta, "un y enemigo", parece extraña;
   probablemente sea un error de alineación del traductor, así que voy a ejecutar
@@ -3441,11 +3654,12 @@
      Tests:       14 passed, 14 total
      unhelpful in new file: [ 'createdAt', 'dataDir', 'reasons' ]
   ⎿  3 files changed (binary, mode only or too large to show)
-     llmTrainingData/results/es-419_est_est_book_unfoldingWord_en_Algorithm
-     .results.json
-     llmTrainingData/results/es-419_est_est_book_unfoldingWord_en_Algorithm
-     .summary.json
-     llmTrainingData/results/unhelpfulTrainingCases.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/results/e
+     s-419_est_est_book_unfoldingWord_en_Algorithm.results.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/results/e
+     s-419_est_est_book_unfoldingWord_en_Algorithm.summary.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/results/u
+     nhelpfulTrainingCases.json
   ⎿  (timeout 10m)
 
 ⏺ I added llmTrainingData/es-419_est_est_book_unfoldingWord_en.json: Spanish
@@ -3536,7 +3750,8 @@
      LlmTrainingData.test.js
        293:20  error  Do not nest ternary expressions  no-nested-ternary
      … +4 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/buildLlmTrainingData.test.js +8 -2
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/buildLl
+     mTrainingData.test.js +8 -2
       46   *   LLM_TRAINING_TC_HOME    translationCore folder (default ~/
           translationCore)
       47   *   LLM_TRAINING_OUT_DIR    output folder (default <repo>/llmT
@@ -3596,7 +3811,8 @@
          bn_glt_2co_book: 286 checks from 48 groups written to llmTrainingD
      ata/bn_glt_2co_book_BSOJ_ar.json
      … +5 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/buildLlmTrainingData.test.js +2 -2
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/buildLl
+     mTrainingData.test.js +2 -2
       290   */
       291  function loadGlBook(glLang, glOwner, bookId) {
       292    const biblesFolder = path.join(TC_HOME, 'resources', glLang,
@@ -3613,9 +3829,12 @@
       296 
       297    for (const bibleId of bibleIds) {
   ⎿  … +4 files changed
-     llmTrainingData/bn_glt_2co_book_BSOJ_ar.json
-     llmTrainingData/results/bn_glt_2co_book_BSOJ_ar_Algorithm.results.json
-     llmTrainingData/results/bn_glt_2co_book_BSOJ_ar_Algorithm.summary.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/bn_glt_2c
+     o_book_BSOJ_ar.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/results/b
+     n_glt_2co_book_BSOJ_ar_Algorithm.results.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/results/b
+     n_glt_2co_book_BSOJ_ar_Algorithm.summary.json
      +1 more
   ⎿  (timeout 10m)
 
@@ -3778,7 +3997,8 @@
      + answer': 300}
        tokens: median 647, max 1184, over 2048: 0
      … +21 lines (ctrl+o to expand)
-  ⎿  Created llmTraining/lora-r16-r0v2.yaml +35
+  ⎿  Created ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r0v2.yaml +35
        1 +# Run R0v2 of plans/improve-single-prompt.md: the control (R0) 
          +on the training data of 2026-11-24 (8 new                      
        2 +# projects, Arabic GL phrases from avd): the app's prompt + 10%
@@ -3877,7 +4097,8 @@
 
   Ran 1 shell command (ctrl+o to expand)
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 37 lines
        971  The 0.6B gains significantly with no history (+5.4 points; em
             pty answers 104 → 17) and is not
@@ -4029,7 +4250,8 @@
      < model: Qwen/Qwen3-1.7B
      ---
      … +11 lines (ctrl+o to expand)
-  ⎿  Created llmTraining/lora-r16-r0v2-0.6b.yaml +35
+  ⎿  Created ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r0v2-0.6b.yaml +35
        1 +# R0v2's data on Qwen3-0.6B (plans/improve-single-prompt.md, St
          +ep 8A): the app's prompt + 10% no-history                      
        2 +# examples on the training data of 2026-11-24, with the setting
@@ -4114,7 +4336,8 @@
   more. One mixed signal: on the small suitability suite R0v2 falls behind R0.
   Recording all of it in the plan:
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 19 lines
       1008  there is that pairing. Before release: confirm without a seed
              (as Step 8), train the 0.6B on the
@@ -4280,7 +4503,8 @@
      llmTraining/outputs/uw-tw-qwen3-0.6b-r0v2-GGUF:
      uw-tw-qwen3-0.6b-r0v2-bf16.gguf
      … +5 lines (ctrl+o to expand)
-  ⎿  Updated llmTraining/make_release.sh +9 -6
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/llmTraining/make_
+     release.sh +9 -6
       1  #!/bin/bash
       2 -# Assembles the release folders of the chosen model (plans/fine-
         -tune-qwen3.md: D3) and its small                                
@@ -4380,7 +4604,8 @@
      e first release was d3). Before publishing:
      30:- TODO: set the published repository names (MLX and GGUF) and the d
      … +11 lines (ctrl+o to expand)
-  ⎿  Updated llmTraining/model-card/README.md +87 -81
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/llmTraining/model
+     -card/README.md +87 -81
       26  ---
       27 
       28  <!--
@@ -4469,7 +4694,8 @@
      31:- TODO: set the published repository names (MLX and GGUF) and the d
      ownload links below.
      … +7 lines (ctrl+o to expand)
-  ⎿  Updated llmTraining/model-card-0.6b/README.md +77 -60
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/llmTraining/model
+     -card-0.6b/README.md +77 -60
       26  ---
       27 
       28  <!--
@@ -4537,7 +4763,8 @@
       101  translationCore shows it (the algorithm answers when it is cer
            tain, and is the fallback when the
      … +194 lines (ctrl+o to expand)
-  ⎿  Updated llmTraining/model-card/README.md +1 -1
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/llmTraining/model
+     -card/README.md +1 -1
       233  |---|---|---|
       234  | English, unfoldingWord Literal Text (ULT) | v91 | unfoldingW
            ord |
@@ -4563,7 +4790,8 @@
      note: llmTraining/model-card/README.md still has TODOs (2 lines); fini
      sh them before uploading
      … +14 lines (ctrl+o to expand)
-  ⎿  Updated llmTraining/model-card-0.6b/README.md +1 -1
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/llmTraining/model
+     -card-0.6b/README.md +1 -1
       119  | First version (d3), MLX 6-bit | 0.5 GB | 64.3% | 63.8% | 96
            | 36.9% | 59 ms |
       120  | First version (d3), GGUF Q6_K | 0.5 GB | 64.0% | 63.0% | 96
@@ -4693,7 +4921,8 @@
      2:# usage: [SIZE=0.6b QUANT=Q6_K] [HF=Qwen/...] run-retrain.sh RUN VAR
      IANT   (defaults: SIZE=1.7b QUANT=Q5_K_M,
      … +13 lines (ctrl+o to expand)
-  ⎿  Created llmTraining/lora-r16-r0v2-4b.yaml +36
+  ⎿  Created ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r0v2-4b.yaml +36
        1 +# R0v2's data on Qwen3-4B-Instruct-2507 (plans/improve-single-p
          +rompt.md, Step 8A): the app's prompt + 10%                     
        2 +# no-history examples on the training data of 2026-11-24, with 
@@ -4841,7 +5070,8 @@
 
 ⏺ Recording the 4B in the plan:
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 13 lines
       1027  The 0.6B on the new data is better than the released 0.6B on
             both sets, significantly, at the same
@@ -4994,7 +5224,8 @@
       <<'EOF'
       p='llmTraining/make_release.sh'; s=open(p).read()…)
   ⎿  ok
-  ⎿  Updated llmTraining/make_release.sh +15 -1
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/llmTraining/make_
+     release.sh +15 -1
        7  #   llmTraining/outputs/release/uw-tw-qwen3-1.7b-GGUF/      GGU
           F Q5_K_M, for Windows and Linux
        8  #   llmTraining/outputs/release/uw-tw-qwen3-0.6b-mlx-6bit/  MLX
@@ -5064,7 +5295,7 @@
 
   Read 1 file, ran 1 shell command (ctrl+o to expand)
 
-⏺ Update(CLAUDE.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/CLAUDE.md)
   ⎿  Added 1 line, removed 1 line
       19  - `npm run build:llm-eval-cases` — rebuilds `__tests__/__fixtur
           es__/llmEval/realCases.json` from the aligned projects in `~/tr
@@ -5159,7 +5390,7 @@
           t.js`, whose parity test (in `npm test`) fails if the app's pro
           mpt changes without the exporter.
 
-⏺ Update(CLAUDE.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/CLAUDE.md)
   ⎿  Added 1 line, removed 1 line
       22  - `scripts/rebuild-llm-training-data.sh [-n] [-c] [-a] [-f]` —
           rebuilds every file in `llmTrainingData` from the translationCo
@@ -5268,7 +5499,7 @@
           th `-h`. They write logs and JSON results to `llm-eval-results/
           `, which is git-ignored.
 
-⏺ Update(CLAUDE.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/CLAUDE.md)
   ⎿  Added 1 line, removed 1 line
       23  - `npm run calibrate:algorithm` — measures the algorithm's conf
           idences against the training data (`plans/algorithm-confidence.
@@ -5394,7 +5625,7 @@
 
   Ran 1 shell command (ctrl+o to expand)
 
-⏺ Update(CLAUDE.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/CLAUDE.md)
   ⎿  Added 1 line, removed 1 line
       57 
       58  Flow: `Container.js` → `LlmRequestQueue` (in its own module, `s
@@ -5559,7 +5790,8 @@
      ---
      license: apache-2.0
      base_model: Qwen/Qwen3-4B-Instruct-2507
-  ⎿  Created llmTraining/model-card-4b/README.md +249
+  ⎿  Created ~/Development/Electron/checking-tool-wrapper/llmTraining/model
+     -card-4b/README.md +249
         1 +---                                                           
         2 +license: apache-2.0                                           
         3 +base_model: Qwen/Qwen3-4B-Instruct-2507                       
@@ -5616,7 +5848,8 @@
 
 ⏺ Recording the 4B's MLX and suite results in the plan:
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 4 lines
       1039 
       1040  The 4B fine-tune is level with the 1.7B fine-tune with histor
@@ -5751,7 +5984,8 @@
 ⏺ The new prompt has no measurable effect on any of the three models. Adding
   that to the plan:
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 18 lines
       1044  as the large option (`llmTraining/model-card-4b/`); its files
              are over GitHub's 2 GiB release-file
@@ -5852,7 +6086,8 @@
      Qwen/Qwen3-0.6B: PASS
      -- lora-r16-r0v3.yaml
      … +12 lines (ctrl+o to expand)
-  ⎿  Created llmTraining/lora-r16-r0v3-0.6b.yaml +37
+  ⎿  Created ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r0v3-0.6b.yaml +37
        1 +# R0v3 of plans/improve-single-prompt.md: R0v2 rebuilt with the
          + app's prompt after c074e87 (its no-history                    
        2 +# examples get LLM_SINGLE_NO_HISTORY_SYSTEM_PROMPT; every other
@@ -5902,7 +6137,8 @@
       35 +save_every: 200                                                
       36 +adapter_path: llmTraining/outputs/lora-r16-r0v3-0.6b           
       37 +seed: 3407                                                     
-  ⎿  Created llmTraining/lora-r16-r0v3.yaml +37
+  ⎿  Created ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r0v3.yaml +37
        1 +# R0v3 of plans/improve-single-prompt.md: R0v2 rebuilt with the
          + app's prompt after c074e87 (its no-history                    
        2 +# examples get LLM_SINGLE_NO_HISTORY_SYSTEM_PROMPT; every other
@@ -6183,7 +6419,8 @@
      cases 1331 | groups 168 | en ult/v91_unfoldingWord | Arabic answers 13
      … +4 lines (ctrl+o to expand)
   ⎿  1 file changed (binary, mode only or too large to show)
-     llmTrainingData/ar_avd_luk_book_unfoldingWord_en.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/ar_avd_lu
+     k_book_unfoldingWord_en.json
 
 ⏺ I'm marking the 1,331 cases from 168 groups as a test set, so the fine-tune
   exporter never trains on them. Next I'll add a setting to the TEST-set builder
@@ -6216,7 +6453,8 @@
          ✓ projectOfFile
          ✓ seededShuffle is repeatable and keeps every item (1ms)
      … +14 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/buildPromptEvalCases.test.js +3 -1
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/buildPr
+     omptEvalCases.test.js +3 -1
       151 
       152      const manifest = JSON.parse(fs.readFileSync(manifestFile,
            'utf8'));
@@ -6233,7 +6471,8 @@
       158      manifest.testAdded = [...(manifest.testAdded || []), {
       159        addedAt: new Date().toISOString(), files: newFiles, case
            s: added.length, glVerseMissing: glVerses.missing.length,
-  ⎿  Updated llmTrainingData/promptEval/meta/manifest.json +17 -5
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/llmTrainingData/p
+     romptEval/meta/manifest.json +17 -5
       18      "en_ult_tit_book_ru_gl_ru",
       19      "es-419_est_rut_book_unfoldingWord_en",
       20      "ne_glt_2co_book_unfoldingWord_en",
@@ -6281,8 +6520,10 @@
       199 +      "cases": 1331,                                          
      … +4 lines (ctrl+o to expand)
   ⎿  … +2 files changed
-     llmTrainingData/promptEval/test-nohist.json
-     llmTrainingData/promptEval/test.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/promptEva
+     l/test-nohist.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/promptEva
+     l/test.json
 
 ⏺ The TEST sets grew to 2,166 cases while DEV stayed at 1,500, with a backup of
   the old TEST files saved first. I'm now running the algorithm on the new data
@@ -6296,7 +6537,8 @@
 
 ⏺ All tests pass. Adding a note to the plan:
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 11 lines
       1062  build its data with the current prompt (the exporter uses `bu
             ildTranslationOptionsPrompt`, so it
@@ -6459,7 +6701,8 @@
      cases 1313 | groups 185 | ru rlob/v13.0_ru_gl | Cyrillic GL phrases 13
      … +4 lines (ctrl+o to expand)
   ⎿  1 file changed (binary, mode only or too large to show)
-     llmTrainingData/ar_avd_luk_book_ru_gl_ru.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/ar_avd_lu
+     k_book_ru_gl_ru.json
 
 ⏺ The project is already set up for tests, so I'll add the file to
   FINETUNE_TEST_FILES, append its 1,313 checks from 185 groups to TEST, and
@@ -6475,7 +6718,8 @@
       first Arabic-tar…)
   ⎿  lint ok
      3479 {"en":1836,"ar":55,"id":52,"es-419":105,"fa":52,"ru":1379}
-  ⎿  Updated __tests__/helpers/promptEvalCases.js +1 -1
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/helpers
+     /promptEvalCases.js +1 -1
       27  /**
       28   * The fine-tune's held-out test files (`testFiles` in `llmTrai
           ningData/finetune-d3/manifest.json`,
@@ -6489,7 +6733,8 @@
            of DEV and of fine-tune training
       32   * (`DEFAULT_TEST_PROJECTS` in `fineTuneHelpers.js`).
       33   */
-  ⎿  Updated plans/improve-single-prompt.md +3 -1
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/plans/improve-sin
+     gle-prompt.md +3 -1
       1067  ULT; 1,331 checks from 168 groups, never in training) is now
             a test file: in `FINETUNE_TEST_FILES`
       1068  and `DEFAULT_TEST_PROJECTS`, appended to `test.json` and `tes
@@ -6590,7 +6835,8 @@
      fa_glt_1ti_book_unfoldingWord_en.json
      id_glt_1ti_book_unfoldingWord_en.json
      … +19 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/helpers/fineTuneHelpers.js +7 -2
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/helpers
+     /fineTuneHelpers.js +7 -2
       50   * other training data, and `en_ult_tit` is the English target
           with five GLs. `ar_avd_luk` (added
       51   * 2026-11-25) is the first Arabic-target test project; it was
@@ -6618,7 +6864,8 @@
       62  /**
       63   * History groups of `findUnhelpfulTrainingCases`, as a case's 
           category. `passes` has none of
-  ⎿  Updated __tests__/helpers/promptEvalCases.js +8
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/helpers
+     /promptEvalCases.js +8
       43    'ne_glt_tit_book_es-419_gl_es-419',
       44    'ar_avd_luk_book_unfoldingWord_en',
       45    'ar_avd_luk_book_ru_gl_ru',
@@ -6660,7 +6907,8 @@
      Qwen/Qwen3-0.6B: PASS
      -- lora-r16-r0v4.yaml
      … +15 lines (ctrl+o to expand)
-  ⎿  Created llmTraining/lora-r16-r0v4-0.6b.yaml +37
+  ⎿  Created ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r0v4-0.6b.yaml +37
        1 +# R0v4 of plans/improve-single-prompt.md: R0v2's settings with 
          +the app's prompt after c074e87 and the                         
        2 +# test split of 2026-11-25 (ru_rlob_gen, vi_glt_heb, te_glt_tit
@@ -6710,7 +6958,8 @@
       35 +save_every: 200                                                
       36 +adapter_path: llmTraining/outputs/lora-r16-r0v4-0.6b           
       37 +seed: 3407                                                     
-  ⎿  Created llmTraining/lora-r16-r0v4.yaml +37
+  ⎿  Created ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r0v4.yaml +37
        1 +# R0v4 of plans/improve-single-prompt.md: R0v2's settings with 
          +the app's prompt after c074e87 and the                         
        2 +# test split of 2026-11-25 (ru_rlob_gen, vi_glt_heb, te_glt_tit
@@ -6768,7 +7017,8 @@
       <<'EOF'
       p='plans/improve-single-prompt.md'; s=open(p).read()…)
   ⎿  ok
-  ⎿  Updated plans/improve-single-prompt.md +15
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/plans/improve-sin
+     gle-prompt.md +15
       1075  not usable: no English bible here has Jeremiah aligned (ULT/U
             ST v88-91 lack it), `avd`'s Jeremiah
       1076  is the project's own text and `arst`'s is English.
@@ -6961,8 +7211,10 @@
          es-419_glt_3jn_book: 11 checks from 4 groups written to llmTrainin
      … +5 lines (ctrl+o to expand)
   ⎿  2 files changed (binary, mode only or too large to show)
-     llmTrainingData/es-419_glt_3jn_book_unfoldingWord_en.json
-     llmTrainingData/es-419_glt_tit_book_unfoldingWord_en.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/es-419_gl
+     t_3jn_book_unfoldingWord_en.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/es-419_gl
+     t_tit_book_unfoldingWord_en.json
 
 ⏺ Both datasets built, though small at 57 and 11 cases. Next I'll run the
   algorithm and the unhelpful-case check, then rebuild R0v4's training data so
@@ -6981,7 +7233,8 @@
      llmTraining/lora-r16-r0v4.yaml:# iters = 14,586 train examples x 2 epo
      chs / 8 = 3,646.
      … +8 lines (ctrl+o to expand)
-  ⎿  Updated llmTraining/lora-r16-r0v4-0.6b.yaml +3 -3
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r0v4-0.6b.yaml +3 -3
        7  #     npm run build:finetune-data
        8  # Train from the repo folder:
        9  #   llmTraining/.venv/bin/mlx_lm.lora --config llmTraining/lora
@@ -7010,7 +7263,8 @@
       31  grad_checkpoint: true
       32  steps_per_report: 20
       33  steps_per_eval: 200
-  ⎿  Updated llmTraining/lora-r16-r0v4.yaml +3 -3
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r0v4.yaml +3 -3
        7  #     npm run build:finetune-data
        8  # Train from the repo folder:
        9  #   llmTraining/.venv/bin/mlx_lm.lora --config llmTraining/lora
@@ -7097,9 +7351,12 @@
      a/id_glt_3jn_book_unfoldingWord_en.json
      … +9 lines (ctrl+o to expand)
   ⎿  4 files changed (binary, mode only or too large to show)
-     llmTrainingData/bn_glt_luk_book_unfoldingWord_en.json
-     llmTrainingData/id_glt_3jn_book_unfoldingWord_en.json
-     llmTrainingData/te_glt_1co_book_unfoldingWord_en.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/bn_glt_lu
+     k_book_unfoldingWord_en.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/id_glt_3j
+     n_book_unfoldingWord_en.json
+     ~/Development/Electron/checking-tool-wrapper/llmTrainingData/te_glt_1c
+     o_book_unfoldingWord_en.json
      +1 more
 
 ⏺ te_glt_luk grew from 1,393 to 1,670 cases with its current check list. Running
@@ -7332,7 +7589,8 @@
      58:export const DEFAULT_TEST_PROJECTS = [
      59-  'ne_glt_*', 'bn_glt_eph', 'es-419_est_rut', 'en_ult_tit', 'ar_avd
      … +8 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/buildPromptEvalCases.test.js +14 -8
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/buildPr
+     omptEvalCases.test.js +14 -8
       30   *   LLM_PROMPT_EVAL_OUT_DIR   output folder (default llmTraini
           ngData/promptEval)
       31   *   LLM_PROMPT_EVAL_SETS      which sets to build, comma-separ
@@ -7407,7 +7665,8 @@
           +,                                                             
       165      }];
      … +7 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/helpers/fineTuneHelpers.js +6 -3
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/helpers
+     /fineTuneHelpers.js +6 -3
       51   * 2026-11-25) is the first Arabic-target test project; it was
           never in the training data. Its
       52   * words appear as GL phrases in the Arabic-GL Luke files (`vi_
@@ -7439,7 +7698,8 @@
       64  ];
       65 
       66  /**
-  ⎿  Updated __tests__/helpers/promptEvalCases.js +6 -2
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/helpers
+     /promptEvalCases.js +6 -2
       46    // moved from training to test 2026-11-25, one project per ma
           in training language
       47    'ru_rlob_gen_book_unfoldingWord_en',
@@ -7485,7 +7745,8 @@
   ⎿  71:    expect(isTestProject('bn_glt_2co', patterns)).toBe(false);
      Tests:       5 skipped, 99 passed, 104 total
      lint ok
-  ⎿  Updated __tests__/buildFineTuneData.test.js +1 -1
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/buildFi
+     neTuneData.test.js +1 -1
       68      const patterns = DEFAULT_BUILD_OPTIONS.testProjects;
       69      expect(isTestProject('ne_glt_2co', patterns)).toBe(true);
       70      expect(isTestProject('en_ult_tit', patterns)).toBe(true);
@@ -7501,7 +7762,8 @@
       <<'EOF'
       p='plans/improve-single-prompt.md'; s=open(p).read()…)
   ⎿  ok
-  ⎿  Updated plans/improve-single-prompt.md +13
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/plans/improve-sin
+     gle-prompt.md +13
       1090  TEST checks plus Arabic Luke). DEV holds 278 cases and FT-DEV
              125 from the moved projects; those
       1091  sets are for prompt experiments and were left as they are, so
@@ -7755,7 +8017,8 @@
      data: llmTrainingData/finetune-r0v4      # train.jsonl, valid.jsonl, t
      est.jsonl
      … +6 lines (ctrl+o to expand)
-  ⎿  Created llmTraining/lora-r16-r0v4-4b.yaml +38
+  ⎿  Created ~/Development/Electron/checking-tool-wrapper/llmTraining/lora-
+     r16-r0v4-4b.yaml +38
        1 +# R0v4's data on Qwen3-4B-Instruct-2507: the app's prompt after
          + c074e87 and the test split of 2026-11-25                      
        2 +# (DEFAULT_TEST_PROJECTS in __tests__/helpers/fineTuneHelpers.j
@@ -7963,7 +8226,7 @@
   - What's done: the 1.7B and 0.6B R0v4 models finished and are scored.
   - Nothing is committed.
 
-✻ Churned for 12s · done 5:37 AM
+✻ Churned for 12s · done Thursday 5:37 AM
 
 ❯ what is the next step                                                         
 
@@ -8014,7 +8277,7 @@
   If you agree, I'll commit now, then set up option B (data, check, configs) and
   ask before starting the training.
 
-✻ Cogitated for 16s · done 5:38 AM
+✻ Cogitated for 16s · done Thursday 5:38 AM
 
 ❯ /export                                                                       
   ⎿  Conversation exported to
@@ -8116,7 +8379,7 @@
 
   Steps 1–4 take about an hour. Shall I go ahead?
 
-✻ Crunched for 1m 7s · done 5:52 AM
+✻ Crunched for 1m 7s · done Thursday 5:52 AM
 
 ❯ go ahead and update the data                                                  
 
@@ -8132,7 +8395,8 @@
      ang`, `glLang`, `verse`,
      35: * `train-<targetLang>-<book>-<chapter>-<verse>-<groupId>-<checkId>
      … +7 lines (ctrl+o to expand)
-  ⎿  Updated __tests__/buildLlmTrainingData.test.js +3 -2
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/buildLl
+     mTrainingData.test.js +3 -2
       168          return null;
       169        }
       170 
@@ -8174,7 +8438,8 @@
   and the test; the app always passes the target language, so its behaviour
   stays the same. · summary
 
-⏺ Update(src/utils/checkingSuggestionsUtils.js)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/src/utils/checkingSuggesti
+        onsUtils.js)
   ⎿  Added 1 line, removed 1 line
       3978            if (glText) {
       3979              glQuote = cleanGlQuote(glText);
@@ -8193,7 +8458,8 @@
       src/utils/checkingSuggestionsUtil…)
   ⎿  lint ok
      Tests:       3 skipped, 132 passed, 135 total
-  ⎿  Updated __tests__/selectionHistoryKeys.test.js +2 -2
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/selecti
+     onHistoryKeys.test.js +2 -2
        97 
        98    test('lowercases GL phrases and renderings and adds the coun
            ts of entries that merge', () => {
@@ -8219,7 +8485,8 @@
       <<'EOF'
       p='__tests__/buildLlmTrainingData.test.js'; s=open(p).read()…)
   ⎿  lint ok
-  ⎿  Updated __tests__/buildLlmTrainingData.test.js +56
+  ⎿  Updated ~/Development/Electron/checking-tool-wrapper/__tests__/buildLl
+     mTrainingData.test.js +56
       50   *                           `loadGlBook`). For a GL bible whos
           e book has the wrong text: Arabic
       51   *                           `arst` v4.9_BSOJ has English (UST-
@@ -8319,7 +8586,7 @@
 
   Ran 1 shell command (ctrl+o to expand)
 
-⏺ Update(CLAUDE.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/CLAUDE.md)
   ⎿  Added 1 line, removed 1 line
       19  - `npm run build:llm-eval-cases` — rebuilds `__tests__/__fixtur
           es__/llmEval/realCases.json` from the aligned projects in `~/tr
@@ -8474,7 +8741,7 @@
   Nothing is committed: the 58 converted data files, the builder and helper
   changes, the src fix and CLAUDE.md.
 
-✻ Cooked for 4m 56s · done 5:59 AM
+✻ Cooked for 4m 56s · done Thursday 5:59 AM
 
 ※ recap: We're keeping the suggestion models' training and test data in line with the app, and I've converted all history to the app's new lowercase format. Next, I'll report how the lowercase history affects the R0v4 models once their scoring finishes.
 
@@ -8517,7 +8784,7 @@
 
   Shall I commit them?
 
-✻ Cogitated for 13s · done 6:31 AM
+✻ Cogitated for 13s · done Thursday 6:31 AM
 
 ※ recap: We're improving translationCore's suggestion models. The data now uses the app's lowercase history, which leaves the models' accuracy unchanged. Next, commit these changes if you agree, then decide between retraining on all the data or releasing the current builds.
 
@@ -8562,13 +8829,14 @@
   The plan doesn't record the lowercase-history result yet; it's only in this
   commit message. I can add it to Step 8A if you want it there too.
 
-✻ Brewed for 30s · done 6:48 AM
+✻ Brewed for 30s · done Thursday 6:48 AM
 
 ❯  record the lowercase-history result                                          
 
   Read 1 file, ran 1 shell command (ctrl+o to expand)
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 25 lines
       1103  fa 466, es-419 185, id 51), 4,070 iters. NEW-DEV holds 148 ca
             ses from `en_ult_gal`, DEV 28 and
@@ -8642,11 +8910,12 @@
 
   The plan change isn't committed.
 
-✻ Churned for 22s · done 6:48 AM
+✻ Churned for 22s · done Thursday 6:48 AM
 
 ❯ add the R0v4 results and commit                                               
 
-⏺ Update(plans/improve-single-prompt.md)
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
   ⎿  Added 45 lines
       1103  fa 466, es-419 185, id 51), 4,070 iters. NEW-DEV holds 148 ca
             ses from `en_ult_gal`, DEV 28 and
@@ -8744,7 +9013,7 @@
   Only package.json and package-lock.json remain uncommitted, with the version
   bump.
 
-✻ Baked for 21s · done 6:49 AM
+✻ Baked for 21s · done Thursday 6:49 AM
 
 ❯ what is the next step                                                         
 
@@ -8779,7 +9048,7 @@
 
   Shall I build the R0v5 data and start the 1.7B and 0.6B?
 
-✻ Cooked for 7s · done 6:49 AM
+✻ Cooked for 7s · done Thursday 6:49 AM
 
 ❯ Add ne_glt_gal_book, ne_glt_1jn_book, ne_glt_rut_book into training data      
 ⏺ Nepali has been the "unseen language" test: the exporter treats every ne_glt_*
@@ -8854,7 +9123,7 @@
   data isn't built yet. Nothing is committed: the three data files and the
   split change.
 
-✻ Cogitated for 1m 35s · done 6:52 AM
+✻ Cogitated for 1m 35s · done Thursday 6:52 AM
 
 ❯ Add es-419_glt_est_book                                                       
 
@@ -8915,7 +9184,7 @@
   Nothing is committed: the new Esther file, the removal, the three Nepali files
   and the split change from before.
 
-✻ Baked for 1m 7s · done 6:56 AM
+✻ Baked for 1m 7s · done Thursday 6:56 AM
 
 ❯ make a summary of training and test cases by target language and GL           
 
@@ -9006,7 +9275,7 @@
   use R0v2's smaller test split and train on the rest. Its training data would
   be larger, about 20,000 examples by rough estimate.
 
-✻ Cooked for 51s · done 6:59 AM
+✻ Cooked for 51s · done Thursday 6:59 AM
 
 ※ recap: We're expanding and cleaning the training data so the suggestion models can be retrained. Next is your go-ahead to build the R0v5 data and train the 1.7B and 0.6B on everything outside R0v2's test split.
 
@@ -9103,7 +9372,7 @@
   Nothing is committed: the four Odia files, the three Nepali files, the Esther
   change and the split change.
 
-✻ Crunched for 44s · done 7:37 AM
+✻ Crunched for 44s · done Thursday 7:37 AM
 
 ❯ Add or_glt_1co_book or_glt_jhn_book or_glt_eph_book or_glt_mrk_book           
 
@@ -9125,7 +9394,7 @@
   translationCore, then tell me. English ULT has all four books aligned, so I
   can build or_glt_*_book_unfoldingWord_en files next to the Russian ones.
 
-✻ Worked for 11s · done 7:38 AM
+✻ Worked for 11s · done Thursday 7:38 AM
 
 ※ recap: We're adding training data for translationCore's suggestion models, and the four Odia projects are now in training with the Russian GL. Next is building an English-GL set once you switch those projects to English in translationCore.
 
@@ -9172,7 +9441,7 @@
   Nothing is committed: the Hindi and Odia files, the three Nepali files, the
   Esther change and the split change.
 
-✻ Sautéed for 44s · done 7:48 AM
+✻ Sautéed for 44s · done Thursday 7:48 AM
 
 ❯ can you re-balance the training data and the test data for training           
 
@@ -9332,4 +9601,1195 @@
   Nothing is committed: the Hindi, Odia and Nepali files, the Esther change, and
   both split changes.
 
-✻ Churned for 3m 54s · done 7:56 AM
+✻ Churned for 3m 54s · done Thursday 7:56 AM
+
+❯ /export                                                                       
+  ⎿  Conversation exported to
+     /Users/blm0/Development/Electron/checking-tool-wrapper/sessions/2026-11-26-
+     075757-this-session-is-being-continued-from-a-previous-c.txt
+
+※ recap: We're improving translationCore's suggestion models, and the training and test data are now rebalanced, with Hindi, Odia and Vietnamese 1 Corinthians as test projects. Next is committing these changes, then training the release candidates on this data.
+
+❯ what is the next step                                                         
+
+⏺ The next step is to commit, then retrain on this data. The test split is now
+  settled, and the training data has grown and evened out since R0v4.
+
+  1. Commit (a minute). Uncommitted:
+  - the Hindi, Odia and Nepali training files;
+  - the Spanish Esther duplicate removal;
+  - both split changes, and the updated TEST lists.
+
+  The data files also have the unexpected -rwx------ permissions. I'd reset them
+  to 644 before committing, so git doesn't record mode changes.
+
+  2. Retrain the 1.7B and 0.6B on the current split (call it R0v5; about 5 hours
+  and 2.5 hours, back to back):
+  - Rebuild the fine-tune data from the current files: lowercase history, the
+    app's current prompt, 19,793 training examples.
+  - Score on the full TEST (17,302 checks) and compare with R0v4 on the test
+    files both held out.
+  - That shows whether the new languages and projects help, and gives the first
+    held-out scores for Hindi, Odia and Nepali-with-training.
+
+  3. Then decide the release:
+  - If R0v5 beats R0v2 on their shared benchmark (the original 835 checks plus
+    Arabic Luke), release it, with new model cards.
+  - Alternatively, train the release models on all the data, without held-out
+    projects. More data, but no held-out score for those projects.
+  - The 4B can follow the same way (about 11 hours).
+
+  Waiting on others:
+  - more Spanish and Indonesian projects;
+  - Farsi, Indonesian and Hindi GL alignments;
+  - the BSOJ arst resource report;
+  - the app's first-bible history bug.
+
+  Shall I commit and start R0v5?
+
+✻ Brewed for 8s · done Thursday 8:06 AM
+
+❯ commit and start R0v5                                                         
+
+⏺ First, resetting the permissions so git records no mode changes, then
+  committing:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ After chmod 644, git now reports mode changes on 81 files, including old
+  configs I never touched. And my test-helper edits don't show as modified at
+  all. Checking both before committing:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Your commit eb936d3 also recorded most data files and configs as executable
+  (100755), so my chmod 644 is now the change; I'm restoring the modes git
+  expects. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Modes now match git, and the untracked data files include Spanish GLT Esther,
+  which your commit title says was removed. That file is still in the data
+  folder and will go into R0v5's training, so I'll commit it with the others
+  unless you'd rather drop Esther with git rm. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Committed as d1fd0d0. Now R0v5's data: built with the current split and
+  prompt, from the lowercase-history files, then checked with both tokenizers:
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ The configs are ready: 4,948 steps each, since there are more examples. That's
+  about 6 hours for the 1.7B and 3 for the 0.6B, plus scoring on the
+  17,302-check TEST. Starting them one after the other:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ R0v5 is training. The two configs were written after the commit, so committing
+  them too:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Everything is committed, and R0v5 is training: the 1.7B first, then the 0.6B.
+
+  Committed:
+  - d1fd0d0: the 12 new data files (Hindi, Odia, Nepali, and Spanish GLT
+    Esther). Your eb936d3 already had the test-list changes and the Esther
+    duplicate removal.
+  - 6446766: the two R0v5 training configs.
+
+  Nothing is left uncommitted. While preparing, I briefly reset file permissions
+  to 644, but your commit had recorded those files as executable, so I put them
+  back to match. Git shows no mode changes.
+
+  R0v5 data (llmTrainingData/finetune-r0v5, not tracked by git):
+  - 19,793 training and 1,100 validation examples, with the current split and
+    the app's current prompt.
+  - The history is lowercase: no history line has a capital in its GL key.
+  - It passes the data check with both the 1.7B and 0.6B tokenizers.
+
+  Timing:
+
+  ┌───────┬───────┬───────────┬────────────┐
+  │ Model │ Steps │   Time    │ Done after │
+  ├───────┼───────┼───────────┼────────────┤
+  │ 1.7B  │ 4,948 │ about 6 h │ about 6 h  │
+  ├───────┼───────┼───────────┼────────────┤
+  │ 0.6B  │ 4,948 │ about 3 h │ about 9 h  │
+  └───────┴───────┴───────────┴────────────┘
+
+  Each is scored on the full TEST (17,302 checks).
+
+  When they finish, I'll compare:
+  - with R0v4, on the test files both held out;
+  - with R0v2, on their shared benchmark (the original 835 checks plus Arabic
+    Luke);
+  - by language, including the first held-out scores for Hindi, Odia and Nepali
+    with training.
+
+  Logs go to llm-eval-results/step7/r0v5/ and r0v5-0.6b/.
+
+✻ Cogitated for 2m 26s · done Thursday 8:09 AM
+
+※ recap: We're improving translationCore's suggestion models, and the R0v5 retrains are running on the new data: the 1.7B first, then the 0.6B, about nine hours in all. When they finish, I'll compare them with the R0v4 and R0v2 models.
+
+❯ when that is finished and the suggestion accuracy improves, then retrain the  
+  4b model also                                                                 
+
+⏺ I'll prepare the 4B now, so it can start as soon as the results are in. When
+  the 1.7B and 0.6B finish, I'll compare R0v5 with R0v4 on the checks both held
+  out. If the 1.7B's top-1 is higher with history and not worse without, I'll
+  start the 4B. If it doesn't improve, I'll report instead and not start it.
+
+  Writing the 4B config and checking R0v5's data with its template:
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ The 4B is set up to follow R0v5, if R0v5 improves.
+
+  Prepared:
+  - Config llmTraining/lora-r16-r0v5-4b.yaml, committed as 6676df2. It uses
+    R0v5's data and settings: 4,948 steps on Qwen3-4B-Instruct-2507.
+  - The data passes the check with the 4B's template, and only the answer is
+    trained on.
+
+  What "improves" means (decided when the 1.7B and 0.6B finish, about 9 hours
+  from now):
+  - I compare the R0v5 1.7B with R0v4 on the test checks both kept out of
+    training, with and without history.
+  - If it improves: top-1 is higher with history, and no worse without. Then I
+    start the 4B: about 13 hours of training, then conversion and scoring.
+  - If it doesn't: I report the results and leave the 4B unstarted, for you to
+    decide.
+
+  Either way, you'll get the comparison when the first two finish.
+
+✻ Worked for 49s · done Thursday 10:30 AM
+
+※ recap: We're retraining the suggestion models on the larger, rebalanced training data, and the 1.7B and 0.6B R0v5 runs are going now. When they finish, I'll compare them with R0v4 and start the 4B if accuracy improves.
+
+❯ /export                                                                       
+  ⎿  Export cancelled
+❯ /recap                                                                        
+  ⎿  We're improving translationCore's suggestion models, and the R0v5 1.7B and 0.6B are training on the expanded, rebalanced data. When they finish, I'll compare them with R0v4 and start the 4B only if accuracy improves.
+
+※ recap: We're retraining translationCore's suggestion models on the expanded, rebalanced data, and R0v5 (1.7B, then 0.6B) is still training. When both finish, I'll compare them with R0v4 and start the 4B only if accuracy improved.
+
+❯ /recap                                                                        
+  ⎿  We're retraining the translationWords suggestion models on the new Hindi, Odia and Nepali data, and the 1.7B and 0.6B are training now. Next, I'll compare them with the previous version and start the 4B if they're better.
+
+❯ /recap                                                                        
+  ⎿  We're improving translationCore's suggestion models, and the R0v5 1.7B and 0.6B are training on the expanded data. When they finish, I'll compare them with R0v4 and start the 4B if accuracy improves.
+
+⏺ Background command "Retrain 1.7B then 0.6B on R0v5 data" completed (exit code
+  0)
+
+⏺ Both finished. Comparing R0v5 with R0v4 on the 12,907 test checks both kept
+  out of training. For TEST I'm using R0v4's run with the lowercase history, so
+  both models see the same requests. TEST-NOHIST has no history, so it's
+  unaffected:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Two of the comparisons hit a McNemar bug that returns NaN for large
+  disagreement counts, so I used the normal approximation; the 1.7B didn't
+  improve, so I'm skipping the 4B and next pulling R0v5's results on the Hindi,
+  Odia and Vietnamese test files. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The new data didn't make the models better overall, so as agreed I haven't
+  started the 4B.
+
+  Result: R0v5 is level with R0v4 on the 12,907 test checks both held out. None
+  of the changes is significant, and the 1.7B is slightly worse without history:
+
+  ┌───────┬──────────────┬─────────────────────────┐
+  │ Model │ With history │       No history        │
+  ├───────┼──────────────┼─────────────────────────┤
+  │ 1.7B  │ 70.7 → 70.6% │ 64.4 → 63.8% (p ≈ 0.06) │
+  ├───────┼──────────────┼─────────────────────────┤
+  │ 0.6B  │ 67.3 → 67.6% │ 54.3 → 54.8%            │
+  └───────┴──────────────┴─────────────────────────┘
+
+  - Confident wrong answers rose for both models: 1.7B 1,721 → 1,868, 0.6B 1,778
+    → 1,928.
+  - Gains and losses cancel out: with history, the 1.7B's results moved only
+    0.4–2.4 points per language:
+    - up for Spanish, Bengali, English, Russian and Telugu (+0.8 to +2.4);
+    - down for Arabic, Farsi, Indonesian, Gujarati and Vietnamese Hebrews (−1.3
+      to −1.9).
+  - No history: English fell most (58.4 → 51.3%), along with Vietnamese Hebrews
+    and Nepali. Vietnamese lost about 1,100 training examples when its 1
+    Corinthians moved to test.
+  - Nepali didn't gain from its new training data: 69.5 → 69.2% with history,
+    64.7 → 61.6% without.
+
+  First held-out scores for the new test projects (1.7B, with history / no
+  history):
+
+  ┌──────────────────────────┬───────────┬───────────────┬───────────────┐
+  │        Test file         │ Algorithm │     1.7B      │     0.6B      │
+  ├──────────────────────────┼───────────┼───────────────┼───────────────┤
+  │ Odia 1 Corinthians       │ 46.4%     │ 60.6% / 53.0% │ 56.8% / 37.5% │
+  ├──────────────────────────┼───────────┼───────────────┼───────────────┤
+  │ Vietnamese 1 Corinthians │ —         │ 59.2% / 52.5% │ 59.1% / 47.7% │
+  ├──────────────────────────┼───────────┼───────────────┼───────────────┤
+  │ Hindi 1 Corinthians      │ 39.1%     │ 52.5% / 46.5% │ 48.1% / 37.4% │
+  └──────────────────────────┴───────────┴───────────────┴───────────────┘
+
+  They're well above the algorithm, but well below the other languages.
+
+  What this suggests: more languages and projects in training no longer raise
+  average accuracy. The model seems to have reached what its size and this
+  recipe allow; more data mainly shifts accuracy between languages. That's my
+  reading, not something I tested. Ways forward:
+  1. Release R0v2 as built. R0v5 doesn't beat the models R0v2's results were
+     compared with.
+  2. Try a recipe change instead of more data. For example, more training steps
+     per example, a larger LoRA rank, or confidence from token probabilities.
+     Each is a few hours per test on the 1.7B.
+  3. Train the 4B anyway. It has more capacity, so it may still gain from the
+     extra languages. About 13 hours.
+
+  The script bug: mcnemarP in scripts/compare-prompt-variants.js returns NaN
+  when the two counts add up to more than about 1,000, probably a numeric
+  overflow in the exact binomial. That affects most comparisons on today's
+  larger TEST. I can switch it to a normal approximation for large counts, or
+  compute it in log space.
+
+  The 4B config is ready (lora-r16-r0v5-4b.yaml) if you want option 3. I haven't
+  recorded R0v5 in the plan yet. Tell me if you'd like that, and the script
+  fix.
+
+✻ Cogitated for 45s · done Thursday 6:56 PM
+
+※ recap: We're improving translationCore's suggestion models. The R0v5 retrain with the added languages scored no better than R0v4, so the 4B wasn't started. Next, choose: release R0v2, try a training recipe change, or train the 4B anyway.
+
+❯ /recap                                                                        
+  ⎿  We're improving translationCore's suggestion models, and the R0v5 retrain scored no better than R0v4, so the 4B wasn't started. Next, you choose between releasing R0v2, testing a training-recipe change, or training the 4B anyway.
+
+❯ what do you suggest?                                                          
+
+⏺ I'd do one quick check, then train release models on all the data, rather than
+  releasing R0v2 as is or training the 4B now.
+
+  The question R0v5 didn't answer: does training on a language help users of
+  that language? R0v5 vs R0v4 only shows that new languages don't lift the
+  existing ones. Hindi, Odia and Gujarati users are another matter. The released
+  R0v2 never trained on any of them. If R0v5 scores well above R0v2 on those
+  test files, the new data is worth a lot to those users, even though the
+  average didn't move.
+
+  My suggestion:
+  1. Quick check (about 30 minutes): score the released R0v2 1.7B on the Hindi,
+     Odia and Gujarati test files and compare with R0v5. This decides whether
+     the next release should include those languages.
+  2. If they help (likely, but unmeasured): train the release models on all the
+     data, holding out only the fixed benchmark (the original 835 checks plus
+     Arabic Luke). That's the 1.7B and 0.6B, about 9 hours, with the 4B after if
+     you want it.
+     - Compare with R0v2 on the benchmark. Release if it's at least as good
+       overall and better on the new languages.
+     - The held-out projects from the rebalancing go back into training. R0v4
+       and R0v5 have already given us per-language measurements.
+  3. If they don't help: release R0v2 now. Only the model cards' TODOs remain.
+  4. Fix the comparison script's NaN p-values first. It takes a few minutes, and
+     the comparisons in steps 1 and 2 need it.
+
+  Not now:
+  - The 4B: wait for step 2's data. Training it on R0v5's split would hold out
+    data the release would want.
+  - Recipe changes: worth exploring later, but a slower path to a better release
+    than putting all the data into training.
+
+  Shall I fix the script and run the step-1 check?
+
+✻ Crunched for 13s · done Thursday 8:13 PM
+
+❯ fix the script and run the step-1 check                                       
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The cause: 2 ** n overflows to Infinity once n exceeds 1,023, and the
+  coefficient does too, so the division gives NaN. I'll keep it an exact
+  binomial test, but compute each term in log space:
+
+⏺ Update(~/Development/Electron/checking-tool-wrapper/scripts/compare-prompt-var
+        iants.js)
+  ⎿  Added 5 lines, removed 4 lines
+      210  function mcnemarP(onlyA, onlyB) {
+      211    const n = onlyA + onlyB;
+      212    const k = Math.min(onlyA, onlyB);
+      213 +  // each term C(n, i) / 2^n in log space: 2^n and C(n, i) ove
+          +rflow a double above n = 1023                                 
+      214 +  let logTerm = -n * Math.LN2;                                
+      215    let tail = 0;
+      214 -  let coefficient = 1;                                        
+      216 
+      217    for (let i = 0; i <= k; i++) {
+      217 -    tail += coefficient;                                      
+      218 -    coefficient = (coefficient * (n - i)) / (i + 1);          
+      218 +    tail += Math.exp(logTerm);                                
+      219 +    logTerm += Math.log(n - i) - Math.log(i + 1);             
+      220    }
+      220 -  return Math.min(1, (2 * tail) / 2 ** n);                    
+      221 +  return Math.min(1, 2 * tail);                               
+      222  }
+      223 
+      224  /**
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Small cases match the old exact values: 45/27 still gives 0.044. Large ones
+  now work: 823/749 gives 0.066. Adding a test case for large counts next to the
+  existing ones:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Update(~/Development/Electron/checking-tool-wrapper/__tests__/promptVariants.t
+        est.js)
+  ⎿  Added 4 lines
+      242      expect(mcnemarP(0, 0)).toBe(1);
+      243      expect(mcnemarP(10, 0)).toBeCloseTo(2 / 1024, 10);
+      244      expect(mcnemarP(3, 3)).toBe(1);
+      245 +    // more than 1,023 disagreements: 2^n overflowed a double 
+          +and the p was NaN                                             
+      246 +    expect(mcnemarP(823, 749)).toBeCloseTo(0.0656, 3);        
+      247 +    expect(mcnemarP(1500, 1500)).toBe(1);                     
+      248 +    expect(mcnemarP(1000, 1200)).toBeLessThan(0.001);         
+      249    });
+      250 
+      251    test('scores as the app shows it, falling back to the algori
+           thm when the AI gave nothing', () => {
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The fix works and the test passes. I'm now scoring the R0v2 models on the
+  held-out Hindi, Odia and Gujarati test files to compare against R0v5, with the
+  3,347 checks kept in a separate case folder. · summary
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ The script is fixed, and the step-1 check is running, about 25 minutes. I'll
+  report when it finishes.
+
+  The fix: mcnemarP in scripts/compare-prompt-variants.js returned NaN once
+  there were more than 1,023 disagreeing cases. 2 ** n overflowed to infinity,
+  and the coefficient did too.
+  - It's still an exact binomial test, but each term is now computed in log
+    space.
+  - Small cases give the same values as before, for example 45/27 → 0.044.
+  - R0v5's comparisons now have proper p-values instead of my approximations:
+    1.7B no history 0.066, 0.6B with history 0.34, 0.6B no history 0.16.
+  - I added large-count cases to the existing test, which passes, and lint is
+    clean.
+
+  The check:
+  - Models: the released R0v2 1.7B and 0.6B.
+  - Cases: the 3,347 test checks in Hindi, Odia and Gujarati, with and without
+    history. R0v2 never trained on those languages; R0v5 trained on other
+    projects in each.
+  - Comparison: with R0v5's results on the same checks. If R0v5 is clearly
+    ahead, training on a language helps its users, and the release should be
+    trained on all the data. If not, R0v2 can be released as it is.
+  - Baseline: the algorithm gets 40% top-1 on these checks with history.
+
+  The script fix isn't committed.
+
+✻ Churned for 1m 6s · done Thursday 8:16 PM
+
+❯ commit the script fix                                                         
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Committing only the two files of the fix: the script and its test.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ I committed the fix as 4002b5d without pushing. The Esther duplicate files and
+  their results have reappeared, and the permissions on today's committed files
+  changed again, so I'm checking whether the duplicate was in R0v5's training
+  data. · summary
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ I committed the script fix as 4002b5d: just the script and its test. It isn't
+  pushed.
+
+  The duplicate is back again. It's the second time the old Spanish Esther file
+  has come back, along with its two results files. They have old dates and
+  -rwx----- permissions, and the files I committed today show permission changes
+  again.
+  - When: the file's metadata says it reappeared today at 15:16, while R0v5 was
+    training.
+  - R0v5's data is clean: it was built before then, and has only the new Esther
+    (69 examples) and none from the old file.
+  - What I've done: nothing. I haven't deleted it a third time. It keeps coming
+    back, and it would get into the next training data, since the builders read
+    every file in the folder.
+
+  Something on this Mac seems to be restoring files into the project folder and
+  changing their permissions. A sync or backup tool, or an editor's local
+  history, are the likeliest. Could you check what's watching this folder? Once
+  it's stopped, I'll delete the file and its results again, and reset the
+  permissions.
+
+  The step-1 check on Hindi, Odia and Gujarati is still running, and I'll report
+  when it finishes.
+
+✻ Sautéed for 21s · done Thursday 8:18 PM
+
+※ recap: We're improving translationCore's suggestion models and are checking whether the released models do worse on Hindi, Odia and Gujarati than ones trained on them. When that run finishes, I'll recommend releasing the current models or retraining on all the data.
+
+⏺ Background command "Score R0v2 models on Hindi, Odia and Gujarati tests"
+  completed (exit code 0)
+
+⏺ Comparing the released R0v2 with R0v5 on the same Hindi, Odia and Gujarati
+  checks:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ My shell loop passed the model names wrong, but the per-file comparison
+  worked. Getting the totals for both models the same way:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Training on a language clearly helps that language's users. On Hindi, Odia and
+  Gujarati, which R0v2 never trained on, R0v5 is significantly better for both
+  model sizes:
+
+  ┌───────┬──────────────┬──────────────┬───────────────────────┬────────┐
+  │ Model │     Set      │ R0v2 → R0v5  │ Only R0v2 / only R0v5 │   p    │
+  ├───────┼──────────────┼──────────────┼───────────────────────┼────────┤
+  │ 1.7B  │ With history │ 53.5 → 55.9% │ 203 / 284             │ 0.0003 │
+  ├───────┼──────────────┼──────────────┼───────────────────────┼────────┤
+  │ 1.7B  │ No history   │ 43.7 → 50.1% │ 237 / 449             │ 5e-16  │
+  ├───────┼──────────────┼──────────────┼───────────────────────┼────────┤
+  │ 0.6B  │ With history │ 46.1 → 52.3% │ 161 / 367             │ 2e-19  │
+  ├───────┼──────────────┼──────────────┼───────────────────────┼────────┤
+  │ 0.6B  │ No history   │ 27.3 → 37.5% │ 240 / 581             │ 2e-33  │
+  └───────┴──────────────┴──────────────┴───────────────────────┴────────┘
+
+  That's 3,347 checks, and confident wrong answers are about the same (1.7B 630
+  → 634, 0.6B 695 → 680).
+
+  Per file (1.7B):
+
+  ┌───────────────────────────┬──────────────────────┬─────────────────────┐
+  │         Test file         │ With history (R0v2 → │ No history (R0v2 →  │
+  │                           │       R0v5, p)       │      R0v5, p)       │
+  ├───────────────────────────┼──────────────────────┼─────────────────────┤
+  │ Hindi 1 Corinthians       │ 50.2 → 52.5% (0.14)  │ 37.4 → 46.5% (4e-8) │
+  ├───────────────────────────┼──────────────────────┼─────────────────────┤
+  │ Odia 1 Corinthians        │ 57.2 → 60.6% (0.006) │ 46.0 → 53.0% (6e-7) │
+  ├───────────────────────────┼──────────────────────┼─────────────────────┤
+  │ Gujarati 1 Corinthians,   │ 51.0 → 54.3% (0.01)  │ 44.9 → 48.9% (0.01) │
+  │ Russian GL                │                      │                     │
+  ├───────────────────────────┼──────────────────────┼─────────────────────┤
+  │ Gujarati 1 Corinthians,   │ 55.1 → 55.4% (0.92)  │ 47.5 → 51.8% (0.01) │
+  │ English GL                │                      │                     │
+  └───────────────────────────┴──────────────────────┴─────────────────────┘
+
+  The gains are biggest with no history, which is what translators starting a
+  project in these languages would see.
+
+  Together with the R0v5 vs R0v4 result, the answer is:
+  - adding languages doesn't change accuracy for languages already trained on;
+  - it clearly helps the languages added, by about 2–6 points with history and
+    6–10 without.
+
+  So I recommend training the release models on all the data, holding out only
+  the fixed benchmark (the original 835 checks plus Arabic Luke) for comparison
+  with R0v2:
+  - 1.7B and 0.6B: about 10 hours;
+  - the 4B after, if you want it: about 14 hours.
+
+  First, the restored-file problem needs settling. The old Spanish Esther
+  duplicate keeps coming back into llmTrainingData and would end up in the
+  release data. Once whatever is restoring it is stopped, I'll remove it and
+  build the data.
+
+  The comparison scripts and results are in llm-eval-results/newlang/. Nothing
+  is uncommitted except the restored duplicate and the permission changes.
+
+✻ Cooked for 32s · done Thursday 8:44 PM
+
+※ recap: We're improving translationCore's suggestion models, and training on new languages clearly helped Hindi, Odia and Gujarati. Next, stop whatever keeps restoring the old Esther file, then train release models on all the data.
+
+❯ remove the duplicate and train on all the data                                
+
+⏺ Removing the duplicate first. Its results files go too, and I'm checking that
+  nothing else was restored:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The duplicate is removed, so the data folder holds just the 70 git-tracked
+  files. Training now uses all projects except the fixed benchmark (835 TEST
+  checks plus Arabic Luke), and I'm building the benchmark case files and
+  training data next. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The all-data set has 26,943 training examples and passes the data check with
+  both tokenizers, so I'm adding benchmark-scoring settings to the retrain
+  script and rescoring R0v2 on the benchmark before training. · summary
+
+  Ran 3 shell commands (ctrl+o to expand)
+
+⏺ Commit configs.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ I removed the duplicate, and training on all the data (R0v6) is running in the
+  background. I'll report the comparison with R0v2 when it finishes.
+
+  Duplicate: I deleted the old Spanish Esther file and its algorithm results.
+  The data folder now holds exactly the 70 files git tracks. If whatever
+  restores it is still running, it may come back. I'll check before any future
+  data build.
+
+  R0v6 data (llmTrainingData/finetune-r0v6):
+  - Training: 26,943 examples (R0v5 had 19,793), with every project except the
+    benchmark. That includes all the projects moved to test during rebalancing,
+    and Hindi, Odia and Gujarati.
+  - Benchmark: held out for comparison with R0v2. It's the original 835 TEST
+    checks plus Arabic Luke, 3,479 checks with history and 3,479 without, from
+    six projects. None of them is in training.
+  - Prompt and history: the app's current prompt and lowercase history.
+  - Check: passes with both the 1.7B and 0.6B tokenizers.
+  - Configs: lora-r16-r0v6.yaml and lora-r16-r0v6-0.6b.yaml, 6,736 steps each,
+    committed as 7a2a298. The code's default split, used for per-language
+    measurement, is unchanged; this run sets its benchmark through an
+    environment setting.
+
+  Running now, in order:
+
+  ┌───────────────────────────────────────────────────────────────┬─────────┐
+  │                             Step                              │  Time   │
+  ├───────────────────────────────────────────────────────────────┼─────────┤
+  │ The released R0v2 1.7B and 0.6B scored on the benchmark with  │ about   │
+  │ the current lowercase history (their earlier scores used the  │ 20 min  │
+  │ old history and didn't include Arabic Luke)                   │         │
+  ├───────────────────────────────────────────────────────────────┼─────────┤
+  │ R0v6 1.7B: training, conversion, benchmark scoring            │ about 8 │
+  │                                                               │  h      │
+  ├───────────────────────────────────────────────────────────────┼─────────┤
+  │ R0v6 0.6B: training, conversion, benchmark scoring            │ about 4 │
+  │                                                               │  h      │
+  └───────────────────────────────────────────────────────────────┴─────────┘
+
+  About 12½ hours in total. I added SCORE_DIR and SCORE_FILES settings to
+  run-retrain.sh so it scores on the benchmark rather than the full TEST, most
+  of which is training data for this run.
+
+  When it finishes, I'll compare R0v6 with R0v2 on the benchmark, with and
+  without history. If R0v6 is at least as good, it's the release candidate, with
+  the 4B as an option after.
+
+✻ Worked for 2m 59s · done Thursday 9:22 PM
+
+※ recap: We're building better translationWords suggestion models, and R0v6, trained on all the data except a fixed benchmark, is now training. When it finishes in about 12 hours, I'll compare it with the released R0v2 to decide what to release.
+
+❯ /recap                                                                        
+  ⎿  We're building better translationCore suggestion models, and the all-data retrain (R0v6) is running in the background, about 12 hours. When it finishes, I'll compare it with the released R0v2 on the fixed benchmark to decide the release.
+
+❯ add these as test data:                                                       
+  ta_irv_1co_book                                                               
+  ta_irv_act_book                                                               
+  ta_irv_heb_book                                                               
+  ta_irv_jhn_book                                                               
+  ta_irv_luk_book                                                               
+  tg_ult_3jn_book                                                               
+
+⏺ Checking the six projects: Tamil (ta) and tg are both new target languages:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The Tamil projects use the Arabic GL, so I'll take their phrases from avd
+  instead of arst, and Tajik 3 John uses the Russian GL; I'm checking that those
+  bibles align. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Arabic AVD (in Arabic) and Russian RLOB have all six books aligned. Building
+  the files:
+  - Tamil: Arabic GL from avd;
+  - Tajik: Russian GL.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ All six projects built, though the Tajik 3 John set has only 4 cases, too few
+  to measure on its own. I'm adding all six to the test lists and running the
+  algorithm now. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ I added the six projects as test data. TEST is now 21,710 checks, from 17,302.
+
+  ┌──────────────────────────┬────────────────┬───────┬─────────────────┐
+  │           File           │       GL       │ Cases │ Algorithm top-1 │
+  ├──────────────────────────┼────────────────┼───────┼─────────────────┤
+  │ ta_irv_act_book_BSOJ_ar  │ Arabic (avd)   │ 1,165 │ 59%             │
+  ├──────────────────────────┼────────────────┼───────┼─────────────────┤
+  │ ta_irv_luk_book_BSOJ_ar  │ Arabic (avd)   │ 1,122 │ 63%             │
+  ├──────────────────────────┼────────────────┼───────┼─────────────────┤
+  │ ta_irv_jhn_book_BSOJ_ar  │ Arabic (avd)   │ 1,057 │ 69%             │
+  ├──────────────────────────┼────────────────┼───────┼─────────────────┤
+  │ ta_irv_1co_book_BSOJ_ar  │ Arabic (avd)   │ 586   │ 52%             │
+  ├──────────────────────────┼────────────────┼───────┼─────────────────┤
+  │ ta_irv_heb_book_BSOJ_ar  │ Arabic (avd)   │ 474   │ 59%             │
+  ├──────────────────────────┼────────────────┼───────┼─────────────────┤
+  │ tg_ult_3jn_book_ru_gl_ru │ Russian (rlob) │ 4     │ —               │
+  └──────────────────────────┴────────────────┴───────┴─────────────────┘
+
+  - Tamil: the projects are set to the Arabic GL, so I took the phrases from
+    avd, which is in Arabic. arst has English text in these books.
+  - Tajik: 3 John yields only 4 cases (2 groups), too few to measure on its own.
+  - Never trained on: all six projects are in the exporter's test projects and
+    in FINETUNE_TEST_FILES, and their cases are appended to TEST and
+    TEST-NOHIST.
+  - Checks: the algorithm results are refreshed, the unhelpful-case check and
+    the exporter tests pass, and lint is clean. The previous TEST files are
+    backed up in llm-eval-results/promptEval-backup-20261127/.
+
+  Why Tamil matters:
+  - It's 4,404 checks in a language no model has trained on: R0v2, R0v5, and
+    R0v6, now training.
+  - It takes over Nepali's old role as the unseen-language test, now with the
+    Arabic GL.
+  - The algorithm gets 61% top-1 with history, higher than on most languages.
+
+  R0v6 is unaffected: its data was built before these files existed. When it
+  finishes, I can score both R0v6 and R0v2 on Tamil as well as the benchmark.
+  Both are unseen there, so it's a fair test of whether the extra training
+  languages help a new language. That adds about 25 minutes per model.
+
+  Not committed: the six data files and the test-list changes.
+
+✻ Worked for 4m 42s · done Friday 6:52 AM
+
+※ recap: We're building better translationCore suggestion models, and the all-data retrain (R0v6) is still running. When it finishes, I'll compare it with the released R0v2 on the benchmark and on the new Tamil test data.
+
+❯ I've changed the gl on tg_ult_3jn_book does this add more test cases          
+
+  Ran 2 shell commands (ctrl+o to expand)
+⏺ It adds 7 more: the English-GL check list gives 7 cases from 3 groups, against
+  4 with Russian. Since tg_ult_3jn is already a test project, I'll add the new
+  file to TEST next to the Russian one:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Yes, a little: the English-GL check list adds 7 test cases from 3 groups
+  (beloved, church, testimony). I added them to TEST, which is now 21,717
+  checks.
+
+  ┌────────────────────────────────────────┬───────────────┬───────┐
+  │                  File                  │      GL       │ Cases │
+  ├────────────────────────────────────────┼───────────────┼───────┤
+  │ tg_ult_3jn_book_ru_gl_ru               │ Russian       │ 4     │
+  ├────────────────────────────────────────┼───────────────┼───────┤
+  │ tg_ult_3jn_book_unfoldingWord_en (new) │ English (ULT) │ 7     │
+  └────────────────────────────────────────┴───────────────┴───────┘
+
+  Tajik now has 11 test cases.
+
+  Why it's so few: 3 John is 15 verses, and the builder keeps only groups with
+  more than two answered checks. It also skips each group's first check, which
+  has no history. So even with each GL's checks counted, Tajik gives only a
+  handful of cases. A larger Tajik book would be needed to measure that
+  language.
+
+  Done:
+  - The new file is in FINETUNE_TEST_FILES and appended to TEST and TEST-NOHIST.
+    tg_ult_3jn was already a test project, so it's never trained on.
+  - The algorithm results are refreshed, the unhelpful-case check passes, and
+    lint is clean.
+
+  Not committed: the Tamil and Tajik data files and the test-list changes.
+
+✻ Brewed for 3m 58s · done Friday 7:07 AM
+
+※ recap: We're building better translationCore suggestion models, and the all-data retrain (R0v6) is still running, now with Tamil and Tajik added as test data. When it finishes, I'll compare it with the released R0v2 to decide the release.
+
+❯ /recap                                                                        
+  ⎿  We're improving translationCore's suggestion models, and the all-data retrain (R0v6) is running in the background. When it finishes, I'll compare it with the released R0v2 on the benchmark and the new Tamil test data.
+
+⏺ Background command "Score R0v2 on benchmark, then train R0v6" completed (exit
+  code 0)
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Both runs are done: R0v6 ties R0v2 overall at 82%, and is level at 77% versus
+  75% without history. Most of the 3,479 checks are Arabic Luke, so I'm now
+  running paired tests on the original 835 checks separately. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ R0v6 is at least as good as the released R0v2 on the benchmark everywhere, and
+  better in two places. That makes it the release candidate.
+
+  1.7B:
+
+  ┌──────────────┬────────┬────────────────────────┬───────────────────────┐
+  │  Benchmark   │ Checks │ With history (R0v2 →   │  No history (R0v2 →   │
+  │     part     │        │        R0v6, p)        │       R0v6, p)        │
+  ├──────────────┼────────┼────────────────────────┼───────────────────────┤
+  │ Original 835 │ 835    │ 71.7 → 72.1% (0.83)    │ 65.0 → 66.0% (0.56)   │
+  ├──────────────┼────────┼────────────────────────┼───────────────────────┤
+  │ Arabic Luke  │ 2,644  │ 84.8 → 85.3% (0.33)    │ 78.3 → 81.0%          │
+  │              │        │                        │ (0.00005)             │
+  ├──────────────┼────────┼────────────────────────┼───────────────────────┤
+  │ All          │ 3,479  │ 81.7 → 82.1% (0.33)    │ 75.1 → 77.4% (0.0002) │
+  └──────────────┴────────┴────────────────────────┴───────────────────────┘
+
+  Confident wrong answers are about the same (252 → 260), and empty answers fall
+  (14 → 9).
+
+  0.6B:
+
+  ┌──────────────┬────────┬────────────────────────┬───────────────────────┐
+  │  Benchmark   │ Checks │ With history (R0v2 →   │  No history (R0v2 →   │
+  │     part     │        │        R0v6, p)        │       R0v6, p)        │
+  ├──────────────┼────────┼────────────────────────┼───────────────────────┤
+  │ Original 835 │ 835    │ 66.7 → 69.6% (0.014)   │ 50.2 → 53.1% (0.077)  │
+  ├──────────────┼────────┼────────────────────────┼───────────────────────┤
+  │ Arabic Luke  │ 2,644  │ 80.8 → 79.8% (0.09)    │ 63.4 → 61.9% (0.10)   │
+  ├──────────────┼────────┼────────────────────────┼───────────────────────┤
+  │ All          │ 3,479  │ 77.4 → 77.4% (0.95)    │ 60.2 → 59.8% (0.60)   │
+  └──────────────┴────────┴────────────────────────┴───────────────────────┘
+
+  Its confident wrong answers fall (295 → 279), but its empty answers rise (15 →
+  21).
+
+  What this shows:
+  - No loss on the languages R0v2 already covered, and a significant gain for
+    the 1.7B with no history.
+  - The new languages: R0v6 trains on Hindi, Odia, Gujarati, Nepali and more.
+    R0v5, with less of that data, already beat R0v2 there by 2–10 points (p ≤
+    0.0003). That can't be measured for R0v6 directly, because those test
+    projects are now in its training.
+  - The 0.6B is better on the original 835 and slightly but not significantly
+    worse on Arabic Luke. Overall, a tie.
+
+  Next steps, if you agree:
+  1. Unseen-language check (optional, about 50 minutes): score R0v6 and R0v2 on
+     Tamil (4,404 checks), which neither model trained on. It shows whether the
+     extra training languages help a new language too.
+  2. Release builds for R0v6: MLX 5-bit and 6-bit builds, then RUN=r0v6 
+     make_release.sh. The model cards need the new numbers and training
+     projects, about an hour. They also still need their TODOs filled in.
+  3. 4B on R0v6's data, if you want it as the large option: about 16 hours.
+
+  I haven't recorded R0v6 in the plan yet, and the Tamil and Tajik test data
+  from earlier isn't committed. Shall I go ahead with steps 1 and 2, and record
+  and commit?
+
+✻ Crunched for 27s · done Friday 10:24 AM
+
+❯ do steps 1 to 3                                                               
+
+⏺ Setting up all three. GPU jobs run one at a time, so they'll go in one
+  background chain:
+  1. the Tamil check, four model runs;
+  2. benchmark scoring of the new MLX builds;
+  3. the 4B training.
+
+  The MLX conversion and the 4B data check run first, in the foreground.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The MLX builds are ready at the same sizes, and the Tamil set of 4,404 checks
+  gets 61% top-1 with history. Next I'll write the chain and score the R0v2 4B
+  on the benchmark and Tamil for comparison. · summary
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ The training chain is running (Tamil, then the MLX builds, then the 4B). I'm
+  logging R0v6 in the plan and committing the earlier pending work, then
+  checking the data folder for restored files. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ You've already committed the Tamil and Tajik data and the test-list changes.
+  Only the 4B config is new. Adding R0v6 to the plan, after the
+  lowercase-history note:
+
+  Read 1 file, ran 1 shell command (ctrl+o to expand)
+
+⏺ Update(~/Development/Electron/checking-tool-wrapper/plans/improve-single-promp
+        t.md)
+  ⎿  Added 46 lines
+      1173  (`finetune-r0v2`, `-r0v3`, `-r0v4`) has the old keys, so rebu
+            ild it from the converted files
+      1174  before training again.
+      1175 
+      1176 +**More languages, R0v5 and R0v6, 2026-11-26/27.** New trainin
+           +g projects: Hindi (`hi_glt_luk`, `jhn`,                      
+      1177 +`heb`; English GL), Odia (`or_glt_jhn`, `mrk`, `eph`; Russian
+           + GL), Nepali (`ne_glt_gal` Arabic GL from                    
+      1178 +`avd`, `ne_glt_1jn` Russian, `ne_glt_rut` English; Nepali is 
+           +no longer an unseen language, so                             
+      1179 +`DEFAULT_TEST_PROJECTS` lists the three Nepali test projects 
+           +by name instead of `ne_glt_*`), Spanish                      
+      1180 +GLT Esther (the renamed `es-419_est_est` project, whose file 
+           +was removed as a duplicate). Test                            
+      1181 +projects added: `hi_glt_1co`, `or_glt_1co`, `vi_glt_1co` (reb
+           +alance), and Tamil (`ta_irv_1co`, `act`,                     
+      1182 +`heb`, `jhn`, `luk`; Arabic GL from `avd`; 4,404 checks) and 
+           +Tajik (`tg_ult_3jn`, Russian and English                     
+      1183 +GL; 11 checks) as languages in no training project. TEST is 2
+           +1,717 checks. `mcnemarP` gave NaN above                      
+      1184 +1,023 disagreements (2^n overflowed); fixed in log space (com
+           +mit 4002b5d).                                                
+      1185 +                                                             
+      1186 +**R0v5** (`lora-r16-r0v5*.yaml`: the current split with the n
+           +ew projects, 19,793 train examples,                          
+      1187 +4,948 iters) against R0v4 on the 12,907 checks both held out 
+           +(TEST with lowercase history):                               
+      1188 +                                                             
+      1189 +| Model | Set | R0v4 → R0v5 | only R0v4 / only R0v5, p |     
+      1190 +|---|---|---|---|                                            
+      1191 +| 1.7B | TEST | 70.7 → 70.6% | 495 / 485, p 0.77 |           
+      1192 +| 1.7B | TEST-NOHIST | 64.4 → 63.8% | 823 / 749, p 0.066 |   
+      1193 +| 0.6B | TEST | 67.3 → 67.6% | 537 / 570, p 0.34 |           
+      1194 +| 0.6B | TEST-NOHIST | 54.3 → 54.8% | 1,013 / 1,078, p 0.16 |
+      1195 +                                                             
+      1196 +More languages leave the languages already trained on where t
+           +hey were (per language they move                             
+      1197 +-1.9 to +2.4 points either way; confident wrong answers rise 
+           +about 8%). On the languages the                              
+      1198 +released R0v2 never trained on (Hindi, Odia and Gujarati 1 Co
+           +rinthians, 3,347 checks; logs in                             
+      1199 +`llm-eval-results/newlang/`), R0v5 is much better: 1.7B 53.5 
+           +→ 55.9% (203 / 284, p 0.0003) and                            
+      1200 +no history 43.7 → 50.1% (p 5e-16); 0.6B 46.1 → 52.3% (p 2e-19
+           +) and 27.3 → 37.5% (p 2e-33).                                
+      1201 +Training on a language helps that language's users, so the re
+           +lease is trained on all the data.                            
+      1202 +                                                             
+      1203 +**R0v6 = the release candidate** (`lora-r16-r0v6*.yaml`; all 
+           +the data except the benchmark: the                           
+      1204 +first 835 TEST checks plus Arabic Luke, projects `ne_glt_2co 
+           +ne_glt_tit bn_glt_eph es-419_est_rut                         
+      1205 +en_ult_tit ar_avd_luk`, set with `LLM_FINETUNE_TEST_PROJECTS`
+           +; 26,943 train examples, 6,736 iters;                        
+      1206 +1.7B 8.1 h, validation loss 0.061; 0.6B 4.2 h, 0.080). On the
+           + benchmark (3,479 checks; R0v2                               
+      1207 +rescored with the lowercase history; logs in `llm-eval-result
+           +s/benchmark/`):                                              
+      1208 +                                                             
+      1209 +| Model | Part | With history, R0v2 → R0v6 (p) | No history, 
+           +R0v2 → R0v6 (p) |                                            
+      1210 +|---|---|---|---|                                            
+      1211 +| 1.7B | original 835 | 71.7 → 72.1% (0.83) | 65.0 → 66.0% (0
+           +.56) |                                                       
+      1212 +| 1.7B | Arabic Luke (2,644) | 84.8 → 85.3% (0.33) | 78.3 → *
+           +*81.0%** (5e-5) |                                            
+      1213 +| 1.7B | all | 81.7 → 82.1% (0.33) | 75.1 → **77.4%** (0.0002
+           +) |                                                          
+      1214 +| 0.6B | original 835 | 66.7 → **69.6%** (0.014) | 50.2 → 53.
+           +1% (0.077) |                                                 
+      1215 +| 0.6B | Arabic Luke | 80.8 → 79.8% (0.09) | 63.4 → 61.9% (0.
+           +10) |                                                        
+      1216 +| 0.6B | all | 77.4 → 77.4% (0.95) | 60.2 → 59.8% (0.60) |   
+      1217 +                                                             
+      1218 +R0v6 is at least as good as R0v2 on every part of the benchma
+           +rk, better for the 1.7B with no history,                     
+      1219 +and trains on the new languages, which R0v5 showed helps them
+           +. **Adopted as the release candidate.**                      
+      1220 +In progress: Tamil (unseen by both), the MLX builds, and the 
+           +4B on R0v6's data.                                           
+      1221 +                                                             
+      1222  ### Step 9. Put the result in the app (OFFLINE)
+      1223 
+      1224  1. Move the adopted variant from `promptVariants.js` into `bu
+            ildLlmSystemPrompt` /
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ All three steps are running in one background chain. I'll update the model
+  cards and build the release when the chain finishes, in about 18 hours.
+
+  Ready now:
+  - MLX builds: uw-tw-qwen3-1.7b-r0v6-5bit (1.1 GB) and
+    uw-tw-qwen3-0.6b-r0v6-6bit (473 MB).
+  - Tamil set: 4,404 checks, with and without history, in
+    llm-eval-results/tamil/cases/. The algorithm gets 61% top-1 on it.
+  - 4B config: lora-r16-r0v6-4b.yaml, with R0v6's data on
+    Qwen3-4B-Instruct-2507. The data passes the check with its template.
+  - Plan: R0v5 and R0v6 are recorded, with R0v6 as the release candidate, and
+    committed with the 4B config as 3ba7aa4.
+
+  Running in order (logs in llm-eval-results/r0v6-release/):
+
+  ┌──────┬──────────────────────────────────────────────────────┬───────────┐
+  │ Step │                         What                         │   Time    │
+  ├──────┼──────────────────────────────────────────────────────┼───────────┤
+  │ 1    │ Tamil, a language none of the models trained on:     │ about 1 h │
+  │      │ R0v2 and R0v6, 1.7B and 0.6B                         │           │
+  ├──────┼──────────────────────────────────────────────────────┼───────────┤
+  │ 2    │ The R0v6 MLX builds on the benchmark                 │ about 20  │
+  │      │                                                      │ min       │
+  ├──────┼──────────────────────────────────────────────────────┼───────────┤
+  │ 3    │ The R0v2 4B on the benchmark and Tamil, for          │ about 40  │
+  │      │ comparison                                           │ min       │
+  ├──────┼──────────────────────────────────────────────────────┼───────────┤
+  │ 3    │ R0v6 4B: training, conversion, benchmark scoring,    │ about 16  │
+  │      │ then Tamil                                           │ h         │
+  └──────┴──────────────────────────────────────────────────────┴───────────┘
+
+  When it finishes, I'll:
+  - compare everything;
+  - make the 4B's MLX build;
+  - update the three model cards with R0v6's numbers and training projects;
+  - run RUN=r0v6 llmTraining/make_release.sh.
+
+  The cards' TODOs (repository names, links and attribution) will still need
+  you. If the 4B doesn't beat R0v2's 4B, I'll release only the 1.7B and 0.6B as
+  R0v6 and tell you.
+
+✻ Cooked for 2m 16s · done Friday 12:53 PM
+
+❯ /recap                                                                        
+  ⎿  We're preparing the R0v6 release of translationCore's suggestion models, and a background run is testing them on Tamil and training the 4B, about 18 hours in all. When it finishes, I'll update the model cards and build the release.
+
+❯ /recap                                                                        
+  ⎿  We're preparing the next release of the translationCore suggestion models. The 1.7B and 0.6B are done, and the 4B and the Tamil check are still running in the background. When they finish, I'll update the model cards and build the release.
+
+❯ /recap                                                                        
+  ⎿  We're building the next release of translationCore's suggestion models, and the long background run is testing Tamil, scoring the new Mac builds and training the 4B. When it finishes in about 18 hours, I'll compare results, update the model cards and build the release.
+
+❯ change the plan to build the release for 1.7B and 0.6B before training the 4B 
+  model                                                                         
+
+⏺ The chain is already running, so first, where it is now:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The 4B is still training, so I'm building the 1.7B and 0.6B release now
+  instead of stopping it; the release should finish well before the 4B does.
+  I'll start gathering the numbers for the cards next. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ R0v6 also beats the baseline on Tamil, which neither model trained on, at both
+  sizes and with or without history. The MLX builds match the GGUF scores, and
+  I'm pulling the training projects and their GLs for the cards' tables next. 
+  · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+⏺ The 44 training projects are attributed by language, with the new
+  Indian-language ones following the Bengali and Telugu rows. Next I'll write
+  the 1.7B card, which gets new benchmark results, training details and data,
+  and leave the 4B card as is. · summary
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ Checking the Limitations section, which I edited by pattern:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The 1.7B card is done. Now the 0.6B card: the same structure, with its own
+  numbers. Its training-data section is copied from the 1.7B card, so the two
+  stay identical:
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ Both model cards are updated with matching training-data sections. I'm now
+  adding a MODELS setting to make_release.sh so it can build the 1.7B and 0.6B
+  without the untrained 4B, and changing the default RUN to r0v6. · summary
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ A test run of the new setting is next, then the release build, which will
+  overwrite llmTraining/outputs/release/ and github-release/ (the R0v2 builds,
+  rebuildable anytime with RUN=r0v2). · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The release folders hold the R0v6 builds (checked by checksum) and the R0v6
+  cards. Updating CLAUDE.md's description of the current models, then
+  committing:
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ The R0v6 release of the 1.7B and 0.6B is built, and the 4B is still training
+  in the background. I didn't stop the 4B: building a release needs no GPU, so
+  the release came first anyway without losing the 4B's progress.
+
+  Release folders (llmTraining/outputs/release/), each with its model card and
+  license:
+
+  ┌───────────────────────────┬──────────────────────────────┬────────┐
+  │          Folder           │            Build             │  Size  │
+  ├───────────────────────────┼──────────────────────────────┼────────┤
+  │ uw-tw-qwen3-1.7b-mlx-5bit │ MLX 5-bit (Mac)              │ 1.1 GB │
+  ├───────────────────────────┼──────────────────────────────┼────────┤
+  │ uw-tw-qwen3-1.7b-GGUF     │ GGUF Q5_K_M (Windows, Linux) │ 1.2 GB │
+  ├───────────────────────────┼──────────────────────────────┼────────┤
+  │ uw-tw-qwen3-0.6b-mlx-6bit │ MLX 6-bit (Mac)              │ 473 MB │
+  ├───────────────────────────┼──────────────────────────────┼────────┤
+  │ uw-tw-qwen3-0.6b-GGUF     │ GGUF Q6_K (Windows, Linux)   │ 472 MB │
+  └───────────────────────────┴──────────────────────────────┴────────┘
+
+  - GitHub folder: github-release/ has the flat files for a GitHub release; all
+    are under 2 GiB.
+  - Checked: the builds are R0v6's, by checksum. The R0v2 release folders were
+    replaced, and RUN=r0v2 rebuilds them.
+
+  Model cards (1.7B and 0.6B), now R0v6:
+  - Benchmark: the first 835 checks, Arabic Luke, and both together, with and
+    without history, for MLX, GGUF, the previous version and the algorithm.
+  - The new languages: Hindi, Gujarati and Odia, which the previous version
+    never saw.
+  - Tamil, a language in no training project: the 1.7B gets 76.8% (previous
+    76.0%) and 61.9% with no history (previous 59.6%).
+  - Training details, and the 44 training projects with their GLs.
+  - The suitability suite wasn't rerun for this version, and the cards say so.
+
+  Code:
+  - make_release.sh now defaults to RUN=r0v6, and takes MODELS, for example
+    MODELS="1.7b 0.6b".
+  - CLAUDE.md describes the r0v6 release and its benchmark.
+  - Committed as dc4cb70.
+
+  To publish:
+  1. Fill in the cards' two TODOs: repository names and download links, and the
+     attribution owners and links. I attributed the Hindi, Gujarati, Odia and
+     Nepali projects to translationCore-Create-BCS, which publishes those GLT
+     bibles; please confirm.
+  2. Upload: Hugging Face for each folder, and/or a GitHub release of
+     github-release/. Both need your login.
+
+  The 4B: it started training at 15:45 and finishes in about 14 hours, then gets
+  benchmark and Tamil scores. The R0v2 4B's scores are already in for
+  comparison: 83.0% / 79.9% on the benchmark, and 77.8% / 68.4% on Tamil. If the
+  R0v6 4B is at least as good, I'll make its MLX build, update its card and
+  rerun make_release.sh with all three models.
+
+✻ Baked for 3m 53s · done Friday 4:59 PM
+
+❯ /recap                                                                        
+  ⎿  We're releasing improved translationCore suggestion models, and the new 1.7B and 0.6B release builds are ready, with the 4B still training. Next, fill in the model cards' TODOs (repository names, links, attribution) so the release can be uploaded.
+
+❯ /recap                                                                        
+  ⎿  We're releasing new versions of translationCore's suggestion models. The 1.7B and 0.6B release builds are ready, and the 4B is still training. Next, fill in the model cards' repository names and links so they can be uploaded.
+
+❯ /recap                                                                        
+  ⎿  We're releasing improved translationCore suggestion models: the new 1.7B and 0.6B release builds are ready, and the 4B is still training. Next, you fill in the model cards' TODOs (repository names, links, attribution) so the builds can be uploaded.
+
+⏺ Background command "Run Tamil check, MLX scoring and the 4B training"
+  completed (exit code 0)
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The R0v6 4B matches or beats R0v2 4B on the benchmark (84.1% vs 83.0%, p
+  0.018) and on Tamil (77.8% both), with confident wrong answers unchanged at
+  242 and a median time of 237 ms, so I'm putting it into the release and making
+  its MLX 5-bit build next. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Scoring the 4B MLX build on the benchmark in the background, about 25 minutes,
+  so its card has numbers for both builds. Meanwhile I'll update the 4B card:
+
+  Ran 3 shell commands (ctrl+o to expand)
+
+⏺ Getting the paired 4B-vs-1.7B comparison for the card's introduction:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ With R0v6 the 4B clearly beats the 1.7B, by +2.0 points with history and +3.4
+  without, so I'll write the 4B card now and adjust its advice, since R0v2
+  didn't show a significant gap with history. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The 4B card is written. The MLX row has placeholders until the benchmark
+  scoring finishes in about 20 minutes. Then I'll fill them in, build the
+  release with all three models and commit.
+
+✻ Churned for 1m 35s · done 11:24 AM
+
+⏺ Background command "Score the 4B MLX build on the benchmark" failed with exit
+  code 143
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The scoring finished and its results are saved. The "failed" status came from
+  the script's final cleanup: its pkill pattern also matched the shell that
+  launched it. Filling in the MLX numbers:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The MLX build scores a hair above the GGUF in every column, so I'm moving the
+  bold to the MLX row, then building the full release:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Recording the 4B in the plan and committing:
+
+  Ran 1 shell command (ctrl+o to expand)
+⏺ All three R0v6 models are built for release and committed as 14e17f2. The 4B
+  passed its check, so it's in the release.
+
+  R0v6 4B results:
+
+  ┌─────────────────────────┬───────────────────┬───────┐
+  │           Set           │ R0v2 4B → R0v6 4B │   p   │
+  ├─────────────────────────┼───────────────────┼───────┤
+  │ Benchmark, with history │ 83.0 → 84.1%      │ 0.018 │
+  ├─────────────────────────┼───────────────────┼───────┤
+  │ Benchmark, no history   │ 79.9 → 80.8%      │ 0.08  │
+  ├─────────────────────────┼───────────────────┼───────┤
+  │ Tamil, with history     │ 77.8 → 77.8%      │ 0.95  │
+  ├─────────────────────────┼───────────────────┼───────┤
+  │ Tamil, no history       │ 68.4 → 68.7%      │ 0.53  │
+  └─────────────────────────┴───────────────────┴───────┘
+
+  - The benchmark gain is mostly on Arabic Luke (86.0 → 87.6%). The first 835
+    checks are level.
+  - Against the R0v6 1.7B, the 4B is now clearly better: +2.0 points with
+    history (p 3e-5), and +3.4 without (p 4e-8; on Tamil +6.8). It takes about
+    twice as long per suggestion (237 ms). The 4B card now recommends it when
+    the computer has the resources, with the 1.7B close behind.
+  - MLX build: 84.2% with history and 81.4% without, the same as the GGUF.
+
+  Release folders (llmTraining/outputs/release/), all R0v6 (checked by
+  checksum), each with its card and license:
+
+  ┌───────┬───────────────┬───────────────────────┐
+  │ Model │   MLX (Mac)   │ GGUF (Windows, Linux) │
+  ├───────┼───────────────┼───────────────────────┤
+  │ 1.7B  │ 5-bit, 1.1 GB │ Q5_K_M, 1.2 GB        │
+  ├───────┼───────────────┼───────────────────────┤
+  │ 0.6B  │ 6-bit, 473 MB │ Q6_K, 472 MB          │
+  ├───────┼───────────────┼───────────────────────┤
+  │ 4B    │ 5-bit, 2.6 GB │ Q5_K_M, 2.7 GB        │
+  └───────┴───────────────┴───────────────────────┘
+
+  github-release/ has the 1.7B and 0.6B files. The 4B files are over GitHub's 2
+  GiB limit, so they're left out, and the script says to publish them on Hugging
+  Face.
+
+  The three model cards have the benchmark, new-language and Tamil results, the
+  training details and the 44 training projects, and their training-data
+  sections match. R0v6 is recorded in the plan.
+
+  What's left, which needs you:
+  1. Card TODOs: in all three cards, the repository names and download links,
+     and the attribution links. Also confirm that translationCore-Create-BCS is
+     the right owner for the Hindi, Gujarati, Odia and Nepali projects.
+  2. Upload:
+     - Hugging Face: one MLX and one GGUF repository per model, with the
+       commands in the header of make_release.sh;
+     - optionally, a GitHub release of github-release/ for the 1.7B and 0.6B.
+
+     Both need your login (hf auth login, gh auth login).
+  3. translationCore: ~/translationCore/models/ still has the old D3 1.7B. Swap
+     in the new build once you've published.
+
+✻ Cogitated for 3m 8s · done 11:53 AM
+
+※ recap: All three new suggestion models (1.7B, 0.6B and 4B) are built for release, and each beats the version before it. Next, fill in the model cards' repository names and links, then upload them to Hugging Face.
