@@ -29,13 +29,14 @@ language:
 ---
 
 <!--
-DRAFT model card for uw-tw-qwen3-0.6b, version r0v6 (2026-11-27; earlier releases d3 and r0v2), the small
+DRAFT model card for uw-tw-qwen3-0.6b, version r0v7 (2026-11-29; earlier releases d3 and r0v2), the small
 companion of uw-tw-qwen3-1.7b r0v6. Before publishing:
 - TODO: set the published repository names (MLX and GGUF) and the download links below.
 - TODO: fill in the owners and source links in the attribution tables (see "Training data").
 The training data and attribution sections are the same as the 1.7B card (llmTraining/model-card);
 keep them in step. Figures are from plans/improve-single-prompt.md (Step 8A) and
-plans/fine-tune-qwen3.md ("Qwen3-0.6B as a candidate").
+plans/fine-tune-qwen3.md ("Qwen3-0.6B as a candidate") and
+plans/original-language-history-ai.md (Part 3b, R0v7).
 -->
 
 # uw-tw-qwen3-0.6b (translationWords suggestions, small)
@@ -46,9 +47,10 @@ translationWords check, the checker selects the words in their translation (the 
 that render a key term from the gateway-language (GL) text. This model suggests those words, with a
 confidence, so the checker can accept or correct them.
 
-It is the small companion of **uw-tw-qwen3-1.7b**, trained on the same data in the same way. **Use
-the 1.7B model when the computer can run it** (about 1.1 GB): it is about 5 points more accurate
-with history and 18 with none on the benchmark below. This model is for
+It is the small companion of **uw-tw-qwen3-1.7b**, trained on the same data in the same way, except
+that its no-history examples carry the `ORIGINAL WORDS` line (see How to use it). **Use the 1.7B
+model when the computer can run it** (about 1.1 GB): it is about 5 points more accurate with
+history and 15 with none on the benchmark below. This model is for
 computers with too little memory for the 1.7B.
 
 It is meant to run on the checker's own computer, offline, through a local OpenAI-compatible server
@@ -62,7 +64,7 @@ choice always stays with the checker.
 | MLX 6-bit | Mac (Apple silicon) | 0.5 GB | LM Studio (MLX engine) |
 | GGUF Q6_K | Windows, Linux | 0.5 GB | llama.cpp (`llama-server`) |
 
-Both builds are 6-bit, and they score the same (77.6% and 77.4% top-1 on the benchmark below). For the first version, 4-bit rounding cost accuracy at this size (GGUF Q4_K_M 63.0% against
+Both builds are 6-bit, and they score the same (77.8% and 77.4% top-1 on the benchmark below). For the first version, 4-bit rounding cost accuracy at this size (GGUF Q4_K_M 63.0% against
 64.7% for Q8_0, p = 0.02), while 5 to 8 bits scored within noise of each other on both engines; 6
 bits keep a margin above the 4-bit loss at 0.5 GB.
 
@@ -84,7 +86,12 @@ up to three CSV rows, best first:
 "selected words",confidence
 ```
 
-Use it with that prompt. A different prompt may work, but it has not been measured.
+When a check has no earlier selections, translationCore sends a separate system prompt and adds
+an `ORIGINAL WORDS` line: the Greek or Hebrew words the GL phrase translates, with their Strong's
+numbers and short English glosses (since 2026-11-28). This version was trained with that line on
+its no-history examples, which the 1.7B and 4B models do not need but this smaller model gains
+from (see Results). Use it with translationCore's prompt. A different prompt may work, but it has
+not been measured.
 
 - **One request per call.** The model was trained on single requests. With several checks batched
   in one call, the 1.7B version drops the `### REQUEST n` markers and most answers come back empty
@@ -104,7 +111,8 @@ translationCore shows it (the algorithm answers when it is certain, and is the f
 model gives nothing). "Wrong at ≥ 80" counts first suggestions that were wrong but shown with
 confidence 80 or more, the ones a checker is most likely to accept by mistake. "No history" is the
 same checks with the checker's earlier selections removed, as for a project's first checks; with
-no history translationCore caps the AI's confidence at 70. All runs at temperature 0.1 (seed 42),
+no history translationCore caps the AI's confidence at 70, and the requests have the `ORIGINAL
+WORDS` line translationCore now sends. All runs at temperature 0.1 (seed 42),
 one request per call; GGUF builds with llama.cpp (`llama-server`), MLX builds with `mlx_lm.server`.
 
 ### Benchmark (3,479 checks held out from training)
@@ -115,15 +123,16 @@ Arabic Luke under the English and Russian GLs.
 
 | Model | Size | First 835 checks | Arabic Luke (2,644) | All | No history (all) | Wrong at ≥ 80 | Median time |
 |---|---|---|---|---|---|---|---|
-| uw-tw-qwen3-1.7b r0v6, GGUF Q5_K_M (for comparison) | 1.2 GB | **72.1%** | **85.3%** | **82.1%** | **77.4%** | 260 | 118 ms |
-| **This model, MLX 6-bit** | 0.5 GB | 69.3% | 80.2% | 77.6% | 61.0% | 276 | 79 ms |
-| **This model, GGUF Q6_K** | 0.5 GB | 69.6% | 79.8% | 77.4% | 59.8% | 279 | 68 ms |
-| Previous version (r0v2), GGUF Q6_K | 0.5 GB | 66.7% | 80.8% | 77.4% | 60.2% | 295 | 68 ms |
+| uw-tw-qwen3-1.7b r0v6, GGUF Q5_K_M (for comparison) | 1.2 GB | **72.1%** | **85.3%** | **82.1%** | **78.6%** | 260 | 118 ms |
+| **This model, MLX 6-bit** | 0.5 GB | 69.0% | 80.6% | 77.8% | 64.1% | 282 | 88 ms |
+| **This model, GGUF Q6_K** | 0.5 GB | 68.9% | 80.1% | 77.4% | 63.9% | 286 | 75 ms |
+| Previous version (r0v2), GGUF Q6_K | 0.5 GB | 66.7% | 80.8% | 77.4% | 61.9% | 295 | 68 ms |
 | Algorithm alone | | 53.5% | 62.6% | 60.4% | 0% | 79 | |
 
-Against the previous version (both GGUF, paired): on the first 835 checks 56 right only for this
-version against 32 (p = 0.014); on Arabic Luke 96 against 122 (p = 0.09); over all 3,479 checks a
-tie, with history (p = 0.95) and without (p = 0.60). Arabic Luke scores high partly because the
+Against the previous version (both GGUF, paired): with history a tie (151 checks right only for
+this version against 151, p = 1.0); with no history 387 against 318 (p = 0.010), from the
+`ORIGINAL WORDS` line this version was trained with (a version trained on the same data without it
+scored about 2.5 points lower with no history, p < 0.001). Arabic Luke scores high partly because the
 training data's Arabic-GL files take their GL phrases from the same Arabic text.
 
 ### Languages added in this version
@@ -140,13 +149,13 @@ of the model trains on:
 
 | Model | Top-1 | No history | Wrong at ≥ 80 |
 |---|---|---|---|
-| uw-tw-qwen3-1.7b r0v6, GGUF Q5_K_M (for comparison) | **76.8%** | **61.9%** | 310 |
-| **This model, GGUF Q6_K** | 72.0% | 33.4% | 350 |
-| Previous version (r0v2), GGUF Q6_K | 71.4% | 26.9% | 354 |
+| uw-tw-qwen3-1.7b r0v6, GGUF Q5_K_M (for comparison) | **76.8%** | **66.8%** | 310 |
+| **This model, GGUF Q6_K** | 72.0% | 43.4% | 349 |
+| Previous version (r0v2), GGUF Q6_K | 71.4% | 33.5% | 354 |
 | Algorithm alone | 61.4% | 0% | 82 |
 
-With no history this version is right on 627 checks the previous one missed, against 340 the other
-way (p < 0.001); with history 147 against 117 (p = 0.07).
+With no history this version is right on 736 checks the previous one missed, against 298 the other
+way (p < 0.001); with history 144 against 115 (p = 0.08).
 
 ### Suitability suite
 
@@ -162,13 +171,13 @@ training data, so the held-out checks above are the measure to rely on.
   with Apple MLX (`mlx-lm` 0.32.2, `mlx` 0.32.4) on a Mac. Loss on the answer only.
 - **Settings:** 2 epochs (6,736 steps), batch 8, learning rate 2e-4 with 100 warmup steps and
   cosine decay, maximum length 2,048 tokens, seed 3407: the 1.7B model's recipe unchanged. About
-  4.2 hours.
+  4.25 hours.
 - **Then:** the adapter is merged into the base weights and quantized (MLX 6-bit; GGUF with
   llama.cpp, Q6_K).
 - **Settings choice:** taken from the 1.7B model, where LoRA rank 64, a full fine-tune and other
   training sets were compared; they were not tuned again for 0.6B.
 
-Scripts, configurations and the full results are in `llmTraining/` (`lora-r16-r0v6-0.6b.yaml`),
+Scripts, configurations and the full results are in `llmTraining/` (`lora-r16-r0v7-0.6b.yaml`),
 `plans/fine-tune-qwen3.md` and `plans/improve-single-prompt.md` of the checking-tool-wrapper
 repository.
 
@@ -189,7 +198,8 @@ words the translator aligned to the key term.
   has nothing related. 715 examples (3%) pair a check with another verse that contains none of
   its words, answered with nothing at confidence 0, so the model learns to give no answer.
 - **No-history examples:** 2,384 examples (9%) repeat a training check with the history removed,
-  labelled 55, so the model learns the request translationCore sends for a project's first checks.
+  labelled 55, so the model learns the request translationCore sends for a project's first checks,
+  with its `ORIGINAL WORDS` line.
 - **Left out:** checks the algorithm already gets right with certainty (most of them), checks the
   algorithm is certain about but wrong, answers that could not be found in the verse, and checks
   from the benchmark projects and the suitability suite.
@@ -275,8 +285,8 @@ their Door43 organizations):
   calibrated. How well they separate right from wrong answers has not been measured.
 - **Coverage.** About half the training examples use an English GL. Tamil is the only language
   tested that is in no training project, and the model was not tested with GLs beyond those listed.
-- **Very small model.** With no earlier selections it is right about three times in five on the
-  benchmark (59.8%, against 77.4% for the 1.7B model) and one time in three on Tamil (33.4%), and it
+- **Very small model.** With no earlier selections it is right about two times in three on the
+  benchmark (63.9%, against 78.6% for the 1.7B model) and less than half the time on Tamil (43.4%), and it
   is trained to mark those answers with a lower confidence (55).
 
 ## License

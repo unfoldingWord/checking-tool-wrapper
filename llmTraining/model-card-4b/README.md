@@ -48,7 +48,7 @@ words, with a confidence, so the checker can accept or correct them.
 
 It is the large companion of **uw-tw-qwen3-1.7b**, trained on the same data in the same way. It is
 the most accurate of the three: 2 points above the 1.7B model when the checker has earlier
-selections for the key term (84.1% against 82.1% on the benchmark below) and 3 to 7 points above it
+selections for the key term (84.1% against 82.1% on the benchmark below) and 3 to 6 points above it
 when there are none, as in a project's first checks. It takes about twice as long per suggestion
 and 2.4 times the disk space. **Use it when the computer has the memory and time to spare;**
 otherwise the 1.7B model is close behind.
@@ -86,7 +86,11 @@ up to three CSV rows, best first:
 "selected words",confidence
 ```
 
-Use it with that prompt. A different prompt may work, but it has not been measured.
+When a check has no earlier selections, translationCore sends a separate system prompt and adds
+an `ORIGINAL WORDS` line: the Greek or Hebrew words the GL phrase translates, with their Strong's
+numbers and short English glosses (since 2026-11-28). This model was trained before that line, but
+uses it well without retraining (see Results). Use it with translationCore's prompt. A different
+prompt may work, but it has not been measured.
 
 - **One request per call.** The model was trained on single requests. With several checks batched
   in one call, the first 1.7B version dropped the `### REQUEST n` markers and most answers came back
@@ -106,7 +110,8 @@ translationCore shows it (the algorithm answers when it is certain, and is the f
 model gives nothing). "Wrong at ≥ 80" counts first suggestions that were wrong but shown with
 confidence 80 or more, the ones a checker is most likely to accept by mistake. "No history" is the
 same checks with the checker's earlier selections removed, as for a project's first checks; with
-no history translationCore caps the AI's confidence at 70. All runs at temperature 0.1 (seed 42),
+no history translationCore caps the AI's confidence at 70, and the requests have the `ORIGINAL
+WORDS` line translationCore now sends. All runs at temperature 0.1 (seed 42),
 one request per call; GGUF builds with llama.cpp (`llama-server`), MLX builds with `mlx_lm.server`.
 
 ### Benchmark (3,479 checks held out from training)
@@ -117,17 +122,17 @@ Arabic Luke under the English and Russian GLs.
 
 | Model | Size | First 835 checks | Arabic Luke (2,644) | All | No history (all) | Wrong at ≥ 80 | Median time |
 |---|---|---|---|---|---|---|---|
-| **This model, MLX 5-bit** | 2.8 GB | **73.4%** | **87.7%** | **84.2%** | **81.4%** | 245 | 243 ms |
-| **This model, GGUF Q5_K_M** | 2.9 GB | 73.3% | 87.6% | 84.1% | 80.8% | 242 | 237 ms |
-| Previous version (r0v2), GGUF Q5_K_M | 2.9 GB | 73.7% | 86.0% | 83.0% | 79.9% | 242 | 240 ms |
-| uw-tw-qwen3-1.7b r0v6, GGUF Q5_K_M | 1.2 GB | 72.1% | 85.3% | 82.1% | 77.4% | 260 | 118 ms |
-| uw-tw-qwen3-0.6b r0v6, GGUF Q6_K | 0.5 GB | 69.6% | 79.8% | 77.4% | 59.8% | 279 | 68 ms |
+| **This model, MLX 5-bit** | 2.8 GB | **73.4%** | **87.7%** | **84.2%** | **81.8%** | 245 | 243 ms |
+| **This model, GGUF Q5_K_M** | 2.9 GB | 73.3% | 87.6% | 84.1% | 81.4% | 242 | 237 ms |
+| Previous version (r0v2), GGUF Q5_K_M | 2.9 GB | 73.7% | 86.0% | 83.0% | 80.6% | 242 | 240 ms |
+| uw-tw-qwen3-1.7b r0v6, GGUF Q5_K_M | 1.2 GB | 72.1% | 85.3% | 82.1% | 78.6% | 260 | 118 ms |
+| uw-tw-qwen3-0.6b r0v7, GGUF Q6_K | 0.5 GB | 68.9% | 80.1% | 77.4% | 63.9% | 286 | 75 ms |
 | Algorithm alone | | 53.5% | 62.6% | 60.4% | 0% | 79 | |
 
 Against the previous version (both GGUF, paired): 142 checks right only for this version against
 104 (p = 0.018), mostly on Arabic Luke (103 against 62); level on the first 835 checks (39 against
-42) and with no history (169 against 137, p = 0.08). Against the 1.7B r0v6 model: 175 against 105
-(p < 0.001), and 289 against 171 with no history (p < 0.001). Arabic Luke scores high partly because
+42) and with no history (152 against 125, p = 0.12). Against the 1.7B r0v6 model: 175 against 105
+(p < 0.001), and 250 against 154 with no history (p < 0.001). Arabic Luke scores high partly because
 the training data's Arabic-GL files take their GL phrases from the same Arabic text.
 
 ### A language in no training project (Tamil, 4,404 checks)
@@ -137,13 +142,13 @@ of the model trains on:
 
 | Model | Top-1 | No history | Wrong at ≥ 80 |
 |---|---|---|---|
-| **This model, GGUF Q5_K_M** | **77.8%** | **68.7%** | 293 |
-| Previous version (r0v2), GGUF Q5_K_M | 77.8% | 68.4% | 273 |
-| uw-tw-qwen3-1.7b r0v6, GGUF Q5_K_M | 76.8% | 61.9% | 310 |
+| **This model, GGUF Q5_K_M** | **77.8%** | **72.6%** | 293 |
+| Previous version (r0v2), GGUF Q5_K_M | 77.8% | 72.0% | 273 |
+| uw-tw-qwen3-1.7b r0v6, GGUF Q5_K_M | 76.8% | 66.8% | 310 |
 | Algorithm alone | 61.4% | 0% | 82 |
 
-Level with the previous version (p = 0.95 and 0.53); above the 1.7B model, most of all with no
-history (627 checks right only for this model against 324, p < 0.001).
+Level with the previous version (p = 0.95 with history, 0.21 without); above the 1.7B model, most of all with no
+history (531 checks right only for this model against 272, p < 0.001).
 
 ### Suitability suite
 
@@ -274,7 +279,7 @@ their Door43 organizations):
   tested that is in no training project, and the model was not tested with GLs beyond those listed.
 - **Size and speed.** It needs about 3 GB of disk and more memory than the 1.7B model, and takes
   about twice as long per suggestion (about 240 ms on an M5 Pro Mac) for a gain of 2 points with
-  history and 3 to 7 without.
+  history and 3 to 6 without.
 
 ## License
 

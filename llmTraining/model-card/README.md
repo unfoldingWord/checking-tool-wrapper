@@ -78,7 +78,11 @@ up to three CSV rows, best first:
 "selected words",confidence
 ```
 
-Use it with that prompt. A different prompt may work, but it has not been measured.
+When a check has no earlier selections, translationCore sends a separate system prompt and adds
+an `ORIGINAL WORDS` line: the Greek or Hebrew words the GL phrase translates, with their Strong's
+numbers and short English glosses (since 2026-11-28). This model was trained before that line, but
+uses it well without retraining (see Results). Use it with translationCore's prompt. A different
+prompt may work, but it has not been measured.
 
 - **One request per call.** The model was trained on single requests. With several checks batched
   in one call, the first version dropped the `### REQUEST n` markers and most answers came back
@@ -97,8 +101,9 @@ Use it with that prompt. A different prompt may work, but it has not been measur
 translationCore shows it (the algorithm answers when it is certain, and is the fallback when the
 model gives nothing). "Wrong at ≥ 80" counts first suggestions that were wrong but shown with
 confidence 80 or more, the ones a checker is most likely to accept by mistake. "No history" is the
-same checks with the checker's earlier selections removed, as for a project's first checks; with
-no history translationCore caps the AI's confidence at 70. All runs at temperature 0.1 (seed 42),
+same checks with the checker's earlier selections removed, as for a project's first checks, sent
+with translationCore's current prompt for them (the ORIGINAL WORDS line, since 2026-11-28) for every
+model; with no history translationCore caps the AI's confidence at 70. All runs at temperature 0.1 (seed 42),
 one request per call; GGUF builds with llama.cpp (`llama-server`), MLX builds with `mlx_lm.server`.
 
 ### Benchmark (3,479 checks held out from training)
@@ -109,14 +114,14 @@ Arabic Luke under the English and Russian GLs.
 
 | Model | First 835 checks | Arabic Luke (2,644) | All | No history (all) | Wrong at ≥ 80 | Median time |
 |---|---|---|---|---|---|---|
-| **This model, MLX 5-bit** | **72.2%** | 85.0% | 81.9% | **77.9%** | 261 | 124 ms |
-| **This model, GGUF Q5_K_M** | 72.1% | **85.3%** | **82.1%** | 77.4% | 260 | 118 ms |
-| Previous version (r0v2), GGUF Q5_K_M | 71.7% | 84.8% | 81.7% | 75.1% | 252 | 118 ms |
-| uw-tw-qwen3-0.6b r0v6, GGUF Q6_K | 69.6% | 79.8% | 77.4% | 59.8% | 279 | 68 ms |
+| **This model, MLX 5-bit** | **72.2%** | 85.0% | 81.9% | **78.8%** | 261 | 124 ms |
+| **This model, GGUF Q5_K_M** | 72.1% | **85.3%** | **82.1%** | 78.6% | 260 | 118 ms |
+| Previous version (r0v2), GGUF Q5_K_M | 71.7% | 84.8% | 81.7% | 76.6% | 252 | 118 ms |
+| uw-tw-qwen3-0.6b r0v7, GGUF Q6_K | 68.9% | 80.1% | 77.4% | 63.9% | 286 | 75 ms |
 | Algorithm alone | 53.5% | 62.6% | 60.4% | 0% | 79 | |
 
 Against the previous version (both GGUF, paired): with history 127 checks right only for this
-version and 111 only for the previous one (p = 0.33); with no history 261 against 182 (p = 0.0002).
+version and 111 only for the previous one (p = 0.33); with no history 233 against 162 (p < 0.001).
 Arabic Luke scores high partly because the training data's Arabic-GL files take their GL phrases
 from the same Arabic text (as input, never as answers).
 
@@ -134,12 +139,12 @@ of the model trains on:
 
 | Model | Top-1 | No history | Wrong at ≥ 80 |
 |---|---|---|---|
-| **This model, GGUF Q5_K_M** | **76.8%** | **61.9%** | 310 |
-| Previous version (r0v2), GGUF Q5_K_M | 76.0% | 59.6% | 322 |
+| **This model, GGUF Q5_K_M** | **76.8%** | **66.8%** | 310 |
+| Previous version (r0v2), GGUF Q5_K_M | 76.0% | 63.7% | 322 |
 | Algorithm alone | 61.4% | 0% | 82 |
 
 The broader training data helps a language the model has never seen: with history 167 checks right
-only for this version against 132 (p = 0.049), with no history 422 against 323 (p < 0.001).
+only for this version against 132 (p = 0.049), with no history 374 against 241 (p < 0.001).
 
 ### Suitability suite
 
@@ -272,9 +277,9 @@ their Door43 organizations):
   calibrated. How well they separate right from wrong answers has not been measured.
 - **Coverage.** About half the training examples use an English GL. Tamil is the only language
   tested that is in no training project, and the model was not tested with GLs beyond those listed.
-- **No history.** With no earlier selections it is right about three times in four on the benchmark
-  (77.4%) and about three in five on Tamil (61.9%), and it is trained to mark those answers with a
-  lower confidence (55).
+- **No history.** With no earlier selections it is right about four times in five on the benchmark
+  (78.6%) and two in three on Tamil (66.8%), and it is trained to mark those answers with a lower
+  confidence (55).
 
 ## License
 
