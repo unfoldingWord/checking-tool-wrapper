@@ -1,3 +1,17 @@
+"read this file" session (exported 3 times)
+
+Combined 2026-11-28 from these exports, oldest first:
+  2026-11-25-050320-read-this-file.txt
+  2026-11-25-054225-read-this-file.txt
+  2026-11-25-075853-read-this-file.txt
+Each export holds the conversation since the last summary, so a later export repeats most of the
+earlier ones. Below: first, the lines of each earlier export that no later export has (mostly
+turns a later summary replaced), in order; then the latest export in full.
+
+====================================================================================================
+Latest export, in full: 2026-11-25-075853-read-this-file.txt
+====================================================================================================
+
  ▐▛███▛█   Claude Code v2.1.331
 ▝▜██████▀  Opus 5.5 · Claude Team
  ▝▝   ▝▝   ~/Development/Electron/checking-tool-wrapper
@@ -3482,3 +3496,561 @@
   Do you want me to run S1-S6, or just S4, on the shipped models?
 
 ✻ Baked for 30s · done 5:01 AM
+
+❯ /export                                                                       
+  ⎿  Conversation exported to /Users/blm0/Development/Electron/checking-tool-wra
+     pper/sessions/2026-11-25-050320-read-this-file.txt
+
+❯ are there any changes we can test with changing the rules in the system       
+  prompt, or adding more clarity in the system prompt                           
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ Yes, a few. One caution first, from the tests already run: the released
+  fine-tuned models barely respond to rule wording. Rewording, deleting or
+  adding a rule changed only 5 to 18 of the released 1.7B's 539 FT-DEV answers.
+  So rule changes will mostly move the 4B and the stock models. For the
+  fine-tunes, a new rule probably only takes effect if they are retrained with
+  it.
+
+  Here are the ideas worth testing, each tied to a problem the tests found.
+
+  1. A rule for one GL word that needs several target words. This is the most
+  common miss on NEW-DEV: for example, the Russian "царя" should be "of the
+  king", but the model answers "king".
+  - Proposed text: "One word in GATEWAY PHRASE can need several words in TARGET 
+    VERSE. Its ending can carry the meaning of small words such as "of", "to" or
+    "the". When it does, include those verse words."
+  - C5 already tried this idea, but as a worked example. The stock 0.6B copied
+    that example 326 times, and the released 1.7B lost 16 on NEW-DEV. A rule
+    with no example avoids the copying.
+  - It hasn't been tested as a rule on its own.
+
+  2. A "too short" wrong answer. The "Wrong answer" list now shows only format
+  errors and words that aren't in the verse. Nothing shows a span that is too
+  short or too long.
+  - Proposed: add a wrong answer such as "iglesia",98 - drops "la", which 
+    GATEWAY PHRASE "the church" includes. That would need an example where the
+    GL phrase includes "the".
+  - Wrong answers that show a span error haven't been tested.
+
+  3. Lower confidence when nothing in the history fits the verse. Rule 5 asks
+  for 90+ only when a previous translation is in the verse word for word, but
+  the models often ignore that.
+  - The released 1.7B gives about 236 wrong answers at 80 or above on NEW-DEV's
+    1,000 cases.
+  - Proposed text: "If no previous translation is in TARGET VERSE, confidence is
+    at most 75."
+  - A cap in code instead of the prompt would hold for every model, including
+    ones that ignore the rule, and I can measure it from the results already
+    saved, with no new runs. That is how N5 was adopted for the no-history case.
+
+  4. Clean up the rules without shortening them.
+  - Rules 4, 7 and 8 all describe the output format and could be one rule.
+  - Rule 2 ("fewest words") and rule 3 ("do not drop small words") pull in
+    different directions.
+  - The shortened prompt (S1) didn't help the stock models. A clean-up that
+    keeps the length hasn't been tested, but I expect little from it.
+
+  What I'd suggest:
+  - Start with 3 as an offline check. It takes minutes and could cut wrong
+    answers given with high confidence, which matters to translators even when
+    top-1 doesn't change.
+  - Then run 1 and 1+2 on all five models on FT-DEV and NEW-DEV with and without
+    history. That's roughly the same scale as Step 3.
+
+  A caveat on the adoption rule: it counts only top-1 gains. If you'd adopt a
+  change that keeps top-1 the same but cuts wrong answers at 80+, that's worth
+  deciding before the runs.
+
+  Which of these should I run?
+
+✻ Churned for 37s · done 5:07 AM
+
+❯ in 4 experiment with removing rule 3, dropping the small words is not as big  
+  problem to the user then having too many words.  Maybe also experiment with   
+  removing both rule 2 and 3.  for this set of tests lets just look at the      
+  stock 1.7B model.  now start with 3                                           
+
+⏺ I'll start with idea 3, the confidence cap, measured offline from the saved
+  stock 1.7B results. First I'm checking how the existing no-history cap (N5)
+  works and what the saved results contain.
+
+  Searched for 2 patterns, ran 7 shell commands · 1 failed (ctrl+o to expand)
+
+⏺ I'm building an offline check that scans the saved 1.7B answers for history
+  renderings, using the app's own logic, and compares confidence caps. · summary
+
+⏺ Write(llm-eval-results/cap-check-20261125/capCheck.test.js)
+  ⎿  Wrote 164 lines to
+     llm-eval-results/cap-check-20261125/capCheck.test.js
+      1 /* eslint-disable no-console */
+      2 // Idea 3 of the 2026-11-25 discussion: an offline check of a con
+        fidence cap on AI answers when the
+      3 // history does not fit the verse, from saved results (no new run
+        s). Run from the repo root:
+      4 //   CAP_MODEL=qwen3-1.7b-stock-Q5_K_M npx jest llm-eval-results/
+        cap-check-20261125 --silent=false
+      5 // NOHIST sets are left out: their saved results already have N5'
+        s cap of 70.
+      6 import fs from 'fs';
+     … +158 lines (ctrl+o to expand)
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ Idea 3 works, but only in its stricter form, and it costs as many right
+  answers as it removes wrong ones. I tested it offline on the stock 1.7B's
+  saved answers, with no new runs.
+
+  I compared three ways to decide when to cap an answer's confidence. I left out
+  the no-history sets, because their answers are already capped at 70 (N5).
+
+  - A. No history rendering in the verse: cap every answer when no history
+    rendering appears word for word in the verse.
+  - A′. No form of a rendering in the verse: cap only when no rendering appears
+    in any form.
+  - B. Answer is not a history rendering: cap each answer that isn't, word for
+    word, one of the history renderings. This enforces what rule 5 already asks
+    for.
+
+  Any cap below 80 gives the same counts here, because the counts are at 80 and
+  above. The table uses a cap of 75.
+
+  ┌─────────────┬────────────┬──────────┬──────────┬───────────────────────┐
+  │ Set (cases) │    Rule    │ Wrong at │ Right at │ Share of 80+ answers  │
+  │             │            │    80+   │    80+   │    that are right     │
+  ├─────────────┼────────────┼──────────┼──────────┼───────────────────────┤
+  │ FT-DEV      │ current    │ 181      │ 180      │ 50%                   │
+  │ (539)       │ prompt     │          │          │                       │
+  ├─────────────┼────────────┼──────────┼──────────┼───────────────────────┤
+  │             │ A          │ 77       │ 92       │ 54%                   │
+  ├─────────────┼────────────┼──────────┼──────────┼───────────────────────┤
+  │             │ A′         │ 116      │ 155      │ 57%                   │
+  ├─────────────┼────────────┼──────────┼──────────┼───────────────────────┤
+  │             │ B          │ 40       │ 80       │ 67%                   │
+  ├─────────────┼────────────┼──────────┼──────────┼───────────────────────┤
+  │ NEW-DEV     │ current    │ 91       │ 38       │ 29%                   │
+  │ (1,000)     │ prompt     │          │          │                       │
+  ├─────────────┼────────────┼──────────┼──────────┼───────────────────────┤
+  │             │ A          │ 58       │ 32       │ 36%                   │
+  ├─────────────┼────────────┼──────────┼──────────┼───────────────────────┤
+  │             │ B          │ 33       │ 27       │ 45%                   │
+  ├─────────────┼────────────┼──────────┼──────────┼───────────────────────┤
+  │ DEV (1,500) │ current    │ 576      │ 464      │ 45%                   │
+  │             │ prompt     │          │          │                       │
+  ├─────────────┼────────────┼──────────┼──────────┼───────────────────────┤
+  │             │ A          │ 354      │ 272      │ 43%                   │
+  ├─────────────┼────────────┼──────────┼──────────┼───────────────────────┤
+  │             │ B          │ 194      │ 233      │ 55%                   │
+  └─────────────┴────────────┴──────────┴──────────┴───────────────────────┘
+
+  What this shows:
+  - Rule B is the one worth keeping. It removes 66-78% of the wrong answers at
+    80 and above. It also drops about half of the right ones below 80, but
+    what's left at 80+ is right more often on all three sets.
+  - Rules A and A′ barely help. On DEV, rule A even makes the 80+ answers less
+    reliable (43% right, against 45%).
+  - Top-1 is unchanged when you score the model's own top answer, as the plans 
+    do. A cap only lowers confidences, and under rule B the order changed in
+    just 3 DEV cases.
+  - With the app's merge, there is one small gain, on one set only. The app
+    merges the AI's options with the algorithm's and sorts them by confidence.
+    With rule B at a cap of 60, an algorithm option overtook a capped AI guess
+    often enough to gain on DEV: 9 cases gained against 1 lost (p 0.021). On
+    FT-DEV it was 1 for 1, and on NEW-DEV no change.
+
+  The evidence behind rule B: on FT-DEV, when the stock 1.7B's answer is a
+  history rendering it is right 64% of the time (83 of 129). When its answer is
+  something else, it is right 42% of the time (108 of 258), yet 141 of those
+  wrong answers still came with 80 or more.
+
+  Caveats:
+  - This is the stock 1.7B only, as you asked. A code cap would apply to every
+    model, so it should be checked on the released models before it ships. That
+    needs only the saved results and a re-run of this check.
+  - Fewer confident answers may matter. I don't know what threshold the
+    suggestions UI uses to auto-apply an answer, so I can't say what losing
+    about half the right 80+ answers costs translators.
+  - NEW-DEV says little about the stock 1.7B. It returned no options on 868 of
+    the 1,000 cases, mostly because it answered with the GL word, which isn't in
+    the verse. Those cases fell back to the algorithm.
+
+  The check and its full output are in llm-eval-results/cap-check-20261125/.
+  Nothing in src changed, and the plan isn't updated yet.
+
+  Next is idea 4 on the stock 1.7B: deleting rule 3, and deleting rules 2 and 3
+  together. Should I go ahead?
+
+✻ Sautéed for 2m 4s · done 5:25 AM
+
+❯ yes, go ahead with 4                                                          
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ I'm adding two variants: C6 deletes rule 3, and C7 deletes rules 2 and 3. The
+  remaining rules are renumbered in both.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Tests and lint pass, and the server is up. I'm running C6 and C7 on the stock
+  1.7B now.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ While that runs, I'm preparing the comparison script, reusing Step 3's.
+
+  Searched for 1 pattern, ran 1 shell command (ctrl+o to expand)
+
+⏺ The comparison script works as it is. I'll wait for the runs to finish.
+
+⏺ C6 (rule 3 deleted) and C7 (rules 2 and 3 deleted) are running on the stock
+  1.7B across the four sets. I'll report when they finish.
+✻ Cooked for 10m 43s · done 5:36 AM
+
+❯ /export                                                                       
+  ⎿  Conversation exported to /Users/blm0/Development/Electron/checking-tool-wra
+     pper/sessions/2026-11-25-054225-read-this-file.txt
+
+⏺ Background command "Run C6 and C7 on the stock 1.7B" completed (exit code 0)
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Deleting rule 3 (C6) does what you hoped on the stock 1.7B: it gives fewer
+  too-long answers on all four sets. Its effect on correct answers is mixed.
+  Deleting rules 2 and 3 together (C7) is clearly worse when there is history.
+  Both runs completed without errors.
+
+  Change against the current prompt on the stock 1.7B (bold = significant, p <
+  0.05). C0 (rule 2 deleted) is from Step 3, for comparison.
+
+  ┌──────────────┬────────────┬─────────────┬───────────────┬─────────────┐
+  │     Set      │            │ C6: rule 3  │ C7: rules 2+3 │ C0: rule 2  │
+  │              │            │   deleted   │    deleted    │   deleted   │
+  ├──────────────┼────────────┼─────────────┼───────────────┼─────────────┤
+  │ FT-DEV (539) │ top-1      │ −6          │ −37           │ −20         │
+  │              │ (237)      │             │               │             │
+  ├──────────────┼────────────┼─────────────┼───────────────┼─────────────┤
+  │              │ too long   │ −10         │ −1            │ 0           │
+  │              │ (53)       │             │               │             │
+  ├──────────────┼────────────┼─────────────┼───────────────┼─────────────┤
+  │              │ too short  │ +4          │ +6            │ −2          │
+  │              │ (37)       │             │               │             │
+  ├──────────────┼────────────┼─────────────┼───────────────┼─────────────┤
+  │              │ wrong at   │ +12         │ +13           │ +7          │
+  │              │ 80+ (181)  │             │               │             │
+  ├──────────────┼────────────┼─────────────┼───────────────┼─────────────┤
+  │ FT-DEV, no   │ top-1 (90) │ +26         │ +6            │ −7          │
+  │ history      │            │             │               │             │
+  ├──────────────┼────────────┼─────────────┼───────────────┼─────────────┤
+  │              │ too long   │ −30         │ −67           │ −25         │
+  │              │ (141)      │             │               │             │
+  ├──────────────┼────────────┼─────────────┼───────────────┼─────────────┤
+  │ NEW-DEV      │ top-1      │ −4          │ −34           │ −13         │
+  │ (1,000)      │ (425)      │             │               │             │
+  ├──────────────┼────────────┼─────────────┼───────────────┼─────────────┤
+  │              │ too long   │ −12         │ −10           │ −5          │
+  │              │ (27)       │             │               │             │
+  ├──────────────┼────────────┼─────────────┼───────────────┼─────────────┤
+  │              │ too short  │ +2          │ +16           │ +5          │
+  │              │ (35)       │             │               │             │
+  ├──────────────┼────────────┼─────────────┼───────────────┼─────────────┤
+  │              │ wrong at   │ −3          │ +71           │ +22         │
+  │              │ 80+ (91)   │             │               │             │
+  ├──────────────┼────────────┼─────────────┼───────────────┼─────────────┤
+  │ NEW-DEV, no  │ top-1 (20) │ −6          │ +10           │ +11         │
+  │ history      │            │             │               │             │
+  └──────────────┴────────────┴─────────────┴───────────────┴─────────────┘
+
+  The values in brackets are the counts with the current prompt. Significance is
+  tested only for top-1, so the bold on the too-long rows only means that set's
+  top-1 change was significant.
+
+  C6 (rule 3 deleted):
+  - It gives fewer too-long answers everywhere: 10, 30, 12 and 9 fewer on the
+    four sets. Too-short answers rise by at most 4, so the trade is the one you
+    described.
+  - Top-1 depends on the set.
+    - With history, it drops slightly (−6 and −4); neither drop is significant.
+    - On FT-DEV without history it gains 26 (90 → 116, p < 0.001). Rule 3 talks
+      about previous translations, which those requests don't have, so the rule
+      seems to confuse the model when the history is empty.
+    - On NEW-DEV without history it loses 6 (20 → 14). The stock 1.7B is nearly
+      useless on that set either way.
+  - Wrong answers at 80+ rise by 12 on FT-DEV. The cap from idea 3 (rule B)
+    would cover that.
+
+  C7 (rules 2 and 3 deleted):
+  - It loses 37 and 34 correct answers on the sets with history, and on NEW-DEV
+    it gives 71 more wrong answers at 80+.
+  - Its gains on the no-history sets don't make up for that. Rule 2 ("fewest
+    words") is pulling its weight; it's rule 3 that does harm.
+
+  Caveats:
+  - This is one model. The released fine-tunes were trained with rule 3 and
+    barely react to wording, and the 4B could go either way. If C6 is a
+    candidate, it needs runs on the other four models, about 12 minutes each.
+  - Under the plan's adoption rule, C6 can't be adopted yet. The rule needs a
+    gain on a shipped model, so the stock 1.7B result alone doesn't settle it.
+  - Rule 3 has two parts: "a previous translation in the verse is usually the
+    answer" and "do not add or drop small words". I deleted both. A variant that
+    keeps only the first sentence would show which part does the harm.
+
+  The run script, logs and tables are in
+  llm-eval-results/rule-removal-20261125/. C6 and C7 are added to
+  __tests__/helpers/promptVariants.js with unit tests, which pass. Nothing is
+  committed, and the plan isn't updated yet.
+
+  Next options:
+  - Run C6 on the other four models.
+  - Try the variant that keeps only the first sentence of rule 3.
+  - Record ideas 3 and 4 in the plan and commit.
+
+  Which would you like?
+
+⏺ I cancelled the reminder I'd set to check on the runs, since they've finished.
+  The results and next options are in my previous message.
+
+✻ Brewed for 22s · done 5:50 AM
+
+❯ what about having a separate system prompt for when there is no history?      
+
+⏺ The earlier plan tested this as N3. I'm checking what it found.
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ Yes, the earlier plan (plans/improve-single-prompt.md, Step 5) tested this as
+  N3, and later as N34. Neither was adopted.
+
+  N3 was a separate system prompt used only when there is no history:
+  - no mention of previous translations;
+  - one rule: find the verse words with the same meaning, which may be another
+    form or a different word;
+  - a confidence ceiling of 70;
+  - three examples without history.
+
+  It was measured on the 750 DEV-NOHIST cases with the stock models (Q8 builds,
+  2026-11-22):
+
+  ┌────────────┬────────────────────────────┬──────────────────────┐
+  │   Model    │ Top-1, current prompt → N3 │ Cases with no option │
+  ├────────────┼────────────────────────────┼──────────────────────┤
+  │ Stock 1.7B │ 16.4% → 16.5% (p 1.0)      │ 225 → 144            │
+  ├────────────┼────────────────────────────┼──────────────────────┤
+  │ Stock 0.6B │ 1.1% → 1.6%                │ 663 → 581            │
+  ├────────────┼────────────────────────────┼──────────────────────┤
+  │ 4B         │ 34.0% → 41.2% (p 3e-9)     │ 76 → 56              │
+  └────────────┴────────────────────────────┴──────────────────────┘
+
+  - N34 added the gateway-language verse to N3. That raised the 4B to 42.9%, but
+    did nothing for the 1.7B.
+  - Why neither was adopted: the 1.7B, the main model then, gave answers more
+    often but was no more often right.
+  - The retrain was worse: R1 was trained with N34 for no-history requests and
+    scored significantly worse without history than R0, all of it on English
+    targets. R0 kept the app's prompt and added no-history examples to training.
+
+  What today's runs add: C6's no-history rows already show what happens if the
+  no-history prompt is just the current one without rule 3. History requests get
+  the same prompt as before, so their results wouldn't change.
+  - FT-DEV no history: +26 (90 → 116, p < 0.001)
+  - NEW-DEV no history: −6 (20 → 14, p 0.031)
+
+  So a simple no-history prompt can help the stock 1.7B on one set, but not on
+  NEW-DEV.
+
+  Trade-offs:
+  - It's cheap to serve: a second fixed prompt still lets the server reuse its
+    cached copy.
+  - The 4B is where it clearly paid off, and the 4B is a shipped model. It
+    improved by 7-9 points with no-history requests.
+  - The released fine-tunes would need retraining with it. R1 showed that a
+    no-history request layout the model wasn't trained on can make it give up,
+    at least on English targets.
+
+  What I'd suggest next: run N3 and N34 on FT-DEV-NOHIST and NEW-DEV-NOHIST for
+  the stock 1.7B. They have only been measured on DEV-NOHIST, with the older Q8
+  builds. That's about 5 minutes per variant. Given your earlier direction to
+  use only the stock 1.7B, I'd leave the 4B out unless you want it, even though
+  that's where N3 helped most.
+
+  Should I run those?
+
+✻ Worked for 21s · done 6:19 AM
+
+❯ yes, run N3 and N34 on stock 1.7B                                             
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ All cases have a GL verse, which N34 needs, and none have history. Starting
+  the runs.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ N3 and N34 are running on the stock 1.7B, on FT-DEV and NEW-DEV without
+  history. It should take about 10 minutes, and I'll report when it's done.
+
+✻ Cogitated for 8s · done 6:21 AM
+
+⏺ Background command "Run N3 and N34 on stock 1.7B no-history sets" completed
+  (exit code 0)
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ N3, the separate prompt for requests without history, is the only no-history
+  variant that helps the stock 1.7B on both sets. Both runs completed without
+  errors.
+
+  Top-1 on the stock 1.7B without history (bold = significant, p < 0.05). C6
+  (rule 3 deleted) is from the earlier run, for comparison.
+
+  ┌─────────────────────┬─────────────┬─────────┬────────────────┬─────────┐
+  │         Set         │  Current    │   N3    │ N34 (N3 + GL   │   C6    │
+  │                     │   prompt    │         │     verse)     │         │
+  ├─────────────────────┼─────────────┼─────────┼────────────────┼─────────┤
+  │ FT-DEV no history   │ 90          │ 122     │ 117 (+27)      │ 116     │
+  │ (539)               │             │ (+32)   │                │ (+26)   │
+  ├─────────────────────┼─────────────┼─────────┼────────────────┼─────────┤
+  │ NEW-DEV no history  │ 20          │ 29 (+9) │ 12 (−8)        │ 14 (−6) │
+  │ (1,000)             │             │         │                │         │
+  └─────────────────────┴─────────────┴─────────┴────────────────┴─────────┘
+
+  N3:
+  - It gains on both sets: +32 of 539 on FT-DEV (p < 0.001) and +9 of 1,000 on
+    NEW-DEV (p 0.012).
+  - It answers more often: 24 and 78 fewer empty answers.
+  - On FT-DEV it cuts too-long answers by 49 and adds 9 too-short. On NEW-DEV it
+    adds 21 too-short and cuts 5 too-long.
+  - It's the best of the three on FT-DEV, but not by a significant margin over
+    N34 (p 0.68) or C6 (p 0.52).
+
+  N34 and C6 match N3 on FT-DEV, but both lose on NEW-DEV, where N3 is 17 and 15
+  answers better (both p < 0.001). Adding the GL verse doesn't help the 1.7B.
+  That matches the earlier plan.
+
+  This is a different result from the earlier plan. There, N3 didn't change the
+  stock 1.7B on DEV-NOHIST (16.4% → 16.5%). That test used the Q8 build and a
+  different case set, so I can't tell whether the build, the cases or both
+  explain the difference.
+
+  Caveats:
+  - NEW-DEV without history is nearly hopeless for the stock 1.7B either way: 29
+    right out of 1,000. Most of its answers there are the Russian or Arabic GL
+    word, which isn't in the verse.
+  - This is the stock 1.7B only. N3 helped the 4B by 7 points before. The
+    released fine-tunes would need retraining with N3, and the R1 retrain showed
+    that a new no-history layout can make a fine-tune give up on English
+    targets.
+  - N3 wouldn't change any request with history, so it adds no risk there. It
+    would be a second fixed system prompt, which the server still caches.
+
+  The tables are in
+  llm-eval-results/rule-removal-20261125/nohist-vs-baseline.txt. Nothing is
+  committed, and the plan isn't updated.
+
+  Next options:
+  - Run N3 on the 4B and the released models without history, to see if it could
+    ship without retraining.
+  - Record today's results (ideas 3 and 4, and N3) in the plan and commit.
+
+  Which would you like?
+
+✻ Churned for 15s · done 6:33 AM
+
+❯ run N3 on the 4B and the released models                                      
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ N3 is running on the released 1.7B, the released 0.6B and the 4B, on FT-DEV
+  and NEW-DEV without history. That's three models, about 5 minutes each, so
+  roughly 15 minutes. I'll report when it finishes.
+
+✻ Crunched for 3s · done 7:01 AM
+
+⏺ Background command "Run N3 on released models and 4B, no-history sets"
+  completed (exit code 0)
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ N3 helps every model on FT-DEV without history and hurts none on either set.
+  The 4B gains most, and the released 1.7B gains a little even though it was
+  never trained with N3. All three runs completed without errors.
+
+  Top-1 change with N3 on requests without history (bold = significant, p <
+  0.05):
+
+  ┌───────────────┬────────────────────────────┬────────────────────────────┐
+  │     Model     │  FT-DEV no history (539)   │ NEW-DEV no history (1,000) │
+  ├───────────────┼────────────────────────────┼────────────────────────────┤
+  │ Released 1.7B │ 349 → 361, +12 (p 0.036)   │ 387 → 386, −1 (p 1.0)      │
+  ├───────────────┼────────────────────────────┼────────────────────────────┤
+  │ Released 0.6B │ 254 → 261, +7 (p 0.19)     │ 265 → 266, +1 (p 1.0)      │
+  ├───────────────┼────────────────────────────┼────────────────────────────┤
+  │ 4B            │ 218 → 259, +41 (p < 0.001) │ 254 → 301, +47 (p < 0.001) │
+  ├───────────────┼────────────────────────────┼────────────────────────────┤
+  │ Stock 1.7B    │ 90 → 122, +32 (p < 0.001)  │ 20 → 29, +9 (p 0.012)      │
+  └───────────────┴────────────────────────────┴────────────────────────────┘
+
+  - The 4B gains about 8 and 5 points:
+    - On FT-DEV: 30 fewer too-long answers and 23 fewer empty ones.
+    - On NEW-DEV: 81 fewer too-long, 73 more too-short and 42 fewer empty, so it
+      trades long answers for short ones.
+    - This matches the earlier DEV-NOHIST result (+7 points).
+  - The released fine-tunes aren't hurt by a prompt they weren't trained on.
+    - The 1.7B gains on FT-DEV and is level on NEW-DEV, where it gives 13 more
+      too-short answers and 14 fewer empty ones.
+    - The 0.6B is level on both sets.
+    - Only 38-105 of their answers changed, against 117-272 for the stock
+      models.
+  - No model gives wrong answers at 80 or above without history. The app already
+    caps those confidences at 70, and N3 asks for 70 or less anyway.
+  - Requests with history are unchanged, because N3 is used only when the
+    history is empty.
+
+  The plan's adoption rule doesn't fit this change.
+  - The rule counts gains only on FT-DEV and NEW-DEV, which have history, so a
+    change that only affects no-history requests can never pass it.
+  - On the sets it does affect, N3 does what the rule asks for:
+    - a significant gain for two shipped models (4B, released 1.7B);
+    - no significant loss for any model;
+    - no new wrong answers at 80+.
+  - The earlier plan adopted N5 (the no-history cap) under its own rule for
+    no-history changes. N3 would need the same kind of decision from you.
+
+  If you adopt it, the work would be:
+  1. Add a second fixed system prompt, N3's, used when the history is empty. The
+     server can still cache it.
+  2. Change the fine-tune exporter so that no-history training examples use N3.
+     The parity test would fail otherwise.
+  3. Confirm on TEST-NOHIST, which is held out from all of this.
+  4. A retrain isn't required, because the released models work with N3 as they
+     are. A later retrain could include it.
+
+  The tables are in llm-eval-results/rule-removal-20261125/n3-all-models.txt.
+  Nothing is committed, and the plan isn't updated yet.
+
+  Should I record today's results in the plan and then run the TEST-NOHIST
+  confirmation for N3 on all five models?
+
+✻ Sautéed for 17s · done 7:15 AM
+
+❯ yes, record the results and run TEST-NOHIST                                   
+
+⏺ I'll start the TEST-NOHIST runs first so they run while I write up the plan.
+  Checking that the baseline results exist for all five models:
+
+  Listed 1 directory (ctrl+o to expand)
+
+⏺ None of the five models has a baseline on TEST-NOHIST yet, so I'll run both
+  the current prompt and N3 on each.
+
+  Ran 3 shell commands (ctrl+o to expand)
+
+⏺ The earlier N3 logs are saved as nohist-sets_* copies, because this run reuses
+  their file names. Now I'll write up today's results in the plan.
+
+  Ran 2 shell commands (ctrl+o to expand)
+⏺ The plan now has today's results. The TEST-NOHIST runs (5 models × 2 prompts ×
+  835 cases) are still going, and I'll fill in that last section and report
+  when they finish.
+
+✻ Cogitated for 44s · done 7:55 AM

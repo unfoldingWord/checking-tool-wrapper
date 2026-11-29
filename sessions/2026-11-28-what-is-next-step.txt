@@ -1,3 +1,16 @@
+"what is next step" session (exported twice)
+
+Combined 2026-11-28 from these exports, oldest first:
+  2026-11-28-053142-what-is-next-step.txt
+  2026-11-28-103533-what-is-next-step.txt
+Each export holds the conversation since the last summary, so a later export repeats most of the
+earlier ones. Below: first, the lines of each earlier export that no later export has (mostly
+turns a later summary replaced), in order; then the latest export in full.
+
+====================================================================================================
+Latest export, in full: 2026-11-28-103533-what-is-next-step.txt
+====================================================================================================
+
  ▐▛███▛█   Claude Code v2.1.332
 ▝▜██████▀  Opus 5.5 · Claude Team
  ▝▝   ▝▝   ~/Development/Electron/checking-tool-wrapper
