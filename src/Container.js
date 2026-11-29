@@ -842,8 +842,10 @@ function Container({
    * to pause (as {@link getModelsForChecking} does) so it doesn't compete with background suggestion
    * requests. Doesn't need AI suggestions to be enabled, only an AI server (URL or local server).
    * @param {object} data - prompt and AI options
-   * @param {string} data.prompt - user message to send to the AI
+   * @param {string} [data.prompt] - user message to send to the AI (needed unless `messages` is given)
    * @param {string} [data.systemPrompt] - system prompt; `queryAiAPI`'s default when missing
+   * @param {Array<{role: string, content: string}>} [data.messages] - chat messages (e.g. worked examples
+   *   as earlier turns, ending in a user message) sent in place of `prompt` and `systemPrompt`
    * @param {string} [data.currentModel] - AI model identifier
    * @param {string} [data.llmApiToken] - AI API token
    * @param {string} [data.llmQueryUrl] - base URL of the AI server
@@ -859,8 +861,9 @@ function Container({
   async function getAiResponse(data) {
     const saved = settingsForSuggestionsRef.current || {};
     const prompt = data?.prompt;
+    const messages = Array.isArray(data?.messages) && data.messages.length ? data.messages : undefined;
 
-    if (!prompt) {
+    if (!prompt && !messages) {
       return { response: null, error: 'missing prompt' };
     }
 
@@ -881,6 +884,7 @@ function Container({
       extraParams: data?.llmExtraParams ?? saved.llmExtraParams,
       systemPrompt: data?.systemPrompt,
       maxTokens: data?.maxTokens,
+      messages,
     };
 
     // let queryAiAPI apply its defaults for anything not set
@@ -888,7 +892,8 @@ function Container({
 
     const runQuery = async () => {
       try {
-        const results = await queryAiAPI(prompt, options);
+        // with messages, queryAiAPI sends them and uses `prompt` only if they are not valid
+        const results = await queryAiAPI(prompt || '', options);
         return { ...results, error: false };
       } catch (e) {
         console.log('getAiResponse error', e);
