@@ -3298,10 +3298,11 @@ export async function getBestTWordSelectionWithConfidenceFromLlm(request) {
     ));
   }
 
-  // console.log('getBestTWordSelectionWithConfidenceFromLlm - prompt', {
-  //   systemPrompt,
-  //   input,
-  // });
+  //TODO: remove after testing
+  console.log('getBestTWordSelectionWithConfidenceFromLlm - prompt', {
+    systemPrompt,
+    input,
+  });
 
   const options = buildLlmQueryOptions(lmOptions, systemPrompt, LLM_DEFAULT_MAX_TOKENS);
 
