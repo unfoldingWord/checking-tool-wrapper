@@ -34,8 +34,8 @@ import {
   getBaseStrong, getLooseOlForm, getOlKeys, getOlVerseWords, getQuoteOlWords,
 } from '../src/utils/originalLanguageUtils';
 import {
-  addCounts, addOlWordsToCases, buildOlHistories, buildRunOlHistories, makeOlBibleLoader, measureOlHistory,
-  OL_MEASURES,
+  addCounts, addOlWordsToCases, buildOlHistories, buildOtherBookHistories, buildRunOlHistories, makeOlBibleLoader,
+  measureOlHistory, OL_MEASURES,
 } from './helpers/olHistoryHelpers';
 
 const env = process.env;
@@ -248,6 +248,85 @@ describe('olHistoryHelpers', () => {
       'lemmaInVerseRight': 1, // d
       'poolInVerseRight': 1, // d
       'order:glSame,pool': 1, // d through the pool
+    });
+  });
+});
+
+describe('other-book history (plans/original-language-history-ai.md, Part 2a)', () => {
+  // real files in a temporary folder: these helpers read with Node's fs
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'olbooks-'));
+  const data = path.join(tmp, 'data');
+  const tcHome = path.join(tmp, 'tc');
+  const zaln = (quote, glWord) => ({
+    verseObjects: [{
+      tag: 'zaln', type: 'milestone', content: quote, occurrence: 1, occurrences: 1,
+      children: [{
+        tag: 'w', type: 'word', text: glWord, occurrence: 1, occurrences: 1,
+      }],
+      endTag: 'zaln-e\\*',
+    }],
+  });
+  const entry = (id, book, verse, quote, answer, extra = {}) => ({
+    id, groupId: 'faith', targetLang: 'es-419', glLang: 'en', glPhrase: 'faith',
+    contextId: {
+      reference: {
+        bookId: book, chapter: 1, verse,
+      }, groupId: 'faith', quote, occurrence: 1,
+    },
+    selections: [{ text: answer, occurrence: 1 }],
+    olWords: [{
+      word: quote, strong: 'G41020', lemma: 'πίστις',
+    }],
+    source: `x, GL en ult/v1_unfoldingWord`,
+    ...extra,
+  });
+  const write = (file, entries) => fs.writeFileSync(path.join(data, `${file}.json`), JSON.stringify(entries));
+
+  const bible = (id, book, verses) => {
+    const folder = path.join(tcHome, 'resources/en/bibles', id, 'v1_unfoldingWord', book);
+    fs.mkdirSync(folder, { recursive: true });
+    fs.writeFileSync(path.join(folder, '1.json'), JSON.stringify(verses));
+  };
+
+  beforeAll(() => {
+    fs.mkdirSync(data, { recursive: true });
+    write('es-419_glt_tit_book_unfoldingWord_en', [entry('t1', 'tit', 1, 'πίστιν', 'fe')]);
+    write('es-419_glt_phm_book_unfoldingWord_en', [entry('p1', 'phm', 5, 'πίστιν', 'La Fe')]); // other book
+    write('es-419_glt_rut_book_unfoldingWord_en', [entry('r1', 'rut', 1, 'πίστιν', 'otra')]); // other testament
+    write('es-419_ulb_phm_book_unfoldingWord_en', [entry('u1', 'phm', 5, 'πίστιν', 'otra')]); // other resource
+    write('es-419_glt_jud_book_unfoldingWord_en', [entry('j1', 'jud', 3, 'πίστει', 'creer')]); // no GL book
+    bible('ult', 'phm', { 5: { verseObjects: [{ type: 'word', text: 'faith' }] } }); // not aligned
+    bible('ust', 'phm', { 5: zaln('πίστιν', 'trust') }); // aligned: the app uses this one
+  });
+
+  afterAll(() => fs.rmSync(tmp, { recursive: true, force: true }));
+
+  test('buildOtherBookHistories counts the project\'s other books, GL-keyed where the GL can key them', () => {
+    const byGroup = buildOtherBookHistories('es-419_glt_tit_book_unfoldingWord_en',
+      { glLang: 'en', owner: 'unfoldingWord' }, data, tcHome);
+
+    expect(byGroup.get('faith')).toEqual({
+      gl: { trust: { 'la fe': 1 } }, // Philemon re-keyed with ust; Jude has no GL book
+      lemma: { 'πίστις': { 'la fe': 1, 'creer': 1 } },
+      form: { 'πιστιν': { 'la fe': 1 }, 'πιστει': { creer: 1 } },
+    });
+  });
+
+  test('buildRunOlHistories in books mode adds them to the OL history and as glExtra', () => {
+    const testCase = {
+      ...entry('t1', 'tit', 1, 'πίστιν', 'fe'), sourceFile: 'es-419_glt_tit_book_unfoldingWord_en', sourceId: 't1',
+    };
+    const same = buildRunOlHistories([testCase], data);
+    const books = buildRunOlHistories([testCase], data, new Map(), { mode: 'books', tcHome });
+
+    expect(same.get('t1')).toEqual({
+      keys: { lemma: 'πίστις', form: 'πιστιν' }, lemma: {}, form: {},
+    });
+    expect(books.get('t1')).toEqual({
+      keys: { lemma: 'πίστις', form: 'πιστιν' },
+      lemma: { 'πίστις': { 'la fe': 1, 'creer': 1 } },
+      form: { 'πιστιν': { 'la fe': 1 } },
+      glExtra: { trust: { 'la fe': 1 } },
     });
   });
 });

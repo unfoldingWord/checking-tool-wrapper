@@ -27,7 +27,7 @@ import {
   normalizeForCompare, wordSimilarity,
 } from '../../src/utils/checkingSuggestionsUtils';
 import { normalizeString } from '../../src/helpers/stringHelpers';
-import { buildRunOlHistories } from './olHistoryHelpers';
+import { addTallies, buildRunOlHistories } from './olHistoryHelpers';
 import { addGlosses } from './olGlossHelpers';
 
 // moved to src (plans/alignment-history.md, Step 1); exported here for the builders that use them
@@ -126,7 +126,9 @@ export function testCaseToSelectionOptions(testCase, settings = {}) {
     olHistories,
   } = settings;
   const contextId = testCase.contextId || { occurrence: testCase.occurrence || 1 };
-  const olHistory = olHistories?.get(testCase.id);
+  const { glExtra, ...olHistory } = olHistories?.get(testCase.id) || {};
+  // the other books' GL-keyed checks (LLM_TRAINING_OL_HISTORY=books), which the app's history holds too
+  const selections = glExtra ? addTallies(testCase.history, glExtra) : (testCase.history || {});
   const {
     bookId, chapter, verse,
   } = contextId.reference || {};
@@ -143,9 +145,7 @@ export function testCaseToSelectionOptions(testCase, settings = {}) {
     glVerseText: testCase.glVerse,
     // the quote's original-language words with their glosses, as `Container.js` sends them
     olWords: addGlosses(testCase.olWords),
-    selectionsData: olHistory ?
-      { selections: testCase.history || {}, olHistory } :
-      { selections: testCase.history || {} },
+    selectionsData: olHistory.keys ? { selections, olHistory } : { selections },
     contextId: { ...contextId, occurrence: contextId.occurrence || testCase.occurrence || 1 },
     key,
     llmQueryUrl,
@@ -232,7 +232,9 @@ export async function runTestCases(testCases, settings = {}) {
  *   current folder (the repo folder when run with jest)
  * @param {object} [settings] - suggestion settings, passed to {@link testCaseToSelectionOptions}
  * @param {string} [settings.olHistoryMode] - 'same' gives each case its same-project
- *   original-language history (`buildRunOlHistories`, unless `settings.olHistories` is given)
+ *   original-language history (`buildRunOlHistories`, unless `settings.olHistories` is given);
+ *   'books' adds the other books of the case's project, GL- and OL-keyed (`settings.olTcHome` for
+ *   the GL bibles)
  * @param {string} [settings.olSourceDir] - folder of the training files that cases with
  *   `sourceFile` come from (default: the folder of `testDataPath`)
  * @param {Map} [settings.olHistoryCache] - built histories by source file, shared between files
@@ -245,11 +247,11 @@ export async function runTestCases(testCases, settings = {}) {
 export async function runTestCasesFromJson(testDataPath, settings = {}) {
   if (fs.existsSync(testDataPath)) {
     const testCases = JSON.parse(fs.readFileSync(testDataPath, 'utf8'));
-    const runSettings = settings.olHistoryMode === 'same' && !settings.olHistories ?
+    const runSettings = ['same', 'books'].includes(settings.olHistoryMode) && !settings.olHistories ?
       {
         ...settings,
         olHistories: buildRunOlHistories(testCases, settings.olSourceDir || path.dirname(testDataPath),
-          settings.olHistoryCache),
+          settings.olHistoryCache, { mode: settings.olHistoryMode, tcHome: settings.olTcHome }),
       } :
       settings;
     const results = await runTestCases(testCases, runSettings);

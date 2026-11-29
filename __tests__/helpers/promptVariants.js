@@ -997,7 +997,8 @@ const SPAN_VARIANTS = Object.fromEntries(Object.entries(SPAN_SYSTEM_PROMPTS).map
  * without `olHistory` gets exactly the app's prompt.
  * - O1: ordering only (OL form match, exact key, OL lemma match, ...); the same lines as the app
  *   whenever the app's lines all fit, so no retraining is needed.
- * - O2: O1, plus renderings only the OL history has, shown as chosen for the GL phrase.
+ * - O2: O1, plus renderings only the OL history has, shown as chosen for the GL phrase; with no
+ *   lines at all, the app's prompt itself (plans/original-language-history-ai.md, Part 2a).
  * @param {boolean} addOlRenderings - true for O2
  * @returns {function(object): {messages: Array<{role: string, content: string}>}}
  */
@@ -1006,6 +1007,13 @@ function withOlHistoryOrder(addOlRenderings) {
     const history = formatPreviousTranslations(request.previousTranslationData, request.glPhrase,
       request.glLangCode, request.wordList.join(' '), request.targetLangCode,
       { olHistory: request.olHistory || null, addOlRenderings });
+
+    if (addOlRenderings && !history) {
+      // no lines, OL-only ones included: exactly the app's prompt (its no-history prompt and the
+      // ORIGINAL WORDS line since 2026-11-28), so O2 differs from the app only where it adds lines
+      return buildBaseline(request);
+    }
+
     const systemPrompt = history ? APP_SINGLE_SYSTEM_PROMPT : APP_NO_HISTORY_SYSTEM_PROMPT;
     return { messages: buildChatMessages(systemPrompt, buildRequestText(request, history)) };
   };

@@ -14,7 +14,11 @@ import path from 'path';
 import {
   getOrigLangId, getOlKeys, getQuoteOlWords,
 } from '../../src/utils/originalLanguageUtils';
-import { getSelectionHistoryKey } from '../../src/utils/checkingSuggestionsUtils';
+import {
+  cleanGlQuote, getSelectionHistoryKey, isGlBookAligned,
+} from '../../src/utils/checkingSuggestionsUtils';
+import { bibleIdSort, getAlignedTextFromBible } from '../../src/helpers/gatewayLanguageHelpers';
+import { isNT } from '../../src/common/booksOfTheBible';
 
 /** the OL bibles read from `<translationCore>/resources/<lang>/bibles/<id>/` */
 export const OL_BIBLES = { 'el-x-koine': 'ugnt', 'hbo': 'uhb' };
@@ -212,6 +216,134 @@ export function buildOlHistories(entries) {
   return result;
 }
 
+/**
+ * The parts of a training file name: `<lang>_<resource>_<book>_book_<owner...>_<glLang>`.
+ * @param {string} file - e.g. 'ne_glt_2co_book_unfoldingWord_en'
+ * @returns {{project: string, book: string}}
+ */
+function fileParts(file) {
+  const [lang, resource, book] = file.split('_');
+  return { project: `${lang}_${resource}`, book };
+}
+
+/**
+ * The GL bible book the app's history reads for `book` (`loadAlignedGlBookForSuggestions`): the
+ * first bible of the GL, in `bibleIdSort` order, with a version for `owner` whose book is aligned,
+ * else the first with the book.
+ * @param {string} tcHome - translationCore folder
+ * @param {string} glLang
+ * @param {string} owner
+ * @param {string} book
+ * @param {Map} cache - loaded books by `glLang/owner/book`
+ * @returns {object|null}
+ */
+function loadAppGlBook(tcHome, glLang, owner, book, cache) {
+  const key = `${glLang}/${owner}/${book}`;
+
+  if (!cache.has(key)) {
+    const biblesFolder = path.join(tcHome, 'resources', glLang, 'bibles');
+    const ids = fs.existsSync(biblesFolder) ? fs.readdirSync(biblesFolder).filter(id => !id.startsWith('.')).sort(bibleIdSort) : [];
+    let found = null;
+
+    for (const id of ids) {
+      const version = getNewestOwnerVersion(path.join(biblesFolder, id), owner);
+      const bookFolder = version && path.join(biblesFolder, id, version, book);
+      const bookData = bookFolder && fs.existsSync(bookFolder) ? readBookFolder(bookFolder) : null;
+
+      if (bookData && isGlBookAligned(bookData)) {
+        found = bookData;
+        break;
+      }
+      found = found || bookData || null;
+    }
+    cache.set(key, found);
+  }
+  return cache.get(key);
+}
+
+/**
+ * History from a case file's other books (plans/original-language-history-ai.md, Part 2a), as the
+ * app's history reads the other books of every project with the same target language and resource
+ * id, in the same testament (`fetchPreviousSelectionData`): for every group, the GL-keyed tally of
+ * the checks the case file's GL can key (re-keyed with the GL bible the app picks for that book) and
+ * the OL tallies of all the checks, keyed or not. One training file per other book is the source of
+ * its checks (the largest; every file of a book holds the same checks under different GLs).
+ * @param {string} file - the case file, e.g. 'ne_glt_2co_book_unfoldingWord_en'
+ * @param {{glLang: string, owner: string}} gl - the case file's GL
+ * @param {string} sourceDir - folder of the training files
+ * @param {string} tcHome - translationCore folder (for the GL bibles)
+ * @param {{files?: Array<string>, glBooks?: Map}} [shared] - listing and GL books shared between calls
+ * @returns {Map<string, {gl: object, lemma: object, form: object}>} - tallies by group id
+ */
+export function buildOtherBookHistories(file, gl, sourceDir, tcHome, shared = {}) {
+  shared.files = shared.files || fs.readdirSync(sourceDir).filter(name => name.endsWith('.json')).map(name => name.slice(0, -5));
+  shared.glBooks = shared.glBooks || new Map();
+  const { project, book } = fileParts(file);
+  const sources = new Map(); // other book -> its largest file
+
+  for (const other of shared.files) {
+    const parts = fileParts(other);
+
+    if (parts.project !== project || parts.book === book || isNT(parts.book) !== isNT(book)) {
+      continue;
+    }
+
+    const size = fs.statSync(path.join(sourceDir, `${other}.json`)).size;
+
+    if (!sources.has(parts.book) || size > sources.get(parts.book).size) {
+      sources.set(parts.book, { other, size });
+    }
+  }
+
+  const byGroup = new Map();
+
+  for (const [otherBook, { other }] of sources) {
+    const glBook = loadAppGlBook(tcHome, gl.glLang, gl.owner, otherBook, shared.glBooks);
+
+    for (const entry of JSON.parse(fs.readFileSync(path.join(sourceDir, `${other}.json`), 'utf8'))) {
+      const groupId = entry.groupId || entry.contextId?.groupId;
+
+      if (!groupId) {
+        continue;
+      }
+
+      if (!byGroup.has(groupId)) {
+        byGroup.set(groupId, {
+          gl: {}, lemma: {}, form: {},
+        });
+      }
+
+      const tallies = byGroup.get(groupId);
+      const rendering = getCaseRendering(entry);
+      const keys = getOlKeys(entry.olWords, otherBook);
+      const glText = glBook && getAlignedTextFromBible(entry.contextId, glBook);
+      increment(tallies.gl, glText ? getSelectionHistoryKey(cleanGlQuote(glText), gl.glLang) : null, rendering);
+      increment(tallies.lemma, keys?.lemma, rendering);
+      increment(tallies.form, keys?.form, rendering);
+    }
+  }
+  return byGroup;
+}
+
+/**
+ * Adds the counts of tally `b` into a copy of tally `a`.
+ * @param {object} a
+ * @param {object} b
+ * @returns {object}
+ */
+export function addTallies(a, b) {
+  const result = cloneTally(a);
+
+  for (const [key, renderings] of Object.entries(b || {})) {
+    result[key] = result[key] || {};
+
+    for (const [rendering, count] of Object.entries(renderings)) {
+      result[key][rendering] = (result[key][rendering] || 0) + count;
+    }
+  }
+  return result;
+}
+
 /** the id suffix of the `promptEval` cases whose history was removed (`buildPromptEvalCases.test.js`) */
 const NO_HISTORY_ID_SUFFIX = '#nohist';
 
@@ -227,11 +359,30 @@ const NO_HISTORY_ID_SUFFIX = '#nohist';
  * @param {Array<object>} testCases - the cases of one run
  * @param {string} sourceDir - folder of the training files named by `sourceFile`
  * @param {Map<string, Map>} [cache] - built histories by file name, shared between calls
- * @returns {Map<string, {keys: {lemma: string, form: string}, lemma: object, form: object}>} - by
- *   case id; cases without OL keys are left out
+ * @param {object} [options]
+ * @param {string} [options.mode='same'] - 'books' adds the case file's other books
+ *   ({@link buildOtherBookHistories}): their OL tallies to the OL history, and their GL-keyed tally
+ *   as `glExtra`, which `testCaseToSelectionOptions` adds to the case's `history`, as the app's
+ *   history includes them (plans/original-language-history-ai.md, Part 2a); `promptEval` cases only
+ * @param {string} [options.tcHome] - translationCore folder, for 'books'
+ * @returns {Map<string, {keys: {lemma: string, form: string}, lemma: object, form: object,
+ *   glExtra?: object}>} - by case id; cases without OL keys and no `glExtra` are left out
  * @throws {Error} when a `sourceFile` is missing from `sourceDir`
  */
-export function buildRunOlHistories(testCases, sourceDir, cache = new Map()) {
+export function buildRunOlHistories(testCases, sourceDir, cache = new Map(), { mode = 'same', tcHome } = {}) {
+  const otherBooks = new Map(); // case file -> buildOtherBookHistories
+  const shared = {};
+
+  const otherOf = testCase => {
+    if (!otherBooks.has(testCase.sourceFile)) {
+      const owner = (testCase.source || '').replace(/^.*, GL /, '').split(' ')[1]?.split('_').slice(1).join('_');
+
+      otherBooks.set(testCase.sourceFile, buildOtherBookHistories(testCase.sourceFile,
+        { glLang: testCase.glLang, owner }, sourceDir, tcHome, shared));
+    }
+    return otherBooks.get(testCase.sourceFile).get(testCase.groupId || testCase.contextId?.groupId);
+  };
+
   const historiesOf = file => {
     if (!cache.has(file)) {
       const filePath = path.join(sourceDir, `${file}.json`);
@@ -243,6 +394,7 @@ export function buildRunOlHistories(testCases, sourceDir, cache = new Map()) {
     }
     return cache.get(file);
   };
+
   let own = null;
   const result = new Map();
 
@@ -261,12 +413,19 @@ export function buildRunOlHistories(testCases, sourceDir, cache = new Map()) {
     }
 
     const keys = built?.keys;
+    const other = mode === 'books' && testCase.sourceFile ? otherOf(testCase) : null;
+    const lemma = keys && addTallies(built.lemma[keys.lemma] ? { [keys.lemma]: built.lemma[keys.lemma] } : {},
+      other?.lemma[keys.lemma] ? { [keys.lemma]: other.lemma[keys.lemma] } : {});
+    const form = keys && addTallies(built.form[keys.form] ? { [keys.form]: built.form[keys.form] } : {},
+      other?.form[keys.form] ? { [keys.form]: other.form[keys.form] } : {});
+    const glExtra = other && Object.keys(other.gl).length ? other.gl : null;
 
-    if (keys) {
+    if (keys || glExtra) {
       result.set(testCase.id, {
-        keys,
-        lemma: built.lemma[keys.lemma] ? { [keys.lemma]: built.lemma[keys.lemma] } : {},
-        form: built.form[keys.form] ? { [keys.form]: built.form[keys.form] } : {},
+        ...(keys ? {
+          keys, lemma, form,
+        } : {}),
+        ...(glExtra ? { glExtra } : {}),
       });
     }
   }

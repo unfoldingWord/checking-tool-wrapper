@@ -9,7 +9,9 @@ points on TEST-NOHIST) with no retrain; with history it is a wash. A run on 365 
 goes the same way (not significant alone; pooled p 0.003 and 0.004). OL2 is in the app for
 no-history requests. Part 3b measured 2026-11-29: retraining on the line helps the 0.6B (+2.3-2.6
 points without history; released as r0v7) but not the 1.7B, which uses it as well untrained; the line
-on requests with history does not help (not adopted). 2a is still open. (In the other plan, Step 5's first part, ordering the prompt's
+on requests with history does not help (not adopted). Part 2a measured 2026-11-29: O2 with the
+other books' history gives no gain (not adopted), but the other books' history raises the algorithm
+a lot, so the evaluation sets understate the history the app sends. (In the other plan, Step 5's first part, ordering the prompt's
 history lines by OL match, variant `O1`, gave no gain; this plan holds what was left.)
 
 ## Scope: first area, word alignments off
@@ -119,6 +121,37 @@ Steps:
    `qwen3-1.7b-stock-Q5_K_M`.
 5. **Compare** with `scripts/compare-prompt-variants.js -a <set>_Algorithm_ol-books.results.json`,
    overall and on the cases with lost history; also wrong answers at 80+.
+
+**Result (2026-11-29): not adopted.** Run on the benchmark (`bench-test`, 3,479 checks) with the
+release models (R0v6 1.7B and R0v7 0.6B GGUF, `llama-server`, temperature 0.1, seed 42) instead of
+DEV and TEST; stock Qwen3 was not run.
+
+- **Runner.** `LLM_TRAINING_OL_HISTORY=books` (`buildRunOlHistories(..., { mode: 'books' })` and
+  `buildOtherBookHistories` in `__tests__/helpers/olHistoryHelpers.js`) reads the project's other
+  books from the translationCore projects folder (`LLM_TRAINING_TC_HOME`, default `~/translationCore`)
+  as the app does: their OL tallies, and the GL-keyed tallies (`glExtra`) where the first aligned GL
+  bible keys them, added to the case's history. So the baseline prompt changes too, and these runs are
+  compared only with each other. Unit tests in `__tests__/olHistory.test.js`.
+- **Algorithm** (the history the app reads is larger than the case files'):
+
+  | Set | Case-file history | + other books (`_ol-books`) |
+  |---|---|---|
+  | Benchmark (3,479) | 2,102 (60.4%) | 2,178 (62.6%) |
+  | Tamil (4,404), same-project OL history | 2,695 (61.2%) | 3,072 (69.8%) |
+
+  No-answer checks drop from 640 to 533 on the benchmark and from 967 to 439 on Tamil. The
+  evaluation sets, built from one book at a time, understate what the app sends for projects with
+  several books checked; the measured accuracies are likely low for those projects.
+- **O2 changes few prompts:** 201 AI-bound benchmark prompts, 1 on Tamil (Tamil not run with models).
+- **Models** (baseline against O2, both `_ol-books`, app's fallback to the algorithm):
+
+  | Model | Baseline | O2 | Only baseline / only O2 | p | Wrong at ≥ 80 |
+  |---|---|---|---|---|---|
+  | R0v6 1.7B | 82.3% | 82.4% | 11 / 15 | 0.56 | 273 → 283 |
+  | R0v7 0.6B | 77.8% | 78.0% | 9 / 17 | 0.17 | 310 → 315 |
+
+  Both within noise, with slightly more confident wrong answers. With the other books' history the
+  baseline itself is about where it is with the case-file history (82.1% and 77.4%).
 
 ### 2b: leaving out other lemmas' renderings (H2)
 
