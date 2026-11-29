@@ -21,13 +21,22 @@ import {
   formatPreviousTranslations,
   setSinglePromptOverrideForEval,
 } from '../../src/utils/checkingSuggestionsUtils';
+import { formatOlWordsLine, makeGlossLookup } from './olGlossHelpers';
 
 /** the app's single-request system prompt, which the variants edit */
 // a request with history: since N3 was adopted (2026-11-25), one without gets the app's no-history prompt
 export const APP_SINGLE_SYSTEM_PROMPT = buildTranslationOptionsPrompt('a', 'xx', 'a', 'en', { a: { a: 1 } }).systemPrompt;
 
-/** the app's system prompt for a single request with no history lines (N3, adopted 2026-11-25) */
+/**
+ * the app's system prompt for a single request with no history lines (N3, adopted 2026-11-25), as
+ * sent when the check's original-language words are not known; the prompt the variants measured
+ * before 2026-11-28 build on
+ */
 export const APP_NO_HISTORY_SYSTEM_PROMPT = buildTranslationOptionsPrompt('a', 'xx', 'a', 'en', {}).systemPrompt;
+
+/** the app's no-history system prompt when the check's original-language words are known (OL2, adopted 2026-11-28) */
+export const APP_NO_HISTORY_OL_SYSTEM_PROMPT = buildTranslationOptionsPrompt('a', 'xx', 'a', 'en', {}, false,
+  [{ lemma: 'a', strong: 'G1' }]).systemPrompt;
 
 /**
  * Applies exact text replacements to a prompt, so a variant is written as its changes to the
@@ -78,8 +87,20 @@ function buildBaseline(request) {
     request.glPhrase,
     request.glLangCode,
     request.previousTranslationData,
+    false,
+    request.olWords,
   );
   return { messages: buildChatMessages(systemPrompt, input) };
+}
+
+/**
+ * The app's single-request prompt as it was before OL2 (2026-11-28): no ORIGINAL WORDS line. The
+ * variants measured before then build on it, so they still send what they sent when measured.
+ * @param {object} request
+ * @returns {{messages: Array<{role: string, content: string}>}}
+ */
+function buildBeforeOl(request) {
+  return buildBaseline({ ...request, olWords: null });
 }
 
 /**
@@ -90,7 +111,7 @@ function buildBaseline(request) {
  * @returns {{messages: Array<{role: string, content: string}>}}
  */
 function buildBeforeN3(request) {
-  const { messages } = buildBaseline(request);
+  const { messages } = buildBeforeOl(request);
   return messages[0].content === APP_NO_HISTORY_SYSTEM_PROMPT ?
     { messages: buildChatMessages(APP_SINGLE_SYSTEM_PROMPT, messages[1].content) } :
     { messages };
@@ -990,9 +1011,84 @@ function withOlHistoryOrder(addOlRenderings) {
   };
 }
 
+/** what the system prompts say about the ORIGINAL WORDS line, without and with glosses */
+const OL_FIELD = {
+  OL1: 'ORIGINAL WORDS - the Greek or Hebrew words that GATEWAY PHRASE translates, with their Strong\'s ' +
+    'numbers (a hint to its meaning; may be missing).',
+  OL2: 'ORIGINAL WORDS - the Greek or Hebrew words that GATEWAY PHRASE translates, with their Strong\'s ' +
+    'numbers and English meanings (a hint to its meaning; may be missing).',
+};
+
+/** the examples' ORIGINAL WORDS, by their GATEWAY PHRASE (glosses from the `ugl` lexicon) */
+const OL_EXAMPLE_WORDS = {
+  'church': [{ lemma: 'ἐκκλησία', strong: 'G15770' }],
+  'believers': [{ lemma: 'πιστεύω', strong: 'G41000' }],
+  'the sick': [{ lemma: 'ἄρρωστος', strong: 'G07320' }],
+};
+const OL_EXAMPLE_GLOSSES = {
+  G15770: 'an assembly, congregation, church', G41000: 'I believe, have faith in', G07320: 'infirm, sick, ill',
+};
+
+/**
+ * Adds the ORIGINAL WORDS field to a system prompt: its description under GATEWAY PHRASE's, and
+ * the line under GATEWAY PHRASE in every example the prompt has.
+ * @param {string} systemPrompt - the app's history or no-history prompt
+ * @param {string} id - 'OL1' or 'OL2'
+ * @returns {string}
+ */
+export function withOlWordsField(systemPrompt, id) {
+  const getGloss = id === 'OL2' ? strong => OL_EXAMPLE_GLOSSES[strong] || '' : undefined;
+  const examples = Object.entries(OL_EXAMPLE_WORDS)
+    .filter(([phrase]) => systemPrompt.includes(`GATEWAY PHRASE (en): ${phrase}\n\nAnswer:`))
+    .map(([phrase, words]) => [
+      `GATEWAY PHRASE (en): ${phrase}\n\nAnswer:`,
+      `GATEWAY PHRASE (en): ${phrase}\n${formatOlWordsLine(words, getGloss)}\n\nAnswer:`,
+    ]);
+  return editPrompt(systemPrompt, [
+    ['GATEWAY PHRASE - the phrase to find in the verse.', `GATEWAY PHRASE - the phrase to find in the verse.\n${OL_FIELD[id]}`],
+    ...examples,
+  ]);
+}
+
+/** the OL variants' system prompts, by variant and by the app's prompt they edit */
+export const OL_SYSTEM_PROMPTS = Object.fromEntries(['OL1', 'OL2'].map(id => [id, {
+  history: withOlWordsField(APP_SINGLE_SYSTEM_PROMPT, id),
+  noHistory: withOlWordsField(APP_NO_HISTORY_SYSTEM_PROMPT, id),
+}]));
+
+/**
+ * The OL-words variants of plans/original-language-history-ai.md, Part 3: the app's prompt with an
+ * ORIGINAL WORDS line under GATEWAY PHRASE (the check's `olWords`, which `getBestSelections` puts
+ * on the request): each word's lemma and Strong's number (OL1), plus its short English gloss from
+ * the lexicon (OL2). The system prompt (history or no-history, chosen as the app chooses it)
+ * describes the field and shows it in its examples; without `olWords` the line is left out.
+ * @param {string} id - 'OL1' or 'OL2'
+ * @param {function(string): string} [getGloss] - Strong's number to gloss, for OL2; defaults to the
+ *   lexicons in `LLM_LEXICON_DIR` or translationCore's resources (`makeGlossLookup`), made on first use
+ * @returns {function(object): {messages: Array<{role: string, content: string}>}}
+ */
+export function withOlWords(id, getGloss) {
+  let lookup = getGloss;
+
+  return request => {
+    const { messages } = buildBeforeOl(request);
+    const prompts = OL_SYSTEM_PROMPTS[id];
+    const systemPrompt = messages[0].content === APP_NO_HISTORY_SYSTEM_PROMPT ? prompts.noHistory : prompts.history;
+
+    if (id === 'OL2' && !lookup) {
+      lookup = makeGlossLookup();
+    }
+
+    const line = formatOlWordsLine(request.olWords, id === 'OL2' ? lookup : undefined);
+    const text = line ? editPrompt(messages[1].content, [['\n\nAnswer:', `\n${line}\n\nAnswer:`]]) : messages[1].content;
+    return { messages: buildChatMessages(systemPrompt, text) };
+  };
+}
+
 export const PROMPT_VARIANTS = {
-  baseline: buildBaseline, beforeN3: buildBeforeN3, X1: buildX1, X3: buildX3, X4: buildX4, X4b: buildX4b, X5: buildX5, X6: buildX6, N1: buildN1, N2: buildN2, N3: buildN3, N4: buildN4, N34: buildN34, S1: withSystemPrompt('S1'), S2: withSystemPrompt('S2'), S3: buildS3, S4: buildS4, S5: buildS5, S6: buildS6, N6: buildN6, ...SPAN_VARIANTS,
+  baseline: buildBaseline, beforeOL: buildBeforeOl, beforeN3: buildBeforeN3, X1: buildX1, X3: buildX3, X4: buildX4, X4b: buildX4b, X5: buildX5, X6: buildX6, N1: buildN1, N2: buildN2, N3: buildN3, N4: buildN4, N34: buildN34, S1: withSystemPrompt('S1'), S2: withSystemPrompt('S2'), S3: buildS3, S4: buildS4, S5: buildS5, S6: buildS6, N6: buildN6, ...SPAN_VARIANTS,
   O1: withOlHistoryOrder(false), O2: withOlHistoryOrder(true),
+  OL1: withOlWords('OL1'), OL2: withOlWords('OL2'),
 };
 
 /**

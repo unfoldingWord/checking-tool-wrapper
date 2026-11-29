@@ -1231,12 +1231,89 @@ Wrong answer for Example 1:
 iglesia,70 - missing the quotes`;
 
 /**
+ * Parses a Strong's number as the original-language bibles write it: Hebrew with prefixes
+ * (`c:H5945b`, `H0136`), Greek with five digits whose last is a sense digit (`G15770` is G1577).
+ * @param {string} [strong]
+ * @returns {{testament: string, number: number, lettered: boolean}|null} - testament 'G' or 'H';
+ *   `lettered` when the number ends in a letter (`H5945b`); null when not a Strong's number
+ */
+export function parseStrongNumber(strong) {
+  const match = /^([GH])(\d+)([a-z]?)/i.exec(String(strong || '').split(':').pop());
+
+  if (!match) {
+    return null;
+  }
+
+  const [, testament, digits, letter] = match;
+  const number = testament.toUpperCase() === 'G' && digits.length === 5 ? Number(digits.slice(0, 4)) : Number(digits);
+  return number ? {
+    testament: testament.toUpperCase(), number, lettered: !!letter,
+  } : null;
+}
+
+/**
+ * The ORIGINAL WORDS line of a request: each original-language word's lemma (else the word as
+ * written), its Strong's number, and its English gloss in quotes when it has one, joined by '; '.
+ * Greek or Hebrew by the first Strong's number.
+ * @param {Array<{word?: string, lemma?: string, strong?: string, gloss?: string}>} [olWords]
+ * @returns {string} e.g. `ORIGINAL WORDS (Hebrew): יָלַד (H3205) "bear young"`; '' without words
+ */
+export function formatOriginalWordsLine(olWords) {
+  const words = (olWords || []).filter(item => item && (item.lemma || item.word));
+
+  if (!words.length) {
+    return '';
+  }
+
+  const testament = words.map(item => parseStrongNumber(item.strong)?.testament).find(Boolean);
+  const parts = words.map(item => {
+    const parsed = parseStrongNumber(item.strong);
+    const strong = parsed ? `(${parsed.testament}${parsed.number})` : '';
+    return [item.lemma || item.word, strong, item.gloss ? `"${item.gloss}"` : ''].filter(Boolean).join(' ');
+  });
+  return `ORIGINAL WORDS (${testament === 'H' ? 'Hebrew' : 'Greek'}): ${parts.join('; ')}`;
+}
+
+/** the description of the ORIGINAL WORDS field in the no-history system prompt */
+const ORIGINAL_WORDS_FIELD = 'ORIGINAL WORDS - the Greek or Hebrew words that GATEWAY PHRASE translates, with their ' +
+  'Strong\'s numbers and English meanings (a hint to its meaning; may be missing).';
+
+/** the ORIGINAL WORDS of the no-history prompt's examples, by GATEWAY PHRASE (glosses from `ugl`) */
+const ORIGINAL_WORDS_EXAMPLES = {
+  'church': [{
+    lemma: 'ἐκκλησία', strong: 'G15770', gloss: 'an assembly, congregation, church',
+  }],
+  'believers': [{
+    lemma: 'πιστεύω', strong: 'G41000', gloss: 'I believe, have faith in',
+  }],
+  'the sick': [{
+    lemma: 'ἄρρωστος', strong: 'G07320', gloss: 'infirm, sick, ill',
+  }],
+};
+
+/**
+ * System prompt for one request per query with no previous translations when the check's
+ * original-language words are known: `LLM_SINGLE_NO_HISTORY_SYSTEM_PROMPT` with the ORIGINAL WORDS
+ * field described and shown in each example (variant OL2 of plans/original-language-history-ai.md,
+ * Part 3a). Without history it raised top-1 for both shipped fine-tunes (TEST-NOHIST 1.7B
+ * 53.4% -> 56.4%, 0.6B 37.4% -> 41.1%; with 365 cases they were not trained on, pooled p 0.003 and
+ * 0.004); with history it gave no gain, so the history prompt does not have it. Also a constant.
+ */
+const LLM_SINGLE_NO_HISTORY_OL_SYSTEM_PROMPT = Object.entries(ORIGINAL_WORDS_EXAMPLES).reduce(
+  (prompt, [phrase, words]) => prompt.replace(`GATEWAY PHRASE (en): ${phrase}\n\nAnswer:`,
+    () => `GATEWAY PHRASE (en): ${phrase}\n${formatOriginalWordsLine(words)}\n\nAnswer:`),
+  LLM_SINGLE_NO_HISTORY_SYSTEM_PROMPT.replace('GATEWAY PHRASE - the phrase to find in the verse.',
+    () => `GATEWAY PHRASE - the phrase to find in the verse.\n${ORIGINAL_WORDS_FIELD}`),
+);
+
+/**
  * Builds the AI prompt for selecting the best target-language translation option(s)
  * for a gateway-language phrase, using only words found in the target-language verse.
  *
  * The system prompt holds no per-call data, so the server can reuse its cached prompt prefix: one
- * constant for single requests with history lines, one for single requests without
- * (`LLM_SINGLE_NO_HISTORY_SYSTEM_PROMPT`), and one for batches.
+ * constant for single requests with history lines, two for single requests without
+ * (`LLM_SINGLE_NO_HISTORY_OL_SYSTEM_PROMPT` when the check's original-language words are given,
+ * else `LLM_SINGLE_NO_HISTORY_SYSTEM_PROMPT`), and one for batches.
  *
  * @param {string} verseContent - the target-language verse text without punctuation
  * @param {string} targetLangCode - language code of the target words, e.g. 'es-419'
@@ -1245,6 +1322,9 @@ iglesia,70 - missing the quotes`;
  * @param {object} previousTranslationData - prior translation-count object; the renderings
  *   are chosen and ordered by `formatPreviousTranslations`
  * @param {boolean} [forBatch=false] - true when the request is one of several in a query
+ * @param {Array<{word?: string, lemma?: string, strong?: string, gloss?: string}>|null} [olWords=null] -
+ *   the check's original-language words with their English glosses (`getCheckOlWordsWithGlosses`);
+ *   used only for a single request with no history lines, as an ORIGINAL WORDS line
  * @returns {{systemPrompt: string, input: string}} - the fully populated prompt data
  */
 export function buildTranslationOptionsPrompt(
@@ -1254,10 +1334,14 @@ export function buildTranslationOptionsPrompt(
   glLangCode,
   previousTranslationData = {},
   forBatch = false,
+  olWords = null,
 ) {
   const previousTranslations = formatPreviousTranslations(previousTranslationData, glPhrase, glLangCode, verseContent, targetLangCode);
-  // a single request with no history lines gets the prompt written for that case
-  const singleSystemPrompt = previousTranslations ? LLM_SINGLE_SYSTEM_PROMPT : LLM_SINGLE_NO_HISTORY_SYSTEM_PROMPT;
+  // a single request with no history lines gets the prompt written for that case, with the
+  // original-language words when they are known
+  const originalWords = !forBatch && !previousTranslations ? formatOriginalWordsLine(olWords) : '';
+  const noHistorySystemPrompt = originalWords ? LLM_SINGLE_NO_HISTORY_OL_SYSTEM_PROMPT : LLM_SINGLE_NO_HISTORY_SYSTEM_PROMPT;
+  const singleSystemPrompt = previousTranslations ? LLM_SINGLE_SYSTEM_PROMPT : noHistorySystemPrompt;
   const systemPrompt = forBatch ? LLM_BATCH_BASE_SYSTEM_PROMPT : singleSystemPrompt;
   // console.log(`previousTranslations string length= ${previousTranslations.length}`);
 
@@ -1269,6 +1353,10 @@ export function buildTranslationOptionsPrompt(
   }
 
   lines.push(`\nGATEWAY PHRASE (${glLangCode}): ${glPhrase}`);
+
+  if (originalWords) {
+    lines.push(originalWords);
+  }
   lines.push('\nAnswer:');
 
   return { systemPrompt, input: lines.join('\n') };
@@ -3087,8 +3175,8 @@ let singlePromptOverrideForEval = null;
  * @param {function(object): {messages: Array<{role: string, content: string}>}|null} builder -
  *   called with the request given to {@link getBestTWordSelectionWithConfidenceFromLlm} (`wordList`,
  *   `targetLangCode`, `glPhrase`, `glLangCode`, `previousTranslationData`, `contextId`, `olHistory`,
- *   `algorithmBestSelections`, `glVerseText`, `lmOptions`); it returns the messages without `/no_think`, which
- *   `queryAiAPI` adds. `null` goes back to the app's prompt.
+ *   `algorithmBestSelections`, `glVerseText`, `olWords`, `lmOptions`); it returns the messages without
+ *   `/no_think`, which `queryAiAPI` adds. `null` goes back to the app's prompt.
  * @returns {void}
  */
 export function setSinglePromptOverrideForEval(builder) {
@@ -3127,6 +3215,8 @@ export function setSinglePromptOverrideForEval(builder) {
  * @param {object} [request.previousTranslationData] - prior translation counts; can be nested
  *   `{glPhrase: {targetPhrase: count}}` or flat `{targetPhrase: count}`. May be missing when
  *   there is no history.
+ * @param {Array<object>} [request.olWords] - the check's original-language words with glosses; a
+ *   single request with no history lines shows them (`buildTranslationOptionsPrompt`)
  * @param {string} [request.key] - caller's cache key for this job; ignored here
  * @param {object} [request.lmOptions={enable_thinking: false}] - options passed to `queryAiAPI`
  * @param {boolean} [request.lmOptions.enable_thinking=false] - whether to enable AI thinking mode
@@ -3182,6 +3272,7 @@ export async function getBestTWordSelectionWithConfidenceFromLlm(request) {
     glPhrase,
     glLangCode,
     previousTranslationData,
+    olWords,
     lmOptions = { enable_thinking: false },
   } = request;
   let systemPrompt;
@@ -3202,6 +3293,8 @@ export async function getBestTWordSelectionWithConfidenceFromLlm(request) {
       glPhrase,
       glLangCode,
       previousTranslationData,
+      false,
+      olWords,
     ));
   }
 
@@ -5159,6 +5252,7 @@ export async function getBestSelections(options = {}) {
           llmEnableThinking,
           llmExtraParams,
           llmTemperature,
+          olWords,
           selectionsData,
           targetLanguageDetails,
           verseText,
@@ -5178,6 +5272,9 @@ export async function getBestSelections(options = {}) {
           algorithmBestSelections: algorithmResults[i]?.bestSelections || [],
           // the gateway-language verse, when the job has it (prompt experiments only, for now)
           glVerseText,
+          // the check's original-language words with their glosses, when the job has them: the
+          // prompt of a single request with no history shows them (plans/original-language-history-ai.md)
+          olWords,
           lmOptions: {
             apiToken,
             // with the local server translationCore supplies the URL and token
