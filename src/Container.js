@@ -904,7 +904,7 @@ function Container({
 
     return new Promise(resolve => {
       suggestionsRequestQueue.requestPause(async () => {
-        console.log('getAiResponse request', redactOptions(options));
+        console.log('getAiResponse request', redactOptions({ prompt, ...options }));
         resolve(await runQuery());
       });
     });
