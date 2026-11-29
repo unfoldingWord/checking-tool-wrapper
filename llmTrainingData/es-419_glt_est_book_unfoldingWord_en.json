@@ -40,6 +40,15 @@
       "quoteString": "צַ֣ר",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "צַ֣ר",
+        "occurrence": 1,
+        "lemma": "צַר",
+        "strong": "H6862c",
+        "morph": "He,Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "adversary"
@@ -96,6 +105,15 @@
       "quoteString": "וְ⁠אוֹיֵ֔ב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠אוֹיֵ֔ב",
+        "occurrence": 1,
+        "lemma": "אֹיֵב",
+        "strong": "c:H0341",
+        "morph": "He,C:Vqrmsa"
+      }
+    ],
     "tags": [
       "training",
       "adversary"
@@ -155,6 +173,15 @@
       "quoteString": "צֹרֵ֣ר",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "צֹרֵ֣ר",
+        "occurrence": 1,
+        "lemma": "צָרַר",
+        "strong": "H6887d",
+        "morph": "He,Vqrmsc"
+      }
+    ],
     "tags": [
       "training",
       "adversary"
@@ -209,6 +236,15 @@
       "quoteString": "מֵ⁠אֹיְבֵי⁠הֶֽם",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מֵ⁠אֹיְבֵי⁠הֶֽם",
+        "occurrence": 1,
+        "lemma": "אֹיֵב",
+        "strong": "m:H0341",
+        "morph": "He,R:Vqrmpc:Sp3mp"
+      }
+    ],
     "tags": [
       "training",
       "adversary"
@@ -271,6 +307,15 @@
       "quoteString": "אֹיְבֵ֤י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "אֹיְבֵ֤י",
+        "occurrence": 1,
+        "lemma": "אֹיֵב",
+        "strong": "H0341",
+        "morph": "He,Vqrmpc"
+      }
+    ],
     "tags": [
       "training",
       "adversary"
@@ -331,6 +376,15 @@
       "quoteString": "אֹ֣יְבֵי⁠הֶ֔ם",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "אֹ֣יְבֵי⁠הֶ֔ם",
+        "occurrence": 1,
+        "lemma": "אֹיֵב",
+        "strong": "H0341",
+        "morph": "He,Vqrmpc:Sp3mp"
+      }
+    ],
     "tags": [
       "training",
       "adversary"
@@ -399,6 +453,15 @@
       "quoteString": "צֹרֵ֥ר",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "צֹרֵ֥ר",
+        "occurrence": 1,
+        "lemma": "צָרַר",
+        "strong": "H6887d",
+        "morph": "He,Vqrmsc"
+      }
+    ],
     "tags": [
       "training",
       "adversary"
@@ -462,6 +525,15 @@
       "quoteString": "מֵ⁠אֹ֣יְבֵי⁠הֶ֔ם",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מֵ⁠אֹ֣יְבֵי⁠הֶ֔ם",
+        "occurrence": 1,
+        "lemma": "אֹיֵב",
+        "strong": "m:H0341",
+        "morph": "He,R:Vqrmpc:Sp3mp"
+      }
+    ],
     "tags": [
       "training",
       "adversary"
@@ -530,6 +602,15 @@
       "quoteString": "מֵ⁠א֣וֹיְבֵי⁠הֶ֔ם",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מֵ⁠א֣וֹיְבֵי⁠הֶ֔ם",
+        "occurrence": 1,
+        "lemma": "אֹיֵב",
+        "strong": "m:H0341",
+        "morph": "He,R:Vqrmpc:Sp3mp"
+      }
+    ],
     "tags": [
       "training",
       "adversary"
@@ -599,6 +680,15 @@
       "quoteString": "צֹרֵר֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "צֹרֵר֙",
+        "occurrence": 1,
+        "lemma": "צָרַר",
+        "strong": "H6887d",
+        "morph": "He,Vqrmsc"
+      }
+    ],
     "tags": [
       "training",
       "adversary"
@@ -647,6 +737,15 @@
       "quoteString": "נִקְהֲל֣וּ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "נִקְהֲל֣וּ",
+        "occurrence": 1,
+        "lemma": "קָהַל",
+        "strong": "H6950",
+        "morph": "He,VNp3cp"
+      }
+    ],
     "tags": [
       "training",
       "assembly"
@@ -695,6 +794,15 @@
       "quoteString": "נִקְהֲלוּ֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "נִקְהֲלוּ֙",
+        "occurrence": 1,
+        "lemma": "קָהַל",
+        "strong": "H6950",
+        "morph": "He,VNp3cp"
+      }
+    ],
     "tags": [
       "training",
       "assembly"
@@ -748,6 +856,15 @@
       "quoteString": "וּ⁠מֵ⁠חֹ֛דֶשׁ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וּ⁠מֵ⁠חֹ֛דֶשׁ",
+        "occurrence": 1,
+        "lemma": "חֹדֶשׁ",
+        "strong": "c:m:H2320",
+        "morph": "He,C:R:Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "biblicaltimemonth"
@@ -799,6 +916,15 @@
       "quoteString": "לְ⁠חֹ֥דֶשׁ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לְ⁠חֹ֥דֶשׁ",
+        "occurrence": 1,
+        "lemma": "חֹדֶשׁ",
+        "strong": "l:H2320",
+        "morph": "He,R:Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "biblicaltimemonth"
@@ -858,6 +984,15 @@
       "quoteString": "חֹ֥דֶשׁ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֹ֥דֶשׁ",
+        "occurrence": 1,
+        "lemma": "חֹדֶשׁ",
+        "strong": "H2320",
+        "morph": "He,Ncmsc"
+      }
+    ],
     "tags": [
       "training",
       "biblicaltimemonth"
@@ -920,6 +1055,15 @@
       "quoteString": "חֹ֣דֶשׁ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֹ֣דֶשׁ",
+        "occurrence": 1,
+        "lemma": "חֹדֶשׁ",
+        "strong": "H2320",
+        "morph": "He,Ncmsc"
+      }
+    ],
     "tags": [
       "training",
       "biblicaltimemonth"
@@ -982,6 +1126,15 @@
       "quoteString": "חֹ֣דֶשׁ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֹ֣דֶשׁ",
+        "occurrence": 1,
+        "lemma": "חֹדֶשׁ",
+        "strong": "H2320",
+        "morph": "He,Ncmsc"
+      }
+    ],
     "tags": [
       "training",
       "biblicaltimemonth"
@@ -1044,6 +1197,15 @@
       "quoteString": "חֹ֥דֶשׁ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֹ֥דֶשׁ",
+        "occurrence": 1,
+        "lemma": "חֹדֶשׁ",
+        "strong": "H2320",
+        "morph": "He,Ncmsc"
+      }
+    ],
     "tags": [
       "training",
       "biblicaltimemonth"
@@ -1106,6 +1268,15 @@
       "quoteString": "חֹ֣דֶשׁ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֹ֣דֶשׁ",
+        "occurrence": 1,
+        "lemma": "חֹדֶשׁ",
+        "strong": "H2320",
+        "morph": "He,Ncmsc"
+      }
+    ],
     "tags": [
       "training",
       "biblicaltimemonth"
@@ -1163,6 +1334,15 @@
       "quoteString": "לְ⁠חֹ֣דֶשׁ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לְ⁠חֹ֣דֶשׁ",
+        "occurrence": 1,
+        "lemma": "חֹדֶשׁ",
+        "strong": "l:H2320",
+        "morph": "He,R:Ncmsc"
+      }
+    ],
     "tags": [
       "training",
       "biblicaltimemonth"
@@ -1223,6 +1403,15 @@
       "quoteString": "לְ⁠חֹ֣דֶשׁ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לְ⁠חֹ֣דֶשׁ",
+        "occurrence": 1,
+        "lemma": "חֹדֶשׁ",
+        "strong": "l:H2320",
+        "morph": "He,R:Ncmsc"
+      }
+    ],
     "tags": [
       "training",
       "biblicaltimemonth"
@@ -1288,6 +1477,15 @@
       "quoteString": "לְ⁠חֹ֣דֶשׁ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לְ⁠חֹ֣דֶשׁ",
+        "occurrence": 1,
+        "lemma": "חֹדֶשׁ",
+        "strong": "l:H2320",
+        "morph": "He,R:Ncmsc"
+      }
+    ],
     "tags": [
       "training",
       "biblicaltimemonth"
@@ -1349,6 +1547,15 @@
       "quoteString": "לְ⁠חֹ֣דֶשׁ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לְ⁠חֹ֣דֶשׁ",
+        "occurrence": 1,
+        "lemma": "חֹדֶשׁ",
+        "strong": "l:H2320",
+        "morph": "He,R:Ncmsc"
+      }
+    ],
     "tags": [
       "training",
       "biblicaltimemonth"
@@ -1420,6 +1627,15 @@
       "quoteString": "וְ⁠הַ⁠חֹ֗דֶשׁ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠הַ⁠חֹ֗דֶשׁ",
+        "occurrence": 1,
+        "lemma": "חֹדֶשׁ",
+        "strong": "c:d:H2320",
+        "morph": "He,C:Td:Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "biblicaltimemonth"
@@ -1473,6 +1689,15 @@
       "quoteString": "נִקְרֵ֨אתי֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "נִקְרֵ֨אתי֙",
+        "occurrence": 1,
+        "lemma": "קָרָא",
+        "strong": "H7121",
+        "morph": "He,VNp1cs"
+      }
+    ],
     "tags": [
       "training",
       "call"
@@ -1529,6 +1754,15 @@
       "quoteString": "קָֽרוּא",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "קָֽרוּא",
+        "occurrence": 1,
+        "lemma": "קָרָא",
+        "strong": "H7121",
+        "morph": "He,Vqsmsa"
+      }
+    ],
     "tags": [
       "training",
       "call"
@@ -1598,6 +1832,15 @@
       "quoteString": "נִקְרָאִ֖ים",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "נִקְרָאִ֖ים",
+        "occurrence": 1,
+        "lemma": "קָרָא",
+        "strong": "H7121",
+        "morph": "He,VNsmpa"
+      }
+    ],
     "tags": [
       "training",
       "call"
@@ -1655,6 +1898,15 @@
       "quoteString": "קָֽרְאוּ֩",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "קָֽרְאוּ֩",
+        "occurrence": 1,
+        "lemma": "קָרָא",
+        "strong": "H7121",
+        "morph": "He,Vqp3cp"
+      }
+    ],
     "tags": [
       "training",
       "call"
@@ -1698,6 +1950,15 @@
       "quoteString": "הֶ⁠חָצֵ֨ר",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הֶ⁠חָצֵ֨ר",
+        "occurrence": 1,
+        "lemma": "חָצֵר",
+        "strong": "d:H2691a",
+        "morph": "He,Td:Ncbsa"
+      }
+    ],
     "tags": [
       "training",
       "court"
@@ -1754,6 +2015,15 @@
       "quoteString": "לַ⁠חֲצַ֤ר",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לַ⁠חֲצַ֤ר",
+        "occurrence": 1,
+        "lemma": "חָצֵר",
+        "strong": "l:H2691a",
+        "morph": "He,R:Ncbsc"
+      }
+    ],
     "tags": [
       "training",
       "court"
@@ -1802,6 +2072,15 @@
       "quoteString": "חָפֵ֣ץ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חָפֵ֣ץ",
+        "occurrence": 1,
+        "lemma": "חָפֵץ",
+        "strong": "H2654a",
+        "morph": "He,Vqp3ms"
+      }
+    ],
     "tags": [
       "training",
       "delight"
@@ -1853,6 +2132,15 @@
       "quoteString": "חָפֵ֥ץ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חָפֵ֥ץ",
+        "occurrence": 1,
+        "lemma": "חָפֵץ",
+        "strong": "H2654a",
+        "morph": "He,Vqp3ms"
+      }
+    ],
     "tags": [
       "training",
       "delight"
@@ -1907,6 +2195,15 @@
       "quoteString": "חָפֵ֣ץ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חָפֵ֣ץ",
+        "occurrence": 1,
+        "lemma": "חָפֵץ",
+        "strong": "H2654a",
+        "morph": "He,Vqp3ms"
+      }
+    ],
     "tags": [
       "training",
       "delight"
@@ -1961,6 +2258,15 @@
       "quoteString": "חָפֵ֥ץ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חָפֵ֥ץ",
+        "occurrence": 1,
+        "lemma": "חָפֵץ",
+        "strong": "H2654a",
+        "morph": "He,Vqp3ms"
+      }
+    ],
     "tags": [
       "training",
       "delight"
@@ -2015,6 +2321,15 @@
       "quoteString": "חָפֵ֥ץ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חָפֵ֥ץ",
+        "occurrence": 1,
+        "lemma": "חָפֵץ",
+        "strong": "H2654a",
+        "morph": "He,Vqp3ms"
+      }
+    ],
     "tags": [
       "training",
       "delight"
@@ -2068,6 +2383,15 @@
       "quoteString": "סְרִ֥יס",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "סְרִ֥יס",
+        "occurrence": 1,
+        "lemma": "סָרִיס",
+        "strong": "H5631",
+        "morph": "He,Ncmsc"
+      }
+    ],
     "tags": [
       "training",
       "eunuch"
@@ -2122,6 +2446,15 @@
       "quoteString": "וְ⁠סָרִיסֶ֨י⁠הָ֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠סָרִיסֶ֨י⁠הָ֙",
+        "occurrence": 1,
+        "lemma": "סָרִיס",
+        "strong": "c:H5631",
+        "morph": "He,C:Ncmpc:Sp3fs"
+      }
+    ],
     "tags": [
       "training",
       "eunuch"
@@ -2179,6 +2512,15 @@
       "quoteString": "סָרִיסֵ֣י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "סָרִיסֵ֣י",
+        "occurrence": 1,
+        "lemma": "סָרִיס",
+        "strong": "H5631",
+        "morph": "He,Ncmpc"
+      }
+    ],
     "tags": [
       "training",
       "eunuch"
@@ -2227,6 +2569,15 @@
       "quoteString": "הָ⁠רָעָ֖ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הָ⁠רָעָ֖ה",
+        "occurrence": 1,
+        "lemma": "רַע",
+        "strong": "d:H7451c",
+        "morph": "He,Td:Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "evil"
@@ -2276,6 +2627,15 @@
       "quoteString": "רָֽעָתָ֑⁠ם",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "רָֽעָתָ֑⁠ם",
+        "occurrence": 1,
+        "lemma": "רַע",
+        "strong": "H7451c",
+        "morph": "He,Ncfsc:Sp3mp"
+      }
+    ],
     "tags": [
       "training",
       "evil"
@@ -2323,6 +2683,15 @@
       "quoteString": "הָ⁠רָעָ֛ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הָ⁠רָעָ֛ה",
+        "occurrence": 1,
+        "lemma": "רַע",
+        "strong": "d:H7451a",
+        "morph": "He,Td:Aafsa"
+      }
+    ],
     "tags": [
       "training",
       "evil"
@@ -2376,6 +2745,15 @@
       "quoteString": "הָגְלְתָ֔ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הָגְלְתָ֔ה",
+        "occurrence": 1,
+        "lemma": "גָּלָה",
+        "strong": "H1540",
+        "morph": "He,VHp3fs"
+      }
+    ],
     "tags": [
       "training",
       "exile"
@@ -2425,6 +2803,15 @@
       "quoteString": "הֶגְלָ֔ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הֶגְלָ֔ה",
+        "occurrence": 1,
+        "lemma": "גָּלָה",
+        "strong": "H1540",
+        "morph": "He,Vhp3ms"
+      }
+    ],
     "tags": [
       "training",
       "exile"
@@ -2473,6 +2860,15 @@
       "quoteString": "וְ⁠צ֣וּמוּ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠צ֣וּמוּ",
+        "occurrence": 1,
+        "lemma": "צוּם",
+        "strong": "c:H6684",
+        "morph": "He,C:Vqv2mp"
+      }
+    ],
     "tags": [
       "training",
       "fast"
@@ -2519,6 +2915,15 @@
       "quoteString": "אָצ֣וּם",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "אָצ֣וּם",
+        "occurrence": 1,
+        "lemma": "צוּם",
+        "strong": "H6684",
+        "morph": "He,Vqi1cs"
+      }
+    ],
     "tags": [
       "training",
       "fast"
@@ -2562,6 +2967,15 @@
       "quoteString": "חֵ֥ן",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֵ֥ן",
+        "occurrence": 1,
+        "lemma": "חֵן",
+        "strong": "H2580",
+        "morph": "He,Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "favor"
@@ -2606,6 +3020,15 @@
       "quoteString": "חֵ֖ן",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֵ֖ן",
+        "occurrence": 1,
+        "lemma": "חֵן",
+        "strong": "H2580",
+        "morph": "He,Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "favor"
@@ -2650,6 +3073,15 @@
       "quoteString": "חֵ֜ן",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֵ֜ן",
+        "occurrence": 1,
+        "lemma": "חֵן",
+        "strong": "H2580",
+        "morph": "He,Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "favor"
@@ -2694,6 +3126,15 @@
       "quoteString": "חֵ֤ן",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֵ֤ן",
+        "occurrence": 1,
+        "lemma": "חֵן",
+        "strong": "H2580",
+        "morph": "He,Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "favor"
@@ -2738,6 +3179,15 @@
       "quoteString": "חֵ֣ן",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֵ֣ן",
+        "occurrence": 1,
+        "lemma": "חֵן",
+        "strong": "H2580",
+        "morph": "He,Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "favor"
@@ -2787,6 +3237,15 @@
       "quoteString": "וְ⁠רָצ֖וּי",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠רָצ֖וּי",
+        "occurrence": 1,
+        "lemma": "רָצָה",
+        "strong": "c:H7521",
+        "morph": "He,C:Vqsmsa"
+      }
+    ],
     "tags": [
       "training",
       "favor"
@@ -2835,6 +3294,15 @@
       "quoteString": "ט֗וֹב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ט֗וֹב",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "H2895",
+        "morph": "He,Aamsa"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -2891,6 +3359,15 @@
       "quoteString": "וְ⁠טוֹבַ֣ת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠טוֹבַ֣ת",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "c:H2896a",
+        "morph": "He,C:Aafsc"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -2945,6 +3422,15 @@
       "quoteString": "ט֔וֹב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ט֔וֹב",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "H2895",
+        "morph": "He,Aamsa"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -2999,6 +3485,15 @@
       "quoteString": "ט֑וֹב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ט֑וֹב",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "H2895",
+        "morph": "He,Aamsa"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -3058,6 +3553,15 @@
       "quoteString": "ט֔וֹב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ט֔וֹב",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "H2895",
+        "morph": "He,Aamsa"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -3113,6 +3617,15 @@
       "quoteString": "ט֑וֹב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ט֑וֹב",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "H2895",
+        "morph": "He,Aamsa"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -3163,6 +3676,15 @@
       "quoteString": "ט֣וֹב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ט֣וֹב",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "H2896a",
+        "morph": "He,Aamsa"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -3221,6 +3743,15 @@
       "quoteString": "ט֜וֹב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ט֜וֹב",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "H2896a",
+        "morph": "He,Aamsa"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -3293,6 +3824,22 @@
       "quoteString": "וְ⁠טוֹבָ֥ה אֲנִ֖י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠טוֹבָ֥ה",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "c:H2896a",
+        "morph": "He,C:Aafsa"
+      },
+      {
+        "word": "אֲנִ֖י",
+        "occurrence": 1,
+        "lemma": "אֲנִי",
+        "strong": "H0589",
+        "morph": "He,Pp1cs"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -3354,6 +3901,15 @@
       "quoteString": "ט֔וֹב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ט֔וֹב",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "H2896a",
+        "morph": "He,Aamsa"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -3410,6 +3966,15 @@
       "quoteString": "ט֑וֹב",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ט֑וֹב",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "H2896a",
+        "morph": "He,Aamsa"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -3472,6 +4037,15 @@
       "quoteString": "טוֹב֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "טוֹב֙",
+        "occurrence": 1,
+        "lemma": "טוֹב",
+        "strong": "H2896b",
+        "morph": "He,Aamsa"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -3520,6 +4094,15 @@
       "quoteString": "לִ⁠תְלוֹת֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לִ⁠תְלוֹת֙",
+        "occurrence": 1,
+        "lemma": "תָּלָה",
+        "strong": "l:H8518",
+        "morph": "He,R:Vqc"
+      }
+    ],
     "tags": [
       "training",
       "hang"
@@ -3566,6 +4149,15 @@
       "quoteString": "יִתְל֥וּ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יִתְל֥וּ",
+        "occurrence": 1,
+        "lemma": "תָּלָה",
+        "strong": "H8518",
+        "morph": "He,Vqj3mp"
+      }
+    ],
     "tags": [
       "training",
       "hang"
@@ -3630,6 +4222,15 @@
       "quoteString": "וְ⁠תָל֥וּ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠תָל֥וּ",
+        "occurrence": 1,
+        "lemma": "תָּלָה",
+        "strong": "c:H8518",
+        "morph": "He,C:Vqq3cp"
+      }
+    ],
     "tags": [
       "training",
       "hang"
@@ -3673,6 +4274,15 @@
       "quoteString": "יְקָ֧ר",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יְקָ֧ר",
+        "occurrence": 1,
+        "lemma": "יְקָר",
+        "strong": "H3366",
+        "morph": "He,Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "honor"
@@ -3721,6 +4331,15 @@
       "quoteString": "וִ⁠יקָֽר",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וִ⁠יקָֽר",
+        "occurrence": 1,
+        "lemma": "יְקָר",
+        "strong": "c:H3366",
+        "morph": "He,C:Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "honor"
@@ -3774,6 +4393,15 @@
       "quoteString": "וְ⁠הַ⁠סּ֗וּס",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠הַ⁠סּ֗וּס",
+        "occurrence": 1,
+        "lemma": "סוּס",
+        "strong": "c:d:H5483b",
+        "morph": "He,C:Td:Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "horse"
@@ -3825,6 +4453,15 @@
       "quoteString": "הַ⁠סּוּס֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הַ⁠סּוּס֙",
+        "occurrence": 1,
+        "lemma": "סוּס",
+        "strong": "d:H5483b",
+        "morph": "He,Td:Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "horse"
@@ -3879,6 +4516,15 @@
       "quoteString": "הָ⁠רֶ֨כֶשׁ֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הָ⁠רֶ֨כֶשׁ֙",
+        "occurrence": 1,
+        "lemma": "רֶכֶשׁ",
+        "strong": "d:H7409",
+        "morph": "He,Td:Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "horse"
@@ -3936,6 +4582,15 @@
       "quoteString": "הָ⁠רֶ֨כֶשׁ֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הָ⁠רֶ֨כֶשׁ֙",
+        "occurrence": 1,
+        "lemma": "רֶכֶשׁ",
+        "strong": "d:H7409",
+        "morph": "He,Td:Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "horse"
@@ -3994,6 +4649,15 @@
       "quoteString": "מִֽתְיַהֲדִ֔ים",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מִֽתְיַהֲדִ֔ים",
+        "occurrence": 1,
+        "lemma": "יָהַד",
+        "strong": "H3054",
+        "morph": "He,Vtrmpa"
+      }
+    ],
     "tags": [
       "training",
       "jew"
@@ -4047,6 +4711,15 @@
       "quoteString": "מֶ֥לֶךְ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מֶ֥לֶךְ",
+        "occurrence": 1,
+        "lemma": "מֶלֶךְ",
+        "strong": "H4428",
+        "morph": "He,Ncmsc"
+      }
+    ],
     "tags": [
       "training",
       "king"
@@ -4105,6 +4778,15 @@
       "quoteString": "לְ⁠מַלְכֵ֖י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לְ⁠מַלְכֵ֖י",
+        "occurrence": 1,
+        "lemma": "מֶלֶךְ",
+        "strong": "l:H4428",
+        "morph": "He,R:Ncmpc"
+      }
+    ],
     "tags": [
       "training",
       "king"
@@ -4153,6 +4835,15 @@
       "quoteString": "מַלְכוּת֔⁠וֹ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מַלְכוּת֔⁠וֹ",
+        "occurrence": 1,
+        "lemma": "מַלְכוּת",
+        "strong": "H4438",
+        "morph": "He,Ncfsc:Sp3ms"
+      }
+    ],
     "tags": [
       "training",
       "kingdom"
@@ -4206,6 +4897,15 @@
       "quoteString": "מַלְכוּת⁠וֹ֒",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מַלְכוּת⁠וֹ֒",
+        "occurrence": 1,
+        "lemma": "מַלְכוּת",
+        "strong": "H4438",
+        "morph": "He,Ncfsc:Sp3ms"
+      }
+    ],
     "tags": [
       "training",
       "kingdom"
@@ -4262,6 +4962,15 @@
       "quoteString": "מַלְכ֥וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מַלְכ֥וּת",
+        "occurrence": 1,
+        "lemma": "מַלְכוּת",
+        "strong": "H4438",
+        "morph": "He,Ncfsc"
+      }
+    ],
     "tags": [
       "training",
       "kingdom"
@@ -4316,6 +5025,15 @@
       "quoteString": "מַלְכוּתֶ֑⁠ךָ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מַלְכוּתֶ֑⁠ךָ",
+        "occurrence": 1,
+        "lemma": "מַלְכוּת",
+        "strong": "H4438",
+        "morph": "He,Ncfsc:Sp2ms"
+      }
+    ],
     "tags": [
       "training",
       "kingdom"
@@ -4373,6 +5091,15 @@
       "quoteString": "מַלְכ֖וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מַלְכ֖וּת",
+        "occurrence": 1,
+        "lemma": "מַלְכוּת",
+        "strong": "H4438",
+        "morph": "He,Ncfsc"
+      }
+    ],
     "tags": [
       "training",
       "kingdom"
@@ -4436,6 +5163,15 @@
       "quoteString": "יֹדְעֵ֖י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יֹדְעֵ֖י",
+        "occurrence": 1,
+        "lemma": "יָדַע",
+        "strong": "H3045",
+        "morph": "He,Vqrmpc"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -4487,6 +5223,15 @@
       "quoteString": "לָ⁠דַ֨עַת֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לָ⁠דַ֨עַת֙",
+        "occurrence": 1,
+        "lemma": "יָדַע",
+        "strong": "l:H3045",
+        "morph": "He,R:Vqc"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -4536,6 +5281,15 @@
       "quoteString": "לָ⁠דַ֥עַת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לָ⁠דַ֥עַת",
+        "occurrence": 1,
+        "lemma": "יָדַע",
+        "strong": "l:H3045",
+        "morph": "He,R:Vqc"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -4588,6 +5342,15 @@
       "quoteString": "יֽוֹדְעִ֗ים",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יֽוֹדְעִ֗ים",
+        "occurrence": 1,
+        "lemma": "יָדַע",
+        "strong": "H3045",
+        "morph": "He,Vqrmpa"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -4643,6 +5406,15 @@
       "quoteString": "יוֹדֵ֔עַ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "יוֹדֵ֔עַ",
+        "occurrence": 1,
+        "lemma": "יָדַע",
+        "strong": "H3045",
+        "morph": "He,Vqrmsa"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -4696,6 +5468,15 @@
       "quoteString": "וְ⁠דָת⁠וֹ֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠דָת⁠וֹ֙",
+        "occurrence": 1,
+        "lemma": "דָּת",
+        "strong": "c:H1881",
+        "morph": "He,C:Ncfsc:Sp3ms"
+      }
+    ],
     "tags": [
       "training",
       "law"
@@ -4749,6 +5530,15 @@
       "quoteString": "וְ⁠דָת⁠וֹ֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠דָת⁠וֹ֙",
+        "occurrence": 1,
+        "lemma": "דָּת",
+        "strong": "c:H1881",
+        "morph": "He,C:Ncfsc:Sp3ms"
+      }
+    ],
     "tags": [
       "training",
       "law"
@@ -4802,6 +5592,15 @@
       "quoteString": "וְ⁠דָת֖⁠וֹ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠דָת֖⁠וֹ",
+        "occurrence": 1,
+        "lemma": "דָּת",
+        "strong": "c:H1881",
+        "morph": "He,C:Ncfsc:Sp3ms"
+      }
+    ],
     "tags": [
       "training",
       "law"
@@ -4850,6 +5649,15 @@
       "quoteString": "וּ⁠מָדַ֗י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וּ⁠מָדַ֗י",
+        "occurrence": 1,
+        "lemma": "מָדַי",
+        "strong": "c:H4074",
+        "morph": "He,C:Np"
+      }
+    ],
     "tags": [
       "training",
       "mede"
@@ -4898,6 +5706,15 @@
       "quoteString": "וּ⁠מָדַ֗י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וּ⁠מָדַ֗י",
+        "occurrence": 1,
+        "lemma": "מָדַי",
+        "strong": "c:H4074",
+        "morph": "He,C:Np"
+      }
+    ],
     "tags": [
       "training",
       "mede"
@@ -4946,6 +5763,15 @@
       "quoteString": "וּ⁠מָדַ֖י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וּ⁠מָדַ֖י",
+        "occurrence": 1,
+        "lemma": "מָדַי",
+        "strong": "c:H4074",
+        "morph": "He,C:Np"
+      }
+    ],
     "tags": [
       "training",
       "mede"
@@ -4989,6 +5815,15 @@
       "quoteString": "מָדַ֥י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מָדַ֥י",
+        "occurrence": 1,
+        "lemma": "מָדַי",
+        "strong": "H4074",
+        "morph": "He,Np"
+      }
+    ],
     "tags": [
       "training",
       "mede"
@@ -5037,6 +5872,15 @@
       "quoteString": "וּ⁠פָרָֽס",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וּ⁠פָרָֽס",
+        "occurrence": 1,
+        "lemma": "פָּרַס",
+        "strong": "c:H6539",
+        "morph": "He,C:Np"
+      }
+    ],
     "tags": [
       "training",
       "persia"
@@ -5085,6 +5929,15 @@
       "quoteString": "לָ⁠בֽוֹז",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לָ⁠בֽוֹז",
+        "occurrence": 1,
+        "lemma": "בָּזַז",
+        "strong": "l:H0962",
+        "morph": "He,R:Vqc"
+      }
+    ],
     "tags": [
       "training",
       "plunder"
@@ -5138,6 +5991,15 @@
       "quoteString": "מְדִינ֖וֹת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינ֖וֹת",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfpc"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5194,6 +6056,15 @@
       "quoteString": "מְדִינ֣וֹת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינ֣וֹת",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfpc"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5245,6 +6116,15 @@
       "quoteString": "מְדִינ֣וֹת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינ֣וֹת",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfpc"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5304,6 +6184,15 @@
       "quoteString": "מְדִינ֣וֹת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינ֣וֹת",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfpc"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5364,6 +6253,15 @@
       "quoteString": "מְדִינ֣וֹת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינ֣וֹת",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfpc"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5414,6 +6312,15 @@
       "quoteString": "מְדִינָ֣ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינָ֣ה",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5472,6 +6379,15 @@
       "quoteString": "וּ⁠מְדִינָ֔ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וּ⁠מְדִינָ֔ה",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "c:H4082",
+        "morph": "He,C:Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5543,6 +6459,15 @@
       "quoteString": "מְדִינ֨וֹת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינ֨וֹת",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfpc"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5610,6 +6535,15 @@
       "quoteString": "מְדִינ֥וֹת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינ֥וֹת",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfpc"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5667,6 +6601,15 @@
       "quoteString": "מְדִינָ֔ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינָ֔ה",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5729,6 +6672,15 @@
       "quoteString": "וּ⁠מְדִינָ֛ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וּ⁠מְדִינָ֛ה",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "c:H4082",
+        "morph": "He,C:Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5799,6 +6751,15 @@
       "quoteString": "מְדִינ֖וֹת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינ֖וֹת",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfpc"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5859,6 +6820,15 @@
       "quoteString": "מְדִינָ֣ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינָ֣ה",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5924,6 +6894,15 @@
       "quoteString": "וּ⁠מְדִינָ֔ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וּ⁠מְדִינָ֔ה",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "c:H4082",
+        "morph": "He,C:Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -5994,6 +6973,15 @@
       "quoteString": "מְדִינוֹת֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינוֹת֙",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfpc"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -6064,6 +7052,15 @@
       "quoteString": "מְדִינ֥וֹת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינ֥וֹת",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfpc"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -6134,6 +7131,15 @@
       "quoteString": "מְדִינוֹת֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינוֹת֙",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfpc"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -6194,6 +7200,15 @@
       "quoteString": "מְדִינָ֔ה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מְדִינָ֔ה",
+        "occurrence": 1,
+        "lemma": "מְדִינָה",
+        "strong": "H4082",
+        "morph": "He,Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "province"
@@ -6247,6 +7262,15 @@
       "quoteString": "חֲמַ֖ת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֲמַ֖ת",
+        "occurrence": 1,
+        "lemma": "חֵמָה",
+        "strong": "H2534",
+        "morph": "He,Ncfsc"
+      }
+    ],
     "tags": [
       "training",
       "rage"
@@ -6293,6 +7317,15 @@
       "quoteString": "חֵמָֽה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֵמָֽה",
+        "occurrence": 1,
+        "lemma": "חֵמָה",
+        "strong": "H2534",
+        "morph": "He,Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "rage"
@@ -6342,6 +7375,15 @@
       "quoteString": "חֵמָֽה",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "חֵמָֽה",
+        "occurrence": 1,
+        "lemma": "חֵמָה",
+        "strong": "H2534",
+        "morph": "He,Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "rage"
@@ -6406,6 +7448,15 @@
       "quoteString": "וַ⁠חֲמַ֥ת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וַ⁠חֲמַ֥ת",
+        "occurrence": 1,
+        "lemma": "חֵמָה",
+        "strong": "c:H2534",
+        "morph": "He,C:Ncfsc"
+      }
+    ],
     "tags": [
       "training",
       "rage"
@@ -6454,6 +7505,15 @@
       "quoteString": "מַלְכ֛וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מַלְכ֛וּת",
+        "occurrence": 1,
+        "lemma": "מַלְכוּת",
+        "strong": "H4438",
+        "morph": "He,Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "royal"
@@ -6505,6 +7565,15 @@
       "quoteString": "מַלְכ֑וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מַלְכ֑וּת",
+        "occurrence": 1,
+        "lemma": "מַלְכוּת",
+        "strong": "H4438",
+        "morph": "He,Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "royal"
@@ -6566,6 +7635,15 @@
       "quoteString": "וּ⁠מַלְכוּתָ⁠הּ֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וּ⁠מַלְכוּתָ⁠הּ֙",
+        "occurrence": 1,
+        "lemma": "מַלְכוּת",
+        "strong": "c:H4438",
+        "morph": "He,C:Ncfsc:Sp3fs"
+      }
+    ],
     "tags": [
       "training",
       "royal"
@@ -6620,6 +7698,15 @@
       "quoteString": "מַלְכוּת⁠וֹ֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מַלְכוּת⁠וֹ֙",
+        "occurrence": 1,
+        "lemma": "מַלְכוּת",
+        "strong": "H4438",
+        "morph": "He,Ncfsc:Sp3ms"
+      }
+    ],
     "tags": [
       "training",
       "royal"
@@ -6674,6 +7761,15 @@
       "quoteString": "מַלְכ֔וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מַלְכ֔וּת",
+        "occurrence": 1,
+        "lemma": "מַלְכוּת",
+        "strong": "H4438",
+        "morph": "He,Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "royal"
@@ -6723,6 +7819,15 @@
       "quoteString": "מַלְכ֖וּת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מַלְכ֖וּת",
+        "occurrence": 1,
+        "lemma": "מַלְכוּת",
+        "strong": "H4438",
+        "morph": "He,Ncfsa"
+      }
+    ],
     "tags": [
       "training",
       "royal"
@@ -6778,6 +7883,15 @@
       "quoteString": "מַלְכוּת֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "מַלְכוּת֙",
+        "occurrence": 1,
+        "lemma": "מַלְכוּת",
+        "strong": "H4438",
+        "morph": "He,Ncfsc"
+      }
+    ],
     "tags": [
       "training",
       "royal"
@@ -6836,6 +7950,15 @@
       "quoteString": "וְ⁠נַחְתּ֛וֹם",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠נַחְתּ֛וֹם",
+        "occurrence": 1,
+        "lemma": "חָתַם",
+        "strong": "c:H2856",
+        "morph": "He,C:VNa"
+      }
+    ],
     "tags": [
       "training",
       "seal"
@@ -6884,6 +8007,15 @@
       "quoteString": "זַרְעָ֑⁠ם",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "זַרְעָ֑⁠ם",
+        "occurrence": 1,
+        "lemma": "זֶרַע",
+        "strong": "H2233",
+        "morph": "He,Ncmsc:Sp3mp"
+      }
+    ],
     "tags": [
       "training",
       "seed"
@@ -6932,6 +8064,15 @@
       "quoteString": "וַ⁠יְבַקְשׁוּ֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וַ⁠יְבַקְשׁוּ֙",
+        "occurrence": 1,
+        "lemma": "בָּקַשׁ",
+        "strong": "c:H1245",
+        "morph": "He,C:Vpw3mp"
+      }
+    ],
     "tags": [
       "training",
       "seek"
@@ -6985,6 +8126,15 @@
       "quoteString": "עַבְדֵ֨י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "עַבְדֵ֨י",
+        "occurrence": 1,
+        "lemma": "עֶבֶד",
+        "strong": "H5650",
+        "morph": "He,Ncmpc"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -7041,6 +8191,15 @@
       "quoteString": "עַבְדֵ֥י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "עַבְדֵ֥י",
+        "occurrence": 1,
+        "lemma": "עֶבֶד",
+        "strong": "H5650",
+        "morph": "He,Ncmpc"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -7102,6 +8261,15 @@
       "quoteString": "נַעֲר֨וֹת",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "נַעֲר֨וֹת",
+        "occurrence": 1,
+        "lemma": "נַעֲרָה",
+        "strong": "H5291",
+        "morph": "He,Ncfpc"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -7161,6 +8329,15 @@
       "quoteString": "עַבְדֵ֣י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "עַבְדֵ֣י",
+        "occurrence": 1,
+        "lemma": "עֶבֶד",
+        "strong": "H5650",
+        "morph": "He,Ncmpc"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -7225,6 +8402,15 @@
       "quoteString": "וְ⁠נַעֲרֹתַ֖⁠י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠נַעֲרֹתַ֖⁠י",
+        "occurrence": 1,
+        "lemma": "נַעֲרָה",
+        "strong": "c:H5291",
+        "morph": "He,C:Ncfpc:Sp1cs"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -7287,6 +8473,15 @@
       "quoteString": "נַעֲרֵ֤י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "נַעֲרֵ֤י",
+        "occurrence": 1,
+        "lemma": "נַעַר",
+        "strong": "H5288",
+        "morph": "He,Ncmpc"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -7352,6 +8547,15 @@
       "quoteString": "נַעֲרֵ֤י",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "נַעֲרֵ֤י",
+        "occurrence": 1,
+        "lemma": "נַעַר",
+        "strong": "H5288",
+        "morph": "He,Ncmpc"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -7400,6 +8604,15 @@
       "quoteString": "לַ⁠הֲר֣וֹג",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "לַ⁠הֲר֣וֹג",
+        "occurrence": 1,
+        "lemma": "הָרַג",
+        "strong": "l:H2026",
+        "morph": "He,R:Vqc"
+      }
+    ],
     "tags": [
       "training",
       "slaughter"
@@ -7446,6 +8659,15 @@
       "quoteString": "וְ⁠לַ⁠הֲרֹ֨ג",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠לַ⁠הֲרֹ֨ג",
+        "occurrence": 1,
+        "lemma": "הָרַג",
+        "strong": "c:l:H2026",
+        "morph": "He,C:R:Vqc"
+      }
+    ],
     "tags": [
       "training",
       "slaughter"
@@ -7500,6 +8722,15 @@
       "quoteString": "וְ⁠הֶ֖רֶג",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠הֶ֖רֶג",
+        "occurrence": 1,
+        "lemma": "הֶרֶג",
+        "strong": "c:H2027",
+        "morph": "He,C:Ncmsa"
+      }
+    ],
     "tags": [
       "training",
       "slaughter"
@@ -7552,6 +8783,15 @@
       "quoteString": "הָרְג֤וּ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הָרְג֤וּ",
+        "occurrence": 1,
+        "lemma": "הָרַג",
+        "strong": "H2026",
+        "morph": "He,Vqp3cp"
+      }
+    ],
     "tags": [
       "training",
       "slaughter"
@@ -7612,6 +8852,15 @@
       "quoteString": "הָרָ֑גוּ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הָרָ֑גוּ",
+        "occurrence": 1,
+        "lemma": "הָרַג",
+        "strong": "H2026",
+        "morph": "He,Vqp3cp"
+      }
+    ],
     "tags": [
       "training",
       "slaughter"
@@ -7675,6 +8924,15 @@
       "quoteString": "הָרְגוּ֩",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "הָרְגוּ֩",
+        "occurrence": 1,
+        "lemma": "הָרַג",
+        "strong": "H2026",
+        "morph": "He,Vqp3cp"
+      }
+    ],
     "tags": [
       "training",
       "slaughter"
@@ -7736,6 +8994,15 @@
       "quoteString": "וְ⁠הָרֹג֙",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "וְ⁠הָרֹג֙",
+        "occurrence": 1,
+        "lemma": "הָרַג",
+        "strong": "c:H2026",
+        "morph": "He,C:Vqa"
+      }
+    ],
     "tags": [
       "training",
       "slaughter"
