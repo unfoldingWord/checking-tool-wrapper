@@ -41,6 +41,7 @@ import {
   getAlgorithmCertainConfidenceSetting,
   getLocalAiServerStatus,
   normalizeForCompare,
+  queryAiAPI,
   queryAiAPIModels,
   readSettingsForChecking_,
   redactOptions,
@@ -836,6 +837,80 @@ function Container({
   }
 
   /**
+   * Sends a generic prompt to the configured AI server and returns the response text. Settings not
+   * given in `data` come from the saved checking settings. The request waits for the suggestion queue
+   * to pause (as {@link getModelsForChecking} does) so it doesn't compete with background suggestion
+   * requests. Doesn't need AI suggestions to be enabled, only an AI server (URL or local server).
+   * @param {object} data - prompt and AI options
+   * @param {string} data.prompt - user message to send to the AI
+   * @param {string} [data.systemPrompt] - system prompt; `queryAiAPI`'s default when missing
+   * @param {string} [data.currentModel] - AI model identifier
+   * @param {string} [data.llmApiToken] - AI API token
+   * @param {string} [data.llmQueryUrl] - base URL of the AI server
+   * @param {boolean} [data.llmUseLocalServer] - true to use translationCore's local AI server
+   * @param {number} [data.llmTemperature] - 0.0 to 1.0
+   * @param {boolean} [data.llmEnableThinking] - true to have the AI reason before answering
+   * @param {object} [data.llmExtraParams] - extra chat-completion request body fields
+   * @param {number} [data.maxTokens] - maximum response tokens
+   * @returns {Promise<{response: string|null, error: string|boolean, elapsedStr?: string, model?: string}>} -
+   *   `response` is the AI's reply text; on failure it is null and `error` describes the problem
+   */
+  // eslint-disable-next-line require-await
+  async function getAiResponse(data) {
+    const saved = settingsForSuggestionsRef.current || {};
+    const prompt = data?.prompt;
+
+    if (!prompt) {
+      return { response: null, error: 'missing prompt' };
+    }
+
+    const llmUseLocalServer = !!(data?.llmUseLocalServer ?? saved.llmUseLocalServer);
+    const llmQueryUrl = data?.llmQueryUrl ?? saved.llmQueryUrl;
+
+    if (!usesAiServer({ llmQueryUrl, llmUseLocalServer })) {
+      return { response: null, error: 'AI server not configured' };
+    }
+
+    const options = {
+      apiToken: data?.llmApiToken ?? saved.llmApiToken,
+      baseUrl: llmUseLocalServer ? undefined : llmQueryUrl,
+      localServer: llmUseLocalServer || undefined,
+      model: data?.currentModel ?? saved.currentModel,
+      temperature: data?.llmTemperature ?? saved.llmTemperature,
+      enable_thinking: !!(data?.llmEnableThinking ?? saved.llmEnableThinking),
+      extraParams: data?.llmExtraParams ?? saved.llmExtraParams,
+      systemPrompt: data?.systemPrompt,
+      maxTokens: data?.maxTokens,
+    };
+
+    // let queryAiAPI apply its defaults for anything not set
+    Object.keys(options).forEach(key => options[key] === undefined && delete options[key]);
+
+    const runQuery = async () => {
+      try {
+        const results = await queryAiAPI(prompt, options);
+        return { ...results, error: false };
+      } catch (e) {
+        console.log('getAiResponse error', e);
+        return { response: null, error: e?.toString() || true };
+      }
+    };
+
+    const suggestionsRequestQueue = suggestionsRequestQueueRef?.current;
+
+    if (!suggestionsRequestQueue) {
+      return runQuery();
+    }
+
+    return new Promise(resolve => {
+      suggestionsRequestQueue.requestPause(async () => {
+        console.log('getAiResponse request', redactOptions(options));
+        resolve(await runQuery());
+      });
+    });
+  }
+
+  /**
    * Enqueues a suggestion request to the LLM processing queue and returns a promise
    * that resolves with the suggestion results. The function waits for the LLM to
    * process the request and return the best selections based on the provided context.
@@ -1099,6 +1174,7 @@ function Container({
             readSettingsForChecking={() => readSettingsForChecking()}
             getModelsForChecking={options => getModelsForChecking(options)}
             getLocalServerStatus={getLocalAiServerStatus}
+            getAiResponse={data => getAiResponse(data)}
           />
         </div>
         <TranslationHelpsWrapper
