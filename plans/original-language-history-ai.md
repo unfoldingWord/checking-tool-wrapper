@@ -6,8 +6,10 @@ fine-tunes, and the H2 check shows that dropping other lemmas' renderings (2b) w
 as many right answers as wrong ones, so 2b is not run. Part 3a measured 2026-11-28: the ORIGINAL
 WORDS line with English glosses (OL2) helps both shipped fine-tunes without history (+3.0 and +3.7
 points on TEST-NOHIST) with no retrain; with history it is a wash. A run on 365 untrained cases
-goes the same way (not significant alone; pooled p 0.003 and 0.004). Next: the author's decision on
-OL2 for no-history requests in the app; 2a is still open. (In the other plan, Step 5's first part, ordering the prompt's
+goes the same way (not significant alone; pooled p 0.003 and 0.004). OL2 is in the app for
+no-history requests. Part 3b measured 2026-11-29: retraining on the line helps the 0.6B (+2.3-2.6
+points without history; released as r0v7) but not the 1.7B, which uses it as well untrained; the line
+on requests with history does not help (not adopted). 2a is still open. (In the other plan, Step 5's first part, ordering the prompt's
 history lines by OL match, variant `O1`, gave no gain; this plan holds what was left.)
 
 ## Scope: first area, word alignments off
@@ -289,6 +291,54 @@ Arabic GL), where every model does poorly.
 - **Not changed:** stock Qwen3-1.7B did worse with OL2 without history (DEV-NOHIST 16.7% -> 8.7%):
   users who point the app at the stock 1.7B instead of the fine-tunes lose on those checks. The 4B
   gained (+3.4); the stock 0.6B did not change.
+
+### 3b: retraining on the ORIGINAL WORDS line, and the line with history (2026-11-28/29)
+
+Against the r0v6 release (`plans/improve-single-prompt.md`, Step 8A), on its benchmark (3,479 checks:
+the first 835 TEST checks plus Arabic Luke) and on Tamil (4,404 checks, a language in no training
+project); llama-server, temperature 0.1, seed 42; logs in `llm-eval-results/r0v7/`. First `npm run
+add:ol-words` filled the 12 data files built before the builder wrote `olWords` (Hindi, Odia, the
+newer Nepali files, Spanish GLT Esther), so every case has them.
+
+**R0v6 untrained, with the app's prompt** (the line on no-history requests): without history the
+1.7B goes 77.4 → 78.6% on the benchmark and 61.9 → 66.8% on Tamil; the 0.6B 59.8 → 61.3% and
+33.4 → 41.1%.
+
+**R0v7** (`lora-r16-r0v7*.yaml`): R0v6's data rebuilt with the app's prompt, so the 2,384 no-history
+examples carry the line and nothing else changes (same examples, same order). Its test projects
+must name Tamil and Tajik too (`LLM_FINETUNE_TEST_PROJECTS` replaces the default list; the first
+build put them in training). R0v7 against R0v6, both with the line where the app sends it:
+
+| Model | Set | R0v6 → R0v7 (only R0v6 / only R0v7, p) |
+|---|---|---|
+| 1.7B | benchmark, history | 82.1 → 81.3% (108 / 81, p 0.058) |
+| 1.7B | benchmark, no history | 78.6 → 78.0% (183 / 162, p 0.28) |
+| 1.7B | Tamil, history | 76.8 → 76.8% (125 / 123, p 0.95) |
+| 1.7B | Tamil, no history | 66.8 → 65.9% (296 / 257, p 0.11) |
+| 0.6B | benchmark, history | 77.4 → 77.4% (137 / 139, p 0.95) |
+| 0.6B | benchmark, no history | 61.3 → **63.9%** (270 / 363, **p 0.0003**) |
+| 0.6B | Tamil, history | 72.0 → 72.0% (113 / 112, p 1.0) |
+| 0.6B | Tamil, no history | 41.1 → **43.4%** (310 / 410, **p 0.0002**) |
+
+The 1.7B uses the line as well without training on it (its with-history dip is on examples that
+did not change, so likely run-to-run variation of training); the 0.6B gains 2.3-2.6 points more
+from training, and gives up less (Tamil empty answers 48 → 16). **Release: R0v6 1.7B and 4B, R0v7
+0.6B** (`make_release.sh` takes the run per model).
+
+**Step 3 untrained: the line on requests with history too** (variant `OL2` with the history prompt),
+R0v6 against the app's prompt (no line with history):
+
+| Model | Set | without → with the line (p) | wrong ≥ 80 | median ms |
+|---|---|---|---|---|
+| 1.7B | benchmark | 82.1 → 82.2% (56 / 57, p 1.0) | 260 → 272 | 118 → 130 |
+| 1.7B | Tamil | 76.8 → 76.6% (129 / 121, p 0.66) | 310 → 314 | 162 → 174 |
+| 0.6B | benchmark | 77.4 → **76.5%** (83 / 51, **p 0.007 worse**) | 279 → 294 | 68 → 77 |
+| 0.6B | Tamil | 72.0 → 71.7% (82 / 67, p 0.25) | 350 → 355 | 88 → 99 |
+
+As on the earlier models: one-word GL phrases gain a little and multi-word ones lose (1.7B, first 835
+checks: 76.2 → 77.5% and 68.5 → 66.4%), with more confident wrong answers and about 10% more time.
+**Not adopted**, and not worth a retrain: the line helps where there is no history; with history
+lines it adds nothing.
 
 ## Open questions
 
