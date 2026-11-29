@@ -15,10 +15,11 @@
 # It also writes llmTraining/outputs/github-release/, flat files for a GitHub release (release assets
 # cannot be folders): each MLX build zipped (it unpacks to the model folder LM Studio expects), each
 # GGUF file as is, the cards as <name>-README.md, the LICENSE and SHA256SUMS. GitHub allows up to
-# 2 GiB per file, so a file over that (the 4B builds, ~2.7 GiB each) is split into parts of 1.5 GiB
+# 2 GiB per file, so a GGUF file over that (the 4B, ~2.7 GiB) is split into parts of 1.5 GiB
 # (<file>.part-aa, .part-ab), with <file>.JOIN.txt telling how to join them back (cat on Mac and
-# Linux, copy /b on Windows) and the whole file's SHA-256 to check the result. Hugging Face takes
-# the 4B whole. Use a draft release while the cards have TODOs:
+# Linux, copy /b on Windows) and the whole file's SHA-256 to check the result. Any other file over
+# 2 GiB (the 4B MLX zip) is left out, with a note: publish it on Hugging Face, which takes the 4B
+# builds whole. Use a draft release while the cards have TODOs:
 #   gh release create models-test-YYYY-MM-DD llmTraining/outputs/github-release/* --draft \
 #     --title "translationWords suggestion models (test)" --notes "..."
 #
@@ -95,11 +96,17 @@ for dir in "$REL"/*-GGUF; do
   cp "$dir/README.md" "$GH/$name-README.md"
 done
 cp "$REL/uw-tw-qwen3-1.7b-GGUF/LICENSE" "$GH/LICENSE"
-# GitHub refuses release files over 2 GiB: split them, with instructions to join them back
+# GitHub refuses release files over 2 GiB: split a GGUF file, with instructions to join it back;
+# leave out anything else
 GH_MAX=$((2 * 1024 * 1024 * 1024))
 for f in "$GH"/*; do
   if [ "$(stat -f %z "$f")" -gt "$GH_MAX" ]; then
     base=$(basename "$f")
+    if [[ "$base" != *.gguf ]]; then
+      echo "note: $base is over 2 GiB, too big for a GitHub release; left out (publish it on Hugging Face)"
+      rm "$f"
+      continue
+    fi
     sum=$(shasum -a 256 "$f" | cut -d' ' -f1)
     split -b 1536m "$f" "$f.part-"
     rm "$f"
