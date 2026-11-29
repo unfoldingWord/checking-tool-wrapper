@@ -4675,7 +4675,9 @@ export function getFirstGlBibleId(glBibles) {
 
 /**
  * Loads one book of the gateway-language bible `glBibleId` (its newest version for `glOwnerStr`
- * in the resources folder next to the projects folder), using and filling `glBiblesCache`.
+ * in the resources folder next to the projects folder), using and filling `glBiblesCache`, whose
+ * `bibles` are keyed `<glBibleId>/<bookId>` (several bibles can be in use, one per book; see
+ * {@link loadAlignedGlBookForSuggestions}).
  * @param {string} projectsFolder - the translationCore projects folder
  * @param {string} bookId - e.g. 'tit'
  * @param {string} glBibleId - e.g. 'ult' (see {@link getFirstGlBibleId})
@@ -4702,26 +4704,72 @@ export function loadGlBookForSuggestions(projectsFolder, bookId, glBibleId, gate
     return null;
   }
 
-  let foundBible = null;
-
-  if ( glBiblesCache?.glBibleId === glBibleId) {
-    foundBible = glBiblesCache?.bibles[bookId];
-  }
+  const cacheKey = `${glBibleId}/${bookId}`;
+  let foundBible = glBiblesCache?.bibles?.[cacheKey] || null;
 
   if (!foundBible) {
     const glBibleFolder = path.join(resourcesFolder, mostRecent, bookId);
     foundBible = readHelpsFolder(glBibleFolder);
 
-    if (foundBible) {
-      if (glBiblesCache?.glBibleId !== glBibleId) { // if bibleId has changed, clear cache
-        glBiblesCache.glBibleId = glBibleId;
-        glBiblesCache.bibles = {};
-      }
-
-      glBiblesCache.bibles[bookId] = foundBible;
+    if (foundBible && glBiblesCache) {
+      glBiblesCache.bibles = glBiblesCache.bibles || {};
+      glBiblesCache.bibles[cacheKey] = foundBible;
     }
   }
   return foundBible || null;
+}
+
+/** whether a loaded gateway-language book is aligned to the original language, by book object */
+const glBookAlignedCache = new WeakMap();
+
+/**
+ * Whether any verse of a gateway-language book is aligned to the original language (has a `zaln`
+ * milestone). A GL bible can be aligned for some books only (e.g. Arabic `arst` v4.9 has Galatians
+ * unaligned, which `avd` has aligned), and only an aligned book gives a check its GL phrase.
+ * @param {object} book - chapters by number, each verses by number (`verseObjects`)
+ * @returns {boolean}
+ */
+export function isGlBookAligned(book) {
+  if (!book || typeof book !== 'object') {
+    return false;
+  }
+
+  if (!glBookAlignedCache.has(book)) {
+    const hasAlignment = objects => (objects || []).some(object =>
+      object?.tag === 'zaln' || hasAlignment(object?.children));
+    const aligned = Object.values(book).some(chapter => Object.values(chapter || {})
+      .some(verse => hasAlignment(verse?.verseObjects)));
+    glBookAlignedCache.set(book, aligned);
+  }
+  return glBookAlignedCache.get(book);
+}
+
+/**
+ * Loads the gateway-language book the suggestion history reads for `bookId`: the first of
+ * `glBibles` in `bibleIdSort` order whose book is aligned to the original language, or, when none
+ * is, the first that has the book. A check's own GL phrase comes from the first bible that gives
+ * aligned text (`getAlignedGLTextHelperMajor`), so the history keys match it; before 2026-11-29 the
+ * history used the first bible only, and a book it had unaligned gave no GL-keyed history.
+ * @param {string} projectsFolder - the translationCore projects folder
+ * @param {string} bookId - e.g. 'gal'
+ * @param {object} glBibles - available gateway-language bibles keyed by bible id
+ * @param {string} gatewayLanguageCode - e.g. 'ar'
+ * @param {string} glOwnerStr - owner of the gateway-language bible, e.g. 'BSOJ'
+ * @param {object} glBiblesCache - see {@link fetchPreviousSelectionData}; changed in place
+ * @returns {object|null} - the book keyed by chapter then verse, or null when no bible has it
+ */
+export function loadAlignedGlBookForSuggestions(projectsFolder, bookId, glBibles, gatewayLanguageCode, glOwnerStr, glBiblesCache) {
+  let firstWithBook = null;
+
+  for (const glBibleId of Object.keys(glBibles || {}).sort(gatewayLanguageHelpers.bibleIdSort)) {
+    const book = loadGlBookForSuggestions(projectsFolder, bookId, glBibleId, gatewayLanguageCode, glOwnerStr, glBiblesCache);
+
+    if (book && isGlBookAligned(book)) {
+      return book;
+    }
+    firstWithBook = firstWithBook || book;
+  }
+  return firstWithBook;
 }
 
 /**
@@ -4742,8 +4790,9 @@ export function loadGlBookForSuggestions(projectsFolder, bookId, glBibleId, gate
  * @param {string} projectSaveLocation - path to the current project folder; its parent folder
  *   is scanned for sibling projects
  * @param {ContextId} contextId - context of the current check
- * @param {object} glBibles - available gateway-language bibles keyed by bible id; the first id
- *   in `bibleIdSort` order picks which gateway-language bible is loaded for each project
+ * @param {object} glBibles - available gateway-language bibles keyed by bible id; for each
+ *   project's book, the first in `bibleIdSort` order whose book is aligned is loaded
+ *   ({@link loadAlignedGlBookForSuggestions})
  * @param {object} tsvRelation - TSV relation data used to resolve aligned gateway-language text
  * @param {string} toolName - checking tool name, used to build the selections index path
  *   (e.g. 'translationWords')
@@ -4754,9 +4803,9 @@ export function loadGlBookForSuggestions(projectsFolder, bookId, glBibleId, gate
  * @param {object} data - data used only for logging (expects `contextId`)
  * @param {{targetLangId: string|null, resourceId: string|null, glBibleId: string|null,
  *   bibles: Object<string, object>}} glBiblesCache - cache that is changed in place and must
- *   be an object (not null). `bibles` maps book id to a loaded gateway-language book. The cache
- *   is cleared when `targetLangId`, `resourceId` or `glBibleId` no longer match the current
- *   project.
+ *   be an object (not null). `bibles` maps `<glBibleId>/<bookId>` to a loaded gateway-language
+ *   book. The cache is cleared when `targetLangId` or `resourceId` no longer match the current
+ *   project (`glBibleId` is no longer used).
  * @param {object} [options]
  * @param {function(Array<object>, string, string): void} [options.onBookChecks] - called with
  *   `(checks, bookId, projectsFolder)` for each included project that has checks for `groupId`,
@@ -4826,8 +4875,6 @@ export function fetchPreviousSelectionData(
     currentLanguageId
   );
 
-  const glBibleId = getFirstGlBibleId(glBibles);
-
   const usingNT = isNT(currentBookId);
   let selectionsForGlQuote = {};
   let selectionsForQuoteString = {};
@@ -4864,7 +4911,7 @@ export function fetchPreviousSelectionData(
     console.log('selectionsPath', selectionsPath);
 
     const checks = readJsonFile(selectionsPath);
-    const foundBible = loadGlBookForSuggestions(projectsFolder, bookId, glBibleId, gatewayLanguageCode, glOwnerStr, glBiblesCache);
+    const foundBible = loadAlignedGlBookForSuggestions(projectsFolder, bookId, glBibles, gatewayLanguageCode, glOwnerStr, glBiblesCache);
 
     if (onBookChecks && checks?.length) {
       onBookChecks(checks, bookId, projectsFolder);
