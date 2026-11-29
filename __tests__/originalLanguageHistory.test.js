@@ -112,6 +112,33 @@ describe('original-language history', () => {
       expect(onBookChecks.mock.calls.map(([, bookId]) => bookId).sort()).toEqual(['phm', 'tit']);
       expect(olSelections.lemma).toEqual({ 'πίστις': { 'fe': 1, 'la fe': 1 } });
     });
+
+    test('fetchPreviousSelectionData reads each book from the first GL bible that has it aligned', () => {
+      const verse = (word, aligned) => ({
+        verseObjects: aligned ? [{
+          tag: 'zaln', type: 'milestone', content: 'πίστιν', occurrence: 1, occurrences: 1,
+          children: [{
+            tag: 'w', type: 'word', text: word, occurrence: 1, occurrences: 1,
+          }],
+          endTag: 'zaln-e\\*',
+        }] : [{
+          tag: 'w', type: 'word', text: word, occurrence: 1, occurrences: 1,
+        }],
+      });
+      // ult (first in bibleIdSort order) has Philemon but not aligned; ust has it aligned
+      fs.outputJsonSync('/tc/resources/en/bibles/ult/v1_unfoldingWord/phm/1.json', { 5: verse('faith', false) });
+      fs.outputJsonSync('/tc/resources/en/bibles/ust/v1_unfoldingWord/phm/1.json', { 5: verse('trust', true) });
+      const { contextId } = check('tit', 1, 1, 'πίστιν');
+      const fetch = glBibles => fetchPreviousSelectionData(`${projectsFolder}/es-419_glt_tit_book`, contextId, glBibles, null,
+        'translationWords', 'faith', 'en', 'unfoldingWord', { contextId }, {
+          glBibleId: null, targetLangId: null, resourceId: null, bibles: {},
+        });
+
+      // before 2026-11-29 Philemon gave no GL key, since ult (the first bible) has it unaligned
+      expect(fetch({ ult: {}, ust: {} })).toEqual({ faith: { fe: 1 }, trust: { 'la fe': 1 } });
+      // with no aligned copy of a book, the first bible with it is used, as before
+      expect(fetch({ ult: {} })).toEqual({ faith: { fe: 1 } });
+    });
   });
 });
 

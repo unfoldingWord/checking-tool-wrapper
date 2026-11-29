@@ -31,6 +31,11 @@ OUT=llmTraining/outputs
 REL=$OUT/release
 # the training run whose builds are released: uw-tw-qwen3-1.7b-$RUN-5bit, uw-tw-qwen3-1.7b-$RUN-GGUF, ...
 RUN=${RUN:-r0v6}
+# per model, when the release mixes runs: the 0.6B is r0v7 (trained on the ORIGINAL WORDS line, which
+# the 1.7B and 4B use as well without it; plans/original-language-history-ai.md, Part 3)
+RUN_1_7B=${RUN_1_7B:-$RUN}
+RUN_0_6B=${RUN_0_6B:-r0v7}
+RUN_4B=${RUN_4B:-$RUN}
 # the models to release (each needs its MLX and GGUF builds for RUN), e.g. MODELS="1.7b 0.6b" while the
 # 4B is still training
 MODELS=${MODELS:-1.7b 0.6b 4b}
@@ -64,14 +69,14 @@ release() {
 }
 
 rm -rf "${REL:?}"
-wants 1.7b && release uw-tw-qwen3-1.7b "$OUT/uw-tw-qwen3-1.7b-$RUN-5bit" 5bit \
-  "$OUT/uw-tw-qwen3-1.7b-$RUN-GGUF/uw-tw-qwen3-1.7b-$RUN-Q5_K_M.gguf" Q5_K_M \
+wants 1.7b && release uw-tw-qwen3-1.7b "$OUT/uw-tw-qwen3-1.7b-$RUN_1_7B-5bit" 5bit \
+  "$OUT/uw-tw-qwen3-1.7b-$RUN_1_7B-GGUF/uw-tw-qwen3-1.7b-$RUN_1_7B-Q5_K_M.gguf" Q5_K_M \
   llmTraining/model-card/README.md models--Qwen--Qwen3-1.7B
-wants 0.6b && release uw-tw-qwen3-0.6b "$OUT/uw-tw-qwen3-0.6b-$RUN-6bit" 6bit \
-  "$OUT/uw-tw-qwen3-0.6b-$RUN-GGUF/uw-tw-qwen3-0.6b-$RUN-Q6_K.gguf" Q6_K \
+wants 0.6b && release uw-tw-qwen3-0.6b "$OUT/uw-tw-qwen3-0.6b-$RUN_0_6B-6bit" 6bit \
+  "$OUT/uw-tw-qwen3-0.6b-$RUN_0_6B-GGUF/uw-tw-qwen3-0.6b-$RUN_0_6B-Q6_K.gguf" Q6_K \
   llmTraining/model-card-0.6b/README.md models--Qwen--Qwen3-0.6B
-wants 4b && release uw-tw-qwen3-4b "$OUT/uw-tw-qwen3-4b-$RUN-5bit" 5bit \
-  "$OUT/uw-tw-qwen3-4b-$RUN-GGUF/uw-tw-qwen3-4b-$RUN-Q5_K_M.gguf" Q5_K_M \
+wants 4b && release uw-tw-qwen3-4b "$OUT/uw-tw-qwen3-4b-$RUN_4B-5bit" 5bit \
+  "$OUT/uw-tw-qwen3-4b-$RUN_4B-GGUF/uw-tw-qwen3-4b-$RUN_4B-Q5_K_M.gguf" Q5_K_M \
   llmTraining/model-card-4b/README.md models--Qwen--Qwen3-4B-Instruct-2507
 du -sh "$REL"/*
 
