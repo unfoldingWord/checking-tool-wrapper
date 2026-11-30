@@ -30,10 +30,14 @@ export function mergeBestSelections(aiOptions = [], algorithmOptions = []) {
     if (!kept || option.confidence > kept.confidence) {
       byWords.set(words, option);
 
-      if (kept) {
+      if (kept) { // if we are replacing source with a higher one
+        option.isAlgorithmSuggestion = true;
+        option.isAiSuggestion = true;
         console.log(`mergeBestSelections - dropped ${describe(kept)}, same words as ${describe(option)}`);
       }
-    } else {
+    } else { // if we already had a source and new one wasn't higher
+      kept.isAlgorithmSuggestion = true;
+      kept.isAiSuggestion = true;
       console.log(`mergeBestSelections - dropped ${describe(option)}, same words as ${describe(kept)}`);
     }
   }
