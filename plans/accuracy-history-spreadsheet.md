@@ -1,7 +1,8 @@
 # Plan: a spreadsheet of the accuracy gains so far
 
 Written 2026-11-30 against commit `3ae364d` on branch `feature-mcleanb-add-suggestions-support`.
-Status: plan only; nothing run yet.
+Status: Steps 1 and 2 done 2026-11-30 (sweep commits confirmed, the runner built and smoke-tested
+on every sweep). Next: Steps 3 and 4, the runs.
 
 Goal: one spreadsheet that shows, sweep by sweep, how much the suggestions improved from the
 first algorithm and prompt to today. Each sweep re-measures the code and models as they were at
@@ -37,8 +38,8 @@ scored as `summarizeTestResults` scores it), with the number of checks.
 - **Tamil:** the 5 `ta_*` files, 4,404 checks. They are in no training project of any model.
   The 2 Tajik (`tg_*`) files have 11 checks, too few to report on their own, so they stay with the
   known languages.
-- **With history:** each case with the history recorded in its file. Cases whose recorded history
-  is empty are left out of this subset, since they are no-history checks already.
+- **With history:** each case with the history recorded in its file. (Cases with empty recorded
+  history would be left out; there are none.)
 - **No history:** every case again, with its history removed (as the `*-nohist` evaluation sets do).
 - **Original-language history:** sweeps whose code reads it get `LLM_TRAINING_OL_HISTORY=same`
   (case-file history only, the same in every sweep). The other-book history the app also reads
@@ -51,96 +52,121 @@ fine-tune cell is also split into **held out** (projects that model never traine
 its `llmTrainingData/finetune-*/manifest.json`) and **trained on**. The held-out column is the fair
 comparison between stock and fine-tuned models.
 
-### Size: a sample for the AI, everything for the algorithm
-
-The algorithm is cheap: a full pass over the 60,207 checks takes minutes, so every sweep uses all
-of them.
+### Size: one sample for every method
 
 The AI is not cheap. From the release scoring (median per check: 0.6B about 75 ms, 1.7B about
 130 ms, 4B about 280 ms), all 60,207 checks with and without history (about 120,000 requests) is
 about 17 hours per sweep for the three models. With about six AI sweeps that is over 100 hours.
 
-**Recommended:** the AI runs on a fixed sample. Take at most 300 checks per file, drawn with a fixed
-seed: 14,880 checks, or about 30,000 requests with and without history. That is about 4 to 5 hours
-per sweep for the three models, and about a day of machine time in all. Tamil keeps all 4,404
-checks, so the untrained-language rows are full. The algorithm columns are reported on both the
-full set and the sample, so the two can be compared.
+**Decided (author, 2026-11-30):** a fixed sample, and the **algorithm runs on the same sample as the
+AI**, so the algorithm, AI-only and combined numbers are on exactly the same checks. At most 300
+checks per file are drawn with seed 20261130, and Tamil keeps all its checks: **17,784 checks**
+(13,380 known-language, 4,404 Tamil), so 35,568 requests with and without history. The sample is in
+`llm-eval-results/accuracy-sweeps/jobs/sample.json`.
 
 ## 3. The sweeps
 
-Each sweep is a commit, with the models that were current then. "AI" means the AI-only and AI with
-algorithm columns are rerun. "Reuse" means the AI path did not change, so the earlier AI answers are
-reused and only the combined score is recomputed. Step 1 checks every commit below by its diff and
-dates before anything runs.
+Each sweep is a commit, with the models that were current then (confirmed in Step 1; the list, with
+the model files, is `scripts/accuracy-sweep/sweeps.json`). "Same requests as" means the sweep's code
+sends byte-for-byte the same AI requests as the earlier sweep (Step 1); the caching proxy then
+answers them without the model when the model is the same, but each sweep still parses the answers
+with its own code. "Cutoff" is the confidence at which the sweep's app let the algorithm answer
+alone.
 
-| # | Date | Commit | What changed | Models | AI |
-|---|---|---|---|---|---|
-| S0 | 2026-11-04 | `ce1d85f` | **Starting point:** the first algorithm and the first AI prompt (the last commit before `plans/algorithm-partial-match.md`) | stock Qwen3-0.6B, Qwen3-1.7B, Qwen3-4B-Instruct-2507 | AI |
-| S1 | 2026-11-05 | `f7ff1da` | Algorithm: partial and fuzzy matching (`plans/algorithm-partial-match.md`, Steps 1-5) | stock | reuse, if the AI path is unchanged |
-| S2 | 2026-11-10 | to find (around `239067d`) | AI prompt, history lines, answer mapping and confidence (`plans/improve-llm-suggestions.md`); algorithm-first at 100 | stock | AI |
-| S3 | 2026-11-17/18 | to find | First fine-tunes, D3 (`plans/fine-tune-qwen3.md`) | D3 1.7B and 0.6B; 4B stock | AI |
-| S4 | 2026-11-21 | `bf148a3` | Algorithm: history-based confidence, fuzzy pass by confidence, algorithm-first at 95 (`plans/algorithm-confidence.md`) | D3 | reuse, recompute the combined score |
-| S5 | 2026-11-25 | to find (after `c074e87`, `0c3342a`) | Prompt: separate system prompt with no history (N3); lowercase history keys; fine-tunes R0v2, the first 4B fine-tune (`plans/improve-single-prompt.md`) | R0v2 | AI |
-| S6 | 2026-11-26 | `8423dd1` | Algorithm: original-language history (`plans/original-language-history.md`) | R0v2 | reuse, recompute the combined score |
-| S7 | 2026-11-28 | `7c96a38` | Prompt: the ORIGINAL WORDS line with no history (OL2) | R0v2 | AI, no-history subsets only |
-| S8 | 2026-11-29 | `3ae364d` (today) | Fine-tunes R0v6 (1.7B, 4B) and R0v7 (0.6B), on more languages | R0v6, R0v7 | AI |
-| S8+ | 2026-11-29 | `3ae364d` | The same as S8, with the other books' history the app also reads (`LLM_TRAINING_OL_HISTORY=books`) | R0v6, R0v7 | AI |
+| # | Date | Commit | What changed | Models | Cutoff | Same requests as |
+|---|---|---|---|---|---|---|
+| S0 | 2026-11-04 | `ce1d85f` | **Starting point:** the first algorithm and the first AI prompt (the last commit before `plans/algorithm-partial-match.md`); temperature 0.7 | stock Qwen3-0.6B, Qwen3-1.7B, Qwen3-4B-Instruct-2507 | none | |
+| S1 | 2026-11-05 | `f7ff1da` | Algorithm: partial and fuzzy matching (`plans/algorithm-partial-match.md`, Steps 1-5) | stock | none | S0 |
+| S2 | 2026-11-11 | `47e7eb1` | AI prompt, history lines, answer mapping and confidence; temperature 0.1 (`plans/improve-llm-suggestions.md`) | stock | 100 | |
+| S3 | 2026-11-17 | `ccae8d8` | First fine-tunes, D3 (released 2026-11-19; `plans/fine-tune-qwen3.md`) | D3 1.7B and 0.6B; 4B stock | 100 | S2 |
+| S4 | 2026-11-21 | `bf148a3` | Algorithm: history-based confidence, fuzzy pass by confidence (`plans/algorithm-confidence.md`) | D3; 4B stock | 95 | S3 |
+| S5 | 2026-11-25 | `0c3342a` | Prompt: separate system prompt with no history (N3); lowercase history keys; fine-tunes R0v2, the first 4B fine-tune (`plans/improve-single-prompt.md`) | R0v2 | 95 | S4 with history |
+| S6 | 2026-11-26 | `8423dd1` | Algorithm: original-language history (`plans/original-language-history.md`) | R0v2 | 95 | S5 |
+| S7 | 2026-11-28 | `7c96a38` | Prompt: the ORIGINAL WORDS line with no history (OL2) | R0v2 | 95 | S6 with history |
+| S8 | 2026-11-29 | `589a0fb` (today) | Fine-tunes R0v6 (1.7B, 4B) and R0v7 (0.6B), on more languages | R0v6, R0v7 | 95 | S7 |
+| S8+ | 2026-11-29 | `589a0fb` | The same as S8, with the other books' history the app also reads (`jobs-books`) | R0v6, R0v7 | 95 | S8 with no history |
 
 Releases only. The experimental fine-tunes (R0, R0v4, R0v5, R1, R1b) are left out.
 
 Builds on disk (`llmTraining/outputs`, checked 2026-11-30): stock GGUF for all three sizes; D3
-GGUF for 1.7B and 0.6B; R0v2, R0v6 and R0v7 GGUF. The stock 4B has Q8_0 only, while the
-fine-tunes are Q5_K_M (Step 2 makes a stock Q5_K_M so the comparison is like for like).
+GGUF for 1.7B and 0.6B; R0v2, R0v6 and R0v7 GGUF. Quantization as released: 0.6B Q6_K, 1.7B and 4B
+Q5_K_M; the stock 4B Q5_K_M was made in Step 2 (it had Q8_0 only).
 
 ## 4. Decisions
 
-- **Old code runs as it was.** Each sweep runs that commit's `src/` in its own git worktree, with
-  today's `node_modules` linked in. A small adapter (Step 1) turns each case into the call that
-  commit's `getBestSelections` takes. Where a signature or history format changed, the adapter
-  converts the case, and the plan records how.
-- **The same server and settings for every sweep:** `llama-server`, one request per call,
-  temperature 0.1, seed 42, GGUF builds. Today's prompt is not used for old sweeps: each sweep sends
-  the prompt of its own commit.
-- **Thinking off in every sweep.** `/no_think` reached the prompt on 2026-11-09, so S0 and S1 would
-  otherwise let stock Qwen3 think: slow, and a different test. Thinking is turned off on the server
-  instead (`--chat-template-kwargs '{"enable_thinking":false}'`), whatever the prompt says. The
-  Qwen3-4B-Instruct-2507 has no thinking mode anyway.
-- **Single requests only.** The app batched requests by default early on, but the fine-tunes must be
-  used one at a time, and batches mix in a separate effect. One request per call throughout.
+- **Old code runs as it was.** Each sweep runs that commit's `src/` in its own git worktree, compiled
+  with its own babel settings. Every commit's `getBestSelections` takes the same request fields
+  (checked in Step 2), and older code ignores the fields it does not know (`olHistory`, `olWords`),
+  so all sweeps get the same requests and no conversion is needed.
+- **One patch:** S0 to S2 have a fixed algorithm-first cutoff (S2: 100), which the
+  `algorithmCertainConfidence` option could not change until 2026-11-17. `worktree.sh` raises S2's
+  to 101 so its AI-only run asks the AI for every check; the cutoff is applied again when scoring.
+- **The same server for every sweep:** `llama-server --seed 42 -np 1`, one request per call (the
+  default of every sweep's app), GGUF builds. Each sweep sends its own commit's prompt and
+  **temperature**: 0.7 for S0 and S1 (the app's default then), 0.1 from S2 (part of the
+  `plans/improve-llm-suggestions.md` changes).
+- **Thinking was off in every sweep's code.** S0 already sent `/no_think` and
+  `enable_thinking: false` (checked in the recorded requests), so no server setting is needed.
+- **Caching proxy.** The runs go through `scripts/accuracy-sweep/ai-cache-proxy.js`, which answers a
+  request it has seen before (same model, same body) from its cache. With the seed fixed the server
+  is deterministic (Step 2: proxied answers equal direct ones), so the cache changes no answer,
+  only the time. Timings are therefore not reported.
 - **Spreadsheet format: Excel (`.xlsx`),** written by a Python script with `openpyxl` (installed in
   the git-ignored `llmTraining/.venv`). An `.ods` file needs its XML written by hand. Excel files
   open in LibreOffice, Numbers and Google Sheets.
 
 ## 5. Steps
 
-### Step 1. Find and check the sweep commits (OFFLINE)
+### Step 1. Find and check the sweep commits (OFFLINE) — done 2026-11-30
 
-For each row of section 3, confirm the commit by its diff and date. Fill in the ones marked "to
-find". For the "reuse" rows, check that the AI path did not change between the commits: the prompt
-builders, `queryAiAPI`, the answer parsing and mapping, and the confidence caps. If it did, the row
-becomes an AI row.
+- The commits of section 3 were chosen from the history of `src/utils` and `src/Container.js` and
+  the plans' dates: S2 is the last commit of the `plans/improve-llm-suggestions.md` work (11-11),
+  S3 the code when D3 was released (last commit before 11-20), S5 the end of 11-25 (N3, R0v2 and the
+  lowercase keys), S8 today's head.
+- Instead of judging "reuse" from diffs, each sweep's code was run against a stand-in server that
+  recorded the requests, on the first 300 sample checks of each subset. Requests are byte-for-byte
+  the same for S0 = S1, S2 = S3 = S4, S5 = S6, S7 = S8, and S4 = S5 and S6 = S7 with history. They
+  change at S2 (the prompt rewrite and temperature 0.7 to 0.1), at S5 with no history (N3) and at
+  S7 with no history (OL2). Parsing changed in some of the same-request steps, so answers are not
+  copied between sweeps; the caching proxy (section 4) gives each sweep's code the same raw answers.
 
-### Step 2. The time-machine runner (OFFLINE)
+### Step 2. The time-machine runner (OFFLINE) — done 2026-11-30
 
-- `scripts/sweep-worktree.sh SWEEP COMMIT`: makes `../ctw-sweeps/<sweep>` with `git worktree add`
-  and links `node_modules` in.
-- `__tests__/accuracySweep.test.js` (skipped unless `ACCURACY_SWEEP_RUN=1`): copied into the
-  worktree and run there with jest. It reads the case files from the main checkout, runs the
-  algorithm on all of them, runs the AI on the sample with no algorithm-first, and saves one
-  results file per sweep, subset and model in `llm-eval-results/accuracy-sweeps/`. The case
-  sample is drawn once and saved in `llm-eval-results/accuracy-sweeps/sample.json`.
-- Smoke-test every sweep on 100 cases. A sweep whose code cannot run is recorded with the reason,
-  not silently dropped.
-- Make the stock 4B Q5_K_M GGUF.
+- `__tests__/accuracySweepJobs.test.js` (`ACCURACY_SWEEP_JOBS=1`) builds the requests once, in
+  `llm-eval-results/accuracy-sweeps/jobs/`: `known-hist`, `known-nohist` (55,803 each), `tamil-hist`,
+  `tamil-nohist` (4,404 each), as `testCaseToSelectionOptions` builds them with same-project
+  original-language history and glossed `olWords`, and `sample.json`. With
+  `ACCURACY_SWEEP_OL_HISTORY=books` it writes `jobs-books/` for S8+ (the same sample). Its unit
+  tests run in `npm test`.
+- `scripts/accuracy-sweep/worktree.sh SWEEP COMMIT` makes
+  `../checking-tool-wrapper-sweeps/<sweep>` (outside the repo, so jest here does not find its tests),
+  links `node_modules`, applies the S2 patch and compiles `src` to `lib`. All nine are made.
+- `scripts/accuracy-sweep/run-sweep.js --lib DIR --set SET --out FILE [--url URL --model MODEL]`
+  runs one sweep's `getBestSelections` in plain Node 20 (so the old code calls the server with
+  `fetch` as it did outside translationCore) on the sample's requests, and writes JSON lines that a
+  rerun resumes. AI runs set `algorithmCertainConfidence: 101`. It stubs `.css` requires (an import
+  of tc-ui-toolkit loads stylesheets).
+- `scripts/accuracy-sweep/ai-cache-proxy.js` is the caching proxy; `sweeps.json` lists the sweeps.
+- Smoke tests: every sweep ran the algorithm on 100 checks of three subsets and the AI (stock
+  0.6B) on 20 checks with and without history, with no errors. Rough algorithm top-1 on the 100
+  known-language checks with history: S0 69, S1 to S8 68; Tamil 49 (S0) to 59. Stock 0.6B with
+  S0's prompt answered none of 20, e.g. English words for an Arabic verse (`"of Aaron",98`), which
+  the old code rightly could not place in the verse: that is the starting point, not a runner
+  fault.
+- The stock 4B Q5_K_M GGUF is made.
 
-### Step 3. Algorithm on every sweep (OFFLINE, minutes each)
+### Step 3. Algorithm on every sweep (OFFLINE, minutes)
 
-All 60,207 checks, with and without history, for S0 to S8+.
+The sample, with and without history, for S0 to S8+.
 
-### Step 4. AI sweeps (LIVE, about a day of machine time)
+### Step 4. AI sweeps (LIVE, about 26 hours of machine time)
 
-The AI rows of section 3, one model at a time, with a script like
-`llm-eval-results/o2-books/run.sh` that starts and stops `llama-server` for each build.
+One `llama-server` per build, the proxy in front, every sweep that uses the build run through it
+(the repeats come from the cache). Model time, at the release scoring's speeds (0.6B about 75 ms,
+1.7B 130 ms, 4B 280 ms per request; stock models may be slower): full runs for stock at S0 and at
+S2, D3 (0.6B, 1.7B), R0v2 and R0v6/R0v7, and no-history-only runs for R0v2 at S7 and with-history
+only for S8+. `scripts/accuracy-sweep/run-all.sh [algorithm|ai|all]` runs Steps 3 and 4 (started
+2026-11-30; results in `llm-eval-results/accuracy-sweeps/results/<sweep>/<set>.<Algorithm|size>.jsonl`).
 
 ### Step 5. Score and build the spreadsheet (OFFLINE)
 
@@ -167,13 +193,12 @@ The AI rows of section 3, one model at a time, with a script like
 
 ## 6. Risks
 
-- **Old code may not run on today's case files.** History keys were lowercased on 2026-11-25. Older
-  code compared case-sensitively, so it could score a little lower here than it did in the app at
-  the time. Step 2's smoke test shows how much.
+- **Today's case files under old code.** History keys were lowercased on 2026-11-25. Older code
+  compared case-sensitively, so it could score a little lower here than it did in the app at the
+  time. The smoke test shows the old code runs; the size of this effect is not measured.
 - **Stock-model rows depend on the server.** On a Mac, LM Studio's llama.cpp engine gave different,
   lower answers than plain `llama-server`, so only `llama-server` is used.
-- **The sample.** 300 checks per file weights small projects more than the full data would. The
-  algorithm columns on both the full set and the sample show how much.
+- **The sample.** 300 checks per file weights small projects more than the full data would.
 
 ## 7. Open questions for the author
 
