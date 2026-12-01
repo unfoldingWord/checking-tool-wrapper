@@ -4441,7 +4441,7 @@ export function updateLlmMetrics(projectPath, url = '', model = '', elapsedTime 
     metrics,
   });
 
-  saveLlmMetrics(projectPath, metrics);
+  // saveLlmMetrics(projectPath, metrics);
 }
 
 /**

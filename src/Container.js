@@ -399,10 +399,9 @@ function Container({
                 // eslint-disable-next-line no-await-in-loop
                 await delay(1);
 
-                saveAlignmentData(projectSaveLocation, __previousSelectionsCache, getSelectionsDataToSave());
-
-                // eslint-disable-next-line no-await-in-loop
-                await delay(1);
+                // saveAlignmentData(projectSaveLocation, __previousSelectionsCache, getSelectionsDataToSave());
+                // // eslint-disable-next-line no-await-in-loop
+                // await delay(1);
 
                 // console.log(selectionsForWord);
 
@@ -1060,9 +1059,8 @@ function Container({
 
     await delay(1);
 
-    saveAlignmentData(projectSaveLocation, __previousSelectionsCache, getSelectionsDataToSave());
-
-    await delay(1);
+    // saveAlignmentData(projectSaveLocation, __previousSelectionsCache, getSelectionsDataToSave());
+    // await delay(1);
 
     const results = await makeLlmRequestAndWaitForResponse({
       algorithmCertainConfidence,
