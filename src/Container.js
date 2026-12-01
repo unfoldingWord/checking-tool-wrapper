@@ -41,6 +41,7 @@ import {
   getAlgorithmCertainConfidenceSetting,
   getLocalAiServerStatus,
   normalizeForCompare,
+  queryAiAPI,
   queryAiAPIModels,
   readSettingsForChecking_,
   redactOptions,
@@ -60,6 +61,7 @@ import {
 import {
   countOlSelections,
   getCheckOlKeys,
+  getCheckOlWordsWithGlosses,
   getOlHistoryForCheck,
   loadOlBookForSuggestions,
   newOlSelections,
@@ -108,6 +110,9 @@ const selectionsData = {
 
 /** books of the original-language bibles read for the history, by book id */
 const olBooksCache = {};
+
+/** English glosses of Strong's numbers, read from the lexicons for the AI prompt (`getOlLexiconGloss`) */
+const olGlossCache = {};
 
 const glBiblesCache = {
   glBibleId: null,
@@ -404,6 +409,7 @@ function Container({
                   ...data,
                   // copy - selectionsData is reused for each check
                   selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId),
+                  olWords: getOlWordsForCheck(projectSaveLocation, contextId),
                 };
 
                 // eslint-disable-next-line no-await-in-loop
@@ -624,6 +630,19 @@ function Container({
   }
 
   /**
+   * A check's original-language words with their English glosses, which the AI prompt shows when
+   * the check has no history (`buildTranslationOptionsPrompt`).
+   * @param {string} projectSaveLocation - path to the current project folder
+   * @param {object} checkContextId - the check
+   * @returns {Array<object>|null} - null when the OL bible or the quote's words are not found
+   */
+  function getOlWordsForCheck(projectSaveLocation, checkContextId) {
+    const olBook = getOlBookForCheck(projectSaveLocation, checkContextId);
+    return olBook ? getCheckOlWordsWithGlosses(checkContextId, olBook,
+      path.join(path.dirname(projectSaveLocation), '../resources'), olGlossCache) : null;
+  }
+
+  /**
    * `selectionsData` without the alignment and original-language histories, for
    * `saveAlignmentData` (they can be large and are read again from the projects).
    * @returns {object}
@@ -818,6 +837,85 @@ function Container({
   }
 
   /**
+   * Sends a generic prompt to the configured AI server and returns the response text. Settings not
+   * given in `data` come from the saved checking settings. The request waits for the suggestion queue
+   * to pause (as {@link getModelsForChecking} does) so it doesn't compete with background suggestion
+   * requests. Doesn't need AI suggestions to be enabled, only an AI server (URL or local server).
+   * @param {object} data - prompt and AI options
+   * @param {string} [data.prompt] - user message to send to the AI (needed unless `messages` is given)
+   * @param {string} [data.systemPrompt] - system prompt; `queryAiAPI`'s default when missing
+   * @param {Array<{role: string, content: string}>} [data.messages] - chat messages (e.g. worked examples
+   *   as earlier turns, ending in a user message) sent in place of `prompt` and `systemPrompt`
+   * @param {string} [data.currentModel] - AI model identifier
+   * @param {string} [data.llmApiToken] - AI API token
+   * @param {string} [data.llmQueryUrl] - base URL of the AI server
+   * @param {boolean} [data.llmUseLocalServer] - true to use translationCore's local AI server
+   * @param {number} [data.llmTemperature] - 0.0 to 1.0
+   * @param {boolean} [data.llmEnableThinking] - true to have the AI reason before answering
+   * @param {object} [data.llmExtraParams] - extra chat-completion request body fields
+   * @param {number} [data.maxTokens] - maximum response tokens
+   * @returns {Promise<{response: string|null, error: string|boolean, elapsedStr?: string, model?: string}>} -
+   *   `response` is the AI's reply text; on failure it is null and `error` describes the problem
+   */
+  // eslint-disable-next-line require-await
+  async function getAiResponse(data) {
+    const saved = settingsForSuggestionsRef.current || {};
+    const prompt = data?.prompt;
+    const messages = Array.isArray(data?.messages) && data.messages.length ? data.messages : undefined;
+
+    if (!prompt && !messages) {
+      return { response: null, error: 'missing prompt' };
+    }
+
+    const llmUseLocalServer = !!(data?.llmUseLocalServer ?? saved.llmUseLocalServer);
+    const llmQueryUrl = data?.llmQueryUrl ?? saved.llmQueryUrl;
+
+    if (!usesAiServer({ llmQueryUrl, llmUseLocalServer })) {
+      return { response: null, error: 'AI server not configured' };
+    }
+
+    const options = {
+      apiToken: data?.llmApiToken ?? saved.llmApiToken,
+      baseUrl: llmUseLocalServer ? undefined : llmQueryUrl,
+      localServer: llmUseLocalServer || undefined,
+      model: data?.currentModel ?? saved.currentModel,
+      temperature: data?.llmTemperature ?? saved.llmTemperature,
+      enable_thinking: !!(data?.llmEnableThinking ?? saved.llmEnableThinking),
+      extraParams: data?.llmExtraParams ?? saved.llmExtraParams,
+      systemPrompt: data?.systemPrompt,
+      maxTokens: data?.maxTokens,
+      messages,
+    };
+
+    // let queryAiAPI apply its defaults for anything not set
+    Object.keys(options).forEach(key => options[key] === undefined && delete options[key]);
+
+    const runQuery = async () => {
+      try {
+        // with messages, queryAiAPI sends them and uses `prompt` only if they are not valid
+        const results = await queryAiAPI(prompt || '', options);
+        return { ...results, error: false };
+      } catch (e) {
+        console.log('getAiResponse error', e);
+        return { response: null, error: e?.toString() || true };
+      }
+    };
+
+    const suggestionsRequestQueue = suggestionsRequestQueueRef?.current;
+
+    if (!suggestionsRequestQueue) {
+      return runQuery();
+    }
+
+    return new Promise(resolve => {
+      suggestionsRequestQueue.requestPause(async () => {
+        console.log('getAiResponse request', redactOptions({ prompt, ...options }));
+        resolve(await runQuery());
+      });
+    });
+  }
+
+  /**
    * Enqueues a suggestion request to the LLM processing queue and returns a promise
    * that resolves with the suggestion results. The function waits for the LLM to
    * process the request and return the best selections based on the provided context.
@@ -980,6 +1078,7 @@ function Container({
       llmUseLocalServer: llmUseLocalServer_,
       llmTemperature,
       selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId),
+      olWords: getOlWordsForCheck(projectSaveLocation, contextId),
       targetLanguageDetails,
       verseText,
     });
@@ -1080,6 +1179,7 @@ function Container({
             readSettingsForChecking={() => readSettingsForChecking()}
             getModelsForChecking={options => getModelsForChecking(options)}
             getLocalServerStatus={getLocalAiServerStatus}
+            getAiResponse={data => getAiResponse(data)}
           />
         </div>
         <TranslationHelpsWrapper

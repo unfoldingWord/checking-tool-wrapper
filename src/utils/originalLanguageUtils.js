@@ -23,10 +23,12 @@ import { isNT } from '../common/booksOfTheBible';
 import {
   NT_ORIG_LANG, NT_ORIG_LANG_BIBLE, OT_ORIG_LANG, OT_ORIG_LANG_BIBLE,
 } from '../common/constants';
-import { getMostRecentVersionInFolderMajor, readHelpsFolder } from '../helpers/fileHelpers';
+import {
+  getMostRecentVersionInFolderMajor, readHelpsFolder, readJsonFile,
+} from '../helpers/fileHelpers';
 import { getQuoteWords } from './alignmentHistoryUtils';
 import {
-  getSelectionHistoryKey, normalizeForCompare, toLowerCaseForLang,
+  getSelectionHistoryKey, normalizeForCompare, parseStrongNumber, toLowerCaseForLang,
 } from './checkingSuggestionsUtils';
 
 /** owner of the OL bibles read for the history */
@@ -191,11 +193,82 @@ export function loadOlBookForSuggestions(projectsFolder, bookId, olBooksCache) {
  *   quote word is not found
  */
 export function getCheckOlKeys(contextId, olBook) {
-  const {
-    bookId, chapter, verse,
-  } = contextId?.reference || {};
+  return getOlKeys(getCheckOlWords(contextId, olBook), contextId?.reference?.bookId);
+}
+
+/**
+ * A check's OL words, from its quote and its verse in the OL bible.
+ * @param {object} contextId - the check's context
+ * @param {object|null} olBook - the check's book of the OL bible, keyed by chapter then verse
+ * @returns {Array<{word: string, occurrence: number, lemma: string, strong: string, morph: string}>|null}
+ *   - see {@link getQuoteOlWords}; null when the verse or a quote word is not found
+ */
+export function getCheckOlWords(contextId, olBook) {
+  const { chapter, verse } = contextId?.reference || {};
   const verseObjects = olBook?.[chapter]?.[verse]?.verseObjects;
-  return verseObjects ? getOlKeys(getQuoteOlWords(contextId, verseObjects), bookId) : null;
+  return verseObjects ? getQuoteOlWords(contextId, verseObjects) : null;
+}
+
+/** the English lexicons of the OL words, by testament, in `resources/en/lexicons` */
+const OL_LEXICONS = { G: 'ugl', H: 'uhl' };
+
+/**
+ * The short English gloss of a Strong's number (the `brief` of its entry in translationCore's
+ * English lexicon: `ugl` for Greek, `uhl` for Hebrew, newest version), using and filling
+ * `glossCache`. A Hebrew number with a letter (`H5945b`, "Most High") gets none: the lexicon has
+ * entries only for the plain numbers, whose sense can differ (`H5945` is "elevation").
+ * @param {string} resourcesFolder - translationCore's resources folder
+ * @param {string} strong - as the OL bible writes it, e.g. 'G15770', 'c:H0559'
+ * @param {object} glossCache - glosses and lexicon folders by key, changed in place
+ * @returns {string} - '' when the lexicon or the entry is missing
+ */
+export function getOlLexiconGloss(resourcesFolder, strong, glossCache) {
+  const parsed = parseStrongNumber(strong);
+
+  if (!parsed || parsed.lettered) {
+    return '';
+  }
+
+  const lexiconId = OL_LEXICONS[parsed.testament];
+  const folderKey = `folder:${lexiconId}`;
+
+  if (!(folderKey in glossCache)) {
+    const lexiconFolder = path.join(resourcesFolder, 'en', 'lexicons', lexiconId);
+    const version = getMostRecentVersionInFolderMajor(lexiconFolder);
+    glossCache[folderKey] = version ? path.join(lexiconFolder, version, 'content') : null;
+  }
+
+  const contentFolder = glossCache[folderKey];
+  const key = `${parsed.testament}${parsed.number}`;
+
+  if (!contentFolder) {
+    return '';
+  }
+
+  if (!(key in glossCache)) {
+    const entry = readJsonFile(path.join(contentFolder, `${parsed.number}.json`));
+    glossCache[key] = String(entry?.brief || '').replace(/<[^>]*>/g, '').trim();
+  }
+  return glossCache[key];
+}
+
+/**
+ * A check's OL words with their English glosses, for the AI prompt of a request with no history
+ * (`buildTranslationOptionsPrompt`, plans/original-language-history-ai.md).
+ * @param {object} contextId - the check's context
+ * @param {object|null} olBook - the check's book of the OL bible
+ * @param {string} resourcesFolder - translationCore's resources folder
+ * @param {object} glossCache - see {@link getOlLexiconGloss}
+ * @returns {Array<{word: string, lemma: string, strong: string, gloss: string}>|null} - null when
+ *   the words are not found
+ */
+export function getCheckOlWordsWithGlosses(contextId, olBook, resourcesFolder, glossCache) {
+  const olWords = getCheckOlWords(contextId, olBook);
+  return olWords ? olWords.map(({
+    word, lemma, strong,
+  }) => ({
+    word, lemma, strong, gloss: getOlLexiconGloss(resourcesFolder, strong, glossCache),
+  })) : null;
 }
 
 /**

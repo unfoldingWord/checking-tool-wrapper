@@ -112,5 +112,78 @@ describe('original-language history', () => {
       expect(onBookChecks.mock.calls.map(([, bookId]) => bookId).sort()).toEqual(['phm', 'tit']);
       expect(olSelections.lemma).toEqual({ 'πίστις': { 'fe': 1, 'la fe': 1 } });
     });
+
+    test('fetchPreviousSelectionData reads each book from the first GL bible that has it aligned', () => {
+      const verse = (word, aligned) => ({
+        verseObjects: aligned ? [{
+          tag: 'zaln', type: 'milestone', content: 'πίστιν', occurrence: 1, occurrences: 1,
+          children: [{
+            tag: 'w', type: 'word', text: word, occurrence: 1, occurrences: 1,
+          }],
+          endTag: 'zaln-e\\*',
+        }] : [{
+          tag: 'w', type: 'word', text: word, occurrence: 1, occurrences: 1,
+        }],
+      });
+      // ult (first in bibleIdSort order) has Philemon but not aligned; ust has it aligned
+      fs.outputJsonSync('/tc/resources/en/bibles/ult/v1_unfoldingWord/phm/1.json', { 5: verse('faith', false) });
+      fs.outputJsonSync('/tc/resources/en/bibles/ust/v1_unfoldingWord/phm/1.json', { 5: verse('trust', true) });
+      const { contextId } = check('tit', 1, 1, 'πίστιν');
+      const fetch = glBibles => fetchPreviousSelectionData(`${projectsFolder}/es-419_glt_tit_book`, contextId, glBibles, null,
+        'translationWords', 'faith', 'en', 'unfoldingWord', { contextId }, {
+          glBibleId: null, targetLangId: null, resourceId: null, bibles: {},
+        });
+
+      // before 2026-11-29 Philemon gave no GL key, since ult (the first bible) has it unaligned
+      expect(fetch({ ult: {}, ust: {} })).toEqual({ faith: { fe: 1 }, trust: { 'la fe': 1 } });
+      // with no aligned copy of a book, the first bible with it is used, as before
+      expect(fetch({ ult: {} })).toEqual({ faith: { fe: 1 } });
+    });
+  });
+});
+
+describe('original-language words and glosses for the AI prompt', () => {
+  // eslint-disable-next-line global-require
+  const {
+    getCheckOlWords, getCheckOlWordsWithGlosses, getOlLexiconGloss,
+  } = require('../src/utils/originalLanguageUtils');
+  const resourcesFolder = '/tc/resources';
+  const tit = { 1: { 1: { verseObjects: [olWord('πίστιν', 'πίστις', 'G41020')] } } };
+  const contextId = {
+    reference: {
+      bookId: 'tit', chapter: 1, verse: 1,
+    },
+    quote: 'πίστιν', occurrence: 1,
+  };
+
+  beforeEach(() => {
+    fs.__resetMockFS();
+    fs.outputJsonSync(`${resourcesFolder}/en/lexicons/ugl/v0_Door43-Catalog/content/4102.json`, { brief: 'faith, belief, trust', long: 'x' });
+    fs.outputJsonSync(`${resourcesFolder}/en/lexicons/uhl/v0.1_Door43-Catalog/content/5945.json`, { brief: 'elevation', long: 'x' });
+  });
+
+  test('getCheckOlWords finds the quote\'s words, or gives null', () => {
+    expect(getCheckOlWords(contextId, tit)).toEqual([{
+      word: 'πίστιν', occurrence: 1, lemma: 'πίστις', strong: 'G41020', morph: 'Gr,N,,,,,AFS,',
+    }]);
+    expect(getCheckOlWords(contextId, null)).toBeNull();
+    expect(getCheckOlWords({ ...contextId, quote: 'ἐλπίς' }, tit)).toBeNull();
+  });
+
+  test('getOlLexiconGloss reads the brief and caches it; none for a lettered Hebrew number or a missing entry', () => {
+    const cache = {};
+    expect(getOlLexiconGloss(resourcesFolder, 'G41020', cache)).toBe('faith, belief, trust');
+    expect(getOlLexiconGloss(resourcesFolder, 'c:H5945', cache)).toBe('elevation');
+    expect(getOlLexiconGloss(resourcesFolder, 'l:H5945b', cache)).toBe('');
+    expect(getOlLexiconGloss(resourcesFolder, 'G99990', cache)).toBe('');
+    expect(getOlLexiconGloss('/no/resources', 'G41020', {})).toBe('');
+    expect(cache.G4102).toBe('faith, belief, trust');
+  });
+
+  test('getCheckOlWordsWithGlosses', () => {
+    expect(getCheckOlWordsWithGlosses(contextId, tit, resourcesFolder, {})).toEqual([{
+      word: 'πίστιν', lemma: 'πίστις', strong: 'G41020', gloss: 'faith, belief, trust',
+    }]);
+    expect(getCheckOlWordsWithGlosses(contextId, null, resourcesFolder, {})).toBeNull();
   });
 });

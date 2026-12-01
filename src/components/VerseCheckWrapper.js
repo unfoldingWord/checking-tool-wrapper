@@ -48,6 +48,7 @@ function useLocalState(initialState) {
 
 function VerseCheckWrapper({
   goToNext,
+  gatewayLanguageCode,
   manifest,
   translate,
   contextId,
@@ -78,6 +79,7 @@ function VerseCheckWrapper({
   readSettingsForChecking, // if defined will get latest settings
   getModelsForChecking, // if defined will fetch available models
   getLocalServerStatus, // if defined will report whether the local AI server is usable
+  getAiResponse, // if defined will send a generic prompt to the AI and return the response text
 }) {
   // Determine screen mode
   const initialMode = getInitialMode();
@@ -406,6 +408,8 @@ function VerseCheckWrapper({
         readSettingsForChecking={readSettingsForChecking}
         getModelsForChecking={getModelsForChecking}
         getLocalServerStatus={getLocalServerStatus}
+        getAiResponse={getAiResponse}
+        gatewayLanguageCode={gatewayLanguageCode}
       />
     );
   } else {
@@ -448,6 +452,7 @@ VerseCheckWrapper.propTypes = {
   readSettingsForChecking: PropTypes.func,
   getModelsForChecking: PropTypes.func,
   getLocalServerStatus: PropTypes.func,
+  getAiResponse: PropTypes.func,
 };
 
 const mapStateToProps = (state, ownProps) => {
@@ -477,6 +482,7 @@ const mapStateToProps = (state, ownProps) => {
     bookmarksReducer: getBookmarksReducer(state),
     selectionsReducer: getSelectionsReducer(state),
     maximumSelections: getMaximumSelections(currentToolName),
+    gatewayLanguageCode: getGatewayLanguageCode(ownProps),
   };
 };
 

@@ -24,11 +24,10 @@ import { getDetailsFromProjectNameMini, readJsonFile } from '../helpers/fileHelp
 import { getAlignedTextFromBible } from '../helpers/gatewayLanguageHelpers';
 import {
   cleanGlQuote,
-  getFirstGlBibleId,
   getProjectInfo,
   getSelectionHistoryKey,
   getWordList,
-  loadGlBookForSuggestions,
+  loadAlignedGlBookForSuggestions,
   normalizeForCompare,
   resetGlBiblesCacheForProject,
 } from './checkingSuggestionsUtils';
@@ -299,7 +298,9 @@ export function getAlignmentEntriesForChecks(checks, {
  * @param {object} [options]
  * @param {boolean} [options.allTestaments=true] - false keeps only projects of the current
  *   project's testament, as the selection history does
- * @param {function} [options.loadGlBook=loadGlBookForSuggestions] - loads a GL bible book
+ * @param {function} [options.loadGlBook=loadAlignedGlBookForSuggestions] - loads a project's GL bible book from
+ *   `(projectsFolder, bookId, glBibles, gatewayLanguageCode, glOwnerStr, glBiblesCache)`: the first
+ *   bible whose book is aligned, as the selection history does
  * @param {function(object, string, string): ({lemma: string, form: string}|null)} [options.olKeysForCheck] -
  *   gives a check's original-language keys from `(contextId, bookId, projectsFolder)`; when given,
  *   the entries get `olKeys`, and projects whose GL bible book is missing are read too, for the
@@ -315,18 +316,17 @@ export function fetchAlignmentHistoryEntries(
   glOwnerStr,
   glBiblesCache,
   {
-    allTestaments = true, loadGlBook = loadGlBookForSuggestions, olKeysForCheck,
+    allTestaments = true, loadGlBook = loadAlignedGlBookForSuggestions, olKeysForCheck,
   } = {},
 ) {
   const {
     projectsFolder, currentBookId, currentLanguageId, currentResourceId,
   } = getProjectInfo(projectSaveLocation);
   resetGlBiblesCacheForProject(glBiblesCache, currentLanguageId, currentResourceId);
-  const glBibleId = getFirstGlBibleId(glBibles);
   const usingNT = isNT(currentBookId);
   const entries = [];
 
-  if (!glBibleId || !fs.existsSync(projectsFolder)) {
+  if (!Object.keys(glBibles || {}).length || !fs.existsSync(projectsFolder)) {
     return entries;
   }
 
@@ -352,7 +352,7 @@ export function fetchAlignmentHistoryEntries(
       continue;
     }
 
-    const glBook = loadGlBook(projectsFolder, bookId, glBibleId, gatewayLanguageCode, glOwnerStr, glBiblesCache);
+    const glBook = loadGlBook(projectsFolder, bookId, glBibles, gatewayLanguageCode, glOwnerStr, glBiblesCache);
 
     if (!glBook && !olKeysForCheck) {
       continue;

@@ -35,6 +35,15 @@
       "quoteString": "Ἀβραὰμ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἀβραὰμ",
+        "occurrence": 1,
+        "lemma": "Ἀβραάμ",
+        "strong": "G00110",
+        "morph": "Gr,N,,,,,NMSI"
+      }
+    ],
     "tags": [
       "training",
       "abraham"
@@ -81,6 +90,15 @@
       "quoteString": "Ἀβραὰμ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἀβραὰμ",
+        "occurrence": 1,
+        "lemma": "Ἀβραάμ",
+        "strong": "G00110",
+        "morph": "Gr,N,,,,,NMSI"
+      }
+    ],
     "tags": [
       "training",
       "abraham"
@@ -129,6 +147,15 @@
       "quoteString": "βαστάσει",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "βαστάσει",
+        "occurrence": 1,
+        "lemma": "βαστάζω",
+        "strong": "G09410",
+        "morph": "Gr,V,IFA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "bear"
@@ -180,6 +207,15 @@
       "quoteString": "βαστάζω",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "βαστάζω",
+        "occurrence": 1,
+        "lemma": "βαστάζω",
+        "strong": "G09410",
+        "morph": "Gr,V,IPA1,,S,"
+      }
+    ],
     "tags": [
       "training",
       "bear"
@@ -233,6 +269,15 @@
       "quoteString": "ἐπιστεύσαμεν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐπιστεύσαμεν",
+        "occurrence": 1,
+        "lemma": "πιστεύω",
+        "strong": "G41000",
+        "morph": "Gr,V,IAA1,,P,"
+      }
+    ],
     "tags": [
       "training",
       "believe"
@@ -279,6 +324,15 @@
       "quoteString": "πίστεως",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστεως",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
     "tags": [
       "training",
       "believe"
@@ -333,6 +387,15 @@
       "quoteString": "ἐπίστευσεν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐπίστευσεν",
+        "occurrence": 1,
+        "lemma": "πιστεύω",
+        "strong": "G41000",
+        "morph": "Gr,V,IAA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "believe"
@@ -386,6 +449,15 @@
       "quoteString": "πίστιν",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "πίστιν",
+        "occurrence": 2,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "believe"
@@ -439,6 +511,15 @@
       "quoteString": "πίστις",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "πίστις",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "believe"
@@ -482,6 +563,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -526,6 +616,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -573,6 +672,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -620,6 +728,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -668,6 +785,15 @@
       "quoteString": "Χριστὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστὸν",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -717,6 +843,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 2,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -768,6 +903,15 @@
       "quoteString": "Χριστὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστὸς",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -822,6 +966,15 @@
       "quoteString": "Χριστός",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστός",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -879,6 +1032,15 @@
       "quoteString": "Χριστὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστὸς",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -939,6 +1101,15 @@
       "quoteString": "Χριστὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστὸς",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -999,6 +1170,15 @@
       "quoteString": "Χριστὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστὸς",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -1062,6 +1242,15 @@
       "quoteString": "Χριστός",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστός",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -1125,6 +1314,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -1189,6 +1387,15 @@
       "quoteString": "Χριστόν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστόν",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -1254,6 +1461,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -1320,6 +1536,15 @@
       "quoteString": "Χριστὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστὸν",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -1389,6 +1614,15 @@
       "quoteString": "Χριστὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστὸς",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -1458,6 +1692,15 @@
       "quoteString": "Χριστὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστὸς",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -1528,6 +1771,15 @@
       "quoteString": "Χριστὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστὸς",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -1599,6 +1851,15 @@
       "quoteString": "Χριστῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -1670,6 +1931,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -1742,6 +2012,15 @@
       "quoteString": "Χριστοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "christ"
@@ -1795,6 +2074,15 @@
       "quoteString": "περιτέμνησθε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "περιτέμνησθε",
+        "occurrence": 1,
+        "lemma": "περιτέμνω",
+        "strong": "G40590",
+        "morph": "Gr,V,SPP2,,P,"
+      }
+    ],
     "tags": [
       "training",
       "circumcise"
@@ -1846,6 +2134,15 @@
       "quoteString": "περιτεμνομένῳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "περιτεμνομένῳ",
+        "occurrence": 1,
+        "lemma": "περιτέμνω",
+        "strong": "G40590",
+        "morph": "Gr,V,PPP,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "circumcise"
@@ -1895,6 +2192,15 @@
       "quoteString": "περιτομή",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "περιτομή",
+        "occurrence": 1,
+        "lemma": "περιτομή",
+        "strong": "G40610",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "circumcise"
@@ -1947,6 +2253,15 @@
       "quoteString": "ἀκροβυστία",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀκροβυστία",
+        "occurrence": 1,
+        "lemma": "ἀκροβυστία",
+        "strong": "G02030",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "circumcise"
@@ -2002,6 +2317,15 @@
       "quoteString": "περιτομὴν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "περιτομὴν",
+        "occurrence": 1,
+        "lemma": "περιτομή",
+        "strong": "G40610",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "circumcise"
@@ -2065,6 +2389,15 @@
       "quoteString": "περιτέμνεσθαι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "περιτέμνεσθαι",
+        "occurrence": 1,
+        "lemma": "περιτέμνω",
+        "strong": "G40590",
+        "morph": "Gr,V,NPP,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "circumcise"
@@ -2131,6 +2464,15 @@
       "quoteString": "περιτέμνεσθαι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "περιτέμνεσθαι",
+        "occurrence": 1,
+        "lemma": "περιτέμνω",
+        "strong": "G40590",
+        "morph": "Gr,V,NPP,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "circumcise"
@@ -2193,6 +2535,15 @@
       "quoteString": "περιτομή",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "περιτομή",
+        "occurrence": 1,
+        "lemma": "περιτομή",
+        "strong": "G40610",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "circumcise"
@@ -2255,6 +2606,15 @@
       "quoteString": "ἀκροβυστία",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀκροβυστία",
+        "occurrence": 1,
+        "lemma": "ἀκροβυστία",
+        "strong": "G02030",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "circumcise"
@@ -2298,6 +2658,15 @@
       "quoteString": "διαθήκην",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "διαθήκην",
+        "occurrence": 1,
+        "lemma": "διαθήκη",
+        "strong": "G12420",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "covenant"
@@ -2342,6 +2711,15 @@
       "quoteString": "διαθῆκαι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "διαθῆκαι",
+        "occurrence": 1,
+        "lemma": "διαθήκη",
+        "strong": "G12420",
+        "morph": "Gr,N,,,,,NFP,"
+      }
+    ],
     "tags": [
       "training",
       "covenant"
@@ -2395,6 +2773,15 @@
       "quoteString": "ἐσταύρωσαν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐσταύρωσαν",
+        "occurrence": 1,
+        "lemma": "σταυρόω",
+        "strong": "G47170",
+        "morph": "Gr,V,IAA3,,P,"
+      }
+    ],
     "tags": [
       "training",
       "crucify"
@@ -2451,6 +2838,15 @@
       "quoteString": "ἐσταύρωται",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐσταύρωται",
+        "occurrence": 1,
+        "lemma": "σταυρόω",
+        "strong": "G47170",
+        "morph": "Gr,V,IEP3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "crucify"
@@ -2494,6 +2890,15 @@
       "quoteString": "ἀνάθεμα",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀνάθεμα",
+        "occurrence": 1,
+        "lemma": "ἀνάθεμα",
+        "strong": "G03310",
+        "morph": "Gr,N,,,,,NNS,"
+      }
+    ],
     "tags": [
       "training",
       "curse"
@@ -2537,6 +2942,15 @@
       "quoteString": "κατάρα",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "κατάρα",
+        "occurrence": 1,
+        "lemma": "κατάρα",
+        "strong": "G26710",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "curse"
@@ -2588,6 +3002,15 @@
       "quoteString": "ἐπικατάρατος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐπικατάρατος",
+        "occurrence": 1,
+        "lemma": "ἐπικατάρατος",
+        "strong": "G19440",
+        "morph": "Gr,NP,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "curse"
@@ -2631,6 +3054,15 @@
       "quoteString": "δεδουλωμένοι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δεδουλωμένοι",
+        "occurrence": 1,
+        "lemma": "δουλόω",
+        "strong": "G14020",
+        "morph": "Gr,V,PEP,NMP,"
+      }
+    ],
     "tags": [
       "training",
       "enslave"
@@ -2682,6 +3114,15 @@
       "quoteString": "δουλεύει",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δουλεύει",
+        "occurrence": 1,
+        "lemma": "δουλεύω",
+        "strong": "G13980",
+        "morph": "Gr,V,IPA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "enslave"
@@ -2725,6 +3166,15 @@
       "quoteString": "ἐλευθέρα",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐλευθέρα",
+        "occurrence": 1,
+        "lemma": "ἐλεύθερος",
+        "strong": "G16580",
+        "morph": "Gr,NP,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "free"
@@ -2776,6 +3226,15 @@
       "quoteString": "ἠλευθέρωσεν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἠλευθέρωσεν",
+        "occurrence": 1,
+        "lemma": "ἐλευθερόω",
+        "strong": "G16590",
+        "morph": "Gr,V,IAA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "free"
@@ -2819,6 +3278,15 @@
       "quoteString": "Θεόν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεόν",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -2862,6 +3330,15 @@
       "quoteString": "Θεὸς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Θεὸς",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "god"
@@ -2910,6 +3387,15 @@
       "quoteString": "καλὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καλὸν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,NP,,,,NNS,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -2956,6 +3442,15 @@
       "quoteString": "ἀγαθωσύνη",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθωσύνη",
+        "occurrence": 1,
+        "lemma": "ἀγαθωσύνη",
+        "strong": "G00190",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -3005,6 +3500,15 @@
       "quoteString": "ἀγαθοῖς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγαθοῖς",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,NS,,,,DNP,"
+      }
+    ],
     "tags": [
       "training",
       "good"
@@ -3063,6 +3567,15 @@
       "quoteString": "εὐαγγελίζηται",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εὐαγγελίζηται",
+        "occurrence": 1,
+        "lemma": "εὐαγγελίζω",
+        "strong": "G20970",
+        "morph": "Gr,V,SPM3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "goodnews"
@@ -3119,6 +3632,15 @@
       "quoteString": "εὐαγγελίζεται",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εὐαγγελίζεται",
+        "occurrence": 1,
+        "lemma": "εὐαγγελίζω",
+        "strong": "G20970",
+        "morph": "Gr,V,IPM3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "goodnews"
@@ -3183,6 +3705,15 @@
       "quoteString": "εὐηγγελισάμην",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εὐηγγελισάμην",
+        "occurrence": 1,
+        "lemma": "εὐαγγελίζω",
+        "strong": "G20970",
+        "morph": "Gr,V,IAM1,,S,"
+      }
+    ],
     "tags": [
       "training",
       "goodnews"
@@ -3232,6 +3763,15 @@
       "quoteString": "θερίσει",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "θερίσει",
+        "occurrence": 2,
+        "lemma": "θερίζω",
+        "strong": "G23250",
+        "morph": "Gr,V,IFA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "harvest"
@@ -3286,6 +3826,15 @@
       "quoteString": "θερίσομεν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "θερίσομεν",
+        "occurrence": 1,
+        "lemma": "θερίζω",
+        "strong": "G23250",
+        "morph": "Gr,V,IFA1,,P,"
+      }
+    ],
     "tags": [
       "training",
       "harvest"
@@ -3347,6 +3896,29 @@
       "quoteString": "εἰς Χριστὸν Ἰησοῦν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰς",
+        "occurrence": 1,
+        "lemma": "εἰς",
+        "strong": "G15190",
+        "morph": "Gr,P,,,,,A,,,"
+      },
+      {
+        "word": "Χριστὸν",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,AMS,"
+      },
+      {
+        "word": "Ἰησοῦν",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -3402,6 +3974,22 @@
       "quoteString": "ἐν Χριστῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -3467,6 +4055,29 @@
       "quoteString": "ἐν Χριστῷ Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      },
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -3526,6 +4137,22 @@
       "quoteString": "ἐν Κυρίῳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐν",
+        "occurrence": 1,
+        "lemma": "ἐν",
+        "strong": "G17220",
+        "morph": "Gr,P,,,,,D,,,"
+      },
+      {
+        "word": "Κυρίῳ",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "inchrist"
@@ -3569,6 +4196,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3615,6 +4251,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3661,6 +4306,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3707,6 +4361,15 @@
       "quoteString": "Ἰησοῦς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦς",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3756,6 +4419,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3819,6 +4491,22 @@
       "quoteString": "Χριστὸν Ἰησοῦν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Χριστὸν",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,AMS,"
+      },
+      {
+        "word": "Ἰησοῦν",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3871,6 +4559,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3923,6 +4620,15 @@
       "quoteString": "Ἰησοῦ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "jesus"
@@ -3966,6 +4672,15 @@
       "quoteString": "Ἰουδαϊκῶς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰουδαϊκῶς",
+        "occurrence": 1,
+        "lemma": "Ἰουδαϊκῶς",
+        "strong": "G24520",
+        "morph": "Gr,D,,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "jew"
@@ -4017,6 +4732,15 @@
       "quoteString": "Ἰουδαΐζειν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰουδαΐζειν",
+        "occurrence": 1,
+        "lemma": "Ἰουδαΐζω",
+        "strong": "G24500",
+        "morph": "Gr,V,NPA,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "jew"
@@ -4071,6 +4795,15 @@
       "quoteString": "Ἰουδαῖοι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰουδαῖοι",
+        "occurrence": 1,
+        "lemma": "Ἰουδαῖος",
+        "strong": "G24530",
+        "morph": "Gr,NP,,,,NMP,"
+      }
+    ],
     "tags": [
       "training",
       "jew"
@@ -4123,6 +4856,15 @@
       "quoteString": "Ἰουδαῖος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Ἰουδαῖος",
+        "occurrence": 1,
+        "lemma": "Ἰουδαῖος",
+        "strong": "G24530",
+        "morph": "Gr,NS,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "jew"
@@ -4171,6 +4913,15 @@
       "quoteString": "δικαιωθῆναι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δικαιωθῆναι",
+        "occurrence": 1,
+        "lemma": "δικαιόω",
+        "strong": "G13440",
+        "morph": "Gr,V,NAP,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "justice"
@@ -4222,6 +4973,15 @@
       "quoteString": "δικαιοῖ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δικαιοῖ",
+        "occurrence": 1,
+        "lemma": "δικαιόω",
+        "strong": "G13440",
+        "morph": "Gr,V,IPA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "justice"
@@ -4286,6 +5046,15 @@
       "quoteString": "δικαιωθῶμεν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δικαιωθῶμεν",
+        "occurrence": 1,
+        "lemma": "δικαιόω",
+        "strong": "G13440",
+        "morph": "Gr,V,SAP1,,P,"
+      }
+    ],
     "tags": [
       "training",
       "justice"
@@ -4348,6 +5117,15 @@
       "quoteString": "δικαιοῦσθε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δικαιοῦσθε",
+        "occurrence": 1,
+        "lemma": "δικαιόω",
+        "strong": "G13440",
+        "morph": "Gr,V,IPP2,,P,"
+      }
+    ],
     "tags": [
       "training",
       "justice"
@@ -4396,6 +5174,15 @@
       "quoteString": "ἀγνοούμενος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀγνοούμενος",
+        "occurrence": 1,
+        "lemma": "ἀγνοέω",
+        "strong": "G00500",
+        "morph": "Gr,V,PPP,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -4442,6 +5229,15 @@
       "quoteString": "γνόντες",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "γνόντες",
+        "occurrence": 1,
+        "lemma": "γινώσκω",
+        "strong": "G10970",
+        "morph": "Gr,V,PAA,NMP,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -4491,6 +5287,15 @@
       "quoteString": "εἰδότες",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰδότες",
+        "occurrence": 1,
+        "lemma": "εἴδω",
+        "strong": "G14920",
+        "morph": "Gr,V,PEA,NMP,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -4548,6 +5353,15 @@
       "quoteString": "γνόντες",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "γνόντες",
+        "occurrence": 1,
+        "lemma": "γινώσκω",
+        "strong": "G10970",
+        "morph": "Gr,V,PAA,NMP,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -4608,6 +5422,15 @@
       "quoteString": "οἴδατε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "οἴδατε",
+        "occurrence": 1,
+        "lemma": "οἶδα",
+        "strong": "G14920",
+        "morph": "Gr,V,IEA2,,P,"
+      }
+    ],
     "tags": [
       "training",
       "know"
@@ -4652,6 +5475,15 @@
       "quoteString": "νόμου",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "νόμου",
+        "occurrence": 2,
+        "lemma": "νόμος",
+        "strong": "G35510",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "lawofmoses"
@@ -4696,6 +5528,15 @@
       "quoteString": "νόμου",
       "occurrence": 3
     },
+    "olWords": [
+      {
+        "word": "νόμου",
+        "occurrence": 3,
+        "lemma": "νόμος",
+        "strong": "G35510",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "lawofmoses"
@@ -4739,6 +5580,15 @@
       "quoteString": "νόμου",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "νόμου",
+        "occurrence": 1,
+        "lemma": "νόμος",
+        "strong": "G35510",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "lawofmoses"
@@ -4783,6 +5633,15 @@
       "quoteString": "νόμου",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "νόμου",
+        "occurrence": 1,
+        "lemma": "νόμος",
+        "strong": "G35510",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "lawofmoses"
@@ -4827,6 +5686,15 @@
       "quoteString": "νόμος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "νόμος",
+        "occurrence": 1,
+        "lemma": "νόμος",
+        "strong": "G35510",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "lawofmoses"
@@ -4874,6 +5742,15 @@
       "quoteString": "νόμον",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "νόμον",
+        "occurrence": 1,
+        "lemma": "νόμος",
+        "strong": "G35510",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "lawofmoses"
@@ -4922,6 +5799,15 @@
       "quoteString": "νόμον",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "νόμον",
+        "occurrence": 1,
+        "lemma": "νόμος",
+        "strong": "G35510",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "lawofmoses"
@@ -4965,6 +5851,15 @@
       "quoteString": "καθὼς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καθὼς",
+        "occurrence": 1,
+        "lemma": "καθώς",
+        "strong": "G25310",
+        "morph": "Gr,D,,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "like"
@@ -5009,6 +5904,15 @@
       "quoteString": "ὡς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὡς",
+        "occurrence": 1,
+        "lemma": "ὡς",
+        "strong": "G56130",
+        "morph": "Gr,CS,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "like"
@@ -5057,6 +5961,15 @@
       "quoteString": "ὡς",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "ὡς",
+        "occurrence": 2,
+        "lemma": "ὡς",
+        "strong": "G56130",
+        "morph": "Gr,CS,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "like"
@@ -5104,6 +6017,15 @@
       "quoteString": "ὡς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὡς",
+        "occurrence": 1,
+        "lemma": "ὡς",
+        "strong": "G56130",
+        "morph": "Gr,CS,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "like"
@@ -5153,6 +6075,15 @@
       "quoteString": "ὡς",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "ὡς",
+        "occurrence": 2,
+        "lemma": "ὡς",
+        "strong": "G56130",
+        "morph": "Gr,CS,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "like"
@@ -5202,6 +6133,15 @@
       "quoteString": "ὡς",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "ὡς",
+        "occurrence": 2,
+        "lemma": "ὡς",
+        "strong": "G56130",
+        "morph": "Gr,CS,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "like"
@@ -5253,6 +6193,15 @@
       "quoteString": "ὥσπερ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὥσπερ",
+        "occurrence": 1,
+        "lemma": "ὥσπερ",
+        "strong": "G56180",
+        "morph": "Gr,CS,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "like"
@@ -5307,6 +6256,15 @@
       "quoteString": "ὡς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὡς",
+        "occurrence": 1,
+        "lemma": "ὡς",
+        "strong": "G56130",
+        "morph": "Gr,CS,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "like"
@@ -5364,6 +6322,15 @@
       "quoteString": "ὅμοια",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὅμοια",
+        "occurrence": 1,
+        "lemma": "ὅμοιος",
+        "strong": "G36640",
+        "morph": "Gr,NS,,,,NNP,"
+      }
+    ],
     "tags": [
       "training",
       "like"
@@ -5424,6 +6391,15 @@
       "quoteString": "ὡς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ὡς",
+        "occurrence": 1,
+        "lemma": "ὡς",
+        "strong": "G56130",
+        "morph": "Gr,CS,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "like"
@@ -5467,6 +6443,15 @@
       "quoteString": "εἰρήνη",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰρήνη",
+        "occurrence": 1,
+        "lemma": "εἰρήνη",
+        "strong": "G15150",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "peace"
@@ -5513,6 +6498,15 @@
       "quoteString": "εἰρήνη",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰρήνη",
+        "occurrence": 1,
+        "lemma": "εἰρήνη",
+        "strong": "G15150",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
     "tags": [
       "training",
       "peace"
@@ -5561,6 +6555,15 @@
       "quoteString": "διώκων",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "διώκων",
+        "occurrence": 1,
+        "lemma": "διώκω",
+        "strong": "G13770",
+        "morph": "Gr,V,PPA,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "persecute"
@@ -5607,6 +6610,15 @@
       "quoteString": "ἐδίωκε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐδίωκε",
+        "occurrence": 1,
+        "lemma": "διώκω",
+        "strong": "G13770",
+        "morph": "Gr,V,IIA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "persecute"
@@ -5666,6 +6678,15 @@
       "quoteString": "διώκομαι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "διώκομαι",
+        "occurrence": 1,
+        "lemma": "διώκω",
+        "strong": "G13770",
+        "morph": "Gr,V,IPP1,,S,"
+      }
+    ],
     "tags": [
       "training",
       "persecute"
@@ -5709,6 +6730,15 @@
       "quoteString": "Πέτρῳ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Πέτρῳ",
+        "occurrence": 1,
+        "lemma": "πέτρος",
+        "strong": "G40740",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "peter"
@@ -5755,6 +6785,15 @@
       "quoteString": "Κηφᾶς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Κηφᾶς",
+        "occurrence": 1,
+        "lemma": "Κηφᾶς",
+        "strong": "G27860",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "peter"
@@ -5804,6 +6843,15 @@
       "quoteString": "Κηφᾶς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "Κηφᾶς",
+        "occurrence": 1,
+        "lemma": "Κηφᾶς",
+        "strong": "G27860",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "peter"
@@ -5852,6 +6900,15 @@
       "quoteString": "ἐπήγγελται",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐπήγγελται",
+        "occurrence": 1,
+        "lemma": "ἐπαγγέλλω",
+        "strong": "G18610",
+        "morph": "Gr,V,IEP3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "promise"
@@ -5898,6 +6955,15 @@
       "quoteString": "ἐπαγγελίαν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐπαγγελίαν",
+        "occurrence": 1,
+        "lemma": "ἐπαγγελία",
+        "strong": "G18600",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "promise"
@@ -5947,6 +7013,15 @@
       "quoteString": "ἐπαγγελίας",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐπαγγελίας",
+        "occurrence": 1,
+        "lemma": "ἐπαγγελία",
+        "strong": "G18600",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
     "tags": [
       "training",
       "promise"
@@ -6000,6 +7075,15 @@
       "quoteString": "ἐλάβετε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐλάβετε",
+        "occurrence": 1,
+        "lemma": "λαμβάνω",
+        "strong": "G29830",
+        "morph": "Gr,V,IAA2,,P,"
+      }
+    ],
     "tags": [
       "training",
       "receive"
@@ -6061,6 +7145,15 @@
       "quoteString": "λάβωμεν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "λάβωμεν",
+        "occurrence": 1,
+        "lemma": "λαμβάνω",
+        "strong": "G29830",
+        "morph": "Gr,V,SAA1,,P,"
+      }
+    ],
     "tags": [
       "training",
       "receive"
@@ -6120,6 +7213,15 @@
       "quoteString": "ἐδέξασθέ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐδέξασθέ",
+        "occurrence": 1,
+        "lemma": "δέχομαι",
+        "strong": "G12090",
+        "morph": "Gr,V,IAM2,,P,"
+      }
+    ],
     "tags": [
       "training",
       "receive"
@@ -6168,6 +7270,15 @@
       "quoteString": "ἀθετεῖ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἀθετεῖ",
+        "occurrence": 1,
+        "lemma": "ἀθετέω",
+        "strong": "G01140",
+        "morph": "Gr,V,IPA3,,S,"
+      }
+    ],
     "tags": [
       "training",
       "reject"
@@ -6224,6 +7335,15 @@
       "quoteString": "ἐξεπτύσατε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐξεπτύσατε",
+        "occurrence": 1,
+        "lemma": "ἐκπτύω",
+        "strong": "G16090",
+        "morph": "Gr,V,IAA2,,P,"
+      }
+    ],
     "tags": [
       "training",
       "reject"
@@ -6267,6 +7387,15 @@
       "quoteString": "δικαιοσύνην",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δικαιοσύνην",
+        "occurrence": 1,
+        "lemma": "δικαιοσύνη",
+        "strong": "G13430",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
     "tags": [
       "training",
       "righteous"
@@ -6313,6 +7442,15 @@
       "quoteString": "δικαιοσύνης",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δικαιοσύνης",
+        "occurrence": 1,
+        "lemma": "δικαιοσύνη",
+        "strong": "G13430",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
     "tags": [
       "training",
       "righteous"
@@ -6356,6 +7494,15 @@
       "quoteString": "δοῦλος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δοῦλος",
+        "occurrence": 1,
+        "lemma": "δοῦλος",
+        "strong": "G14010",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -6402,6 +7549,15 @@
       "quoteString": "δούλου",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δούλου",
+        "occurrence": 1,
+        "lemma": "δοῦλος",
+        "strong": "G14010",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -6451,6 +7607,15 @@
       "quoteString": "δοῦλος",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δοῦλος",
+        "occurrence": 1,
+        "lemma": "δοῦλος",
+        "strong": "G14010",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -6510,6 +7675,15 @@
       "quoteString": "ἐδουλεύσατε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ἐδουλεύσατε",
+        "occurrence": 1,
+        "lemma": "δουλεύω",
+        "strong": "G13980",
+        "morph": "Gr,V,IAA2,,P,"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -6567,6 +7741,15 @@
       "quoteString": "παιδίσκης",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "παιδίσκης",
+        "occurrence": 1,
+        "lemma": "παιδίσκη",
+        "strong": "G38140",
+        "morph": "Gr,N,,,,,GFSD"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -6622,6 +7805,15 @@
       "quoteString": "δουλείας",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δουλείας",
+        "occurrence": 1,
+        "lemma": "δουλεία",
+        "strong": "G13970",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -6685,6 +7877,15 @@
       "quoteString": "δουλεύετε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "δουλεύετε",
+        "occurrence": 1,
+        "lemma": "δουλεύω",
+        "strong": "G13980",
+        "morph": "Gr,V,MPA2,,P,"
+      }
+    ],
     "tags": [
       "training",
       "servant"
@@ -6728,6 +7929,15 @@
       "quoteString": "υἱοί",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "υἱοί",
+        "occurrence": 1,
+        "lemma": "υἱός",
+        "strong": "G52070",
+        "morph": "Gr,N,,,,,NMP,"
+      }
+    ],
     "tags": [
       "training",
       "sonsofgod"
@@ -6774,6 +7984,15 @@
       "quoteString": "υἱός",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "υἱός",
+        "occurrence": 1,
+        "lemma": "υἱός",
+        "strong": "G52070",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "sonsofgod"
@@ -6834,6 +8053,15 @@
       "quoteString": "υἱός",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "υἱός",
+        "occurrence": 2,
+        "lemma": "υἱός",
+        "strong": "G52070",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "sonsofgod"
@@ -6877,6 +8105,15 @@
       "quoteString": "σπείρων",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "σπείρων",
+        "occurrence": 1,
+        "lemma": "σπείρω",
+        "strong": "G46870",
+        "morph": "Gr,V,PPA,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "sow"
@@ -6924,6 +8161,15 @@
       "quoteString": "σπείρων",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "σπείρων",
+        "occurrence": 2,
+        "lemma": "σπείρω",
+        "strong": "G46870",
+        "morph": "Gr,V,PPA,NMS,"
+      }
+    ],
     "tags": [
       "training",
       "sow"
@@ -6967,6 +8213,15 @@
       "quoteString": "καιροὺς",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καιροὺς",
+        "occurrence": 1,
+        "lemma": "καιρός",
+        "strong": "G25400",
+        "morph": "Gr,N,,,,,AMP,"
+      }
+    ],
     "tags": [
       "training",
       "time"
@@ -7018,6 +8273,15 @@
       "quoteString": "καιρῷ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καιρῷ",
+        "occurrence": 1,
+        "lemma": "καιρός",
+        "strong": "G25400",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
     "tags": [
       "training",
       "time"
@@ -7067,6 +8331,15 @@
       "quoteString": "καιρὸν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "καιρὸν",
+        "occurrence": 1,
+        "lemma": "καιρός",
+        "strong": "G25400",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
     "tags": [
       "training",
       "time"
@@ -7121,6 +8394,15 @@
       "quoteString": "εἰκῇ",
       "occurrence": 2
     },
+    "olWords": [
+      {
+        "word": "εἰκῇ",
+        "occurrence": 2,
+        "lemma": "εἰκῇ",
+        "strong": "G15000",
+        "morph": "Gr,D,,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "vain"
@@ -7165,6 +8447,15 @@
       "quoteString": "εἰκῇ",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "εἰκῇ",
+        "occurrence": 1,
+        "lemma": "εἰκῇ",
+        "strong": "G15000",
+        "morph": "Gr,D,,,,,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "vain"
@@ -7218,6 +8509,15 @@
       "quoteString": "ζηλοῦσιν",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ζηλοῦσιν",
+        "occurrence": 1,
+        "lemma": "ζηλόω",
+        "strong": "G22060",
+        "morph": "Gr,V,IPA3,,P,"
+      }
+    ],
     "tags": [
       "training",
       "zealous"
@@ -7274,6 +8574,15 @@
       "quoteString": "ζηλοῦτε",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ζηλοῦτε",
+        "occurrence": 1,
+        "lemma": "ζηλόω",
+        "strong": "G22060",
+        "morph": "Gr,V,SPA2,,P,"
+      }
+    ],
     "tags": [
       "training",
       "zealous"
@@ -7328,6 +8637,15 @@
       "quoteString": "ζηλοῦσθαι",
       "occurrence": 1
     },
+    "olWords": [
+      {
+        "word": "ζηλοῦσθαι",
+        "occurrence": 1,
+        "lemma": "ζηλόω",
+        "strong": "G22060",
+        "morph": "Gr,V,NPP,,,,,"
+      }
+    ],
     "tags": [
       "training",
       "zealous"

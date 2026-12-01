@@ -1,0 +1,65 @@
+{
+  "about": "The accuracy sweeps of plans/accuracy-history-spreadsheet.md. cutoff: the algorithm-first confidence of the sweep's app (null: none, the AI was asked for every check); the AI with algorithm score applies it to the AI-only answers. models: GGUF builds in llmTraining/outputs by size (null: no such model then). jobs: the request folder in llm-eval-results/accuracy-sweeps. sameRequestsAs: the earlier sweep whose code sends byte-for-byte the same AI requests (checked on 300 checks per set, 2026-11-30), so the caching proxy answers them without the model when the models match.",
+  "sweeps": [
+    {
+      "id": "S0", "date": "2026-11-04", "commit": "ce1d85f", "jobs": "jobs", "cutoff": null,
+      "change": "Starting point: the first algorithm and the first AI prompt (temperature 0.7)",
+      "plan": "",
+      "models": { "0.6b": "qwen3-0.6b-stock-GGUF/qwen3-0.6b-stock-Q6_K.gguf", "1.7b": "qwen3-1.7b-stock-GGUF/qwen3-1.7b-stock-Q5_K_M.gguf", "4b": "qwen3-4b-2507-stock-GGUF/qwen3-4b-2507-stock-Q5_K_M.gguf" }
+    },
+    {
+      "id": "S1", "date": "2026-11-05", "commit": "f7ff1da", "jobs": "jobs", "cutoff": null, "sameRequestsAs": "S0",
+      "change": "Algorithm: partial and fuzzy matching",
+      "plan": "plans/algorithm-partial-match.md",
+      "models": { "0.6b": "qwen3-0.6b-stock-GGUF/qwen3-0.6b-stock-Q6_K.gguf", "1.7b": "qwen3-1.7b-stock-GGUF/qwen3-1.7b-stock-Q5_K_M.gguf", "4b": "qwen3-4b-2507-stock-GGUF/qwen3-4b-2507-stock-Q5_K_M.gguf" }
+    },
+    {
+      "id": "S2", "date": "2026-11-11", "commit": "47e7eb1", "jobs": "jobs", "cutoff": 100,
+      "change": "AI prompt, history lines, answer mapping and confidence; temperature 0.1; algorithm answers alone at 100",
+      "plan": "plans/improve-llm-suggestions.md",
+      "models": { "0.6b": "qwen3-0.6b-stock-GGUF/qwen3-0.6b-stock-Q6_K.gguf", "1.7b": "qwen3-1.7b-stock-GGUF/qwen3-1.7b-stock-Q5_K_M.gguf", "4b": "qwen3-4b-2507-stock-GGUF/qwen3-4b-2507-stock-Q5_K_M.gguf" }
+    },
+    {
+      "id": "S3", "date": "2026-11-17", "commit": "ccae8d8", "jobs": "jobs", "cutoff": 100, "sameRequestsAs": "S2",
+      "change": "First fine-tunes (D3, released 2026-11-19); no 4B fine-tune yet",
+      "plan": "plans/fine-tune-qwen3.md",
+      "models": { "0.6b": "uw-tw-qwen3-0.6b-d3-GGUF/uw-tw-qwen3-0.6b-d3-Q6_K.gguf", "1.7b": "uw-tw-qwen3-1.7b-d3-GGUF/uw-tw-qwen3-1.7b-d3-Q5_K_M.gguf", "4b": "qwen3-4b-2507-stock-GGUF/qwen3-4b-2507-stock-Q5_K_M.gguf" }
+    },
+    {
+      "id": "S4", "date": "2026-11-21", "commit": "bf148a3", "jobs": "jobs", "cutoff": 95, "sameRequestsAs": "S3",
+      "change": "Algorithm: history-based confidence and fuzzy pass by confidence; algorithm answers alone at 95",
+      "plan": "plans/algorithm-confidence.md",
+      "models": { "0.6b": "uw-tw-qwen3-0.6b-d3-GGUF/uw-tw-qwen3-0.6b-d3-Q6_K.gguf", "1.7b": "uw-tw-qwen3-1.7b-d3-GGUF/uw-tw-qwen3-1.7b-d3-Q5_K_M.gguf", "4b": "qwen3-4b-2507-stock-GGUF/qwen3-4b-2507-stock-Q5_K_M.gguf" }
+    },
+    {
+      "id": "S5", "date": "2026-11-25", "commit": "0c3342a", "jobs": "jobs", "cutoff": 95,
+      "change": "Prompt: separate system prompt with no history (N3); lowercase history keys; fine-tunes R0v2, the first 4B fine-tune",
+      "plan": "plans/improve-single-prompt.md",
+      "models": { "0.6b": "uw-tw-qwen3-0.6b-r0v2-GGUF/uw-tw-qwen3-0.6b-r0v2-Q6_K.gguf", "1.7b": "uw-tw-qwen3-1.7b-r0v2-GGUF/uw-tw-qwen3-1.7b-r0v2-Q5_K_M.gguf", "4b": "uw-tw-qwen3-4b-r0v2-GGUF/uw-tw-qwen3-4b-r0v2-Q5_K_M.gguf" }
+    },
+    {
+      "id": "S6", "date": "2026-11-26", "commit": "8423dd1", "jobs": "jobs", "cutoff": 95, "sameRequestsAs": "S5",
+      "change": "Algorithm: original-language history",
+      "plan": "plans/original-language-history.md",
+      "models": { "0.6b": "uw-tw-qwen3-0.6b-r0v2-GGUF/uw-tw-qwen3-0.6b-r0v2-Q6_K.gguf", "1.7b": "uw-tw-qwen3-1.7b-r0v2-GGUF/uw-tw-qwen3-1.7b-r0v2-Q5_K_M.gguf", "4b": "uw-tw-qwen3-4b-r0v2-GGUF/uw-tw-qwen3-4b-r0v2-Q5_K_M.gguf" }
+    },
+    {
+      "id": "S7", "date": "2026-11-28", "commit": "7c96a38", "jobs": "jobs", "cutoff": 95, "sameRequestsAs": "S6 (with history only)",
+      "change": "Prompt: the ORIGINAL WORDS line with no history (OL2)",
+      "plan": "plans/original-language-history-ai.md",
+      "models": { "0.6b": "uw-tw-qwen3-0.6b-r0v2-GGUF/uw-tw-qwen3-0.6b-r0v2-Q6_K.gguf", "1.7b": "uw-tw-qwen3-1.7b-r0v2-GGUF/uw-tw-qwen3-1.7b-r0v2-Q5_K_M.gguf", "4b": "uw-tw-qwen3-4b-r0v2-GGUF/uw-tw-qwen3-4b-r0v2-Q5_K_M.gguf" }
+    },
+    {
+      "id": "S8", "date": "2026-11-29", "commit": "589a0fb", "jobs": "jobs", "cutoff": 95, "sameRequestsAs": "S7",
+      "change": "Fine-tunes R0v6 (1.7B, 4B) and R0v7 (0.6B), trained on more languages",
+      "plan": "plans/improve-single-prompt.md, plans/original-language-history-ai.md",
+      "models": { "0.6b": "uw-tw-qwen3-0.6b-r0v7-GGUF/uw-tw-qwen3-0.6b-r0v7-Q6_K.gguf", "1.7b": "uw-tw-qwen3-1.7b-r0v6-GGUF/uw-tw-qwen3-1.7b-r0v6-Q5_K_M.gguf", "4b": "uw-tw-qwen3-4b-r0v6-GGUF/uw-tw-qwen3-4b-r0v6-Q5_K_M.gguf" }
+    },
+    {
+      "id": "S8+", "date": "2026-11-29", "commit": "589a0fb", "worktree": "S8", "jobs": "jobs-books", "cutoff": 95,
+      "change": "As S8, with added selection history of other books for the language",
+      "plan": "plans/original-language-history-ai.md (Part 2a)",
+      "models": { "0.6b": "uw-tw-qwen3-0.6b-r0v7-GGUF/uw-tw-qwen3-0.6b-r0v7-Q6_K.gguf", "1.7b": "uw-tw-qwen3-1.7b-r0v6-GGUF/uw-tw-qwen3-1.7b-r0v6-Q5_K_M.gguf", "4b": "uw-tw-qwen3-4b-r0v6-GGUF/uw-tw-qwen3-4b-r0v6-Q5_K_M.gguf" }
+    }
+  ]
+}

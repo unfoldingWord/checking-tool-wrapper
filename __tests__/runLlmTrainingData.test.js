@@ -34,6 +34,10 @@
  *                              the algorithm uses it, as the app does, and so do the OL prompt
  *                              variants (O1, O2). The result files get `_ol-same` after the model name,
  *                              for the algorithm too; run the algorithm with it before the AI.
+ *                              `books` also adds the other books of each case's project, GL-keyed into
+ *                              its history and OL-keyed into the OL history, as the app's history reads
+ *                              them (plans/original-language-history-ai.md, Part 2a; `promptEval` cases;
+ *                              GL bibles from LLM_TRAINING_TC_HOME, default ~/translationCore); `_ol-books`.
  *   LLM_TRAINING_OL_SOURCE_DIR folder of the training files that `promptEval` cases name in
  *                              `sourceFile` (default llmTrainingData)
  *
@@ -54,6 +58,7 @@
  * `fs-extra` is mocked globally.
  */
 import fs from 'fs';
+import os from 'os';
 import path from 'path';
 import {
   ALGORITHM_CONFIDENCE_BANDS, getRunDataLabel, installNodeAiApis, runTestCasesFromJsonAndSaveResults,
@@ -77,13 +82,15 @@ const SETTINGS = {
 const OL_HISTORY_MODE = (env.LLM_TRAINING_OL_HISTORY || '').trim();
 
 if (OL_HISTORY_MODE) {
-  if (OL_HISTORY_MODE !== 'same') {
-    throw new Error(`unknown LLM_TRAINING_OL_HISTORY "${OL_HISTORY_MODE}"; known: same`);
+  if (!['same', 'books'].includes(OL_HISTORY_MODE)) {
+    throw new Error(`unknown LLM_TRAINING_OL_HISTORY "${OL_HISTORY_MODE}"; known: same, books`);
   }
   SETTINGS.olHistoryMode = OL_HISTORY_MODE;
   SETTINGS.olSourceDir = path.resolve(__dirname, '..', env.LLM_TRAINING_OL_SOURCE_DIR || 'llmTrainingData');
   SETTINGS.olHistoryCache = new Map();
+  SETTINGS.olTcHome = env.LLM_TRAINING_TC_HOME || path.join(os.homedir(), 'translationCore');
 }
+
 /** prompt variant of an AI run, '' for the app's prompt (plans/improve-single-prompt.md) */
 const PROMPT_VARIANT = env.LLM_TRAINING_URL ? getPromptVariantFromEnv(env) : '';
 

@@ -15,8 +15,11 @@
 # It also writes llmTraining/outputs/github-release/, flat files for a GitHub release (release assets
 # cannot be folders): each MLX build zipped (it unpacks to the model folder LM Studio expects), each
 # GGUF file as is, the cards as <name>-README.md, the LICENSE and SHA256SUMS. GitHub allows up to
-# 2 GiB per file, so the 4B builds (~2.7 GiB each) are left out of it, with a note: publish the 4B on
-# Hugging Face. Use a draft release while the cards have TODOs:
+# 2 GiB per file, so a GGUF file over that (the 4B, ~2.7 GiB) is split into parts of 1.5 GiB
+# (<file>.part-aa, .part-ab), with <file>.JOIN.txt telling how to join them back (cat on Mac and
+# Linux, copy /b on Windows) and the whole file's SHA-256 to check the result. Any other file over
+# 2 GiB (the 4B MLX zip) is left out, with a note: publish it on Hugging Face, which takes the 4B
+# builds whole. Use a draft release while the cards have TODOs:
 #   gh release create models-test-YYYY-MM-DD llmTraining/outputs/github-release/* --draft \
 #     --title "translationWords suggestion models (test)" --notes "..."
 #
@@ -30,7 +33,16 @@ set -euo pipefail
 OUT=llmTraining/outputs
 REL=$OUT/release
 # the training run whose builds are released: uw-tw-qwen3-1.7b-$RUN-5bit, uw-tw-qwen3-1.7b-$RUN-GGUF, ...
-RUN=${RUN:-r0v2}
+RUN=${RUN:-r0v6}
+# per model, when the release mixes runs: the 0.6B is r0v7 (trained on the ORIGINAL WORDS line, which
+# the 1.7B and 4B use as well without it; plans/original-language-history-ai.md, Part 3)
+RUN_1_7B=${RUN_1_7B:-$RUN}
+RUN_0_6B=${RUN_0_6B:-r0v7}
+RUN_4B=${RUN_4B:-$RUN}
+# the models to release (each needs its MLX and GGUF builds for RUN), e.g. MODELS="1.7b 0.6b" while the
+# 4B is still training
+MODELS=${MODELS:-1.7b 0.6b 4b}
+wants() { [[ " $MODELS " == *" $1 "* ]]; }
 
 # release NAME MLX_DIR MLX_TAG GGUF_FILE GGUF_TAG CARD BASE_REPO_DIR
 release() {
@@ -60,14 +72,14 @@ release() {
 }
 
 rm -rf "${REL:?}"
-release uw-tw-qwen3-1.7b "$OUT/uw-tw-qwen3-1.7b-$RUN-5bit" 5bit \
-  "$OUT/uw-tw-qwen3-1.7b-$RUN-GGUF/uw-tw-qwen3-1.7b-$RUN-Q5_K_M.gguf" Q5_K_M \
+wants 1.7b && release uw-tw-qwen3-1.7b "$OUT/uw-tw-qwen3-1.7b-$RUN_1_7B-5bit" 5bit \
+  "$OUT/uw-tw-qwen3-1.7b-$RUN_1_7B-GGUF/uw-tw-qwen3-1.7b-$RUN_1_7B-Q5_K_M.gguf" Q5_K_M \
   llmTraining/model-card/README.md models--Qwen--Qwen3-1.7B
-release uw-tw-qwen3-0.6b "$OUT/uw-tw-qwen3-0.6b-$RUN-6bit" 6bit \
-  "$OUT/uw-tw-qwen3-0.6b-$RUN-GGUF/uw-tw-qwen3-0.6b-$RUN-Q6_K.gguf" Q6_K \
+wants 0.6b && release uw-tw-qwen3-0.6b "$OUT/uw-tw-qwen3-0.6b-$RUN_0_6B-6bit" 6bit \
+  "$OUT/uw-tw-qwen3-0.6b-$RUN_0_6B-GGUF/uw-tw-qwen3-0.6b-$RUN_0_6B-Q6_K.gguf" Q6_K \
   llmTraining/model-card-0.6b/README.md models--Qwen--Qwen3-0.6B
-release uw-tw-qwen3-4b "$OUT/uw-tw-qwen3-4b-$RUN-5bit" 5bit \
-  "$OUT/uw-tw-qwen3-4b-$RUN-GGUF/uw-tw-qwen3-4b-$RUN-Q5_K_M.gguf" Q5_K_M \
+wants 4b && release uw-tw-qwen3-4b "$OUT/uw-tw-qwen3-4b-$RUN_4B-5bit" 5bit \
+  "$OUT/uw-tw-qwen3-4b-$RUN_4B-GGUF/uw-tw-qwen3-4b-$RUN_4B-Q5_K_M.gguf" Q5_K_M \
   llmTraining/model-card-4b/README.md models--Qwen--Qwen3-4B-Instruct-2507
 du -sh "$REL"/*
 
@@ -84,12 +96,40 @@ for dir in "$REL"/*-GGUF; do
   cp "$dir/README.md" "$GH/$name-README.md"
 done
 cp "$REL/uw-tw-qwen3-1.7b-GGUF/LICENSE" "$GH/LICENSE"
-# GitHub refuses release files over 2 GiB
+# GitHub refuses release files over 2 GiB: split a GGUF file, with instructions to join it back;
+# leave out anything else
 GH_MAX=$((2 * 1024 * 1024 * 1024))
 for f in "$GH"/*; do
   if [ "$(stat -f %z "$f")" -gt "$GH_MAX" ]; then
-    echo "note: $(basename "$f") is over 2 GiB, too big for a GitHub release; left out (publish it on Hugging Face)"
+    base=$(basename "$f")
+    if [[ "$base" != *.gguf ]]; then
+      echo "note: $base is over 2 GiB, too big for a GitHub release; left out (publish it on Hugging Face)"
+      rm "$f"
+      continue
+    fi
+    sum=$(shasum -a 256 "$f" | cut -d' ' -f1)
+    split -b 1536m "$f" "$f.part-"
     rm "$f"
+    parts=$(cd "$GH" && ls "$base".part-* | tr '\n' ' ')
+    cat > "$f.JOIN.txt" <<JOIN
+$base is over GitHub's 2 GiB limit per file, so it is uploaded in parts:
+  $parts
+Download all the parts into one folder, then join them in order.
+
+Mac or Linux (Terminal):
+  cat $base.part-* > $base
+
+Windows (Command Prompt, not PowerShell):
+  copy /b $(echo "$parts" | sed 's/ $//; s/ /+/g') $base
+
+Then check the joined file. Its SHA-256 must be:
+  $sum
+  Mac:     shasum -a 256 $base
+  Linux:   sha256sum $base
+  Windows: certutil -hashfile $base SHA256
+The parts can be deleted after that.
+JOIN
+    echo "note: $base is over 2 GiB; split into $parts(see $base.JOIN.txt)"
   fi
 done
 (cd "$GH" && shasum -a 256 -- * > SHA256SUMS)
