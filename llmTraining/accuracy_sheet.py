@@ -36,7 +36,12 @@ SUBSETS = {
 }
 SIZES = ['0.6b', '1.7b', '4b']
 SIZE_LABELS = {'0.6b': '0.6B', '1.7b': '1.7B', '4b': '4B'}
-SERIES_COLORS = [TECH, KINDLE, INSPIRE, OCEAN]
+GREEN = '2E9E44'  # the 4B's line (the author asked for green: the brand's Ocean was too close to the algorithm's near-black)
+SIZE_COLORS = {'0.6b': KINDLE, '1.7b': INSPIRE, '4b': GREEN}
+# the Summary's columns per subset: the algorithm, then each model alone and with the algorithm
+SUMMARY_COLUMNS = [('Algorithm', 'Algorithm', '')] + [
+    (label, method, size) for size in SIZES
+    for label, method in ((f'{SIZE_LABELS[size]} AI only', 'AI only'), (f'{SIZE_LABELS[size]} AI with algorithm', 'AI with algorithm'))]
 PCT = '0.0%'
 
 HEADER_FILL = PatternFill('solid', fgColor=OCEAN)
@@ -89,24 +94,24 @@ def main():
     ws.title = 'Summary'
     title(ws, 'translationWords suggestions: accuracy over time',
           'Top-1 accuracy (the first suggestion is the words the translator aligned) on checks no released '
-          'fine-tune trained on. Models show "AI with algorithm", what translationCore showed at each point.')
+          'fine-tune trained on. "AI only": the model alone; "AI with algorithm": what translationCore showed at each point.')
     first_col = 4
     group_row, head_row = 4, 5
     header(ws, head_row, ['Sweep', 'Date', 'What changed'])
+    width = len(SUMMARY_COLUMNS)
     for g, s in enumerate(SETS):
-        col = first_col + g * 4
-        ws.merge_cells(start_row=group_row, start_column=col, end_row=group_row, end_column=col + 3)
+        col = first_col + g * width
+        ws.merge_cells(start_row=group_row, start_column=col, end_row=group_row, end_column=col + width - 1)
         header(ws, group_row, [SUBSETS[s]], fill=GROUP_FILL, font=Font(bold=True, color=OCEAN), start=col)
-        header(ws, head_row, ['Algorithm', '0.6B', '1.7B', '4B'], start=col)
+        header(ws, head_row, [label for label, _, _ in SUMMARY_COLUMNS], start=col)
     for i, sweep in enumerate(sweeps):
         r = head_row + 1 + i
         ws.cell(row=r, column=1, value=sweep['id']).font = Font(bold=True)
         ws.cell(row=r, column=2, value=sweep['date'])
         ws.cell(row=r, column=3, value=sweep['change']).alignment = Alignment(wrap_text=True, vertical='top')
         for g, s in enumerate(SETS):
-            col = first_col + g * 4
-            values = [top1(sweep['id'], s, 'held out', 'Algorithm')] + \
-                [top1(sweep['id'], s, 'held out', 'AI with algorithm', size) for size in SIZES]
+            col = first_col + g * width
+            values = [top1(sweep['id'], s, 'held out', method, size) for _, method, size in SUMMARY_COLUMNS]
             for j, value in enumerate(values):
                 cell = ws.cell(row=r, column=col + j, value=value)
                 cell.number_format = PCT
@@ -117,7 +122,8 @@ def main():
     held = [r for r in rows if r['split'] == 'held out' and r['method'] == 'Algorithm' and r['sweep'] == sweeps[0]['id']]
     counts = ', '.join(f"{SUBSETS[r['set']]}: {r['cases']:,}" for r in held)
     ws.cell(row=n_note, column=1, value=f'Checks per column: {counts}. Empty cells: runs not finished yet.').font = NOTE_FONT
-    set_widths(ws, [7, 11, 46] + [10] * 16)
+    ws.row_dimensions[head_row].height = 45
+    set_widths(ws, [7, 11, 46] + [11] * (width * len(SETS)))
     ws.freeze_panes = ws.cell(row=head_row + 1, column=first_col)
     for r in range(head_row + 1, last_row + 1):
         ws.row_dimensions[r].height = 30
@@ -130,20 +136,25 @@ def main():
         chart.y_axis.number_format = '0%'
         chart.y_axis.scaling.min = 0
         chart.y_axis.scaling.max = 1
-        chart.height, chart.width = 8, 15
-        col = first_col + g * 4
-        data = Reference(ws, min_col=col, max_col=col + 3, min_row=head_row, max_row=last_row)
+        chart.height, chart.width = 10, 18
+        chart.legend.position = 'b'
+        col = first_col + g * width
+        data = Reference(ws, min_col=col, max_col=col + width - 1, min_row=head_row, max_row=last_row)
         chart.add_data(data, titles_from_data=True)
         chart.set_categories(Reference(ws, min_col=1, min_row=head_row + 1, max_row=last_row))
-        for series, color in zip(chart.series, SERIES_COLORS):
+        # each model's colour: dashed alone, solid with the algorithm
+        for series, (_, method, size) in zip(chart.series, SUMMARY_COLUMNS):
+            color = SIZE_COLORS.get(size, TECH)
             series.graphicalProperties.line.solidFill = color
             series.graphicalProperties.line.width = 28000
+            if method == 'AI only':
+                series.graphicalProperties.line.dashStyle = 'dash'
             series.marker.symbol = 'circle'
             series.marker.graphicalProperties.solidFill = color
             series.marker.graphicalProperties.line.solidFill = color
             series.smooth = False
-        anchor_row = n_note + 2 + (g // 2) * 17
-        anchor_col = 1 if g % 2 == 0 else 8
+        anchor_row = n_note + 2 + (g // 2) * 19
+        anchor_col = 1 if g % 2 == 0 else 7
         ws.add_chart(chart, f'{get_column_letter(anchor_col)}{anchor_row}')
 
     # By method
