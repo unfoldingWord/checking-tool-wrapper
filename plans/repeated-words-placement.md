@@ -48,11 +48,12 @@ Each is available to `getBestSelections` in the app, or can be made so:
 | S-ol | Where the OL quote sits in its OL verse (word index / verse length): pick the run at the nearest relative place in the target verse | `Container.js` already loads the OL book for `olWords` (`getCheckOlWords`, `src/utils/originalLanguageUtils.js`) | no OL verse; Step 1 reads it from the newest `ugnt`/`uhb`, as `npm run add:ol-words` does |
 | S-gl | Where the GL phrase sits in the GL verse, the same way | the GL verse is loaded for the GL phrase (`getAlignedTextFromBible`); not passed to `getBestSelections` today | no; `addGlVerses` in `__tests__/helpers/promptEvalCases.js` adds `glVerse` to cases |
 | S-both | S-occ when the OL occurrence is above 1 (it is direct evidence), else the nearest of S-ol/S-gl | | |
+| S-align | The project's own word alignment of the verse: the target words aligned to the check's OL quote (and occurrence) say which run it is (author, 2026-12-01: use it when it exists) | `getVerseAlignments` and `getAlignedTargetWords` in `src/utils/alignmentHistoryUtils.js` read it | it is where the expected answers come from, so it cannot be measured on them; see Step 2 |
 
-Relative position is a weak signal across word orders (e.g. verb-final languages), so it is
-measured, not assumed. Separate from these, a **second option**: when the chosen run is not the only
-run, add the same words on the next most likely run as the next suggestion, so the checker can pick
-it.
+S-align comes first whenever the verse is aligned: it is the translator's own statement of which
+words render the quote. The other signals are for verses not yet aligned. Relative position is a weak signal across word orders (e.g. verb-final languages), so it is
+measured, not assumed. No second suggestion on another place of the same words (author,
+2026-12-01): the single suggestion is placed as well as possible.
 
 ## 3. Decisions
 
@@ -94,8 +95,9 @@ run matching) and each signal has a rate.
 ### Step 2. Choose the rule (OFFLINE)
 
 Compare S-occ, S-ol, S-gl and S-both pairwise (McNemar), overall, by language and on held-out files.
-Record the table in this plan. Pick the rule by the section 3 test; if none beats S-occ, record that
-and go to the second option alone.
+Record the table in this plan. Pick the rule for unaligned verses by the section 3 test; if none beats
+S-occ, keep S-occ for them. S-align is not measured here (on these cases it is the answer); Step 3
+checks only that it is used when present and that partial or missing alignments fall back to the rule.
 
 Done when: the plan's Results section names the rule and its numbers.
 
@@ -104,22 +106,19 @@ Done when: the plan's Results section names the rule and its numbers.
 `placeSelectionsInVerse(selections, wordList, placement)` in `checkingSuggestionsUtils.js`, where
 `placement` holds what the rule needs (`occurrence`, and the OL/GL relative places when used):
 - moves the selections to the chosen run, under the same safety rules as `moveSelectionsToOccurrence`
-  (adjacent words, placed on the first run);
-- returns the other runs in order of preference, for the second option.
+  (adjacent words, placed on the first run).
 
-`getBestSelections` calls it for every option instead of `moveSelectionsToOccurrence` and, when the
-top option's run is not the only one, inserts the same words on the next run as an extra option just
-below it (confidence lowered: the top one's minus 1, so the order holds), keeping at most 3 options.
+`getBestSelections` calls it for every option instead of `moveSelectionsToOccurrence`.
 `Container.js` passes the extra placement fields with each job (the OL verse is already loaded there;
 the GL verse needs passing if S-gl is chosen). Unit tests in `__tests__/checkingSuggestionsUtils.test.js`.
 
-Done when: `npm test` passes, with tests for each rule case and for the extra option.
+Done when: `npm test` passes, with tests for each rule case.
 
 ### Step 4. Rescore the saved answers (OFFLINE)
 
 `scripts/repeated-placement/rescore.js` re-places the top answers of the S8 results (algorithm and
 the three models' AI-only and combined) with the new function and rescores them with
-`scripts/accuracy-sweep/report.js`'s scoring: top-1, top-3 (for the second option), wrong at 80+,
+`scripts/accuracy-sweep/report.js`'s scoring: top-1, wrong at 80+,
 before and after, on the sweep sample, held out and all.
 
 Done when: the numbers are recorded; top-1 on checks whose answer occurs once is unchanged.
@@ -140,8 +139,6 @@ Done when: the results match Step 4 within noise and are recorded.
 - **The expected occurrence comes from alignments**, which can be wrong or partial; a few "right"
   runs may not be what a checker would select.
 - **Non-adjacent answers** are left as they are (as today): runs are only defined for adjacent words.
-- **The extra option takes a place** among the 3 shown, pushing out a different-words option; Step 4's
-  top-3 shows whether that costs more than it gives.
 
 ## 6. Open questions for the author
 
@@ -149,7 +146,7 @@ Done when: the results match Step 4 within noise and are recorded.
    the UI, or confusing (two suggestions that read the same)? If the UI shows the place (e.g.
    highlights the words), it is clearer; the numbered list shows only text and confidence
    (`CheckArea/index.js`, line 1166).
+   - answer (2026-12-01): no; don't add a suggestion for another place of a repeated word.
 2. When the project's own word alignment of the verse exists, it says which copy renders the quote
-   (it is where the expected answers come from). Should the app use it to place suggestions? It would
-   be near-exact for aligned verses, but it is a different feature (and makes the measure here
-   meaningless for those checks), so this plan leaves it out unless you want it.
+   (it is where the expected answers come from). Should the app use it to place suggestions?
+   - answer (2026-12-01): yes. Added as S-align (section 2), used first when the verse is aligned.
