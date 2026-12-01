@@ -1,7 +1,7 @@
 # Plan: place suggestions at the right copy of repeated words
 
 Written 2026-12-01 against commit `0b4f5a5` on branch `feature-mcleanb-add-suggestions-support`.
-Status: plan only; nothing built or run yet.
+Status: Steps 1-2 done 2026-12-01: the rule is S-ol (see Results). Next: Step 3, the `src` change.
 
 From Finding 2 of `plans/adversarial-suggestions.md`: when a suggestion's words occur more than once
 in the verse, the suggestion is often placed on the wrong copy, and the AI path shows it with high
@@ -25,7 +25,7 @@ confidence. This plan measures ways to choose the copy, then puts the best one i
   (`../tc-ui-toolkit/src/VerseCheck/CheckArea/index.js`, line 625, on branch
   `feature-mcleanb-add-suggestions-support`); there is no confidence threshold. So a lower confidence
   only changes the number the checker sees: **the fix has to be the placement itself.** It shows up
-  to 3 numbered suggestions, so a second option on the other copy is one click away.
+  to 3 numbered suggestions.
 
 **Measured** (2026-12-01, `llmTrainingData/*.json`, the expected answers being the translators'
 alignments; quick script, to be redone in Step 1):
@@ -131,6 +131,38 @@ Done when: the numbers are recorded; top-1 on checks whose answer occurs once is
   the rest), to confirm Step 4's estimate end to end.
 
 Done when: the results match Step 4 within noise and are recorded.
+
+## Results
+
+### Steps 1-2 (2026-12-01): S-ol, the original-language place, chooses the copy
+
+`REPEATED_PLACEMENT=1 npx jest --no-watchman __tests__/repeatedPlacement.test.js` over all 87 case
+files (78,337 checks, after the 2026-12-01 additions): 6,738 checks (8.6%) have an answer whose words
+occur as an adjacent run more than once in the verse. The OL place was found for all of them, the GL
+place for 6,600. Share of checks where each signal picks the right run (and, against S-occ, the
+checks right only with the signal / only with S-occ, exact McNemar p):
+
+| Signal | All (6,738) | Held out (2,343) |
+|---|---|---|
+| S-occ, today's rule | 64.3% | 60.9% |
+| S-first | 50.6% (159 / 1,078) | 52.4% |
+| **S-ol** | **88.8%** (2,152 / 502, p 6e-242) | **90.0%** (835 / 154, p 1e-113) |
+| S-gl | 70.7% (934 / 500, p 1e-30) | 68.6% |
+| S-both | 87.9% (1,979 / 383, p 2e-258) | 88.6% |
+
+By target language, S-ol against S-occ: Arabic 97.4 against 59.8%, Spanish 98.2 / 47.4, Russian
+92.8 / 56.9, English 90.7 / 58.6, Vietnamese 87.8 / 66.1, Persian 86.9 / 62.3, Gujarati 85.7 / 75.3,
+Bengali 84.6 / 72.1, Nepali 84.0 / 69.3, Odia 84.0 / 78.5, Telugu 82.5 / 67.9, Hindi 81.3 / 71.1,
+Tamil 75.1 / 73.8 (p 0.83: no gain, no loss). S-both is a little better than S-ol for Hindi, Odia,
+Nepali and Tamil, but worse overall: where the OL occurrence is above 1, the nth run is often not the
+nth word's rendering, and the place does better.
+
+**Decision: the rule for unaligned verses is S-ol**, falling back to S-occ when the OL place is not
+found (the app has the OL verse for `olWords`). It beats S-occ by the section 3 test overall, on
+held-out files and in every language but Tamil, where it is level. S-align comes first when the verse
+is aligned. Since 8.6% of checks repeat their answer's words, moving from 64% to 89% right copies is
+worth about 2 points of placement over all checks, for answers whose words are right; Step 4
+measures the real top-1 gain on the saved answers.
 
 ## 5. Risks
 
