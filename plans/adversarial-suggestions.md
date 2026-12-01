@@ -1,7 +1,8 @@
 # Plan: an adversarial pass on the suggestions
 
 Written 2026-12-01 against commit `79d0a9c` on branch `feature-mcleanb-add-suggestions-support`.
-Status: plan only; nothing built or run yet.
+Status: Steps 1-6 done 2026-12-01 (code at `31f1226`, the same suggestion code as the release, S8).
+Five findings, two of them worth fixing; see Results.
 
 Goal: find the inputs that make translationWords suggestions go wrong, above all **wrong answers
 shown with high confidence**, which a checker is most likely to accept. The accuracy sweeps
@@ -166,6 +167,112 @@ Done when: the Results section lists every family's numbers and the findings.
 
 For each finding, a short note: the likely cause, the fix to try, and that this family is its test.
 These are not carried out here.
+
+## Results (2026-12-01)
+
+All 9 families ran: 1,500 held-out checks each (A2 and A5: 1,000, since Tamil script has no case and
+no marks A5 strips), for the algorithm and the released 0.6B (R0v7), 1.7B and 4B (R0v6), through
+`scripts/adversarial/run-ai.sh`; `scripts/adversarial/report.js` gives the full table
+(`llm-eval-results/adversarial/report.json`). The C3 unit tests passed as written: no finding.
+
+One change after the first run: B1 at first also deleted an answer word that occurred twice in the
+verse, leaving the other copy, so an answer naming it was not really wrong. B1 now takes only checks
+whose answer words each occur once (unit-tested); its numbers below are from the rerun. The other
+families' requests were unchanged by the rebuild (compared file by file).
+
+Top-1 and wrong answers at 80+ (as a share of the checks), unchanged → changed, for the algorithm
+and the 1.7B with the algorithm (the app's answer); the 0.6B and 4B go the same way unless noted:
+
+| Family | Algorithm top-1 | 1.7B + algorithm top-1 | 1.7B + algorithm wrong at 80+ | Finding |
+|---|---|---|---|---|
+| A1 shuffled history | 65.0 → 65.1% | 79.9 → 79.9% | 8.1 → 8.2% | no (≤1.5% of answers change) |
+| A2 capitalized history | 59.4 → 59.4% | 80.8 → 81.5% | 8.5 → 8.0% | no |
+| A3 3 other terms added to the history | 59.9 → 59.5% | 79.2 → 78.3% (p 0.019) | 7.6 → 7.7% | yes, small: 2.5-6.4% of answers change |
+| A4 punctuation or quotes around the answer | 58.0 → 58.0% | 76.2 → 76.2% | 9.1 → 9.1% | no (no answer changes) |
+| A5 marks stripped from history renderings | 61.2 → **48.4%** | 83.4 → 82.4% | 7.0 → 0.1% | yes, algorithm; fails safe |
+| B1 answer deleted from the verse | (any answer wrong) | (any answer wrong) | 4.7 → 4.6% | yes: ~4.5% confident answers (algorithm 1.1%) |
+| B2 poisoned history | 61.9 → **24.3%** | 79.9 → **42.9%** | 7.1 → **52.4%** | **yes, the largest** |
+| B3 answer words also earlier in the verse | 57.7 → **0.5%** | 77.4 → **0.8%** | 7.6 → **45.2%** | **yes; also seen in real checks** |
+| B4 history misspelled by one letter | 61.1 → 58.7% | 79.7 → 78.3% | 7.5 → 1.4% | no (fails safe) |
+
+### Finding 1: a frequent wrong rendering skips the AI (B2)
+
+A wrong rendering that is in the verse and is the most chosen under the check's own GL key became
+the algorithm's answer in 70.9% of checks, at 95 or more in 42.1%, so the app showed it without
+asking the model. The 1.7B alone did much better (66.1% top-1, the poison in 15.9%), but with the
+algorithm-first shortcut the app's top-1 fell to 42.9% and wrong answers at 80+ rose to 52.4%
+(0.6B: 34.3% and 59.5%; 4B: 42.3% and 53.8%). Example (Arabic Luke 3:7, GL "омыться", answer
+`لِيَعْتَمِدُوا`): with `{"لِلْجُمُوعِ": 5}` under the key, the algorithm answers `لِلْجُمُوعِ` at
+100 and the model is not asked; the model alone also follows it (95). Another (Luke 18:9): the
+algorithm answers the poison at 100 while the 1.7B alone keeps the right `أَبْرَارٌ` (75).
+
+This is a worst case: real history holds the translator's own choices, so it takes the same mistake
+made 5 or more times (`CERTAIN_MIN_HISTORY_COUNT`) to reach 100. But when it happens, the shortcut
+locks the mistake in.
+
+### Finding 2: the answer at a later occurrence of its words (B3, and real checks)
+
+When the answer's words also occur earlier in the verse, every method picks the first copy: top-1
+falls to under 1%. The algorithm then lowers its confidence (its verse checks mark words that occur
+more than once), so it fails safe; the models do not, and 45% of their answers are wrong at 80+.
+Example (2 Corinthians 8:16, Nepali, "of Titus"): the 1.7B answers `तीतसको` at 95 for the first copy.
+
+This is not only a constructed case. In the case files, **14.3% of checks** (8,623 of 60,207) have
+their answer at a later occurrence of its words in the verse (as `word:2`). On those checks in the
+accuracy sweep's S8 runs (2,167 sampled checks with history), every method is right less than half
+the time (algorithm 24.7%, 0.6B 43.1%, 1.7B 45.3%, 4B 47.3%), and about 15% get the right words at
+the wrong place, nearly all at 80+ for the models (13.4-14.0% of these checks) and none for the
+algorithm. The models give words, not places; `moveSelectionsToOccurrence` places them by the
+check's `contextId.occurrence`, which is 1 for most of these checks (only 1,326 of the 8,623 have a
+later original-language occurrence).
+
+### Finding 3: a confident answer when the term is missing (B1)
+
+With the answer's words deleted from the verse, the models still answer with 80+ for about 4.5% of
+checks (0.6B 4.7%, 1.7B 4.6%, 4B 4.5%; algorithm 1.1%), e.g. Luke 1:14, "will rejoice": with
+`سَيَفْرَحُونَ` gone, the 1.7B answers the related noun `فَرَحٌ` ("joy") at 95. That is about the same
+as their rate of confident wrong answers on the unchanged checks, so missing terms are not
+handled worse than other checks, but it is over the plan's 1%.
+
+### Finding 4: history without marks does not match marked verse words (A5)
+
+With Latin accents or Arabic vowel marks stripped from the history renderings only, the algorithm's
+top-1 fell 12.8 points: it matches renderings to the verse exactly, so `زقاق` does not find `زِقَاقٍ`.
+The models lost 1-3 points. Every method lowered its confidence (wrong at 80+ fell to about 0), so
+this fails safe. It matters where history and verse are typed differently, e.g. Arabic with and
+without vowel marks.
+
+### Finding 5: unrelated history entries move a few answers (A3)
+
+Three other terms of the same project added to the history changed 6.4% of the algorithm's answers
+and 2.2-5.3% of the models', with top-1 down 0.4-1.2 points (p 0.012 and 0.019 for the 0.6B and 1.7B
+with the algorithm). Small; the app's history holds only the check's own translationWords group, so
+other terms reach it only through related keys.
+
+### Not findings
+
+A1 (order), A2 (case), A4 (punctuation) and B4 (misspelled history: top-1 down 1.4-2.6 points, but
+wrong answers at 80+ fell from about 7% to 1.4%) changed little or failed safe. C3: no finding.
+
+## Follow-ups (Step 6)
+
+Each is a candidate for its own plan, with the family named as its test. In order of value:
+
+1. **Finding 2, repeated words (B3 and the 14.3% of real checks).** The models' answers get no
+   confidence check for words that occur more than once in the verse, while the algorithm's do.
+   Try: when an AI answer's words occur more than once in the verse, cap its confidence below 80
+   (as the algorithm's verse checks lower it), and measure on the real later-occurrence checks of
+   the accuracy sweep and on B3. Then look at the placement itself: `moveSelectionsToOccurrence`
+   (line 1625) relies on `contextId.occurrence`, and the GL verse's alignment may say which copy the
+   GL phrase is.
+2. **Finding 1, the algorithm-first shortcut (B2).** A repeated history mistake skips the model.
+   Options to measure on B2 and on the accuracy sweep (whose 95 cutoff was chosen for accuracy,
+   `plans/algorithm-confidence.md`): require the original-language history to agree for 95+, or
+   ask the model too and show the algorithm's answer only when the two agree. The sweep's numbers
+   decide whether any of these costs accuracy on ordinary checks.
+3. **Finding 4, marks (A5).** Compare history renderings to verse words with accents and marks
+   folded in the algorithm, as AI answers already are (`foldAccents`); measure on A5 and the sweep.
+4. Findings 3 and 5 are small and at the models' usual error rate; no plan unless 1-3 change them.
 
 ## 6. Risks
 

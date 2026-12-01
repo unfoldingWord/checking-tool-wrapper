@@ -103,6 +103,10 @@ describe('adversarial families', () => {
     const changed = deleteAnswer(job());
     expect(changed.options.verseText).toBe('Entonces Booz dijo a su sirviente, quien fue puesto sobre: "¿A quién pertenece?"');
     expect(changed.expected).toEqual([]);
+    // an answer word that occurs again in the verse would still be there
+    const repeated = job({ expected: ['la fe'] });
+    repeated.options.verseText = 'la fe y la esperanza';
+    expect(deleteAnswer(repeated)).toBeNull();
   });
 
   test('B2 adds a wrong verse rendering as the most chosen under the check\'s key', () => {

@@ -310,11 +310,14 @@ export function stripHistoryMarks(job) {
   return changed;
 }
 
-/** B1: the answer words deleted from the verse; any answer is then wrong. */
+/**
+ * B1: the answer words deleted from the verse; any answer is then wrong. Only checks whose answer
+ * words each occur once in the verse, so none of them is left in it.
+ */
 export function deleteAnswer(job) {
   const located = locateAnswer(job);
 
-  if (!located) {
+  if (!located || located.some(({ word }) => findWord(job.options.verseText, word).length > 1)) {
     return null;
   }
 
