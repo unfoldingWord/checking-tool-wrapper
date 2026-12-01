@@ -136,7 +136,7 @@ def main():
         chart.y_axis.number_format = '0%'
         chart.y_axis.scaling.min = 0
         chart.y_axis.scaling.max = 1
-        chart.height, chart.width = 10, 18
+        chart.height, chart.width = 15, 18
         chart.legend.position = 'b'
         col = first_col + g * width
         data = Reference(ws, min_col=col, max_col=col + width - 1, min_row=head_row, max_row=last_row)
@@ -153,7 +153,7 @@ def main():
             series.marker.graphicalProperties.solidFill = color
             series.marker.graphicalProperties.line.solidFill = color
             series.smooth = False
-        anchor_row = n_note + 2 + (g // 2) * 19
+        anchor_row = n_note + 2 + (g // 2) * 30
         anchor_col = 1 if g % 2 == 0 else 7
         ws.add_chart(chart, f'{get_column_letter(anchor_col)}{anchor_row}')
 

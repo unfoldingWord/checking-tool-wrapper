@@ -57,7 +57,7 @@
     },
     {
       "id": "S8+", "date": "2026-11-29", "commit": "589a0fb", "worktree": "S8", "jobs": "jobs-books", "cutoff": 95,
-      "change": "As S8, with the history of each project's other books, which the app also reads",
+      "change": "As S8, with added selection history of other books for the language",
       "plan": "plans/original-language-history-ai.md (Part 2a)",
       "models": { "0.6b": "uw-tw-qwen3-0.6b-r0v7-GGUF/uw-tw-qwen3-0.6b-r0v7-Q6_K.gguf", "1.7b": "uw-tw-qwen3-1.7b-r0v6-GGUF/uw-tw-qwen3-1.7b-r0v6-Q5_K_M.gguf", "4b": "uw-tw-qwen3-4b-r0v6-GGUF/uw-tw-qwen3-4b-r0v6-Q5_K_M.gguf" }
     }
