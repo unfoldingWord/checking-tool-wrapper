@@ -1,0 +1,155 @@
+# Plan: place suggestions at the right copy of repeated words
+
+Written 2026-12-01 against commit `0b4f5a5` on branch `feature-mcleanb-add-suggestions-support`.
+Status: plan only; nothing built or run yet.
+
+From Finding 2 of `plans/adversarial-suggestions.md`: when a suggestion's words occur more than once
+in the verse, the suggestion is often placed on the wrong copy, and the AI path shows it with high
+confidence. This plan measures ways to choose the copy, then puts the best one in the app.
+
+## 1. What we know
+
+**How placement works now** (line numbers at `0b4f5a5`, `src/utils/checkingSuggestionsUtils.js`):
+- Both paths find a rendering at its **first** match in the verse: the algorithm through its match
+  functions (`findContiguousMatchPositions`, line 1666, and the others), the AI path through
+  `resolveLlmPhraseInVerse` inside `parseLlmSelectionOptions` (line 3123). The models give words, not
+  places.
+- `getBestSelections` (line 5252) then calls `moveSelectionsToOccurrence` (line 1625; the call is at
+  line 5368) when the check's `contextId.occurrence` is above 1: it moves the selection to the nth
+  run of the same words, if the words are adjacent, were placed on the first run and the verse has n
+  runs. `contextId.occurrence` is the occurrence of the check's **original-language** quote in its
+  verse, so this assumes the nth original word is rendered by the nth target run.
+- The algorithm lowers its confidence when its words occur more than once (`repeatedInVerse`, 0.5,
+  in `scoreSuggestionFromHistory`, line 2048). The AI path has no such check.
+- The UI applies the best suggestion whenever it has a confidence
+  (`../tc-ui-toolkit/src/VerseCheck/CheckArea/index.js`, line 625, on branch
+  `feature-mcleanb-add-suggestions-support`); there is no confidence threshold. So a lower confidence
+  only changes the number the checker sees: **the fix has to be the placement itself.** It shows up
+  to 3 numbered suggestions, so a second option on the other copy is one click away.
+
+**Measured** (2026-12-01, `llmTrainingData/*.json`, the expected answers being the translators'
+alignments; quick script, to be redone in Step 1):
+- 8,623 of 60,207 checks (14.3%) have their answer at a later occurrence of its words (`word:2`).
+- 4,635 checks have an answer whose words occur as a run 2 or more times in the verse. Today's rule
+  (`contextId.occurrence`, else the first run) picks the right run in **66.1%** (3,062); the first
+  run is right in 49.1%. By target language: Spanish 45%, Russian 57%, English 58%, Vietnamese 64%,
+  Odia 79%.
+- On the 2,167 later-occurrence checks of the accuracy sweep's S8 runs, top-1 is 24.7% (algorithm)
+  to 47.3% (4B), and about 15% get the right words at the wrong place, nearly all at confidence 80+
+  for the models.
+
+## 2. Signals for choosing the copy
+
+Each is available to `getBestSelections` in the app, or can be made so:
+
+| Signal | What it says | In the app | In the case files |
+|---|---|---|---|
+| S-occ (today) | `contextId.occurrence` of the OL quote: the nth run | yes | yes |
+| S-ol | Where the OL quote sits in its OL verse (word index / verse length): pick the run at the nearest relative place in the target verse | `Container.js` already loads the OL book for `olWords` (`getCheckOlWords`, `src/utils/originalLanguageUtils.js`) | no OL verse; Step 1 reads it from the newest `ugnt`/`uhb`, as `npm run add:ol-words` does |
+| S-gl | Where the GL phrase sits in the GL verse, the same way | the GL verse is loaded for the GL phrase (`getAlignedTextFromBible`); not passed to `getBestSelections` today | no; `addGlVerses` in `__tests__/helpers/promptEvalCases.js` adds `glVerse` to cases |
+| S-both | S-occ when the OL occurrence is above 1 (it is direct evidence), else the nearest of S-ol/S-gl | | |
+
+Relative position is a weak signal across word orders (e.g. verb-final languages), so it is
+measured, not assumed. Separate from these, a **second option**: when the chosen run is not the only
+run, add the same words on the next most likely run as the next suggestion, so the checker can pick
+it.
+
+## 3. Decisions
+
+- **Offline first.** Placement happens after both paths answer, so every signal can be measured by
+  re-placing the saved answers of the accuracy sweep's S8 runs (`llm-eval-results/accuracy-sweeps/results/S8/`)
+  and rescoring them: no model runs, no retraining. Only the final check (Step 5) runs anything.
+- **One function for both paths**, replacing the `moveSelectionsToOccurrence` call in
+  `getBestSelections`, so the algorithm and the AI answers are placed the same way.
+- **No prompt change and no retraining here.** Asking the model for a place (e.g. numbered verse
+  words) would change the prompt the fine-tunes were trained on; that is a later option if this
+  plan's gain is small.
+- **Adopt a signal only if** it is right more often than S-occ on the repeated-run checks, with an
+  exact McNemar p below 0.05, and does not lower top-1 on the other checks (it cannot change checks
+  whose answer occurs once, so this guards the code path only).
+- The **checks used**: every case file for the placement measure (placement is not learned, so
+  trained-on checks are fair here); the held-out split reported separately as well.
+
+## 4. Steps
+
+### Step 1. The placement data and baseline (OFFLINE)
+
+`__tests__/repeatedPlacement.test.js` (skipped unless `REPEATED_PLACEMENT=1`) builds, for every case
+whose answer's words occur as a run more than once in the verse:
+- the runs (word positions, with `getWordList` as the app splits words) and which one is right
+  (from the expected `word:n`);
+- `contextId.occurrence`;
+- the OL quote's relative place in its OL verse (from `ugnt`/`uhb`; Strong's and occurrence as
+  `getCheckOlWords` finds them);
+- the GL phrase's relative place in the GL verse (`addGlVerses`; the GL bible as
+  `buildLlmTrainingData.test.js` chooses it).
+
+It writes `llm-eval-results/repeated-placement/cases.json` and prints, overall and by target
+language, how often each signal picks the right run, and how often the right run is first or second
+by each.
+
+Done when: the S-occ rate reproduces section 1's 66.1% (within the rounding of the quick script's
+run matching) and each signal has a rate.
+
+### Step 2. Choose the rule (OFFLINE)
+
+Compare S-occ, S-ol, S-gl and S-both pairwise (McNemar), overall, by language and on held-out files.
+Record the table in this plan. Pick the rule by the section 3 test; if none beats S-occ, record that
+and go to the second option alone.
+
+Done when: the plan's Results section names the rule and its numbers.
+
+### Step 3. The function and its unit tests (OFFLINE, `src` change)
+
+`placeSelectionsInVerse(selections, wordList, placement)` in `checkingSuggestionsUtils.js`, where
+`placement` holds what the rule needs (`occurrence`, and the OL/GL relative places when used):
+- moves the selections to the chosen run, under the same safety rules as `moveSelectionsToOccurrence`
+  (adjacent words, placed on the first run);
+- returns the other runs in order of preference, for the second option.
+
+`getBestSelections` calls it for every option instead of `moveSelectionsToOccurrence` and, when the
+top option's run is not the only one, inserts the same words on the next run as an extra option just
+below it (confidence lowered: the top one's minus 1, so the order holds), keeping at most 3 options.
+`Container.js` passes the extra placement fields with each job (the OL verse is already loaded there;
+the GL verse needs passing if S-gl is chosen). Unit tests in `__tests__/checkingSuggestionsUtils.test.js`.
+
+Done when: `npm test` passes, with tests for each rule case and for the extra option.
+
+### Step 4. Rescore the saved answers (OFFLINE)
+
+`scripts/repeated-placement/rescore.js` re-places the top answers of the S8 results (algorithm and
+the three models' AI-only and combined) with the new function and rescores them with
+`scripts/accuracy-sweep/report.js`'s scoring: top-1, top-3 (for the second option), wrong at 80+,
+before and after, on the sweep sample, held out and all.
+
+Done when: the numbers are recorded; top-1 on checks whose answer occurs once is unchanged.
+
+### Step 5. Check with the code (OFFLINE, then LIVE)
+
+- A worktree at the new commit (`scripts/accuracy-sweep/worktree.sh`); the algorithm on the sweep
+  sample and on adversarial B3 (`scripts/adversarial/report.js`).
+- The 1.7B on the sweep's repeated-run checks only (a few hundred requests; the proxy cache answers
+  the rest), to confirm Step 4's estimate end to end.
+
+Done when: the results match Step 4 within noise and are recorded.
+
+## 5. Risks
+
+- **Relative position across word orders.** OL, GL and target orders can differ a lot within a
+  verse. Step 2 measures by language, and the rule can be limited to where it helps.
+- **The expected occurrence comes from alignments**, which can be wrong or partial; a few "right"
+  runs may not be what a checker would select.
+- **Non-adjacent answers** are left as they are (as today): runs are only defined for adjacent words.
+- **The extra option takes a place** among the 3 shown, pushing out a different-words option; Step 4's
+  top-3 shows whether that costs more than it gives.
+
+## 6. Open questions for the author
+
+1. The second option puts the same words on another copy as the next suggestion. Is that useful in
+   the UI, or confusing (two suggestions that read the same)? If the UI shows the place (e.g.
+   highlights the words), it is clearer; the numbered list shows only text and confidence
+   (`CheckArea/index.js`, line 1166).
+2. When the project's own word alignment of the verse exists, it says which copy renders the quote
+   (it is where the expected answers come from). Should the app use it to place suggestions? It would
+   be near-exact for aligned verses, but it is a different feature (and makes the measure here
+   meaningless for those checks), so this plan leaves it out unless you want it.
