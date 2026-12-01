@@ -8,6 +8,7 @@ import {
   getQuoteStringKey,
   getWordList,
   normalizeForCompare,
+  placeSelectionsInVerse,
   toLowerCaseForLang,
 } from '../src/utils/checkingSuggestionsUtils';
 import viTranslationData from './__fixtures__/tWords/vi_translationData.json';
@@ -339,6 +340,49 @@ describe('moveSelectionsToOccurrence', () => {
     });
 
     expect(result.bestSelections[0].selections).toEqual([{ text: 'Dios', occurrence: 2 }]);
+  });
+});
+
+describe('placeSelectionsInVerse (plans/repeated-words-placement.md)', () => {
+  // Jonah 3:10: the check is about the second "Dios"
+  const verse = ['Y', 'vio', 'Dios', 'sus', 'obras', 'y', 'se', 'arrepintió', 'Dios', 'del', 'mal'];
+  const first = [{ text: 'Dios', occurrence: 1 }];
+  const second = [{ text: 'Dios', occurrence: 2 }];
+
+  test.each([
+    ['the aligned words choose the run', { alignedSelections: second, olPlace: 0.1 }, second],
+    ['aligned words on the first run keep it', { alignedSelections: first, occurrence: 2 }, first],
+    ['without alignment, the OL place chooses', { olPlace: 0.75, occurrence: 1 }, second],
+    ['an OL place near the start keeps the first run', { olPlace: 0.2, occurrence: 2 }, first],
+    ['without both, the occurrence chooses', { occurrence: 2 }, second],
+    ['an occurrence past the runs keeps the first', { occurrence: 3 }, first],
+    ['aligned words not in the verse fall back to the OL place', { alignedSelections: [{ text: 'Señor', occurrence: 1 }], olPlace: 0.75 }, second],
+    ['nothing to go on keeps the first run', {}, first],
+  ])('%s', (_, placement, expected) => {
+    expect(placeSelectionsInVerse(first, verse, placement, 'es-419')).toEqual(expected);
+  });
+
+  test('a word that occurs once, non-adjacent words and selections off the first run are left alone', () => {
+    expect(placeSelectionsInVerse([{ text: 'vio', occurrence: 1 }], verse, { olPlace: 0.9 })).toEqual([{ text: 'vio', occurrence: 1 }]);
+    const apart = [{ text: 'vio', occurrence: 1 }, { text: 'obras', occurrence: 1 }];
+    expect(placeSelectionsInVerse(apart, verse, { olPlace: 0.9 })).toEqual(apart);
+    expect(placeSelectionsInVerse(second, verse, { olPlace: 0.1 })).toEqual(second);
+  });
+
+  test('getBestSelections places a repeated word by the request\'s placement', async () => {
+    const request = {
+      verseText: 'Y vio Dios sus obras y se arrepintió Dios del mal',
+      targetLanguageDetails: { id: 'es-419' },
+      alignedGLText: 'God',
+      gatewayLanguageCode: 'en',
+      selectionsData: { selections: { God: { Dios: 9 } } },
+      contextId: { occurrence: 1 },
+    };
+    const [byOlPlace] = await getBestSelections({ ...request, placement: { olPlace: 0.8 } });
+    const [byOccurrence] = await getBestSelections(request);
+
+    expect(byOlPlace.bestSelections[0].selections).toEqual(second);
+    expect(byOccurrence.bestSelections[0].selections).toEqual(first);
   });
 });
 

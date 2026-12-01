@@ -1657,6 +1657,105 @@ export function moveSelectionsToOccurrence(selections, wordList, occurrence, lan
 }
 
 /**
+ * The verse position of the first word of some selections (`{text, occurrence}`), or null.
+ * @param {Array<{text: string, occurrence: number}>} [selections]
+ * @param {Array<string>} wordList - target-language verse words in reading order
+ * @returns {number|null}
+ */
+function selectionsStart(selections, wordList) {
+  const first = selections?.[0];
+
+  if (!first?.text) {
+    return null;
+  }
+
+  let seen = 0;
+  const position = wordList.findIndex(word => word === first.text && ++seen === (first.occurrence || 1));
+  return position >= 0 ? position : null;
+}
+
+/**
+ * Places a suggestion on the right copy of its words when they occur more than once in the verse
+ * (plans/repeated-words-placement.md). Both suggestion paths place a rendering at its first match;
+ * this moves it to another run of the same words, chosen by, in order:
+ * 1. `alignedSelections`: the target words the project's own word alignment gives the check's quote
+ *    (the translator's statement of which words render it): the run nearest them;
+ * 2. `olPlace`: where the original-language quote sits in its verse, as a share of the verse
+ *    (`getCheckOlPlace`): the run at the nearest share of the target verse. On the case files this
+ *    chose the right run for 88.8% of repeated answers, against 64.3% for the occurrence;
+ * 3. `occurrence`: the check's occurrence of its quote: the nth run, as `moveSelectionsToOccurrence`.
+ * Applied only when it is safe: the selections are an adjacent run of verse words, placed on the
+ * first of the non-overlapping runs of the same words (compared with `normalizeForCompare`), and the
+ * verse has more than one such run. Otherwise the selections are returned unchanged.
+ *
+ * @param {Array<{text: string, occurrence: number}>} selections - one suggestion option's words
+ * @param {Array<string>} wordList - target-language verse words in reading order
+ * @param {object} [placement]
+ * @param {number} [placement.occurrence] - the check's occurrence of its original-language quote
+ * @param {number|null} [placement.olPlace] - from `getCheckOlPlace`, 0 to 1
+ * @param {Array<{text: string, occurrence: number}>|null} [placement.alignedSelections] - the
+ *   check's aligned target words in the project, when the verse is aligned
+ * @param {string} [langId=''] - target-language code, for lowercasing
+ * @returns {Array<{text: string, occurrence: number}>} - the selections on the chosen run, or
+ *   `selections` unchanged
+ * @example
+ * placeSelectionsInVerse([{ text: 'Dios', occurrence: 1 }],
+ *   ['Y', 'vio', 'Dios', 'sus', 'obras', 'y', 'se', 'arrepintió', 'Dios', 'del', 'mal'], { olPlace: 0.7 });
+ * // [{ text: 'Dios', occurrence: 2 }]
+ */
+export function placeSelectionsInVerse(selections, wordList, placement = {}, langId = '') {
+  if (!selections?.length || !wordList?.length) {
+    return selections;
+  }
+
+  const positions = selections.map(({ text, occurrence: wordOccurrence }) => {
+    let seen = 0;
+    return wordList.findIndex(word => word === text && ++seen === (wordOccurrence || 1));
+  });
+  const adjacent = positions.every((position, i) => position >= 0 && (i === 0 || position === positions[i - 1] + 1));
+
+  if (!adjacent) {
+    return selections;
+  }
+
+  const normalizedWordList = wordList.map(word => normalizeForCompare(word, langId));
+  const runWords = positions.map(position => normalizedWordList[position]);
+  const runStarts = [];
+
+  for (let start = 0; start <= normalizedWordList.length - runWords.length; start++) {
+    if (runWords.every((word, offset) => normalizedWordList[start + offset] === word)) {
+      runStarts.push(start);
+      start += runWords.length - 1; // runs may not overlap
+    }
+  }
+
+  if (runStarts.length < 2 || runStarts[0] !== positions[0]) {
+    return selections;
+  }
+
+  const nearest = distance => runStarts.reduce((best, start, i) =>
+    (distance(start) < distance(runStarts[best]) ? i : best), 0);
+  const aligned = selectionsStart(placement.alignedSelections, wordList);
+  const { occurrence, olPlace } = placement;
+  let run;
+
+  if (aligned !== null) {
+    run = nearest(start => Math.abs(start - aligned));
+  } else if (Number.isFinite(olPlace)) {
+    run = nearest(start => Math.abs(start / wordList.length - olPlace));
+  } else {
+    run = occurrence > 1 && runStarts.length >= occurrence ? occurrence - 1 : 0;
+  }
+
+  if (!run) {
+    return selections;
+  }
+
+  const start = runStarts[run];
+  return buildSelectionsFromPositions(wordList, runWords.map((_, offset) => start + offset));
+}
+
+/**
  * Finds the first run of verse words that spells `phraseWords` adjacently and in order.
  * This is the exact match: the rendering appears in the verse verbatim.
  *
@@ -5194,6 +5293,9 @@ async function getAlgorithmResultForJob(job) {
  * @param {number} [options.algorithmCertainConfidence=ALGORITHM_CERTAIN_CONFIDENCE] - in AI mode, the
  *   algorithm's answer is used without asking the AI when its top option has at least this confidence;
  *   above 100 always asks the AI; ignored when not a number
+ * @param {object} [options.placement] - for choosing between repeated copies of a suggestion's words
+ *   (`placeSelectionsInVerse`): `olPlace` (`getCheckOlPlace`) and `alignedSelections` (the check's
+ *   aligned target words in the project); the check's `contextId.occurrence` is used when both are missing
  * @returns {Promise<{error: boolean, bestSelections: Array<{selections: Array<{text: string, occurrence: number}>, confidence: number}>, elapsedStr: string, model: string}>}
  *   Promise resolving to an object containing:
  *   - **error**: `true` if the operation failed or no valid translations were found, `false` otherwise
@@ -5354,19 +5456,19 @@ export async function getBestSelections(options = {}) {
     return jobs.map(() => ({ error: true }));
   }
 
-  // both paths place each suggestion at its first match; move it to the check's occurrence, then
-  // put selections of scripts written without spaces in the form tc-ui-toolkit saves
+  // both paths place each suggestion at its first match; move it to the right copy of its words
+  // (`placeSelectionsInVerse`: the verse's alignment, else the original-language place, else the
+  // check's occurrence), then put selections of scripts written without spaces in the form
+  // tc-ui-toolkit saves
   jobs.forEach((job, i) => {
-    const occurrence = job?.contextId?.occurrence;
+    const placement = { occurrence: job?.contextId?.occurrence, ...job?.placement };
     const result = jobResults[i];
 
     if (result?.bestSelections?.length) {
       const wordList = getWordList(job.verseText);
 
       result.bestSelections = result.bestSelections.map(option => {
-        const selections = occurrence > 1 ?
-          moveSelectionsToOccurrence(option.selections, wordList, occurrence, job.targetLanguageDetails?.id) :
-          option.selections;
+        const selections = placeSelectionsInVerse(option.selections, wordList, placement, job.targetLanguageDetails?.id);
         return { ...option, selections: toVerseTextSelections(selections, wordList, job.verseText) };
       });
     }

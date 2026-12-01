@@ -55,13 +55,16 @@ import {
 import { LlmRequestQueue } from './utils/LlmRequestQueue';
 import {
   fetchAlignmentHistoryEntries,
+  getAlignedTargetWords,
   getSuggestionHistory,
   getSuggestionOlHistory,
+  getVerseAlignments,
   updateAlignmentEntrySelection,
 } from './utils/alignmentHistoryUtils';
 import {
   countOlSelections,
   getCheckOlKeys,
+  getCheckOlPlace,
   getCheckOlWordsWithGlosses,
   getOlHistoryForCheck,
   loadOlBookForSuggestions,
@@ -410,6 +413,7 @@ function Container({
                   // copy - selectionsData is reused for each check
                   selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId),
                   olWords: getOlWordsForCheck(projectSaveLocation, contextId),
+                  placement: getPlacementForCheck(projectSaveLocation, contextId, verseText, targetLanguageDetails?.id),
                 };
 
                 // eslint-disable-next-line no-await-in-loop
@@ -640,6 +644,38 @@ function Container({
     const olBook = getOlBookForCheck(projectSaveLocation, checkContextId);
     return olBook ? getCheckOlWordsWithGlosses(checkContextId, olBook,
       path.join(path.dirname(projectSaveLocation), '../resources'), olGlossCache) : null;
+  }
+
+  /**
+   * What `getBestSelections` needs to place a suggestion on the right copy of its words when they
+   * occur more than once in the verse (`placeSelectionsInVerse`; plans/repeated-words-placement.md):
+   * where the check's original-language quote sits in its verse, and the target words the project's
+   * own word alignment gives the quote, when the verse is aligned.
+   * @param {string} projectSaveLocation - path to the current project folder
+   * @param {object} checkContextId - the check
+   * @param {string} verseText - the check's target verse text
+   * @param {string} targetLanguageId
+   * @returns {{olPlace: number|null, alignedSelections: Array<{text: string, occurrence: number}>|null}}
+   */
+  function getPlacementForCheck(projectSaveLocation, checkContextId, verseText, targetLanguageId) {
+    const olBook = getOlBookForCheck(projectSaveLocation, checkContextId);
+    let alignedSelections = null;
+
+    try {
+      const { bookId } = checkContextId?.reference || {};
+      // read fresh each time: the translator may be aligning while checking
+      const alignments = projectSaveLocation && bookId && verseText ?
+        getVerseAlignments(projectSaveLocation, bookId, checkContextId.reference, {}) : null;
+
+      alignedSelections = alignments ?
+        getAlignedTargetWords(checkContextId, verseText, alignments, targetLanguageId)?.selections || null : null;
+    } catch (e) {
+      console.warn('getPlacementForCheck - alignment not read', e);
+    }
+    return {
+      olPlace: olBook ? getCheckOlPlace(checkContextId, olBook) : null,
+      alignedSelections,
+    };
   }
 
   /**
@@ -1078,6 +1114,7 @@ function Container({
       llmTemperature,
       selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId),
       olWords: getOlWordsForCheck(projectSaveLocation, contextId),
+      placement: getPlacementForCheck(projectSaveLocation, contextId, verseText, targetLanguageDetails?.id),
       targetLanguageDetails,
       verseText,
     });

@@ -71,6 +71,9 @@ export const DEFAULT_TEST_PROJECTS = [
   // added 2026-12-01: an Old Testament test project (Arabic, English GL); the other held-out OT
   // checks were Ruth only
   'ar_avd_1sa',
+  // added 2026-12-01: Vietnamese Ruth (Door43-Catalog English GL), never trained on; held out in the
+  // accuracy spreadsheet too
+  'vi_glt_rut',
 ];
 
 /**

@@ -209,6 +209,40 @@ export function getCheckOlWords(contextId, olBook) {
   return verseObjects ? getQuoteOlWords(contextId, verseObjects) : null;
 }
 
+/**
+ * Where a check's original-language quote sits in its OL verse, as a share of the verse (0 at the
+ * first word, near 1 at the last), from the quote's first word. The target words that render it are
+ * usually at about the same place in the target verse, which chooses between repeated copies of a
+ * suggestion's words (`placeSelectionsInVerse`; plans/repeated-words-placement.md).
+ * @param {object} contextId - the check's context
+ * @param {object|null} olBook - the check's book of the OL bible, keyed by chapter then verse
+ * @returns {number|null} - from 0 to below 1; null when the verse or the quote is not found
+ */
+export function getCheckOlPlace(contextId, olBook) {
+  const {
+    chapter, verse, bookId,
+  } = contextId?.reference || {};
+  const verseObjects = olBook?.[chapter]?.[verse]?.verseObjects;
+  const quoteWords = verseObjects && getQuoteOlWords(contextId, verseObjects);
+
+  if (!quoteWords) {
+    return null;
+  }
+
+  const verseWords = getOlVerseWords(verseObjects);
+  const origLangId = getOrigLangId(bookId);
+  const { word, occurrence } = quoteWords[0];
+
+  for (const toKey of [w => normalizeForCompare(w, origLangId), w => getLooseOlForm(w, origLangId)]) {
+    const found = findNth(verseWords, word, occurrence, toKey);
+
+    if (found) {
+      return verseWords.indexOf(found) / verseWords.length;
+    }
+  }
+  return null;
+}
+
 /** the English lexicons of the OL words, by testament, in `resources/en/lexicons` */
 const OL_LEXICONS = { G: 'ugl', H: 'uhl' };
 

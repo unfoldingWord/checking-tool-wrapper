@@ -1,7 +1,8 @@
 # Plan: place suggestions at the right copy of repeated words
 
 Written 2026-12-01 against commit `0b4f5a5` on branch `feature-mcleanb-add-suggestions-support`.
-Status: Steps 1-2 done 2026-12-01: the rule is S-ol (see Results). Next: Step 3, the `src` change.
+Status: Steps 1-4 done 2026-12-01 (rule S-ol, in the app with S-align first; see Results). Next: Step 5,
+the end-to-end check.
 
 From Finding 2 of `plans/adversarial-suggestions.md`: when a suggestion's words occur more than once
 in the verse, the suggestion is often placed on the wrong copy, and the AI path shows it with high
@@ -163,6 +164,35 @@ held-out files and in every language but Tamil, where it is level. S-align comes
 is aligned. Since 8.6% of checks repeat their answer's words, moving from 64% to 89% right copies is
 worth about 2 points of placement over all checks, for answers whose words are right; Step 4
 measures the real top-1 gain on the saved answers.
+
+### Steps 3-4 (2026-12-01): in the app; +1.3 to +1.9 points top-1 for the known languages
+
+- `placeSelectionsInVerse` (`src/utils/checkingSuggestionsUtils.js`) replaces the
+  `moveSelectionsToOccurrence` call in `getBestSelections`, for both paths: the run nearest the
+  project's aligned words for the quote (`placement.alignedSelections`), else the run at the nearest
+  share of the verse to the OL quote's place (`placement.olPlace`, from `getCheckOlPlace` in
+  `src/utils/originalLanguageUtils.js`), else the check's occurrence. `Container.js` adds `placement`
+  to each request (`getPlacementForCheck`: the OL book it already loads for `olWords`, and the verse's
+  alignment read with `getVerseAlignments`/`getAlignedTargetWords`). `moveSelectionsToOccurrence` is
+  kept (exported, tested). Unit tests in `__tests__/checkingSuggestionsUtils.test.js` and
+  `__tests__/originalLanguageHistory.test.js`; Step 1's measure uses `getCheckOlPlace` now (on the
+  case files after the same-verse change: 6,485 repeated-run checks, S-ol 88.9% against S-occ 64.6%).
+- Step 4 (`REPEATED_PLACEMENT_RESCORE=1 npx jest --no-watchman __tests__/repeatedPlacementRescore.test.js`)
+  put the saved top answers of the accuracy sweep's S8 runs back on the first run of their words and
+  placed them by the new rule (the verse's alignment not used: the expected answers come from it).
+  Top-1 on the sweep sample, before → after (AI with algorithm, as the app shows it):
+
+  | Checks | Algorithm | 0.6B | 1.7B | 4B |
+  |---|---|---|---|---|
+  | Known languages, with history | 51.1 → 52.1% | 73.5 → 74.8% | 76.0 → 77.3% | 77.5 → 78.9% |
+  | the same, held out | 55.1 → 56.7% | 70.8 → 72.5% | 75.2 → 77.1% | 77.4 → 79.3% |
+  | Known languages, no history | (no answers) | 63.0 → 64.2% | 70.0 → 71.2% | 73.8 → 75.1% |
+  | Tamil, with history | 61.2 → 61.3% | 72.0 → 72.1% | 76.8 → 76.9% | 77.8 → 77.8% |
+  | Tamil, no history | (no answers) | 43.4 → 43.4% | 66.8 → 66.8% | 72.6 → 72.5% |
+
+  Wrong answers at 80+ fell by 1.2-1.7 points for the models on the known languages with history
+  (1.7B 12.4 → 11.2%), since the moved answers had been wrong with high confidence. Tamil is level,
+  as Step 2 found. The app gains more where the verse is aligned (S-align), which this cannot measure.
 
 ## Future: parse the AI's answer onto the right copy (author, 2026-12-01)
 

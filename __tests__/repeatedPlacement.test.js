@@ -20,9 +20,7 @@ import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import { getWordList, normalizeForCompare } from '../src/utils/checkingSuggestionsUtils';
-import {
-  getLooseOlForm, getOlVerseWords, getOrigLangId, getQuoteOlWords,
-} from '../src/utils/originalLanguageUtils';
+import { getCheckOlPlace } from '../src/utils/originalLanguageUtils';
 import { mcnemarP } from '../scripts/compare-prompt-variants';
 import { makeOlBibleLoader } from './helpers/olHistoryHelpers';
 import { addGlVerses } from './helpers/promptEvalCases';
@@ -105,38 +103,6 @@ export function nearestRun(runs, verseLength, place) {
  */
 export function occurrenceRun(runCount, occurrence) {
   return occurrence > 1 && runCount >= occurrence ? occurrence - 1 : 0;
-}
-
-/**
- * The relative place (0 to 1) of the check's original-language quote in its OL verse, or null.
- * @param {object} contextId
- * @param {object|null} olBook
- * @returns {number|null}
- */
-export function olPlace(contextId, olBook) {
-  const {
-    chapter, verse, bookId,
-  } = contextId?.reference || {};
-  const verseObjects = olBook?.[chapter]?.[verse]?.verseObjects;
-  const quoteWords = verseObjects && getQuoteOlWords(contextId, verseObjects);
-
-  if (!quoteWords) {
-    return null;
-  }
-
-  const verseWords = getOlVerseWords(verseObjects);
-  const origLangId = getOrigLangId(bookId);
-  const { word, occurrence } = quoteWords[0];
-
-  for (const toKey of [w => normalizeForCompare(w, origLangId), w => getLooseOlForm(w, origLangId)]) {
-    let seen = 0;
-    const index = verseWords.findIndex(v => toKey(v.text) === toKey(word) && ++seen === (occurrence || 1));
-
-    if (index >= 0) {
-      return index / verseWords.length;
-    }
-  }
-  return null;
 }
 
 /**
@@ -260,7 +226,7 @@ describe('repeated-words placement', () => {
           const entry = {
             id: `${base}/${c.id}`, file: base, lang: c.targetLang, heldOut: held.has(base),
             runs: located.runs, right: located.right, verseLength: wordList.length, occurrence,
-            ol: olPlace(c.contextId, getBook(c.contextId?.reference?.bookId)),
+            ol: getCheckOlPlace(c.contextId, getBook(c.contextId?.reference?.bookId)),
             gl: glPlace(c.glPhrase, c.glVerse, c.glLang, occurrence),
           };
           entry.picks = picks(entry);
