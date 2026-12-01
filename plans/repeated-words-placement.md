@@ -164,6 +164,30 @@ is aligned. Since 8.6% of checks repeat their answer's words, moving from 64% to
 worth about 2 points of placement over all checks, for answers whose words are right; Step 4
 measures the real top-1 gain on the saved answers.
 
+## Future: parse the AI's answer onto the right copy (author, 2026-12-01)
+
+Not part of Steps 3-5; a later plan, measured with the same data (`llm-eval-results/repeated-placement/cases.json`
+and the S8 AI results). Today the AI path finds the answer's words at their **first** match while
+parsing (`resolveLlmPhraseInVerse`, line 3032, called from `parseLlmSelectionOptions`, line 3123), and
+only afterwards is the whole selection moved to another run, and only when its words are adjacent.
+Ideas to measure, cheapest first:
+
+1. **Place while parsing.** Pass the placement hint (S-align, else the OL place) into
+   `parseLlmSelectionOptions`, so each answer is resolved to the right copy directly instead of
+   being moved after. This also covers what moving cannot: answers whose words are not adjacent in the
+   verse, and answers where only some words repeat (choose each repeated word's copy nearest the OL
+   place, keeping the words in verse order and close together).
+2. **Use the other rows.** A model often gives a longer row that includes a neighbouring word (e.g.
+   `"se arrepintió Dios"` besides `"Dios"`); a row whose extra words occur only once fixes which copy
+   the short answer means. Parse all rows first, then place the top answer where a longer row places
+   the same words.
+3. **Let the model say the copy.** Accept `word:n` (the form the expected answers use) or a short
+   context in a row, if the model gives one. The fine-tunes were never shown either, so this needs a
+   prompt change and retraining (`plans/fine-tune-qwen3.md`), and is the last resort if 1-2 leave much.
+
+Each is scored on the repeated-run checks for the right copy, and on all checks for top-1, as in
+Step 4.
+
 ## 5. Risks
 
 - **Relative position across word orders.** OL, GL and target orders can differ a lot within a
