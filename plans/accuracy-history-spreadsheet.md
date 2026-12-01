@@ -1,8 +1,8 @@
 # Plan: a spreadsheet of the accuracy gains so far
 
 Written 2026-11-30 against commit `3ae364d` on branch `feature-mcleanb-add-suggestions-support`.
-Status: Steps 1 and 2 done 2026-11-30 (sweep commits confirmed, the runner built and smoke-tested
-on every sweep). Next: Steps 3 and 4, the runs.
+Status: Steps 1 and 2 done 2026-11-30; Steps 3 and 4 (the runs) done except the 4B fine-tunes;
+Step 5 built 2026-12-01 from the finished runs.
 
 Goal: one spreadsheet that shows, sweep by sweep, how much the suggestions improved from the
 first algorithm and prompt to today. Each sweep re-measures the code and models as they were at
@@ -105,6 +105,14 @@ Q5_K_M; the stock 4B Q5_K_M was made in Step 2 (it had Q8_0 only).
   default of every sweep's app), GGUF builds. Each sweep sends its own commit's prompt and
   **temperature**: 0.7 for S0 and S1 (the app's default then), 0.1 from S2 (part of the
   `plans/improve-llm-suggestions.md` changes).
+- **No alignment history (author, 2026-11-30).** No request gets the extra history the app adds from
+  word alignments when "Use word alignments" (`llmUseAlignmentHistory`) is on. That history is added
+  only in `src/Container.js` (`fetchAlignmentHistoryEntries`, `getSuggestionHistory`); the runner
+  calls `getBestSelections` directly, and the requests hold only the case's history and its
+  original-language history and words. (The case files themselves are built from alignments: each
+  answer is the aligned target words, and the history is the aligned answers of earlier checks in the
+  group, standing in for saved selections, since only 148 checks in the projects have a saved
+  translationWords selection.)
 - **Thinking was off in every sweep's code.** S0 already sent `/no_think` and
   `enable_thinking: false` (checked in the recorded requests), so no server setting is needed.
 - **Caching proxy.** The runs go through `scripts/accuracy-sweep/ai-cache-proxy.js`, which answers a
@@ -168,7 +176,17 @@ S2, D3 (0.6B, 1.7B), R0v2 and R0v6/R0v7, and no-history-only runs for R0v2 at S7
 only for S8+. `scripts/accuracy-sweep/run-all.sh [algorithm|ai|all]` runs Steps 3 and 4 (started
 2026-11-30; results in `llm-eval-results/accuracy-sweeps/results/<sweep>/<set>.<Algorithm|size>.jsonl`).
 
-### Step 5. Score and build the spreadsheet (OFFLINE)
+### Step 5. Score and build the spreadsheet (OFFLINE) — built 2026-12-01, 4B to fill in
+
+Done as below, with two differences: the scorer is `scripts/accuracy-sweep/report.js` and **held out**
+is one fixed set for every sweep and model: the 19 case files no released fine-tune (D3, R0v2, R0v6,
+R0v7) trained on (from each `finetune-<release>/manifest.json`, `byProject` train and valid): the
+benchmark projects, Tamil, Tajik and `vi_glt_rut_book_Door43-Catalog_en`. Rebuild after the runs with
+`scripts/accuracy-sweep/report.js && llmTraining/.venv/bin/python llmTraining/accuracy_sheet.py`
+(`openpyxl` 3.1.5 in `llmTraining/.venv`). Checks: S8 on Tamil matches the release scoring (1.7B
+76.8% with history, 66.8% and 0.6B 43.4% without), and the S8+ algorithm on Tamil matches Part 2a
+(69.8%).
+
 
 - Scoring: `scripts/accuracy-sweep-report.js` computes each cell from the saved results: AI with
   algorithm from the AI-only answers, the algorithm results and the sweep's cutoff (as
