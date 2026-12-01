@@ -734,9 +734,6 @@
     "history": {
       "بِٱلْإِيمَانِ": {
         "faith": 1
-      },
-      "بِإِيمَانِ": {
-        "faith": 1
       }
     },
     "expected": [
@@ -790,12 +787,6 @@
     "history": {
       "بِٱلْإِيمَانِ": {
         "faith": 1
-      },
-      "بِإِيمَانِ": {
-        "faith": 1
-      },
-      "آمَنَّا": {
-        "believed": 1
       }
     },
     "expected": [
@@ -1504,9 +1495,6 @@
       },
       "آمَنَ": {
         "believed": 1
-      },
-      "إِيمَانِ": {
-        "faith": 1
       }
     },
     "expected": [
@@ -2580,7 +2568,7 @@
     "glPhrase": "ٱلْمَسِيحِ",
     "history": {
       "ٱلْمَسِيحِ": {
-        "christ": 6,
+        "christ": 5,
         "of christ": 1
       },
       "لِلْمَسِيحِ": {
@@ -2637,7 +2625,7 @@
     "occurrence": 2,
     "history": {
       "ٱلْمَسِيحِ": {
-        "christ": 7,
+        "christ": 5,
         "of christ": 1
       },
       "لِلْمَسِيحِ": {
@@ -2757,7 +2745,7 @@
     "glPhrase": "أَفَٱلْمَسِيحُ",
     "history": {
       "ٱلْمَسِيحِ": {
-        "christ": 8,
+        "christ": 7,
         "of christ": 1
       },
       "لِلْمَسِيحِ": {
@@ -3598,7 +3586,7 @@
         "christ": 1
       },
       "بِٱلْمَسِيحِ": {
-        "christ": 2
+        "christ": 1
       }
     },
     "expected": [
@@ -4774,9 +4762,6 @@
       },
       "مُخْتَتِنٍ": {
         "being circumcised": 1
-      },
-      "ٱلْخِتَانُ": {
-        "circumcision": 1
       }
     },
     "expected": [
@@ -5082,9 +5067,6 @@
       },
       "أَنْ تَخْتَتِنُوا": {
         "to be circumcised": 1
-      },
-      "ٱلَّذِينَ يَخْتَتِنُونَ": {
-        "circumcised": 1
       }
     },
     "expected": [
@@ -5240,7 +5222,7 @@
         "being circumcised": 1
       },
       "ٱلْخِتَانُ": {
-        "circumcision": 2
+        "circumcision": 1
       },
       "ٱلْغُرْلَةُ": {
         "uncircumcision": 1
@@ -5599,9 +5581,6 @@
     "history": {
       "أَنَاثِيمَا": {
         "cursed": 2
-      },
-      "لَعْنَةٍ": {
-        "a curse": 1
       }
     },
     "expected": [
@@ -5723,9 +5702,6 @@
       },
       "مَلْعُونٌ": {
         "cursed is": 1
-      },
-      "لَعْنَةِ": {
-        "curse": 1
       }
     },
     "expected": [
@@ -5789,12 +5765,6 @@
       },
       "مَلْعُونٌ": {
         "cursed is": 1
-      },
-      "لَعْنَةِ": {
-        "curse": 1
-      },
-      "لَعْنَةً": {
-        "a curse": 1
       }
     },
     "expected": [
@@ -6337,9 +6307,6 @@
       },
       "ٱلَّتِي قَدْ حَرَّرَنَا بِهَا": {
         "set free": 1
-      },
-      "لِلْحُرِّيَّةِ": {
-        "freedom": 1
       }
     },
     "expected": [
@@ -6674,9 +6641,6 @@
       },
       "لِلْأُمَمِ": {
         "gentiles": 2
-      },
-      "أُمَمِيًّا": {
-        "like a gentile": 1
       }
     },
     "expected": [
@@ -7336,9 +7300,6 @@
     "history": {
       "حَسَنًا": {
         "rightly": 1
-      },
-      "حَسَنَةٌ هِيَ": {
-        "it is good": 1
       }
     },
     "expected": [
@@ -8182,8 +8143,7 @@
     "occurrence": 2,
     "history": {
       "يَحْصُدُ": {
-        "he will reap": 1,
-        "will reap": 1
+        "he will reap": 1
       }
     },
     "expected": [
@@ -8847,7 +8807,7 @@
         "spirit": 1
       },
       "ٱلرُّوحِ": {
-        "spirit": 2
+        "spirit": 1
       }
     },
     "expected": [
@@ -9057,7 +9017,7 @@
       "بِٱلرُّوحِ": {
         "by spirit": 1,
         "spirit": 1,
-        "by the spirit": 3
+        "by the spirit": 2
       },
       "رُوحَ": {
         "spirit": 1
@@ -9215,9 +9175,6 @@
       },
       "بِحَسَبِ ٱلرُّوحِ": {
         "by the spirit": 1
-      },
-      "لِلرُّوحِ": {
-        "spirit": 1
       }
     },
     "expected": [
@@ -10454,8 +10411,7 @@
       },
       "يَسُوعَ": {
         "jesus": 1,
-        "of jesus": 1,
-        "in jesus": 1
+        "of jesus": 1
       },
       "ٱلْمَسِيحِ": {
         "jesus": 1
@@ -11230,9 +11186,6 @@
     "history": {
       "ٱلْيَهُودِ": {
         "of the jews": 1
-      },
-      "يَهُودِيٌّ": {
-        "a jew": 1
       }
     },
     "expected": [
@@ -11295,12 +11248,6 @@
     "history": {
       "ٱلْيَهُودِ": {
         "of the jews": 1
-      },
-      "يَهُودِيٌّ": {
-        "a jew": 1
-      },
-      "يَهُودِيًّا": {
-        "a like jew": 1
       }
     },
     "expected": [
@@ -11486,138 +11433,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_gal_book 3:28, tW jew, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-en-gal-2-16-justice-ugvj",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "justice",
-    "verse": "but knowing that no man is justified by works of {the} law except through faith in Jesus Christ, we also believed in Christ Jesus, so that we might be justified by faith in Christ and not by works of {the} law. For by works of {the} law no flesh will be justified.\n\n\\ts\\*",
-    "glPhrase": "لِنَتَبَرَّرَ",
-    "history": {
-      "يَتَبَرَّرُ": {
-        "is justified": 1
-      }
-    },
-    "expected": [
-      "we:2 might be justified:2"
-    ],
-    "selections": [
-      {
-        "text": "we",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "might",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "be",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "justified",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "gal",
-        "chapter": 2,
-        "verse": 16
-      },
-      "tool": "translationWords",
-      "groupId": "justice",
-      "checkId": "ugvj",
-      "quote": "δικαιωθῶμεν",
-      "quoteString": "δικαιωθῶμεν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "δικαιωθῶμεν",
-        "occurrence": 1,
-        "lemma": "δικαιόω",
-        "strong": "G13440",
-        "morph": "Gr,V,SAP1,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "justice"
-    ],
-    "madeUp": false,
-    "source": "en_ult_gal_book 2:16, tW justice, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-en-gal-2-16-justice-eyun",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "justice",
-    "verse": "but knowing that no man is justified by works of {the} law except through faith in Jesus Christ, we also believed in Christ Jesus, so that we might be justified by faith in Christ and not by works of {the} law. For by works of {the} law no flesh will be justified.\n\n\\ts\\*",
-    "glPhrase": "يَتَبَرَّرُ",
-    "history": {
-      "يَتَبَرَّرُ": {
-        "is justified": 1
-      },
-      "لِنَتَبَرَّرَ": {
-        "we might be justified": 1
-      }
-    },
-    "expected": [
-      "will be:2 justified:3"
-    ],
-    "selections": [
-      {
-        "text": "will",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "be",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "justified",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "gal",
-        "chapter": 2,
-        "verse": 16
-      },
-      "tool": "translationWords",
-      "groupId": "justice",
-      "checkId": "eyun",
-      "quote": "δικαιωθήσεται",
-      "quoteString": "δικαιωθήσεται",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "δικαιωθήσεται",
-        "occurrence": 1,
-        "lemma": "δικαιόω",
-        "strong": "G13440",
-        "morph": "Gr,V,IFP3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "justice"
-    ],
-    "madeUp": false,
-    "source": "en_ult_gal_book 2:16, tW justice, GL ar avd/v6.9_BSOJ"
   },
   {
     "id": "train-en-gal-2-17-justice-fj3f",
@@ -12254,132 +12069,6 @@
     "source": "en_ult_gal_book 4:9, tW know, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-en-gal-2-16-lawofmoses-xq6u-2",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "lawofmoses",
-    "verse": "but knowing that no man is justified by works of {the} law except through faith in Jesus Christ, we also believed in Christ Jesus, so that we might be justified by faith in Christ and not by works of {the} law. For by works of {the} law no flesh will be justified.\n\n\\ts\\*",
-    "glPhrase": "ٱلنَّامُوسِ",
-    "occurrence": 2,
-    "history": {
-      "ٱلنَّامُوسِ": {
-        "of the law": 1
-      }
-    },
-    "expected": [
-      "of:2 the:2 law:2"
-    ],
-    "selections": [
-      {
-        "text": "of",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "the",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "law",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "gal",
-        "chapter": 2,
-        "verse": 16
-      },
-      "tool": "translationWords",
-      "groupId": "lawofmoses",
-      "checkId": "xq6u",
-      "quote": "νόμου",
-      "quoteString": "νόμου",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "νόμου",
-        "occurrence": 2,
-        "lemma": "νόμος",
-        "strong": "G35510",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "lawofmoses"
-    ],
-    "madeUp": false,
-    "source": "en_ult_gal_book 2:16, tW lawofmoses, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-en-gal-2-16-lawofmoses-seq7-3",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "lawofmoses",
-    "verse": "but knowing that no man is justified by works of {the} law except through faith in Jesus Christ, we also believed in Christ Jesus, so that we might be justified by faith in Christ and not by works of {the} law. For by works of {the} law no flesh will be justified.\n\n\\ts\\*",
-    "glPhrase": "ٱلنَّامُوسِ",
-    "occurrence": 3,
-    "history": {
-      "ٱلنَّامُوسِ": {
-        "of the law": 2
-      }
-    },
-    "expected": [
-      "of:3 the:3 law:3"
-    ],
-    "selections": [
-      {
-        "text": "of",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "the",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "law",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "gal",
-        "chapter": 2,
-        "verse": 16
-      },
-      "tool": "translationWords",
-      "groupId": "lawofmoses",
-      "checkId": "seq7",
-      "quote": "νόμου",
-      "quoteString": "νόμου",
-      "occurrence": 3
-    },
-    "olWords": [
-      {
-        "word": "νόμου",
-        "occurrence": 3,
-        "lemma": "νόμος",
-        "strong": "G35510",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "lawofmoses"
-    ],
-    "madeUp": false,
-    "source": "en_ult_gal_book 2:16, tW lawofmoses, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-en-gal-2-19-lawofmoses-xhg5",
     "targetLang": "en",
     "glLang": "ar",
@@ -12447,9 +12136,6 @@
     "history": {
       "ٱلنَّامُوسِ": {
         "of the law": 3
-      },
-      "بِٱلنَّامُوسِ": {
-        "the law": 1
       }
     },
     "expected": [
@@ -13178,7 +12864,7 @@
         "law": 1
       },
       "ٱلنَّامُوسُ": {
-        "law": 2
+        "law": 1
       }
     },
     "expected": [
@@ -14118,9 +13804,6 @@
       "كَمَا": {
         "as": 1,
         "just as": 2
-      },
-      "كَأَنَّهُ": {
-        "as": 1
       }
     },
     "expected": [
@@ -14229,7 +13912,7 @@
     "occurrence": 2,
     "history": {
       "كَمَا": {
-        "as": 2,
+        "as": 1,
         "just as": 2
       },
       "كَأَنَّهُ": {
@@ -14354,9 +14037,6 @@
       },
       "كَأَنَّهُ": {
         "as": 2
-      },
-      "كَمَلَاكٍ": {
-        "as": 1
       }
     },
     "expected": [
@@ -14629,9 +14309,6 @@
       },
       "كَنَفْسِكَ": {
         "as": 1
-      },
-      "وَأَمْثَالُ": {
-        "like": 1
       }
     },
     "expected": [
@@ -15869,9 +15546,6 @@
         "promises": 1
       },
       "ٱلْمَوْعِدَ": {
-        "promise": 1
-      },
-      "مَوْعِدٍ": {
         "promise": 1
       }
     },
@@ -17820,8 +17494,7 @@
     "glPhrase": "لِلْخَطِيَّةِ",
     "history": {
       "خُطَاةً": {
-        "sinners": 1,
-        "to be sinners": 1
+        "sinners": 1
       }
     },
     "expected": [
@@ -18051,9 +17724,6 @@
       },
       "أَبْنَاءٌ": {
         "sons": 1
-      },
-      "ٱبْنًا": {
-        "a son": 1
       }
     },
     "expected": [
@@ -18164,9 +17834,6 @@
     "history": {
       "يَزْرَعُهُ": {
         "may sow": 1
-      },
-      "مَنْ يَزْرَعُ": {
-        "sowing": 1
       }
     },
     "expected": [
@@ -18557,74 +18224,6 @@
     "source": "en_ult_gal_book 6:17, tW trouble, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-en-gal-3-4-vain-y4ar-2",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "vain",
-    "verse": "Have you suffered so many {things} for nothing—if indeed it was really for nothing?",
-    "glPhrase": "عَبَثًا",
-    "occurrence": 2,
-    "history": {
-      "عَبَثًا": {
-        "for nothing": 1
-      }
-    },
-    "expected": [
-      "it was for:2 nothing:2"
-    ],
-    "selections": [
-      {
-        "text": "it",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "was",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "for",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "nothing",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "gal",
-        "chapter": 3,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "vain",
-      "checkId": "y4ar",
-      "quote": "εἰκῇ",
-      "quoteString": "εἰκῇ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "εἰκῇ",
-        "occurrence": 2,
-        "lemma": "εἰκῇ",
-        "strong": "G15000",
-        "morph": "Gr,D,,,,,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "vain"
-    ],
-    "madeUp": false,
-    "source": "en_ult_gal_book 3:4, tW vain, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-en-gal-4-11-vain-ed77",
     "targetLang": "en",
     "glLang": "ar",
@@ -18920,9 +18519,6 @@
     "history": {
       "غَيْرَةً": {
         "zealous": 1
-      },
-      "يَغَارُونَ": {
-        "they are zealous": 1
       }
     },
     "expected": [

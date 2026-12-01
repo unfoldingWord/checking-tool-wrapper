@@ -769,64 +769,6 @@
     "source": "es-419_glt_tit_book 3:8, tW faithful, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-es-419-tit-1-1-god-f44k-2",
-    "targetLang": "es-419",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "god",
-    "verse": "Pablo, siervo de Dios y apóstol de Jesucristo, conforme a la fe de los elegidos de Dios y al conocimiento de la verdad que es de acuerdo con la piedad,",
-    "glPhrase": "of God",
-    "occurrence": 2,
-    "history": {
-      "of god": {
-        "de dios": 1
-      }
-    },
-    "expected": [
-      "de:4 Dios:2"
-    ],
-    "selections": [
-      {
-        "text": "de",
-        "occurrence": 4,
-        "occurrences": 6
-      },
-      {
-        "text": "Dios",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "god",
-      "checkId": "f44k",
-      "quote": "Θεοῦ",
-      "quoteString": "Θεοῦ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Θεοῦ",
-        "occurrence": 2,
-        "lemma": "θεός",
-        "strong": "G23160",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "god"
-    ],
-    "madeUp": false,
-    "source": "es-419_glt_tit_book 1:1, tW god, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-es-419-tit-1-2-god-hmks",
     "targetLang": "es-419",
     "glLang": "en",
@@ -1408,9 +1350,6 @@
     "history": {
       "godliness": {
         "la piedad": 1
-      },
-      "godlessness": {
-        "a la impiedad": 1
       }
     },
     "expected": [
@@ -1867,7 +1806,7 @@
       },
       "good": {
         "buena": 3,
-        "buenas": 2,
+        "buenas": 1,
         "de buenas": 2
       }
     },
@@ -2389,9 +2328,6 @@
     "history": {
       "in love": {
         "en el amor": 1
-      },
-      "lovers of their husbands": {
-        "amadoras de sus esposos": 1
       }
     },
     "expected": [
@@ -2586,128 +2522,6 @@
     ],
     "madeUp": false,
     "source": "es-419_glt_tit_book 3:15, tW love, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-es-419-tit-1-15-purify-hr5s",
-    "targetLang": "es-419",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "purify",
-    "verse": "Todas las cosas son puras para aquellos que son puros, pero para los corruptos e incrédulos nada es puro; por el contrario, tanto sus mentes como sus conciencias han sido corrompidas.",
-    "glPhrase": "pure",
-    "history": {
-      "are pure": {
-        "son puras": 1
-      }
-    },
-    "expected": [
-      "que son:2 puros"
-    ],
-    "selections": [
-      {
-        "text": "que",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "son",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "puros",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "purify",
-      "checkId": "hr5s",
-      "quote": "καθαροῖς",
-      "quoteString": "καθαροῖς",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καθαροῖς",
-        "occurrence": 1,
-        "lemma": "καθαρός",
-        "strong": "G25130",
-        "morph": "Gr,NS,,,,DMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "purify"
-    ],
-    "madeUp": false,
-    "source": "es-419_glt_tit_book 1:15, tW purify, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-es-419-tit-1-15-purify-vg9y",
-    "targetLang": "es-419",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "purify",
-    "verse": "Todas las cosas son puras para aquellos que son puros, pero para los corruptos e incrédulos nada es puro; por el contrario, tanto sus mentes como sus conciencias han sido corrompidas.",
-    "glPhrase": "is pure",
-    "history": {
-      "are pure": {
-        "son puras": 1
-      },
-      "pure": {
-        "que son puros": 1
-      }
-    },
-    "expected": [
-      "es puro"
-    ],
-    "selections": [
-      {
-        "text": "es",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "puro",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "purify",
-      "checkId": "vg9y",
-      "quote": "καθαρόν",
-      "quoteString": "καθαρόν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καθαρόν",
-        "occurrence": 1,
-        "lemma": "καθαρός",
-        "strong": "G25130",
-        "morph": "Gr,NP,,,,NNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "purify"
-    ],
-    "madeUp": false,
-    "source": "es-419_glt_tit_book 1:15, tW purify, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-es-419-tit-2-5-purify-j8nj",

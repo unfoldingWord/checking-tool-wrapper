@@ -836,64 +836,6 @@
     "source": "en_ult_luk_book 23:14, tW accuse, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-luk-16-18-adultery-ckqp-2",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "adultery",
-    "verse": "Everyone divorcing his wife and marrying another commits adultery, and the one marrying one that has been divorced from a husband commits adultery.\n\n\n\\ts\\*\n\\p",
-    "glPhrase": "нарушает супружескую верность",
-    "occurrence": 2,
-    "history": {
-      "нарушает супружескую верность": {
-        "commits adultery": 1
-      }
-    },
-    "expected": [
-      "commits:2 adultery:2"
-    ],
-    "selections": [
-      {
-        "text": "commits",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "adultery",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 16,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "adultery",
-      "checkId": "ckqp",
-      "quote": "μοιχεύει",
-      "quoteString": "μοιχεύει",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "μοιχεύει",
-        "occurrence": 2,
-        "lemma": "μοιχεύω",
-        "strong": "G34310",
-        "morph": "Gr,V,IPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "adultery"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 16:18, tW adultery, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-luk-18-11-adultery-dteb",
     "targetLang": "en",
     "glLang": "ru",
@@ -2027,9 +1969,6 @@
       },
       "были изумлены": {
         "were astonished": 1
-      },
-      "изумлялись": {
-        "they were amazed": 1
       }
     },
     "expected": [
@@ -4104,9 +4043,6 @@
       },
       "мазала": {
         "anointing them": 1
-      },
-      "ты помазал": {
-        "you did anoint": 1
       }
     },
     "expected": [
@@ -6091,9 +6027,6 @@
       },
       "омыться": {
         "to be baptized": 2
-      },
-      "омываю": {
-        "baptize": 1
       }
     },
     "expected": [
@@ -6455,9 +6388,6 @@
       },
       "крестившись": {
         "having been baptized": 2
-      },
-      "крещением": {
-        "a baptism": 1
       }
     },
     "expected": [
@@ -11061,7 +10991,7 @@
     "occurrence": 2,
     "history": {
       "дни": {
-        "days": 9,
+        "days": 8,
         "the days": 1
       },
       "дня": {
@@ -12381,8 +12311,7 @@
     "glPhrase": "часа",
     "history": {
       "часа": {
-        "hour": 1,
-        "the hour": 1
+        "hour": 1
       }
     },
     "expected": [
@@ -13682,63 +13611,6 @@
     "source": "en_ult_luk_book 23:39, tW blasphemy, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-luk-1-42-bless-m2tf",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "bless",
-    "verse": "And she exclaimed in a loud voice and said, “Blessed are you among women, and blessed is the fruit of your womb.",
-    "glPhrase": "благословен",
-    "history": {
-      "благословенна": {
-        "blessed are": 1
-      }
-    },
-    "expected": [
-      "Blessed is"
-    ],
-    "selections": [
-      {
-        "text": "Blessed",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "is",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 1,
-        "verse": 42
-      },
-      "tool": "translationWords",
-      "groupId": "bless",
-      "checkId": "m2tf",
-      "quote": "εὐλογημένος",
-      "quoteString": "εὐλογημένος",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "εὐλογημένος",
-        "occurrence": 1,
-        "lemma": "εὐλογέω",
-        "strong": "G21270",
-        "morph": "Gr,V,PEP,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "bless"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 1:42, tW bless, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-luk-1-45-bless-jnpt",
     "targetLang": "en",
     "glLang": "ru",
@@ -14308,7 +14180,7 @@
         "blessed": 2
       },
       "счастливы": {
-        "blessed are": 2
+        "blessed are": 1
       }
     },
     "expected": [
@@ -15984,8 +15856,7 @@
     "occurrence": 2,
     "history": {
       "крови": {
-        "of blood": 1,
-        "the blood": 1
+        "of blood": 1
       },
       "кровь": {
         "blood": 1
@@ -16313,58 +16184,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_luk_book 24:3, tW body, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-en-luk-8-29-bond-j7ck",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "bond",
-    "verse": "For he had commanded the unclean spirit to come out from the man. For many times it had seized him, and he was bound with chains and shackles {and} kept under guard, and breaking his bonds, he would be driven by the demon into the wilderness.\n\n\n\\ts\\*",
-    "glPhrase": "узы",
-    "history": {
-      "он был связан": {
-        "he was bound": 1
-      }
-    },
-    "expected": [
-      "bonds"
-    ],
-    "selections": [
-      {
-        "text": "bonds",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 8,
-        "verse": 29
-      },
-      "tool": "translationWords",
-      "groupId": "bond",
-      "checkId": "j7ck",
-      "quote": "δεσμὰ",
-      "quoteString": "δεσμὰ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "δεσμὰ",
-        "occurrence": 1,
-        "lemma": "δεσμός",
-        "strong": "G11990",
-        "morph": "Gr,N,,,,,ANP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "bond"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 8:29, tW bond, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-en-luk-10-34-bond-hgfy",
@@ -18012,9 +17831,6 @@
     "history": {
       "отягощены": {
         "weighted": 1
-      },
-      "вы обременяете": {
-        "you burden": 1
       }
     },
     "expected": [
@@ -18072,12 +17888,6 @@
     "history": {
       "отягощены": {
         "weighted": 1
-      },
-      "вы обременяете": {
-        "you burden": 1
-      },
-      "бременами": {
-        "with burdens": 1
       }
     },
     "expected": [
@@ -18547,9 +18357,6 @@
       },
       "кесарю": {
         "to caesar": 1
-      },
-      "кесарево": {
-        "of caesar": 1
       }
     },
     "expected": [
@@ -19419,9 +19226,6 @@
       },
       "называется": {
         "is called": 1
-      },
-      "назвали": {
-        "was called": 1
       }
     },
     "expected": [
@@ -23767,9 +23571,6 @@
       },
       "отвергнут": {
         "reject": 1
-      },
-      "выну": {
-        "me take out": 1
       }
     },
     "expected": [
@@ -23830,12 +23631,6 @@
       },
       "отвергнут": {
         "reject": 1
-      },
-      "выну": {
-        "me take out": 1
-      },
-      "вынь": {
-        "take out": 1
       }
     },
     "expected": [
@@ -24403,7 +24198,7 @@
         "he is casting out": 1
       },
       "изгоняю": {
-        "cast out": 2
+        "cast out": 1
       }
     },
     "expected": [
@@ -28277,63 +28072,6 @@
     "source": "en_ult_luk_book 17:17, tW clean, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-luk-5-36-clothed-dz5e",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "clothed",
-    "verse": "Then he also spoke a parable to them. “No one, having torn a piece of cloth from a new garment, sews it onto an old garment. But if not, the new will tear, and the old will not match the piece that is from the new.\n\n\n\\ts\\*",
-    "glPhrase": "одежду",
-    "history": {
-      "одежды": {
-        "a garment": 1
-      }
-    },
-    "expected": [
-      "an garment:2"
-    ],
-    "selections": [
-      {
-        "text": "an",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "garment",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 5,
-        "verse": 36
-      },
-      "tool": "translationWords",
-      "groupId": "clothed",
-      "checkId": "dz5e",
-      "quote": "ἱμάτιον",
-      "quoteString": "ἱμάτιον",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἱμάτιον",
-        "occurrence": 1,
-        "lemma": "ἱμάτιον",
-        "strong": "G24400",
-        "morph": "Gr,N,,,,,ANS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "clothed"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 5:36, tW clothed, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-luk-7-25-clothed-pgsh",
     "targetLang": "en",
     "glLang": "ru",
@@ -28398,8 +28136,7 @@
     "glPhrase": "одетого",
     "history": {
       "одежды": {
-        "a garment": 1,
-        "clothes": 1
+        "a garment": 1
       },
       "одежду": {
         "an garment": 1
@@ -28531,9 +28268,6 @@
       },
       "одетого": {
         "dressed": 1
-      },
-      "одевался": {
-        "he had worn": 1
       }
     },
     "expected": [
@@ -29442,9 +29176,6 @@
       },
       "приказывает": {
         "he commands": 1
-      },
-      "приказал": {
-        "commanded": 1
       }
     },
     "expected": [
@@ -30590,73 +30321,6 @@
     "source": "en_ult_luk_book 1:36, tW conceive, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-luk-6-37-condemn-tq3r",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "condemn",
-    "verse": "And do not judge, and you will certainly not be judged. And do not condemn, and you will certainly not be condemned. Release, and you will be released.\n\n\n\\ts\\*",
-    "glPhrase": "будете осуждены вы",
-    "history": {
-      "осуждайте": {
-        "do condemn": 1
-      }
-    },
-    "expected": [
-      "you:2 will:2 be:2 condemned"
-    ],
-    "selections": [
-      {
-        "text": "you",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "will",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "be",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "condemned",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 6,
-        "verse": 37
-      },
-      "tool": "translationWords",
-      "groupId": "condemn",
-      "checkId": "tq3r",
-      "quote": "καταδικασθῆτε",
-      "quoteString": "καταδικασθῆτε",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καταδικασθῆτε",
-        "occurrence": 1,
-        "lemma": "καταδικάζω",
-        "strong": "G26130",
-        "morph": "Gr,V,SAP2,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "condemn"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 6:37, tW condemn, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-luk-11-31-condemn-k8ax",
     "targetLang": "en",
     "glLang": "ru",
@@ -31057,59 +30721,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_luk_book 15:30, tW cow, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-en-luk-23-21-crucify-f6zs-2",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "crucify",
-    "verse": "But they were shouting, saying, “Crucify, crucify him.”",
-    "glPhrase": "распни",
-    "occurrence": 2,
-    "history": {
-      "распни": {
-        "crucify": 1
-      }
-    },
-    "expected": [
-      "Crucify"
-    ],
-    "selections": [
-      {
-        "text": "Crucify",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 23,
-        "verse": 21
-      },
-      "tool": "translationWords",
-      "groupId": "crucify",
-      "checkId": "f6zs",
-      "quote": "σταύρου",
-      "quoteString": "σταύρου",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "σταύρου",
-        "occurrence": 2,
-        "lemma": "σταυρόω",
-        "strong": "G47170",
-        "morph": "Gr,V,MPA2,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "crucify"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 23:21, tW crucify, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-en-luk-23-23-crucify-tapw",
@@ -33225,7 +32836,7 @@
     "glPhrase": "Давида",
     "history": {
       "давида": {
-        "of david": 3,
+        "of david": 2,
         "david": 1
       }
     },
@@ -34572,9 +34183,6 @@
       },
       "мёртвых": {
         "the dead": 1
-      },
-      "мёртвым": {
-        "dead": 1
       }
     },
     "expected": [
@@ -35021,9 +34629,6 @@
       },
       "мёртв": {
         "dead": 2
-      },
-      "умер": {
-        "died": 1
       }
     },
     "expected": [
@@ -37693,9 +37298,6 @@
       },
       "демона": {
         "a demon": 1
-      },
-      "злых духов": {
-        "evil spirits": 1
       }
     },
     "expected": [
@@ -37956,9 +37558,6 @@
       },
       "демонов": {
         "demons": 2
-      },
-      "духу нечистому": {
-        "unclean spirit": 1
       }
     },
     "expected": [
@@ -38601,7 +38200,7 @@
         "a spirit of an unclean demon": 1
       },
       "демон": {
-        "demon": 2
+        "demon": 1
       },
       "нечистым духам": {
         "unclean spirits": 1
@@ -39096,7 +38695,7 @@
         "evil spirits": 1
       },
       "демона": {
-        "a demon": 2
+        "a demon": 1
       },
       "злых духов": {
         "evil spirits": 1
@@ -40609,64 +40208,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_luk_book 20:47, tW devour, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-en-luk-12-56-discernment-d6cp-2",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "discernment",
-    "verse": "Hypocrites! You know how to interpret the face of the sky and of the earth, but how do you not know how to interpret this time?\n\n\n\\ts\\*",
-    "glPhrase": "как проверить",
-    "occurrence": 2,
-    "history": {
-      "как проверить": {
-        "to interpret": 1
-      }
-    },
-    "expected": [
-      "to:2 interpret:2"
-    ],
-    "selections": [
-      {
-        "text": "to",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "interpret",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 12,
-        "verse": 56
-      },
-      "tool": "translationWords",
-      "groupId": "discernment",
-      "checkId": "d6cp",
-      "quote": "δοκιμάζειν",
-      "quoteString": "δοκιμάζειν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "δοκιμάζειν",
-        "occurrence": 2,
-        "lemma": "δοκιμάζω",
-        "strong": "G13810",
-        "morph": "Gr,V,NPA,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "discernment"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 12:56, tW discernment, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-en-luk-23-14-discernment-achh",
@@ -43469,9 +43010,6 @@
       },
       "злым": {
         "evil": 1
-      },
-      "злой": {
-        "evil man": 1
       }
     },
     "expected": [
@@ -44185,9 +43723,6 @@
       },
       "ты будешь поднят": {
         "you will be exalted": 1
-      },
-      "возвышающий": {
-        "exalting": 1
       }
     },
     "expected": [
@@ -44380,7 +43915,7 @@
         "you will be exalted": 1
       },
       "возвышающий": {
-        "exalting": 2
+        "exalting": 1
       },
       "будет возвышен": {
         "will be exalted": 1
@@ -44987,9 +44522,6 @@
     "history": {
       "верным": {
         "faithful": 1
-      },
-      "верный": {
-        "who is faithful": 1
       }
     },
     "expected": [
@@ -45808,9 +45340,6 @@
       },
       "отца": {
         "as our father": 1,
-        "father": 1
-      },
-      "отец": {
         "father": 1
       }
     },
@@ -47890,9 +47419,6 @@
       },
       "они боялись": {
         "they were afraid": 1
-      },
-      "бояться": {
-        "to fear": 1
       }
     },
     "expected": [
@@ -47958,8 +47484,7 @@
       },
       "бойтесь": {
         "do be afraid": 1,
-        "you should be frightened": 1,
-        "fear": 1
+        "you should be frightened": 1
       },
       "страхом": {
         "with fear": 1,
@@ -47976,9 +47501,6 @@
       },
       "они боялись": {
         "they were afraid": 1
-      },
-      "бояться": {
-        "to fear": 1
       }
     },
     "expected": [
@@ -50491,8 +50013,7 @@
         "the forgiveness": 1
       },
       "прощаются": {
-        "are forgiven": 2,
-        "have been forgiven": 1
+        "are forgiven": 2
       },
       "прощать": {
         "to forgive": 2
@@ -50802,9 +50323,6 @@
       },
       "прощает": {
         "forgives": 1
-      },
-      "прости": {
-        "forgive": 1
       }
     },
     "expected": [
@@ -50981,9 +50499,6 @@
       },
       "прощаем": {
         "forgive": 1
-      },
-      "будет прощено": {
-        "it will be forgiven": 1
       }
     },
     "expected": [
@@ -51664,7 +51179,7 @@
     "occurrence": 2,
     "history": {
       "плод": {
-        "fruit": 3
+        "fruit": 2
       },
       "плоды": {
         "fruits": 1
@@ -53149,59 +52664,6 @@
     "source": "en_ult_luk_book 23:6, tW galilee, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-luk-1-50-generation-dkut-2",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "generation",
-    "verse": "and his mercy {is} unto generation and generation to the ones fearing him.\n\\q1",
-    "glPhrase": "поколения",
-    "occurrence": 2,
-    "history": {
-      "поколения": {
-        "generation": 1
-      }
-    },
-    "expected": [
-      "generation:2"
-    ],
-    "selections": [
-      {
-        "text": "generation",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 1,
-        "verse": 50
-      },
-      "tool": "translationWords",
-      "groupId": "generation",
-      "checkId": "dkut",
-      "quote": "γενεὰς",
-      "quoteString": "γενεὰς",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "γενεὰς",
-        "occurrence": 2,
-        "lemma": "γενεά",
-        "strong": "G10740",
-        "morph": "Gr,N,,,,,AFP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "generation"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 1:50, tW generation, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-luk-9-41-generation-x5aa",
     "targetLang": "en",
     "glLang": "ru",
@@ -53383,9 +52845,6 @@
     "history": {
       "язычников": {
         "to the gentiles": 1
-      },
-      "народы": {
-        "the nations": 1
       }
     },
     "expected": [
@@ -55217,9 +54676,6 @@
       "богу": {
         "to god": 1,
         "god": 1
-      },
-      "богом": {
-        "god": 1
       }
     },
     "expected": [
@@ -55286,10 +54742,6 @@
       "богу": {
         "to god": 1,
         "god": 1
-      },
-      "богом": {
-        "god": 1,
-        "the god": 1
       }
     },
     "expected": [
@@ -55525,9 +54977,6 @@
         "the lord god": 1
       },
       "отец": {
-        "father": 1
-      },
-      "отца": {
         "father": 1
       }
     },
@@ -56077,9 +55526,6 @@
       },
       "добро": {
         "good": 1
-      },
-      "вы делаете добро": {
-        "you do good": 1
       }
     },
     "expected": [
@@ -56395,9 +55841,6 @@
       },
       "хорошей": {
         "good": 1
-      },
-      "хорошего": {
-        "good": 1
       }
     },
     "expected": [
@@ -56556,9 +55999,6 @@
       },
       "хорошего": {
         "good": 1
-      },
-      "добрый": {
-        "good": 1
       }
     },
     "expected": [
@@ -56637,12 +56077,6 @@
         "good": 1
       },
       "хорошего": {
-        "good": 1
-      },
-      "добрый": {
-        "good": 1
-      },
-      "доброй": {
         "good": 1
       }
     },
@@ -56807,7 +56241,7 @@
         "do good to them": 1
       },
       "хорошей": {
-        "good": 2
+        "good": 1
       },
       "хорошего": {
         "good": 1
@@ -57619,9 +57053,6 @@
       },
       "хороша": {
         "is good": 1
-      },
-      "добрым": {
-        "good": 1
       }
     },
     "expected": [
@@ -57803,8 +57234,7 @@
       },
       "хорошо": {
         "well": 1,
-        "good": 1,
-        "well done": 1
+        "good": 1
       },
       "добро": {
         "good": 1
@@ -59426,9 +58856,6 @@
       },
       "будет он исцелять": {
         "he would heal": 1
-      },
-      "исцелиться": {
-        "to be healed": 1
       }
     },
     "expected": [
@@ -60587,9 +60014,6 @@
       },
       "исцеляя": {
         "healing": 1
-      },
-      "в лечении": {
-        "of healing": 1
       }
     },
     "expected": [
@@ -61016,8 +60440,7 @@
         "of healing": 1
       },
       "исцелил": {
-        "healed": 1,
-        "had healed": 1
+        "healed": 1
       },
       "исцеляйте": {
         "heal": 1
@@ -62781,9 +62204,6 @@
       },
       "небе": {
         "heaven": 1
-      },
-      "небом": {
-        "sky": 1
       }
     },
     "expected": [
@@ -63579,8 +62999,7 @@
         "herod": 1
       },
       "ирода": {
-        "herod s": 1,
-        "of herod": 1
+        "herod s": 1
       },
       "ирод": {
         "herod": 2
@@ -65600,8 +65019,7 @@
       "духом святым": {
         "with the holy spirit": 3,
         "holy spirit": 1,
-        "the holy spirit": 1,
-        "of the holy spirit": 1
+        "the holy spirit": 1
       },
       "святой дух": {
         "the holy spirit": 1
@@ -67448,7 +66866,7 @@
       },
       "дома": {
         "the house": 1,
-        "house": 2
+        "house": 1
       }
     },
     "expected": [
@@ -67574,7 +66992,7 @@
         "house": 1
       },
       "дом": {
-        "house": 9,
+        "house": 8,
         "a house": 2
       },
       "доме": {
@@ -68453,58 +67871,6 @@
     "source": "en_ult_luk_book 22:54, tW house, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-luk-14-11-humble-ehbm",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "humble",
-    "verse": "For everyone exalting himself will be humbled, and the one humbling himself will be exalted.”\n\n\n\\ts\\*\n\\p",
-    "glPhrase": "принижающий",
-    "history": {
-      "будет принижен": {
-        "will be humbled": 1
-      }
-    },
-    "expected": [
-      "humbling"
-    ],
-    "selections": [
-      {
-        "text": "humbling",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 14,
-        "verse": 11
-      },
-      "tool": "translationWords",
-      "groupId": "humble",
-      "checkId": "ehbm",
-      "quote": "ταπεινῶν",
-      "quoteString": "ταπεινῶν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ταπεινῶν",
-        "occurrence": 1,
-        "lemma": "ταπεινόω",
-        "strong": "G50130",
-        "morph": "Gr,V,PPA,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "humble"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 14:11, tW humble, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-luk-18-14-humble-xcc4",
     "targetLang": "en",
     "glLang": "ru",
@@ -68579,7 +67945,7 @@
     "glPhrase": "принижающий",
     "history": {
       "будет принижен": {
-        "will be humbled": 2
+        "will be humbled": 1
       },
       "принижающий": {
         "humbling": 1
@@ -70364,7 +69730,7 @@
     "glPhrase": "Иерусалим",
     "history": {
       "иерусалим": {
-        "jerusalem": 8
+        "jerusalem": 7
       },
       "иерусалиме": {
         "jerusalem": 3
@@ -73339,8 +72705,7 @@
         "john": 2
       },
       "иоанном": {
-        "john": 1,
-        "of john": 1
+        "john": 1
       },
       "иоанну": {
         "john": 1,
@@ -74248,7 +73613,7 @@
     "occurrence": 2,
     "history": {
       "ионы": {
-        "of jonah": 2
+        "of jonah": 1
       },
       "иона": {
         "jonah": 1
@@ -74463,63 +73828,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_luk_book 4:22, tW josephnt, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-en-luk-1-14-joy-uf3c",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "joy",
-    "verse": "And there will be joy and gladness to you, and many will rejoice at his birth.",
-    "glPhrase": "будут радоваться",
-    "history": {
-      "радость": {
-        "joy": 1
-      }
-    },
-    "expected": [
-      "will:2 rejoice"
-    ],
-    "selections": [
-      {
-        "text": "will",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "rejoice",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 1,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "joy",
-      "checkId": "uf3c",
-      "quote": "χαρήσονται",
-      "quoteString": "χαρήσονται",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "χαρήσονται",
-        "occurrence": 1,
-        "lemma": "χαίρω",
-        "strong": "G54630",
-        "morph": "Gr,V,IFP3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "joy"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 1:14, tW joy, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-en-luk-1-47-joy-bggp",
@@ -75012,8 +74320,7 @@
         "of joy": 1
       },
       "радуйтесь": {
-        "rejoice": 1,
-        "do rejoice": 1
+        "rejoice": 1
       },
       "радостью": {
         "joy": 2
@@ -76300,73 +75607,6 @@
     "source": "en_ult_luk_book 22:48, tW judasiscariot, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-luk-6-37-judge-u964",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "judge",
-    "verse": "And do not judge, and you will certainly not be judged. And do not condemn, and you will certainly not be condemned. Release, and you will be released.\n\n\n\\ts\\*",
-    "glPhrase": "будете судимы вы",
-    "history": {
-      "судите": {
-        "do judge": 1
-      }
-    },
-    "expected": [
-      "you will be judged"
-    ],
-    "selections": [
-      {
-        "text": "you",
-        "occurrence": 1,
-        "occurrences": 3
-      },
-      {
-        "text": "will",
-        "occurrence": 1,
-        "occurrences": 3
-      },
-      {
-        "text": "be",
-        "occurrence": 1,
-        "occurrences": 3
-      },
-      {
-        "text": "judged",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 6,
-        "verse": 37
-      },
-      "tool": "translationWords",
-      "groupId": "judge",
-      "checkId": "u964",
-      "quote": "κριθῆτε",
-      "quoteString": "κριθῆτε",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "κριθῆτε",
-        "occurrence": 1,
-        "lemma": "κρίνω",
-        "strong": "G29190",
-        "morph": "Gr,V,SAP2,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "judge"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 6:37, tW judge, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-luk-7-43-judge-y6n6",
     "targetLang": "en",
     "glLang": "ru",
@@ -77107,9 +76347,6 @@
       },
       "судьёй": {
         "a judge": 1
-      },
-      "судье": {
-        "judge": 1
       }
     },
     "expected": [
@@ -77695,9 +76932,6 @@
       },
       "цари": {
         "kings": 1
-      },
-      "царь": {
-        "king": 1
       }
     },
     "expected": [
@@ -78423,7 +77657,7 @@
         "kingdoms": 1
       },
       "царство": {
-        "kingdom": 3,
+        "kingdom": 2,
         "a kingdom": 1
       }
     },
@@ -80252,7 +79486,7 @@
         "kingdom of god": 1
       },
       "царство бога": {
-        "kingdom of god": 9
+        "kingdom of god": 8
       },
       "царстве бога": {
         "kingdom of god": 4
@@ -81837,9 +81071,6 @@
     "history": {
       "целовала": {
         "kissing": 1
-      },
-      "поцелуя": {
-        "a kiss": 1
       }
     },
     "expected": [
@@ -84799,9 +84030,6 @@
       },
       "узнают": {
         "will be known": 1
-      },
-      "поймите": {
-        "understand": 1
       }
     },
     "expected": [
@@ -85479,9 +84707,6 @@
       },
       "знавший": {
         "having known": 2
-      },
-      "вы знаете": {
-        "you know how": 1
       }
     },
     "expected": [
@@ -89199,9 +88424,6 @@
     "history": {
       "трудились": {
         "we worked": 1
-      },
-      "работников": {
-        "laborers": 1
       }
     },
     "expected": [
@@ -91752,9 +90974,6 @@
       },
       "ожил": {
         "lived": 1
-      },
-      "живых": {
-        "of the living": 1
       }
     },
     "expected": [
@@ -92254,9 +91473,6 @@
       },
       "освещено": {
         "illuminated": 1
-      },
-      "светло": {
-        "is illuminated": 1
       }
     },
     "expected": [
@@ -92312,10 +91528,6 @@
         "light": 3
       },
       "освещено": {
-        "illuminated": 1
-      },
-      "светло": {
-        "is illuminated": 1,
         "illuminated": 1
       }
     },
@@ -93750,7 +92962,7 @@
       "как": {
         "just as": 3,
         "as soon as": 1,
-        "as": 7,
+        "as": 6,
         "like": 1
       },
       "когда": {
@@ -94320,9 +93532,6 @@
       },
       "подобен": {
         "like": 3
-      },
-      "уподоблю": {
-        "will i compare": 1
       }
     },
     "expected": [
@@ -95994,9 +95203,6 @@
       },
       "так как": {
         "like": 1
-      },
-      "похоже": {
-        "like": 1
       }
     },
     "expected": [
@@ -97221,7 +96427,7 @@
         "in the same way": 1
       },
       "так же": {
-        "likewise": 3
+        "likewise": 2
       },
       "так как": {
         "like": 1
@@ -97590,9 +96796,6 @@
       },
       "точно так же": {
         "likewise": 1
-      },
-      "такой как": {
-        "like": 1
       }
     },
     "expected": [
@@ -98524,7 +97727,7 @@
         "just as": 8,
         "as soon as": 1,
         "as": 11,
-        "like": 9
+        "like": 8
       },
       "когда": {
         "when": 3,
@@ -100968,7 +100171,7 @@
     "occurrence": 2,
     "history": {
       "господа": {
-        "of the lord": 4,
+        "of the lord": 3,
         "the lord": 2,
         "lord": 1
       },
@@ -102438,7 +101641,7 @@
       },
       "господь": {
         "the lord": 5,
-        "lord": 3
+        "lord": 2
       },
       "господнего": {
         "lord s": 1
@@ -102845,7 +102048,7 @@
         "lord": 1
       },
       "наставник": {
-        "master": 2
+        "master": 1
       },
       "господин": {
         "lord": 4
@@ -104499,7 +103702,7 @@
       },
       "господь": {
         "the lord": 5,
-        "lord": 10
+        "lord": 9
       },
       "господнего": {
         "lord s": 1
@@ -105055,7 +104258,7 @@
         "lord": 1
       },
       "хозяин дома": {
-        "master of the house": 2
+        "master of the house": 1
       }
     },
     "expected": [
@@ -106206,7 +105409,7 @@
         "the lord": 2,
         "for the lord": 1,
         "of the lord": 1,
-        "lord": 2
+        "lord": 1
       },
       "господь": {
         "the lord": 5,
@@ -108190,8 +107393,7 @@
     "glPhrase": "любящих",
     "history": {
       "любите": {
-        "love": 1,
-        "you love": 1
+        "love": 1
       }
     },
     "expected": [
@@ -108244,11 +107446,7 @@
     "occurrence": 2,
     "history": {
       "любите": {
-        "love": 1,
-        "you love": 1
-      },
-      "любящих": {
-        "loving": 1
+        "love": 1
       }
     },
     "expected": [
@@ -108300,11 +107498,7 @@
     "glPhrase": "любят",
     "history": {
       "любите": {
-        "love": 1,
-        "you love": 1
-      },
-      "любящих": {
-        "loving": 2
+        "love": 1
       }
     },
     "expected": [
@@ -108630,9 +107824,6 @@
       },
       "полюбит": {
         "will love": 1
-      },
-      "полюбила": {
-        "she loved": 1
       }
     },
     "expected": [
@@ -109324,9 +108515,6 @@
       },
       "управлять домом": {
         "to manage": 1
-      },
-      "управляющий домом": {
-        "manager": 1
       }
     },
     "expected": [
@@ -109568,7 +108756,7 @@
     "occurrence": 2,
     "history": {
       "марфа": {
-        "martha": 2
+        "martha": 1
       }
     },
     "expected": [
@@ -110321,9 +109509,6 @@
       },
       "сострадательной": {
         "the mercy": 1
-      },
-      "милосердны": {
-        "merciful": 1
       }
     },
     "expected": [
@@ -111162,9 +110347,6 @@
         "were ministering": 1
       },
       "служащий": {
-        "serving": 1
-      },
-      "прислуживающий": {
         "serving": 1
       }
     },
@@ -112440,7 +111622,7 @@
         "named": 1
       },
       "имя": {
-        "name": 2
+        "name": 1
       }
     },
     "expected": [
@@ -113619,9 +112801,6 @@
     "history": {
       "народы": {
         "nations": 1
-      },
-      "народ": {
-        "nation": 1
       }
     },
     "expected": [
@@ -114645,9 +113824,6 @@
     "history": {
       "мира": {
         "of perfumed oil": 1
-      },
-      "маслом": {
-        "with oil": 1
       }
     },
     "expected": [
@@ -118885,8 +118061,7 @@
     "history": {
       "симона": {
         "of simon": 1,
-        "simon s": 1,
-        "simon": 1
+        "simon s": 1
       },
       "симон": {
         "simon": 1
@@ -119286,7 +118461,7 @@
         "simon": 1
       },
       "симон": {
-        "simon": 2
+        "simon": 1
       },
       "симон пётр": {
         "simon peter": 1
@@ -123126,7 +122301,7 @@
         "as he was praying": 1
       },
       "молился": {
-        "praying": 3,
+        "praying": 2,
         "was praying": 1
       },
       "молитвы": {
@@ -124892,63 +124067,6 @@
     "source": "en_ult_luk_book 23:25, tW prison, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-luk-9-25-profit-rsr3",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "profit",
-    "verse": "For what is a man profited, having gained the whole world, but destroying or losing himself?\n\n\n\\ts\\*",
-    "glPhrase": "обретя",
-    "history": {
-      "пользу получает": {
-        "is profited": 1
-      }
-    },
-    "expected": [
-      "having gained"
-    ],
-    "selections": [
-      {
-        "text": "having",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "gained",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 9,
-        "verse": 25
-      },
-      "tool": "translationWords",
-      "groupId": "profit",
-      "checkId": "rsr3",
-      "quote": "κερδήσας",
-      "quoteString": "κερδήσας",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "κερδήσας",
-        "occurrence": 1,
-        "lemma": "κερδαίνω",
-        "strong": "G27700",
-        "morph": "Gr,V,PAA,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "profit"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 9:25, tW profit, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-luk-19-15-profit-refz",
     "targetLang": "en",
     "glLang": "ru",
@@ -125492,8 +124610,7 @@
         "a prophetess": 1
       },
       "пророка": {
-        "prophet": 1,
-        "a prophet": 1
+        "prophet": 1
       },
       "пророк": {
         "prophet": 1,
@@ -127799,9 +126916,6 @@
       },
       "встал он": {
         "he got up": 1
-      },
-      "поднимись": {
-        "get up": 1
       }
     },
     "expected": [
@@ -129175,9 +128289,6 @@
       },
       "встать": {
         "to get up": 1
-      },
-      "он встанет": {
-        "he does get up": 1
       }
     },
     "expected": [
@@ -132613,9 +131724,6 @@
     "history": {
       "взял": {
         "took": 1
-      },
-      "получить": {
-        "to receive back": 1
       }
     },
     "expected": [
@@ -132963,9 +132071,6 @@
       },
       "приняв": {
         "he welcomed": 1
-      },
-      "примет": {
-        "welcomes": 1
       }
     },
     "expected": [
@@ -133034,12 +132139,6 @@
       },
       "приняв": {
         "he welcomed": 1
-      },
-      "примет": {
-        "welcomes": 1
-      },
-      "принимает": {
-        "welcomes": 1
       }
     },
     "expected": [
@@ -133108,15 +132207,6 @@
       },
       "приняв": {
         "he welcomed": 1
-      },
-      "примет": {
-        "welcomes": 1
-      },
-      "принимает": {
-        "welcomes": 1
-      },
-      "принял": {
-        "welcomes": 1
       }
     },
     "expected": [
@@ -135223,9 +134313,6 @@
       },
       "быть отверженным": {
         "to be rejected": 1
-      },
-      "отвергающий": {
-        "rejecting": 1
       }
     },
     "expected": [
@@ -135282,12 +134369,6 @@
       },
       "быть отверженным": {
         "to be rejected": 1
-      },
-      "отвергающий": {
-        "rejecting": 1
-      },
-      "отвергает": {
-        "rejects": 1
       }
     },
     "expected": [
@@ -135344,12 +134425,6 @@
       },
       "быть отверженным": {
         "to be rejected": 1
-      },
-      "отвергающий": {
-        "rejecting": 2
-      },
-      "отвергает": {
-        "rejects": 1
       }
     },
     "expected": [
@@ -135858,9 +134933,6 @@
       },
       "покаетесь": {
         "you do repent": 2
-      },
-      "кающемся": {
-        "repenting": 1
       }
     },
     "expected": [
@@ -140185,9 +139257,6 @@
       },
       "праведниках": {
         "righteous": 1
-      },
-      "неправедный": {
-        "who is unrighteous": 1
       }
     },
     "expected": [
@@ -143008,7 +142077,7 @@
         "salvation": 2
       },
       "спасти": {
-        "to save": 2
+        "to save": 1
       },
       "спасла": {
         "has saved": 1
@@ -143474,9 +142543,6 @@
       },
       "спастись": {
         "to be saved": 1
-      },
-      "он спасал": {
-        "he saved": 1
       }
     },
     "expected": [
@@ -144296,59 +143362,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_luk_book 23:10, tW scribe, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-en-luk-4-17-scroll-pej6-2",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "scroll",
-    "verse": "And the scroll of the prophet Isaiah was handed to him and, opening the scroll, he found the place where it was written,\n\n\n\\ts\\*\n\\q1",
-    "glPhrase": "свиток",
-    "occurrence": 2,
-    "history": {
-      "свиток": {
-        "the scroll": 1
-      }
-    },
-    "expected": [
-      "scroll:2"
-    ],
-    "selections": [
-      {
-        "text": "scroll",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 4,
-        "verse": 17
-      },
-      "tool": "translationWords",
-      "groupId": "scroll",
-      "checkId": "pej6",
-      "quote": "βιβλίον",
-      "quoteString": "βιβλίον",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "βιβλίον",
-        "occurrence": 2,
-        "lemma": "βιβλίον",
-        "strong": "G09750",
-        "morph": "Gr,N,,,,,ANS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "scroll"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 4:17, tW scroll, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-en-luk-4-20-scroll-d5f5",
@@ -147210,9 +146223,6 @@
       },
       "отослал": {
         "he has sent away": 1
-      },
-      "послал": {
-        "he has sent": 1
       }
     },
     "expected": [
@@ -149740,7 +148750,7 @@
         "sent": 1
       },
       "он послал": {
-        "he sent": 2
+        "he sent": 1
       }
     },
     "expected": [
@@ -149983,9 +148993,6 @@
       },
       "отослали": {
         "sent away": 1
-      },
-      "послав": {
-        "to send": 1
       }
     },
     "expected": [
@@ -151999,9 +151006,6 @@
       },
       "раба": {
         "servant": 1
-      },
-      "угощении": {
-        "service": 1
       }
     },
     "expected": [
@@ -152269,9 +151273,6 @@
       },
       "станет служить": {
         "and serve": 1
-      },
-      "слуг": {
-        "male servants": 1
       }
     },
     "expected": [
@@ -152962,9 +151963,6 @@
       },
       "служу": {
         "i am slaving": 1
-      },
-      "слуга": {
-        "servant": 1
       }
     },
     "expected": [
@@ -153031,7 +152029,7 @@
         "servant": 1
       },
       "служить": {
-        "to serve": 2
+        "to serve": 1
       },
       "служа": {
         "serving": 1
@@ -153072,9 +152070,6 @@
       },
       "служу": {
         "i am slaving": 1
-      },
-      "слуга": {
-        "servant": 1
       }
     },
     "expected": [
@@ -153617,9 +152612,6 @@
         "servant": 1
       },
       "рабы": {
-        "servants": 1
-      },
-      "рабов": {
         "servants": 1
       }
     },
@@ -154394,73 +153386,6 @@
     "source": "en_ult_luk_book 22:56, tW servant, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-luk-9-26-shame-u4w9",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "shame",
-    "verse": "For whoever is ashamed of me and my words, the Son of Man will be ashamed of this one when he comes in his own glory, and of the Father and of the holy angels.",
-    "glPhrase": "постыдится",
-    "history": {
-      "постыдится": {
-        "is ashamed of": 1
-      }
-    },
-    "expected": [
-      "will be ashamed:2 of:3"
-    ],
-    "selections": [
-      {
-        "text": "will",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "be",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "ashamed",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "of",
-        "occurrence": 3,
-        "occurrences": 5
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 9,
-        "verse": 26
-      },
-      "tool": "translationWords",
-      "groupId": "shame",
-      "checkId": "u4w9",
-      "quote": "ἐπαισχυνθήσεται",
-      "quoteString": "ἐπαισχυνθήσεται",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐπαισχυνθήσεται",
-        "occurrence": 1,
-        "lemma": "ἐπαισχύνομαι",
-        "strong": "G18700",
-        "morph": "Gr,V,IFP3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "shame"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 9:26, tW shame, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-luk-13-17-shame-vdd9",
     "targetLang": "en",
     "glLang": "ru",
@@ -155181,7 +154106,7 @@
         "a sign": 1
       },
       "знака": {
-        "a sign": 2
+        "a sign": 1
       }
     },
     "expected": [
@@ -155239,14 +154164,13 @@
     "occurrence": 3,
     "history": {
       "знак": {
-        "sign": 1,
-        "a sign": 1
+        "sign": 1
       },
       "знамения": {
         "a sign": 1
       },
       "знака": {
-        "a sign": 2
+        "a sign": 1
       }
     },
     "expected": [
@@ -156282,7 +155206,7 @@
         "sinners": 1
       },
       "грешники": {
-        "sinners": 3
+        "sinners": 2
       }
     },
     "expected": [
@@ -157983,59 +156907,6 @@
     "source": "en_ult_luk_book 22:46, tW sleep, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-luk-11-31-solomon-as49-2",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "solomon",
-    "verse": "The Queen of the South will stand up in the judgment with the men of this generation and condemn them, for she came from the ends of the earth to hear the wisdom of Solomon, and behold, greater than Solomon {is} here.\n\n\n\\ts\\*",
-    "glPhrase": "Соломона",
-    "occurrence": 2,
-    "history": {
-      "соломона": {
-        "of solomon": 1
-      }
-    },
-    "expected": [
-      "Solomon:2"
-    ],
-    "selections": [
-      {
-        "text": "Solomon",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 11,
-        "verse": 31
-      },
-      "tool": "translationWords",
-      "groupId": "solomon",
-      "checkId": "as49",
-      "quote": "Σολομῶνος",
-      "quoteString": "Σολομῶνος",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Σολομῶνος",
-        "occurrence": 2,
-        "lemma": "Σολομών",
-        "strong": "G46720",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "solomon"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 11:31, tW solomon, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-luk-12-27-solomon-kzyd",
     "targetLang": "en",
     "glLang": "ru",
@@ -158865,7 +157736,7 @@
     "history": {
       "сына": {
         "a son": 3,
-        "son": 2
+        "son": 1
       },
       "сыном": {
         "a son": 1,
@@ -159310,7 +158181,7 @@
       "сын": {
         "the son": 1,
         "a son": 2,
-        "son": 4
+        "son": 3
       },
       "сыновей": {
         "sons": 2
@@ -159460,9 +158331,6 @@
         "sons": 2
       },
       "сыновьями": {
-        "sons": 1
-      },
-      "сыновья": {
         "sons": 1
       }
     },
@@ -160658,9 +159526,6 @@
       },
       "сын бога": {
         "son of god": 2
-      },
-      "сын": {
-        "son": 1
       }
     },
     "expected": [
@@ -160726,12 +159591,6 @@
       },
       "сын бога": {
         "son of god": 2
-      },
-      "сын": {
-        "son": 1
-      },
-      "сына": {
-        "son": 1
       }
     },
     "expected": [
@@ -163413,9 +162272,6 @@
       },
       "может": {
         "being able": 1
-      },
-      "я могу": {
-        "i am strong": 1
       }
     },
     "expected": [
@@ -165020,9 +163876,6 @@
     "history": {
       "сборщики налогов": {
         "tax collectors": 1
-      },
-      "сборщика податей": {
-        "a tax collector": 1
       }
     },
     "expected": [
@@ -166128,9 +164981,6 @@
         "and was teaching": 1,
         "teaching": 1,
         "taught": 1
-      },
-      "научи": {
-        "teach": 1
       }
     },
     "expected": [
@@ -166744,9 +165594,6 @@
       },
       "когда учил": {
         "when was teaching": 1
-      },
-      "учишь": {
-        "teach": 1
       }
     },
     "expected": [
@@ -169533,122 +168380,6 @@
     "source": "en_ult_luk_book 24:48, tW testimony, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-luk-3-1-tetrarch-wmp8-2",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "tetrarch",
-    "verse": "And in the fifteenth year of the reign of Tiberius Caesar—Pontius Pilate governing Judea, and Herod being tetrarch of Galilee, and his brother Philip being tetrarch of the region of Ituraea and Trachonitis, and Lysanias being tetrarch of Abilene,",
-    "glPhrase": "четвертовластнике",
-    "occurrence": 2,
-    "history": {
-      "четвертовластнике": {
-        "being tetrarch": 1
-      }
-    },
-    "expected": [
-      "being:2 tetrarch:2"
-    ],
-    "selections": [
-      {
-        "text": "being",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "tetrarch",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 3,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "tetrarch",
-      "checkId": "wmp8",
-      "quote": "τετραρχοῦντος",
-      "quoteString": "τετραρχοῦντος",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "τετραρχοῦντος",
-        "occurrence": 2,
-        "lemma": "τετραρχέω",
-        "strong": "G50750",
-        "morph": "Gr,V,PPA,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "tetrarch"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 3:1, tW tetrarch, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-en-luk-3-1-tetrarch-zbf4-3",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "tetrarch",
-    "verse": "And in the fifteenth year of the reign of Tiberius Caesar—Pontius Pilate governing Judea, and Herod being tetrarch of Galilee, and his brother Philip being tetrarch of the region of Ituraea and Trachonitis, and Lysanias being tetrarch of Abilene,",
-    "glPhrase": "четвертовластнике",
-    "occurrence": 3,
-    "history": {
-      "четвертовластнике": {
-        "being tetrarch": 2
-      }
-    },
-    "expected": [
-      "being:3 tetrarch:3"
-    ],
-    "selections": [
-      {
-        "text": "being",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "tetrarch",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 3,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "tetrarch",
-      "checkId": "zbf4",
-      "quote": "τετραρχοῦντος",
-      "quoteString": "τετραρχοῦντος",
-      "occurrence": 3
-    },
-    "olWords": [
-      {
-        "word": "τετραρχοῦντος",
-        "occurrence": 3,
-        "lemma": "τετραρχέω",
-        "strong": "G50750",
-        "morph": "Gr,V,PPA,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "tetrarch"
-    ],
-    "madeUp": false,
-    "source": "en_ult_luk_book 3:1, tW tetrarch, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-luk-3-19-tetrarch-w6as",
     "targetLang": "en",
     "glLang": "ru",
@@ -170714,8 +169445,7 @@
     "history": {
       "время": {
         "time": 1,
-        "an opportune time": 1,
-        "a time": 1
+        "an opportune time": 1
       },
       "времени": {
         "of time": 1
@@ -174136,9 +172866,6 @@
       },
       "разуму": {
         "understanding": 1
-      },
-      "знать": {
-        "to know": 1
       }
     },
     "expected": [
@@ -174283,9 +173010,6 @@
       },
       "понимали": {
         "they may understand": 1
-      },
-      "не понимали": {
-        "did not understand": 1
       }
     },
     "expected": [
@@ -174487,8 +173211,7 @@
     "history": {
       "поняли": {
         "they perceived": 1,
-        "did understand": 1,
-        "understood": 1
+        "did understand": 1
       },
       "разуму": {
         "understanding": 1
@@ -176818,9 +175541,6 @@
     "history": {
       "вина": {
         "wine": 1
-      },
-      "вино": {
-        "wine": 1
       }
     },
     "expected": [
@@ -176873,12 +175593,6 @@
     "history": {
       "вина": {
         "wine": 1
-      },
-      "вино": {
-        "wine": 1
-      },
-      "бурдюки": {
-        "wineskins": 1
       }
     },
     "expected": [
@@ -176931,12 +175645,6 @@
     "history": {
       "вина": {
         "wine": 1
-      },
-      "вино": {
-        "wine": 2
-      },
-      "бурдюки": {
-        "wineskins": 1
       }
     },
     "expected": [
@@ -176989,12 +175697,6 @@
     "history": {
       "вина": {
         "wine": 1
-      },
-      "вино": {
-        "wine": 2
-      },
-      "бурдюки": {
-        "wineskins": 2
       }
     },
     "expected": [
@@ -177107,7 +175809,7 @@
         "wine": 1
       },
       "вино": {
-        "wine": 3
+        "wine": 2
       },
       "бурдюки": {
         "wineskins": 3
@@ -177630,7 +176332,7 @@
     "glPhrase": "Горе",
     "history": {
       "горе": {
-        "woe": 2
+        "woe": 1
       }
     },
     "expected": [
@@ -177798,7 +176500,7 @@
     "occurrence": 2,
     "history": {
       "горе": {
-        "woe": 4,
+        "woe": 3,
         "woe to you": 1
       }
     },
@@ -181213,9 +179915,6 @@
     "glPhrase": "заквасилось",
     "history": {
       "закваски": {
-        "yeast": 1
-      },
-      "на закваску": {
         "yeast": 1
       }
     },

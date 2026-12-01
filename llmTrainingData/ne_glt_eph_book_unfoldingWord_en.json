@@ -200,9 +200,6 @@
     "history": {
       "of calling": {
         "बोलाइको": 1
-      },
-      "you were called": {
-        "तिमीहरूलाई बोलावटको थियो": 1
       }
     },
     "expected": [
@@ -8386,8 +8383,7 @@
         "उहाँले गर्नुभएको जान्‍न": 1
       },
       "to know": {
-        "ताकि जान्‍न सकून्": 1,
-        "जान्‍न": 1
+        "ताकि जान्‍न सकून्": 1
       },
       "might be made known": {
         "बताउन": 1
@@ -8749,9 +8745,6 @@
       },
       "to make known": {
         "बताउन": 1
-      },
-      "may know": {
-        "भनी": 1
       }
     },
     "expected": [
@@ -9737,9 +9730,6 @@
       },
       "of the lord": {
         "प्रभुको": 1
-      },
-      "masters": {
-        "मालिकहरू": 1
       }
     },
     "expected": [
@@ -10180,7 +10170,7 @@
         "प्रेम उहाँ": 1
       },
       "love": {
-        "प्रेम": 3
+        "प्रेम": 2
       },
       "loved": {
         "प्रेम": 1
@@ -10300,9 +10290,6 @@
       },
       "loved": {
         "प्रेम": 2
-      },
-      "to love": {
-        "माया": 1
       }
     },
     "expected": [
@@ -10361,12 +10348,6 @@
       },
       "loved": {
         "प्रेम": 2
-      },
-      "to love": {
-        "माया": 1
-      },
-      "loving": {
-        "प्रेम": 1
       }
     },
     "expected": [
@@ -11003,8 +10984,7 @@
     "occurrence": 2,
     "history": {
       "peace": {
-        "शान्ति": 3,
-        "शान्तिको": 1
+        "शान्ति": 3
       }
     },
     "expected": [
@@ -11242,176 +11222,6 @@
     ],
     "madeUp": false,
     "source": "ne_glt_eph_book 6:23, tW peace, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-ne-eph-6-18-pray-nd2m",
-    "targetLang": "ne",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "pray",
-    "verse": "हरेक प्रार्थना र अनुरोधको साथ, आत्मामा सधैं प्रार्थना गर। र यस अन्तको लागि, सबै सन्तहरूको लागि सबै लगनशीलता र अनुरोधका साथ सतर्क रहो,",
-    "glPhrase": "request",
-    "history": {
-      "prayer": {
-        "प्रार्थना": 1
-      }
-    },
-    "expected": [
-      "अनुरोधको"
-    ],
-    "selections": [
-      {
-        "text": "अनुरोधको",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "eph",
-        "chapter": 6,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "pray",
-      "checkId": "nd2m",
-      "quote": "δεήσεως",
-      "quoteString": "δεήσεως",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "δεήσεως",
-        "occurrence": 1,
-        "lemma": "δέησις",
-        "strong": "G11620",
-        "morph": "Gr,N,,,,,GFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "pray"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_eph_book 6:18, tW pray, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-ne-eph-6-18-pray-vqcn",
-    "targetLang": "ne",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "pray",
-    "verse": "हरेक प्रार्थना र अनुरोधको साथ, आत्मामा सधैं प्रार्थना गर। र यस अन्तको लागि, सबै सन्तहरूको लागि सबै लगनशीलता र अनुरोधका साथ सतर्क रहो,",
-    "glPhrase": "pray",
-    "history": {
-      "prayer": {
-        "प्रार्थना": 1
-      },
-      "request": {
-        "अनुरोधको": 1
-      }
-    },
-    "expected": [
-      "प्रार्थना:2"
-    ],
-    "selections": [
-      {
-        "text": "प्रार्थना",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "eph",
-        "chapter": 6,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "pray",
-      "checkId": "vqcn",
-      "quote": "προσευχόμενοι",
-      "quoteString": "προσευχόμενοι",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "προσευχόμενοι",
-        "occurrence": 1,
-        "lemma": "προσεύχομαι",
-        "strong": "G43360",
-        "morph": "Gr,V,PPM,NMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "pray"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_eph_book 6:18, tW pray, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-ne-eph-6-18-pray-rgk9",
-    "targetLang": "ne",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "pray",
-    "verse": "हरेक प्रार्थना र अनुरोधको साथ, आत्मामा सधैं प्रार्थना गर। र यस अन्तको लागि, सबै सन्तहरूको लागि सबै लगनशीलता र अनुरोधका साथ सतर्क रहो,",
-    "glPhrase": "requests",
-    "history": {
-      "prayer": {
-        "प्रार्थना": 1
-      },
-      "request": {
-        "अनुरोधको": 1
-      },
-      "pray": {
-        "प्रार्थना": 1
-      }
-    },
-    "expected": [
-      "अनुरोधका रहो"
-    ],
-    "selections": [
-      {
-        "text": "अनुरोधका",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "रहो",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "eph",
-        "chapter": 6,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "pray",
-      "checkId": "rgk9",
-      "quote": "δεήσει",
-      "quoteString": "δεήσει",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "δεήσει",
-        "occurrence": 1,
-        "lemma": "δέησις",
-        "strong": "G11620",
-        "morph": "Gr,N,,,,,DFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "pray"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_eph_book 6:18, tW pray, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-ne-eph-2-12-promise-kpr4",
@@ -12780,74 +12590,6 @@
     ],
     "madeUp": false,
     "source": "ne_glt_eph_book 2:5, tW trespass, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-ne-eph-3-4-understand-m2qs",
-    "targetLang": "ne",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "understand",
-    "verse": "यस सम्बन्धमा, जब तिमी यसलाई पढ्छौ, तिमीले ख्रीष्टको रहस्यमा मेरो अन्तरदृष्टि बुझ्‍न सक्षम हुनेछौ,",
-    "glPhrase": "insight",
-    "history": {
-      "to understand": {
-        "बुझ्‍न": 1
-      }
-    },
-    "expected": [
-      "अन्तरदृष्टि"
-    ],
-    "selections": [
-      {
-        "text": "अन्तरदृष्टि",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "eph",
-        "chapter": 3,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "understand",
-      "checkId": "m2qs",
-      "quote": [
-        {
-          "word": "τὴν",
-          "occurrence": 1
-        },
-        {
-          "word": "σύνεσίν",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τὴν σύνεσίν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τὴν",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,AFS,"
-      },
-      {
-        "word": "σύνεσίν",
-        "occurrence": 1,
-        "lemma": "σύνεσις",
-        "strong": "G49070",
-        "morph": "Gr,N,,,,,AFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "understand"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_eph_book 3:4, tW understand, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-ne-eph-3-20-understand-nqj9",

@@ -122,7 +122,7 @@ describe('originalLanguageUtils', () => {
 });
 
 describe('olHistoryHelpers', () => {
-  const makeCase = (id, glPhrase, quoteWord, lemma, text) => ({
+  const makeCase = (id, glPhrase, quoteWord, lemma, text, verse = 1) => ({
     id,
     targetLang: 'es',
     glLang: 'en',
@@ -132,16 +132,16 @@ describe('olHistoryHelpers', () => {
     selections: [{ text, occurrence: 1 }],
     contextId: {
       reference: {
-        bookId: 'tit', chapter: 1, verse: 1,
+        bookId: 'tit', chapter: 1, verse,
       }, groupId: 'god', quote: quoteWord,
     },
     olWords: lemma ? [{ word: quoteWord, lemma }] : null,
   });
   const cases = [
-    makeCase('a', 'God', 'Θεοῦ', 'θεός', 'Dios'),
-    makeCase('b', 'of God', 'Θεοῦ', 'θεός', 'Dios'),
-    makeCase('c', 'God', 'Θεὸς', 'θεός', 'Dios'),
-    makeCase('d', 'divine', 'θεῖος', null, 'divino'),
+    makeCase('a', 'God', 'Θεοῦ', 'θεός', 'Dios', 1),
+    makeCase('b', 'of God', 'Θεοῦ', 'θεός', 'Dios', 2),
+    makeCase('c', 'God', 'Θεὸς', 'θεός', 'Dios', 3),
+    makeCase('d', 'divine', 'θεῖος', null, 'divino', 4),
   ];
 
   test('addOlWordsToCases puts olWords after contextId and keeps the rest', () => {
@@ -175,6 +175,17 @@ describe('olHistoryHelpers', () => {
     expect(histories.get('c').gl).toEqual({ 'god': { dios: 1 }, 'of god': { dios: 1 } });
     // a case without olWords adds nothing to the OL tallies, but its GL phrase still counts
     expect(histories.get('d').keys).toBeNull();
+  });
+
+  test('buildOlHistories leaves out the earlier cases of the same verse', () => {
+    const histories = buildOlHistories([
+      makeCase('x', 'God', 'Θεοῦ', 'θεός', 'Dios', 5),
+      makeCase('y', 'God', 'Θεὸς', 'θεός', 'Dios', 6),
+      makeCase('z', 'God', 'Θεὸς', 'θεός', 'Dios', 6), // the same verse as y
+    ]);
+
+    expect(histories.get('z').lemma).toEqual({ 'θεός': { dios: 1 } }); // x only, not y
+    expect(histories.get('z').gl).toEqual({ 'god': { dios: 1 } });
   });
 
   test('buildRunOlHistories keeps only the tallies under each case\'s own keys', () => {
@@ -232,14 +243,15 @@ describe('olHistoryHelpers', () => {
   });
 
   test('measureOlHistory counts the in-verse proxy', () => {
-    const inVerse = (id, glPhrase, lemma, text, verse) => ({ ...makeCase(id, glPhrase, 'Θεοῦ', lemma, text), verse });
+    // each case in its own verse (cases of the same verse give no history to each other)
+    const inVerse = (id, glPhrase, lemma, text, verse, verseNumber) => ({ ...makeCase(id, glPhrase, 'Θεοῦ', lemma, text, verseNumber), verse });
     const counts = measureOlHistory([
-      inVerse('a', 'God', 'θεός', 'Dios', 'Dios es'),
-      inVerse('b', 'God', 'θεός', 'Señor', 'el Señor'),
+      inVerse('a', 'God', 'θεός', 'Dios', 'Dios es', 1),
+      inVerse('b', 'God', 'θεός', 'Señor', 'el Señor', 2),
       // 'god' and 'θεός' each hold Dios and Señor once: a tie, so not right
-      inVerse('c', 'God', 'θεός', 'Dios', 'Dios y Señor'),
+      inVerse('c', 'God', 'θεός', 'Dios', 'Dios y Señor', 3),
       // only Dios is in this verse
-      inVerse('d', 'of God', 'θεός', 'Dios', 'de Dios'),
+      inVerse('d', 'of God', 'θεός', 'Dios', 'de Dios', 4),
     ]);
 
     expect(counts).toMatchObject({

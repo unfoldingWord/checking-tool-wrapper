@@ -1,57 +1,5 @@
 [
   {
-    "id": "train-or-eph-4-1-call-vk4n",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "call",
-    "verse": "ଅତଏବ ମୁଁ, ପ୍ରଭୁଙ୍କ ନିମନ୍ତେ ବନ୍ଦୀ, ତୁମ୍ଭେମାନେ ଯେଉଁ ଆହ୍ୱାନରେ ଆହୂତ ହୋଇଅଛ, ସେଥିର ଯୋଗ୍ୟ ଚାଲିବାକୁ ତୁମ୍ଭମାନଙ୍କୁ ଦୃଢ଼ରେ କହୁଅଛି,",
-    "glPhrase": "призваны",
-    "history": {
-      "призвания": {
-        "ଆହୂତ ହୋଇଅଛ": 1
-      }
-    },
-    "expected": [
-      "ଆହ୍ୱାନରେ"
-    ],
-    "selections": [
-      {
-        "text": "ଆହ୍ୱାନରେ",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "eph",
-        "chapter": 4,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "call",
-      "checkId": "vk4n",
-      "quote": "ἐκλήθητε",
-      "quoteString": "ἐκλήθητε",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐκλήθητε",
-        "occurrence": 1,
-        "lemma": "καλέω",
-        "strong": "G25640",
-        "morph": "Gr,V,IAP2,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "call"
-    ],
-    "madeUp": false,
-    "source": "or_glt_eph_book 4:1, tW call, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-or-eph-4-4-call-fstb",
     "targetLang": "or",
     "glLang": "ru",
@@ -110,58 +58,6 @@
     ],
     "madeUp": false,
     "source": "or_glt_eph_book 4:4, tW call, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-or-eph-1-1-christ-yyk4",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "christ",
-    "verse": "ପାଉଲ, ଈଶ୍ଵରଙ୍କ ଇଚ୍ଛାରେ ଖ୍ରୀଷ୍ଟ ଯୀଶୁଙ୍କ ଜଣେ ପ୍ରେରିତ, ସାଧୁମାନଙ୍କ ନିକଟକୁ ଯେଉଁମାନେ [ଏଫିସରେ]* ରୁହନ୍ତି ଓ ଖ୍ରୀଷ୍ଟ ଯୀଶୁଙ୍କଠାରେ ବିଶ୍ୱସ୍ତ ଅଟନ୍ତି।",
-    "glPhrase": "Христе",
-    "history": {
-      "христа": {
-        "ଖ୍ରୀଷ୍ଟ": 1
-      }
-    },
-    "expected": [
-      "ଖ୍ରୀଷ୍ଟ:2"
-    ],
-    "selections": [
-      {
-        "text": "ଖ୍ରୀଷ୍ଟ",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "eph",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "christ",
-      "checkId": "yyk4",
-      "quote": "Χριστῷ",
-      "quoteString": "Χριστῷ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "Χριστῷ",
-        "occurrence": 1,
-        "lemma": "χριστός",
-        "strong": "G55470",
-        "morph": "Gr,N,,,,,DMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "christ"
-    ],
-    "madeUp": false,
-    "source": "or_glt_eph_book 1:1, tW christ, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-or-eph-1-3-christ-vsh3",
@@ -3398,9 +3294,6 @@
     "history": {
       "головой": {
         "ମସ୍ତକରୂପେ": 1
-      },
-      "главой": {
-        "ମସ୍ତକ": 1
       }
     },
     "expected": [
@@ -7150,9 +7043,6 @@
       },
       "рассказывать": {
         "ଜଣାଇବାକୁ": 1
-      },
-      "знали": {
-        "ଜଣାଇବେ": 1
       }
     },
     "expected": [
@@ -7289,58 +7179,6 @@
     "source": "or_glt_eph_book 6:22, tW know, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-or-eph-5-8-light-nrte",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "light",
-    "verse": "କାରଣ ତୁମ୍ଭେମାନେ ପୂର୍ବେ ଅନ୍ଧକାର ଥିଲ, କିନ୍ତୁ ଏବେ ପ୍ରଭୁଙ୍କଠାରେ ଆଲୋକ ହୋଇଅଛ। ଆଲୋକର ସନ୍ତାନମାନଙ୍କ ପରି ଚାଲ,",
-    "glPhrase": "света",
-    "history": {
-      "свет": {
-        "ଆଲୋକ": 1
-      }
-    },
-    "expected": [
-      "ଆଲୋକର"
-    ],
-    "selections": [
-      {
-        "text": "ଆଲୋକର",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "eph",
-        "chapter": 5,
-        "verse": 8
-      },
-      "tool": "translationWords",
-      "groupId": "light",
-      "checkId": "nrte",
-      "quote": "φωτὸς",
-      "quoteString": "φωτὸς",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "φωτὸς",
-        "occurrence": 1,
-        "lemma": "φῶς",
-        "strong": "G54570",
-        "morph": "Gr,N,,,,,GNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "light"
-    ],
-    "madeUp": false,
-    "source": "or_glt_eph_book 5:8, tW light, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-or-eph-5-9-light-cf4z",
     "targetLang": "or",
     "glLang": "ru",
@@ -7463,8 +7301,7 @@
         "ଆଲୋକ": 1
       },
       "света": {
-        "ଆଲୋକର": 2,
-        "ଆଲୋକଙ୍କ": 1
+        "ଆଲୋକର": 2
       }
     },
     "expected": [
@@ -8617,7 +8454,7 @@
         "ଯେପରି ଯେପରି": 1
       },
       "как": {
-        "ପରି": 4,
+        "ପରି": 3,
         "ତାହା": 1,
         "ଯେଉଁ ରୂପେ": 1,
         "ଯେପରି": 7,
@@ -9344,63 +9181,6 @@
     "source": "or_glt_eph_book 6:24, tW lord, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-or-eph-2-4-love-p6rq",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "love",
-    "verse": "ମାତ୍ର ଈଶ୍ଵରଙ୍କ ପ୍ରଚୁର ଦୟା ସକାସୁ ସେ ଆମ୍ଭମାନଙ୍କୁ ତାହାଙ୍କର ଯେଉଁ ମହା ପ୍ରେମରେ ପ୍ରେମ କଲେ।",
-    "glPhrase": "полюбил",
-    "history": {
-      "любви": {
-        "ପ୍ରେମ କଲେ": 1
-      }
-    },
-    "expected": [
-      "ସେ ପ୍ରେମରେ"
-    ],
-    "selections": [
-      {
-        "text": "ସେ",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "ପ୍ରେମରେ",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "eph",
-        "chapter": 2,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "love",
-      "checkId": "p6rq",
-      "quote": "ἠγάπησεν",
-      "quoteString": "ἠγάπησεν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἠγάπησεν",
-        "occurrence": 1,
-        "lemma": "ἀγαπάω",
-        "strong": "G00250",
-        "morph": "Gr,V,IAA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "love"
-    ],
-    "madeUp": false,
-    "source": "or_glt_eph_book 2:4, tW love, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-or-eph-3-19-love-m79q",
     "targetLang": "or",
     "glLang": "ru",
@@ -9583,8 +9363,7 @@
     "history": {
       "любви": {
         "ପ୍ରେମ କଲେ": 1,
-        "ପ୍ରେମରେ": 1,
-        "ପ୍ରେମ": 1
+        "ପ୍ରେମରେ": 1
       },
       "полюбил": {
         "ସେ ପ୍ରେମରେ": 1
@@ -9718,9 +9497,6 @@
       },
       "любовь": {
         "ପ୍ରେମରେ": 1
-      },
-      "любите": {
-        "ପ୍ରେମ କଲେ": 1
       }
     },
     "expected": [
@@ -9856,9 +9632,6 @@
       },
       "любите": {
         "ପ୍ରେମ କଲେ": 1
-      },
-      "любить": {
-        "ନିଜ": 1
       }
     },
     "expected": [
@@ -9929,12 +9702,6 @@
       },
       "любите": {
         "ପ୍ରେମ କଲେ": 1
-      },
-      "любить": {
-        "ନିଜ": 1
-      },
-      "любящий": {
-        "ପ୍ରେମ କରିବା": 1
       }
     },
     "expected": [
@@ -10170,7 +9937,7 @@
     "occurrence": 2,
     "history": {
       "мир": {
-        "ଶାନ୍ତି": 3
+        "ଶାନ୍ତି": 2
       }
     },
     "expected": [
@@ -10368,113 +10135,6 @@
     ],
     "madeUp": false,
     "source": "or_glt_eph_book 1:14, tW praise, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-or-eph-6-18-pray-nd2m",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "pray",
-    "verse": "ସର୍ବ ପ୍ରକାର ପ୍ରାର୍ଥନା ଓ ନିବେଦନରେ, ଆତ୍ମାରେ ସବୁ ସମୟ ପ୍ରାର୍ଥନା କର। ପୁଣି ଏହି ଶେଷରେ, ସମସ୍ତ ସାଧୁଙ୍କ ନିମନ୍ତେ ସବୁ ଦୃଢ଼ତାରେ ଜାଗି ରହି ନିବେଦନ କର,",
-    "glPhrase": "прошения",
-    "history": {
-      "молитвы": {
-        "ସବୁ": 1
-      }
-    },
-    "expected": [
-      "ପ୍ରାର୍ଥନା"
-    ],
-    "selections": [
-      {
-        "text": "ପ୍ରାର୍ଥନା",
-        "occurrence": 1,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "eph",
-        "chapter": 6,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "pray",
-      "checkId": "nd2m",
-      "quote": "δεήσεως",
-      "quoteString": "δεήσεως",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "δεήσεως",
-        "occurrence": 1,
-        "lemma": "δέησις",
-        "strong": "G11620",
-        "morph": "Gr,N,,,,,GFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "pray"
-    ],
-    "madeUp": false,
-    "source": "or_glt_eph_book 6:18, tW pray, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-or-eph-6-18-pray-vqcn",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "pray",
-    "verse": "ସର୍ବ ପ୍ରକାର ପ୍ରାର୍ଥନା ଓ ନିବେଦନରେ, ଆତ୍ମାରେ ସବୁ ସମୟ ପ୍ରାର୍ଥନା କର। ପୁଣି ଏହି ଶେଷରେ, ସମସ୍ତ ସାଧୁଙ୍କ ନିମନ୍ତେ ସବୁ ଦୃଢ଼ତାରେ ଜାଗି ରହି ନିବେଦନ କର,",
-    "glPhrase": "молитесь",
-    "history": {
-      "молитвы": {
-        "ସବୁ": 1
-      },
-      "прошения": {
-        "ପ୍ରାର୍ଥନା": 1
-      }
-    },
-    "expected": [
-      "ନିବେଦନରେ"
-    ],
-    "selections": [
-      {
-        "text": "ନିବେଦନରେ",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "eph",
-        "chapter": 6,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "pray",
-      "checkId": "vqcn",
-      "quote": "προσευχόμενοι",
-      "quoteString": "προσευχόμενοι",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "προσευχόμενοι",
-        "occurrence": 1,
-        "lemma": "προσεύχομαι",
-        "strong": "G43360",
-        "morph": "Gr,V,PPM,NMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "pray"
-    ],
-    "madeUp": false,
-    "source": "or_glt_eph_book 6:18, tW pray, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-or-eph-3-5-prophet-ex9c",
@@ -10956,9 +10616,6 @@
       },
       "откровению": {
         "ପ୍ରତ୍ୟାଦେଶ": 1
-      },
-      "делается явным": {
-        "ପ୍ରକାଶିତ ହେଲା": 1
       }
     },
     "expected": [
@@ -11895,9 +11552,6 @@
     "history": {
       "понимании": {
         "ବୁଦ୍ଧି": 1
-      },
-      "понять": {
-        "ଜ୍ଞାନର ପରିଚୟ": 1
       }
     },
     "expected": [
@@ -12189,9 +11843,6 @@
       },
       "поступать": {
         "ଚାଲିବାକୁ": 1
-      },
-      "чтобы ходили": {
-        "ଚାଲନ୍ତି": 1
       }
     },
     "expected": [

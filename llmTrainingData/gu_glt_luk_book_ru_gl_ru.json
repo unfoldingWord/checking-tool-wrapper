@@ -623,69 +623,6 @@
     "source": "gu_glt_luk_book 23:10, tW accuse, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-gu-luk-16-18-adultery-ckqp-2",
-    "targetLang": "gu",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "adultery",
-    "verse": "દરેક જણ જે પોતાની પત્નીને છૂટાછેડા આપે છે અને બીજી સાથે પરણે છે તે વ્યભિચાર કરે છે, અને તેના પતિથી છૂટાછેડા પામેલી સાથે જે પરણે છે તે વ્યભિચાર કરે છે.",
-    "glPhrase": "нарушает супружескую верность",
-    "occurrence": 2,
-    "history": {
-      "нарушает супружескую верность": {
-        "વ્યભિચાર કરે છે": 1
-      }
-    },
-    "expected": [
-      "વ્યભિચાર:2 કરે:2 છે:5"
-    ],
-    "selections": [
-      {
-        "text": "વ્યભિચાર",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "કરે",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "છે",
-        "occurrence": 5,
-        "occurrences": 5
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 16,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "adultery",
-      "checkId": "ckqp",
-      "quote": "μοιχεύει",
-      "quoteString": "μοιχεύει",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "μοιχεύει",
-        "occurrence": 2,
-        "lemma": "μοιχεύω",
-        "strong": "G34310",
-        "morph": "Gr,V,IPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "adultery"
-    ],
-    "madeUp": false,
-    "source": "gu_glt_luk_book 16:18, tW adultery, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-gu-luk-18-11-adultery-dteb",
     "targetLang": "gu",
     "glLang": "ru",
@@ -1608,9 +1545,6 @@
       },
       "были изумлены": {
         "આશ્ચર્યચકિત થઈ ગયા": 1
-      },
-      "изумлялись": {
-        "તેઓ વિસ્મિત થયા": 1
       }
     },
     "expected": [
@@ -2692,9 +2626,6 @@
     "history": {
       "помазал": {
         "તેમણે અભિષેક કર્યો છે": 1
-      },
-      "ты помазал": {
-        "તેં અભિષેક કર્યો": 1
       }
     },
     "expected": [
@@ -3880,9 +3811,6 @@
       "омыться": {
         "બાપ્તિસ્મા પામવા સારું": 1,
         "બાપ્તિસ્મા પામવા સારુ": 1
-      },
-      "омываю": {
-        "બાપ્તિસ્મા કર્યું": 1
       }
     },
     "expected": [
@@ -4241,9 +4169,6 @@
       "крестившись": {
         "બાપ્તિસ્મા વડે": 1,
         "બાપ્તિસ્મા પામતા": 1
-      },
-      "крещением": {
-        "એક બાપ્તિસ્મા": 1
       }
     },
     "expected": [
@@ -7137,63 +7062,6 @@
     "source": "gu_glt_luk_book 23:39, tW blasphemy, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-gu-luk-1-42-bless-m2tf",
-    "targetLang": "gu",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "bless",
-    "verse": "અને તેણે મોટા અવાજમાં ઉદ્દગાર કાઢ્યો અને કહ્યું, \"સ્ત્રીઓ મધ્યે તું આશીર્વાદિત છે, અને તારા પેટનું ફળ આશીર્વાદિત છે",
-    "glPhrase": "благословен",
-    "history": {
-      "благословенна": {
-        "આશીર્વાદિત છે": 1
-      }
-    },
-    "expected": [
-      "આશીર્વાદિત:2 છે:2"
-    ],
-    "selections": [
-      {
-        "text": "આશીર્વાદિત",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "છે",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 1,
-        "verse": 42
-      },
-      "tool": "translationWords",
-      "groupId": "bless",
-      "checkId": "m2tf",
-      "quote": "εὐλογημένος",
-      "quoteString": "εὐλογημένος",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "εὐλογημένος",
-        "occurrence": 1,
-        "lemma": "εὐλογέω",
-        "strong": "G21270",
-        "morph": "Gr,V,PEP,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "bless"
-    ],
-    "madeUp": false,
-    "source": "gu_glt_luk_book 1:42, tW bless, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-gu-luk-1-45-bless-jnpt",
     "targetLang": "gu",
     "glLang": "ru",
@@ -7776,7 +7644,7 @@
         "આશીર્વાદ આપ્યો": 1
       },
       "счастливы": {
-        "આશીર્વાદિત છે": 2
+        "આશીર્વાદિત છે": 1
       }
     },
     "expected": [
@@ -9321,58 +9189,6 @@
     "source": "gu_glt_luk_book 24:53, tW bless, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-gu-luk-8-29-bond-j7ck",
-    "targetLang": "gu",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "bond",
-    "verse": "કેમ કે અશુદ્ધ આત્માને માણસમાંથી બહાર નીકળવાની તેમણે આજ્ઞા કરી હતી. કેમ કે ઘણી વખત તે તેને વળગ્યો હતો, અને તેને સાંકળોથી તથા બેડીઓથી બાંધવામાં આવતો હતો અને ચોકી હેઠળ રાખવામાં આવતો હતો, અને તેના બંધનો તોડી નાખતા, દુષ્ટાત્મા દ્વારા તેને જંગલમાં લઈ જવામાં આવતો હતો.",
-    "glPhrase": "узы",
-    "history": {
-      "он был связан": {
-        "તેને બાંધવામાં આવતો હતો": 1
-      }
-    },
-    "expected": [
-      "બંધનો"
-    ],
-    "selections": [
-      {
-        "text": "બંધનો",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 8,
-        "verse": 29
-      },
-      "tool": "translationWords",
-      "groupId": "bond",
-      "checkId": "j7ck",
-      "quote": "δεσμὰ",
-      "quoteString": "δεσμὰ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "δεσμὰ",
-        "occurrence": 1,
-        "lemma": "δεσμός",
-        "strong": "G11990",
-        "morph": "Gr,N,,,,,ANP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "bond"
-    ],
-    "madeUp": false,
-    "source": "gu_glt_luk_book 8:29, tW bond, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-gu-luk-10-34-bond-hgfy",
     "targetLang": "gu",
     "glLang": "ru",
@@ -10750,9 +10566,6 @@
     "history": {
       "отягощены": {
         "ઘેરાયેલા હતા": 1
-      },
-      "вы обременяете": {
-        "તમે કષ્ટો છો": 1
       }
     },
     "expected": [
@@ -11035,9 +10848,6 @@
       },
       "кесарю": {
         "કાઈસારને": 1
-      },
-      "кесарево": {
-        "કાઈસારની": 1
       }
     },
     "expected": [
@@ -14546,9 +14356,6 @@
       },
       "отвергнут": {
         "નામંજૂર કરે ત્યારે": 1
-      },
-      "вынь": {
-        "કાઢ": 1
       }
     },
     "expected": [
@@ -15070,8 +14877,7 @@
         "તે કાઢે છે": 1
       },
       "изгоняю": {
-        "કાઢું છું": 1,
-        "કાઢું છું તો": 1
+        "કાઢું છું": 1
       }
     },
     "expected": [
@@ -16826,9 +16632,6 @@
     "history": {
       "одежду": {
         "વસ્ત્ર": 1
-      },
-      "одевался": {
-        "તેણે પહેર્યા હતા": 1
       }
     },
     "expected": [
@@ -17449,9 +17252,6 @@
     "history": {
       "приказывает": {
         "હુકમ કરે છે": 1
-      },
-      "приказал": {
-        "ફરમાવ્યા": 1
       }
     },
     "expected": [
@@ -18290,68 +18090,6 @@
     ],
     "madeUp": false,
     "source": "gu_glt_luk_book 1:36, tW conceive, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-gu-luk-6-37-condemn-tq3r",
-    "targetLang": "gu",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "condemn",
-    "verse": "અને ન્યાય ન કરો, અને ચોક્કસપણે તમારો ન્યાય નહિ કરાશે. અને દોષિત ન ઠરાવો, અને ચોક્કસપણે તમે દોષિત નહિ ઠરાવાશો. માફ કરો અને તમને પણ માફ કરાશે.",
-    "glPhrase": "будете осуждены вы",
-    "history": {
-      "осуждайте": {
-        "દોષિત ઠરાવો": 1
-      }
-    },
-    "expected": [
-      "તમે દોષિત:2 ઠરાવાશો"
-    ],
-    "selections": [
-      {
-        "text": "તમે",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "દોષિત",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "ઠરાવાશો",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 6,
-        "verse": 37
-      },
-      "tool": "translationWords",
-      "groupId": "condemn",
-      "checkId": "tq3r",
-      "quote": "καταδικασθῆτε",
-      "quoteString": "καταδικασθῆτε",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καταδικασθῆτε",
-        "occurrence": 1,
-        "lemma": "καταδικάζω",
-        "strong": "G26130",
-        "morph": "Gr,V,SAP2,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "condemn"
-    ],
-    "madeUp": false,
-    "source": "gu_glt_luk_book 6:37, tW condemn, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-gu-luk-11-31-condemn-k8ax",
@@ -19903,7 +19641,7 @@
     "history": {
       "давида": {
         "દાઉદના": 2,
-        "દાઉદનું": 2
+        "દાઉદનું": 1
       }
     },
     "expected": [
@@ -21106,9 +20844,6 @@
       },
       "мёртв": {
         "મૂએલો": 2
-      },
-      "умер": {
-        "મરણ પામ્યો": 1
       }
     },
     "expected": [
@@ -24606,9 +24341,6 @@
     "history": {
       "поднял": {
         "તેમણે ઊંચા કર્યા છે": 1
-      },
-      "возвышающий": {
-        "ઊંચો કરે છે તેને": 1
       }
     },
     "expected": [
@@ -24905,58 +24637,6 @@
     ],
     "madeUp": false,
     "source": "gu_glt_luk_book 24:5, tW face, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-gu-luk-16-10-faithful-qjx3",
-    "targetLang": "gu",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "faithful",
-    "verse": "જે બહુ થોડામાં વિશ્વાસુ છે તે ઘણાંમાં પણ વિશ્વાસુ છે, અને જે બહુ થોડામાં અન્યાયી છે તે ઘણાંમાં પણ અન્યાયી છે.",
-    "glPhrase": "верен",
-    "history": {
-      "верный": {
-        "વિશ્વાસુ છે તે": 1
-      }
-    },
-    "expected": [
-      "વિશ્વાસુ:2"
-    ],
-    "selections": [
-      {
-        "text": "વિશ્વાસુ",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 16,
-        "verse": 10
-      },
-      "tool": "translationWords",
-      "groupId": "faithful",
-      "checkId": "qjx3",
-      "quote": "πιστός",
-      "quoteString": "πιστός",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "πιστός",
-        "occurrence": 1,
-        "lemma": "πιστός",
-        "strong": "G41030",
-        "morph": "Gr,NP,,,,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "faithful"
-    ],
-    "madeUp": false,
-    "source": "gu_glt_luk_book 16:10, tW faithful, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-gu-luk-16-11-faithful-tc5k",
@@ -25604,9 +25284,6 @@
       },
       "отца": {
         "અમારા પિતા": 1
-      },
-      "отец": {
-        "બાપની": 1
       }
     },
     "expected": [
@@ -25725,9 +25402,6 @@
       },
       "отец": {
         "બાપની": 1
-      },
-      "отцу": {
-        "પિતાને": 1
       }
     },
     "expected": [
@@ -27221,9 +26895,6 @@
       },
       "они боялись": {
         "તેઓ બીતા હતા": 1
-      },
-      "бояться": {
-        "ડરવું": 1
       }
     },
     "expected": [
@@ -28887,7 +28558,7 @@
         "માફી": 1
       },
       "прощаются": {
-        "માફ કરવામાં આવ્યા છે": 3
+        "માફ કરવામાં આવ્યા છે": 2
       },
       "прощать": {
         "માફ કરવા": 1,
@@ -29204,9 +28875,6 @@
       },
       "прощает": {
         "માફ કરે છે": 1
-      },
-      "прости": {
-        "માફ કરો": 1
       }
     },
     "expected": [
@@ -29547,7 +29215,7 @@
         "ફળો": 1
       },
       "плод": {
-        "ફળ": 2
+        "ફળ": 1
       }
     },
     "expected": [
@@ -30579,9 +30247,6 @@
     "history": {
       "язычников": {
         "વિદેશીઓ માટે": 1
-      },
-      "народы": {
-        "દેશો": 1
       }
     },
     "expected": [
@@ -31882,9 +31547,6 @@
       },
       "божье": {
         "ઈશ્વરની": 1
-      },
-      "богом": {
-        "ઈશ્વર": 1
       }
     },
     "expected": [
@@ -32479,9 +32141,6 @@
       },
       "добро": {
         "ભલું": 1
-      },
-      "вы делаете добро": {
-        "તમે સારું કરો": 1
       }
     },
     "expected": [
@@ -33474,8 +33133,7 @@
         "સારું કરવું": 1
       },
       "хорошо": {
-        "સારું": 2,
-        "શાબાશ": 1
+        "સારું": 2
       },
       "добро": {
         "ભલું": 1
@@ -34308,9 +33966,6 @@
       },
       "будет он исцелять": {
         "તે સાજો કરશે": 1
-      },
-      "исцелиться": {
-        "સાજાં થવા": 1
       }
     },
     "expected": [
@@ -35337,9 +34992,6 @@
       },
       "исцеляя": {
         "સાજાપણું આપતા": 1
-      },
-      "в лечении": {
-        "સાજા થવાની": 1
       }
     },
     "expected": [
@@ -35770,8 +35422,7 @@
         "તેઓ સાજાપણું આપતા હતા": 1
       },
       "исцелил": {
-        "સાજો કર્યો": 1,
-        "સાજાપણું આપ્યું હતું": 1
+        "સાજો કર્યો": 1
       },
       "исцеляйте": {
         "સાજાં કરો": 1
@@ -37066,7 +36717,7 @@
         "હેરોદ": 1
       },
       "ирода": {
-        "હેરોદના": 2
+        "હેરોદના": 1
       },
       "ирод": {
         "હેરોદ": 2
@@ -38156,7 +37807,7 @@
         "વંશ": 1
       },
       "дом": {
-        "ઘર": 3
+        "ઘર": 2
       }
     },
     "expected": [
@@ -39091,8 +38742,7 @@
         "યરૂશાલેમમાં": 1
       },
       "иерусалим": {
-        "યરૂશાલેમ ભણી": 1,
-        "યરૂશાલેમ": 1
+        "યરૂશાલેમ ભણી": 1
       }
     },
     "expected": [
@@ -41274,9 +40924,6 @@
       },
       "иоанн креститель": {
         "યોહાન બાપ્તિસ્તે": 1
-      },
-      "иоанном": {
-        "યોહાનના": 1
       }
     },
     "expected": [
@@ -42151,58 +41798,6 @@
     "source": "gu_glt_luk_book 3:23, tW josephnt, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-gu-luk-1-14-joy-uf3c",
-    "targetLang": "gu",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "joy",
-    "verse": "અને તને આનંદ તથા ખુશી થશે, અને તેના જન્મથી ઘણાં લોકો હરખાશે.",
-    "glPhrase": "будут радоваться",
-    "history": {
-      "радость": {
-        "આનંદ": 1
-      }
-    },
-    "expected": [
-      "હરખાશે"
-    ],
-    "selections": [
-      {
-        "text": "હરખાશે",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 1,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "joy",
-      "checkId": "uf3c",
-      "quote": "χαρήσονται",
-      "quoteString": "χαρήσονται",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "χαρήσονται",
-        "occurrence": 1,
-        "lemma": "χαίρω",
-        "strong": "G54630",
-        "morph": "Gr,V,IFP3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "joy"
-    ],
-    "madeUp": false,
-    "source": "gu_glt_luk_book 1:14, tW joy, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-gu-luk-1-47-joy-bggp",
     "targetLang": "gu",
     "glLang": "ru",
@@ -42558,8 +42153,7 @@
         "આનંદની": 1
       },
       "радуйтесь": {
-        "આનંદ કરો": 1,
-        "હરખાશો": 1
+        "આનંદ કરો": 1
       }
     },
     "expected": [
@@ -43613,68 +43207,6 @@
     "source": "gu_glt_luk_book 22:48, tW judasiscariot, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-gu-luk-6-37-judge-u964",
-    "targetLang": "gu",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "judge",
-    "verse": "અને ન્યાય ન કરો, અને ચોક્કસપણે તમારો ન્યાય નહિ કરાશે. અને દોષિત ન ઠરાવો, અને ચોક્કસપણે તમે દોષિત નહિ ઠરાવાશો. માફ કરો અને તમને પણ માફ કરાશે.",
-    "glPhrase": "будете судимы вы",
-    "history": {
-      "судите": {
-        "ન્યાય કરો": 1
-      }
-    },
-    "expected": [
-      "તમારો ન્યાય:2 કરાશે"
-    ],
-    "selections": [
-      {
-        "text": "તમારો",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "ન્યાય",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "કરાશે",
-        "occurrence": 1,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 6,
-        "verse": 37
-      },
-      "tool": "translationWords",
-      "groupId": "judge",
-      "checkId": "u964",
-      "quote": "κριθῆτε",
-      "quoteString": "κριθῆτε",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "κριθῆτε",
-        "occurrence": 1,
-        "lemma": "κρίνω",
-        "strong": "G29190",
-        "morph": "Gr,V,SAP2,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "judge"
-    ],
-    "madeUp": false,
-    "source": "gu_glt_luk_book 6:37, tW judge, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-gu-luk-7-43-judge-y6n6",
     "targetLang": "gu",
     "glLang": "ru",
@@ -44351,9 +43883,6 @@
       },
       "цари": {
         "રાજાઓએ": 1
-      },
-      "царь": {
-        "રાજા": 1
       }
     },
     "expected": [
@@ -44640,7 +44169,7 @@
     "glPhrase": "царство",
     "history": {
       "царство": {
-        "રાજ્ય": 3
+        "રાજ્ય": 2
       }
     },
     "expected": [
@@ -44745,9 +44274,6 @@
     "history": {
       "целовала": {
         "ચુંબન કરી": 1
-      },
-      "поцелуя": {
-        "ચુંબન": 1
       }
     },
     "expected": [
@@ -47029,9 +46555,6 @@
       },
       "узнают": {
         "જાણવામાં આવે": 1
-      },
-      "поймите": {
-        "સમજો": 1
       }
     },
     "expected": [
@@ -51012,9 +50535,6 @@
     "history": {
       "свет": {
         "પ્રકાશ": 1
-      },
-      "светло": {
-        "પ્રકાશિત છે": 1
       }
     },
     "expected": [
@@ -54500,7 +54020,7 @@
       },
       "так же": {
         "એ પ્રમાણે": 1,
-        "તેવી જ રીતે": 2
+        "તેવી જ રીતે": 1
       },
       "так как": {
         "જેમ": 1
@@ -54854,9 +54374,6 @@
       },
       "точно так же": {
         "તેવી જ રીતે": 1
-      },
-      "такой как": {
-        "જેવો": 1
       }
     },
     "expected": [
@@ -55498,7 +55015,7 @@
         "જેમ": 9,
         "તરીકે": 2,
         "પ્રમાણે": 1,
-        "જેવો": 4,
+        "જેવો": 3,
         "જેવા": 2,
         "જેમ તેમ": 1,
         "તો જેમ": 1,
@@ -57313,7 +56830,7 @@
     "occurrence": 2,
     "history": {
       "господа": {
-        "પ્રભુનો": 3,
+        "પ્રભુનો": 2,
         "પ્રભુની": 2,
         "પ્રભુ": 1
       },
@@ -58584,7 +58101,7 @@
       },
       "господь": {
         "પ્રભુએ": 2,
-        "પ્રભુ": 2
+        "પ્રભુ": 1
       },
       "господнего": {
         "પ્રભુના": 1
@@ -58828,8 +58345,7 @@
         "પ્રભુ": 1
       },
       "наставник": {
-        "ગુરુ": 1,
-        "ગુરુજી": 1
+        "ગુરુ": 1
       },
       "господин": {
         "પ્રભુ": 4
@@ -61616,8 +61132,7 @@
     "glPhrase": "любящих",
     "history": {
       "любите": {
-        "પ્રેમ કરો": 1,
-        "પ્રેમ કરે છે": 1
+        "પ્રેમ કરો": 1
       }
     },
     "expected": [
@@ -61680,11 +61195,7 @@
     "occurrence": 2,
     "history": {
       "любите": {
-        "પ્રેમ કરો": 1,
-        "પ્રેમ કરે છે": 1
-      },
-      "любящих": {
-        "જેઓ પ્રેમ કરો": 1
+        "પ્રેમ કરો": 1
       }
     },
     "expected": [
@@ -61746,12 +61257,7 @@
     "glPhrase": "любят",
     "history": {
       "любите": {
-        "પ્રેમ કરો": 1,
-        "પ્રેમ કરે છે": 1
-      },
-      "любящих": {
-        "જેઓ પ્રેમ કરો": 1,
-        "જેઓ પ્રેમ કરે": 1
+        "પ્રેમ કરો": 1
       }
     },
     "expected": [
@@ -62111,9 +61617,6 @@
       },
       "полюбит": {
         "પ્રીતિ રાખશે": 1
-      },
-      "полюбила": {
-        "તેણે પ્રેમ કર્યો": 1
       }
     },
     "expected": [
@@ -62679,7 +62182,7 @@
     "occurrence": 2,
     "history": {
       "марфа": {
-        "માર્થા": 2
+        "માર્થા": 1
       }
     },
     "expected": [
@@ -63264,9 +62767,6 @@
     "history": {
       "милость": {
         "દયા": 1
-      },
-      "милосердны": {
-        "દયાળુ": 1
       }
     },
     "expected": [
@@ -63551,9 +63051,6 @@
     "occurrence": 2,
     "history": {
       "служащий": {
-        "સેવા કરે છે": 1
-      },
-      "прислуживающий": {
         "સેવા કરે છે": 1
       }
     },
@@ -65056,59 +64553,6 @@
     "source": "gu_glt_luk_book 24:18, tW name, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-gu-luk-21-10-nation-gtd4-2",
-    "targetLang": "gu",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "nation",
-    "verse": "પછી તેમણે તેઓને કહ્યું, \"દેશ દેશની વિરુદ્ધ ઉઠશે, અને રાજ્ય રાજ્યની વિરુદ્ધ.",
-    "glPhrase": "народ",
-    "occurrence": 2,
-    "history": {
-      "народ": {
-        "દેશ": 1
-      }
-    },
-    "expected": [
-      "દેશની"
-    ],
-    "selections": [
-      {
-        "text": "દેશની",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 21,
-        "verse": 10
-      },
-      "tool": "translationWords",
-      "groupId": "nation",
-      "checkId": "gtd4",
-      "quote": "ἔθνος",
-      "quoteString": "ἔθνος",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἔθνος",
-        "occurrence": 2,
-        "lemma": "ἔθνος",
-        "strong": "G14840",
-        "morph": "Gr,N,,,,,ANS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "nation"
-    ],
-    "madeUp": false,
-    "source": "gu_glt_luk_book 21:10, tW nation, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-gu-luk-21-25-nation-hfep",
     "targetLang": "gu",
     "glLang": "ru",
@@ -65562,9 +65006,6 @@
     "history": {
       "миром": {
         "અત્તરથી": 1
-      },
-      "маслом": {
-        "તેલ વડે": 1
       }
     },
     "expected": [
@@ -67203,8 +66644,7 @@
     "history": {
       "симона": {
         "સિમોનના": 1,
-        "સિમોનની": 1,
-        "સિમોન": 1
+        "સિમોનની": 1
       },
       "симон": {
         "સિમોને": 1
@@ -67604,8 +67044,7 @@
         "સિમોન": 1
       },
       "симон": {
-        "સિમોને": 1,
-        "સિમોન": 1
+        "સિમોને": 1
       },
       "симон пётр": {
         "સિમોન પિતરે": 1
@@ -70212,9 +69651,6 @@
       },
       "молитвы": {
         "પ્રાર્થનાઓ": 1
-      },
-      "помолиться": {
-        "પ્રાર્થના કરવા": 1
       }
     },
     "expected": [
@@ -70597,7 +70033,7 @@
       },
       "молился": {
         "પ્રાર્થના કરતા": 1,
-        "પ્રાર્થના કરતાં": 2
+        "પ્રાર્થના કરતાં": 1
       },
       "молитвы": {
         "પ્રાર્થનાઓ": 1
@@ -72010,58 +71446,6 @@
     ],
     "madeUp": false,
     "source": "gu_glt_luk_book 24:47, tW preach, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-gu-luk-9-25-profit-rsr3",
-    "targetLang": "gu",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "profit",
-    "verse": "કેમ કે માણસને શો લાભ થાય છે, આખું જગત મેળવે, પણ પોતાનો નાશ કરે કે ગુમાવે તો?",
-    "glPhrase": "обретя",
-    "history": {
-      "пользу получает": {
-        "લાભ થાય છે": 1
-      }
-    },
-    "expected": [
-      "મેળવે"
-    ],
-    "selections": [
-      {
-        "text": "મેળવે",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 9,
-        "verse": 25
-      },
-      "tool": "translationWords",
-      "groupId": "profit",
-      "checkId": "rsr3",
-      "quote": "κερδήσας",
-      "quoteString": "κερδήσας",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "κερδήσας",
-        "occurrence": 1,
-        "lemma": "κερδαίνω",
-        "strong": "G27700",
-        "morph": "Gr,V,PAA,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "profit"
-    ],
-    "madeUp": false,
-    "source": "gu_glt_luk_book 9:25, tW profit, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-gu-luk-19-15-profit-refz",
@@ -74007,9 +73391,6 @@
       },
       "встал он": {
         "તે ઊભો થયો": 1
-      },
-      "поднимись": {
-        "ઊભો થા": 1
       }
     },
     "expected": [
@@ -75244,9 +74625,6 @@
       },
       "встать": {
         "ઊભો થવા": 1
-      },
-      "он встанет": {
-        "ઊભો થાય": 1
       }
     },
     "expected": [
@@ -78589,9 +77967,6 @@
     "history": {
       "взял": {
         "લીધું": 1
-      },
-      "получить": {
-        "પાછું મેળવવાની": 1
       }
     },
     "expected": [
@@ -78965,9 +78340,6 @@
       },
       "приняв": {
         "તેમણે આવકાર્યા": 1
-      },
-      "примет": {
-        "અંગીકાર કરે છે": 1
       }
     },
     "expected": [
@@ -80764,9 +80136,6 @@
       },
       "быть отверженным": {
         "નાપસંદ થવું": 1
-      },
-      "отвергает": {
-        "નકાર કરે છે": 1
       }
     },
     "expected": [
@@ -84974,9 +84343,6 @@
       },
       "праведниках": {
         "ન્યાયીઓ": 1
-      },
-      "неправедный": {
-        "અન્યાયી છે તે": 1
       }
     },
     "expected": [
@@ -86294,8 +85660,7 @@
         "છુટકારો": 1
       },
       "спасти": {
-        "બચાવવો": 1,
-        "બચાવવા": 1
+        "બચાવવો": 1
       },
       "спасла": {
         "બચાવી છે": 1
@@ -90798,8 +90163,7 @@
         "મોકલ્યા": 1
       },
       "он послал": {
-        "તેમણે મોકલ્યા": 1,
-        "તેણે મોકલ્યો": 1
+        "તેમણે મોકલ્યા": 1
       }
     },
     "expected": [
@@ -91015,9 +90379,6 @@
       },
       "отослали": {
         "મોકલી દીધો": 1
-      },
-      "послав": {
-        "મોકલવાનું": 1
       }
     },
     "expected": [
@@ -93017,9 +92378,6 @@
       },
       "наёмных слуг": {
         "ભાડે મજૂરો": 1
-      },
-      "слуга": {
-        "ચાકર": 1
       }
     },
     "expected": [
@@ -93086,8 +92444,7 @@
         "સેવક": 1
       },
       "служить": {
-        "સેવા કરવી": 1,
-        "સેવા કરવા": 1
+        "સેવા કરવી": 1
       },
       "служа": {
         "સેવા કરતી હતી": 1
@@ -93106,9 +92463,6 @@
       },
       "наёмных слуг": {
         "ભાડે મજૂરો": 1
-      },
-      "слуга": {
-        "ચાકર": 1
       }
     },
     "expected": [
@@ -93555,9 +92909,6 @@
       },
       "рабы": {
         "ચાકરો": 1
-      },
-      "рабов": {
-        "ચાકરોને": 1
       }
     },
     "expected": [
@@ -94114,58 +93465,6 @@
     "source": "gu_glt_luk_book 22:56, tW servant, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-gu-luk-9-26-shame-u4w9",
-    "targetLang": "gu",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "shame",
-    "verse": "કેમ કે જે કોઈ મારે લીધે તથા મારાં વચનોને લીધે શરમાશે, તેને માટે માણસનો દીકરો જ્યારે તે પોતાના તથા બાપના તથા પવિત્ર દૂતોનાં મહિમામાં આવશે ત્યારે શરમાશે.",
-    "glPhrase": "постыдится",
-    "history": {
-      "постыдится": {
-        "શરમાશે માટે": 1
-      }
-    },
-    "expected": [
-      "શરમાશે:2"
-    ],
-    "selections": [
-      {
-        "text": "શરમાશે",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 9,
-        "verse": 26
-      },
-      "tool": "translationWords",
-      "groupId": "shame",
-      "checkId": "u4w9",
-      "quote": "ἐπαισχυνθήσεται",
-      "quoteString": "ἐπαισχυνθήσεται",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐπαισχυνθήσεται",
-        "occurrence": 1,
-        "lemma": "ἐπαισχύνομαι",
-        "strong": "G18700",
-        "morph": "Gr,V,IFP3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "shame"
-    ],
-    "madeUp": false,
-    "source": "gu_glt_luk_book 9:26, tW shame, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-gu-luk-13-17-shame-vdd9",
     "targetLang": "gu",
     "glLang": "ru",
@@ -94484,8 +93783,7 @@
     "occurrence": 2,
     "history": {
       "знака": {
-        "ચિહ્ન": 1,
-        "તે ચિહ્ન": 1
+        "ચિહ્ન": 1
       }
     },
     "expected": [
@@ -95146,9 +94444,6 @@
       },
       "грешников": {
         "પાપીઓને": 1
-      },
-      "грешники": {
-        "પાપીઓ": 1
       }
     },
     "expected": [
@@ -96840,8 +96135,7 @@
     "glPhrase": "сын",
     "history": {
       "сына": {
-        "દીકરો": 3,
-        "દીકરાની": 1
+        "દીકરો": 3
       },
       "сыном": {
         "દીકરાનો": 1,
@@ -98360,9 +97654,6 @@
       },
       "смог": {
         "સક્ષમ હતો": 1
-      },
-      "я могу": {
-        "હું સમર્થ": 1
       }
     },
     "expected": [
@@ -99501,9 +98792,6 @@
         "બોધ કરવાનું શરૂ કર્યું": 1,
         "અને બોધ કરી રહ્યા હતા": 1,
         "બોધ કર્યો": 1
-      },
-      "научи": {
-        "શીખવો": 1
       }
     },
     "expected": [
@@ -100056,9 +99344,6 @@
       },
       "когда учил": {
         "જ્યારે બોધ કરી રહ્યા હતા": 1
-      },
-      "учишь": {
-        "શીખવો છો": 1
       }
     },
     "expected": [
@@ -101513,122 +100798,6 @@
     ],
     "madeUp": false,
     "source": "gu_glt_luk_book 22:71, tW testimony, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-gu-luk-3-1-tetrarch-wmp8-2",
-    "targetLang": "gu",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "tetrarch",
-    "verse": "અને તિબેરિયસ કાઈસારના શાસનના પંદરમે વર્ષે- જ્યારે પોંતિયસ પિલાત યહૂદિયાનો અધિપતિ હતો, અને હેરોદ ગાલીલનો રાજ્યકર્તા હતો, અને તેનો ભાઈ ફિલિપ ઇતુરાઈ તથા ત્રાખોનિતી દેશનો રાજ્યકર્તા હતો તથા લુસાનિયસ આબીલેનેનો રાજ્યકર્તા હતો,",
-    "glPhrase": "четвертовластнике",
-    "occurrence": 2,
-    "history": {
-      "четвертовластнике": {
-        "રાજ્યકર્તા હતો": 1
-      }
-    },
-    "expected": [
-      "રાજ્યકર્તા:2 હતો:3"
-    ],
-    "selections": [
-      {
-        "text": "રાજ્યકર્તા",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "હતો",
-        "occurrence": 3,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 3,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "tetrarch",
-      "checkId": "wmp8",
-      "quote": "τετραρχοῦντος",
-      "quoteString": "τετραρχοῦντος",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "τετραρχοῦντος",
-        "occurrence": 2,
-        "lemma": "τετραρχέω",
-        "strong": "G50750",
-        "morph": "Gr,V,PPA,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "tetrarch"
-    ],
-    "madeUp": false,
-    "source": "gu_glt_luk_book 3:1, tW tetrarch, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-gu-luk-3-1-tetrarch-zbf4-3",
-    "targetLang": "gu",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "tetrarch",
-    "verse": "અને તિબેરિયસ કાઈસારના શાસનના પંદરમે વર્ષે- જ્યારે પોંતિયસ પિલાત યહૂદિયાનો અધિપતિ હતો, અને હેરોદ ગાલીલનો રાજ્યકર્તા હતો, અને તેનો ભાઈ ફિલિપ ઇતુરાઈ તથા ત્રાખોનિતી દેશનો રાજ્યકર્તા હતો તથા લુસાનિયસ આબીલેનેનો રાજ્યકર્તા હતો,",
-    "glPhrase": "четвертовластнике",
-    "occurrence": 3,
-    "history": {
-      "четвертовластнике": {
-        "રાજ્યકર્તા હતો": 2
-      }
-    },
-    "expected": [
-      "રાજ્યકર્તા:3 હતો:4"
-    ],
-    "selections": [
-      {
-        "text": "રાજ્યકર્તા",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "હતો",
-        "occurrence": 4,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 3,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "tetrarch",
-      "checkId": "zbf4",
-      "quote": "τετραρχοῦντος",
-      "quoteString": "τετραρχοῦντος",
-      "occurrence": 3
-    },
-    "olWords": [
-      {
-        "word": "τετραρχοῦντος",
-        "occurrence": 3,
-        "lemma": "τετραρχέω",
-        "strong": "G50750",
-        "morph": "Gr,V,PPA,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "tetrarch"
-    ],
-    "madeUp": false,
-    "source": "gu_glt_luk_book 3:1, tW tetrarch, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-gu-luk-9-7-tetrarch-fb5c",
@@ -103373,9 +102542,6 @@
       },
       "разуму": {
         "બુદ્ધિથી": 1
-      },
-      "знать": {
-        "જાણવાની": 1
       }
     },
     "expected": [
@@ -103515,9 +102681,6 @@
       },
       "понимали": {
         "તેઓ સમજી શકે": 1
-      },
-      "не понимали": {
-        "સમજ્યા નહિ": 1
       }
     },
     "expected": [
@@ -103719,8 +102882,7 @@
     "history": {
       "поняли": {
         "તેઓએ માન્યું": 1,
-        "તેઓ સમજ્યા": 1,
-        "સમજ્યા": 1
+        "તેઓ સમજ્યા": 1
       },
       "разуму": {
         "બુદ્ધિથી": 1
@@ -105171,7 +104333,7 @@
     "glPhrase": "Горе",
     "history": {
       "горе": {
-        "અફસોસ છે": 2
+        "અફસોસ છે": 1
       }
     },
     "expected": [
@@ -105338,8 +104500,7 @@
     "occurrence": 2,
     "history": {
       "горе": {
-        "અફસોસ છે": 4,
-        "હાય": 1
+        "અફસોસ છે": 4
       }
     },
     "expected": [

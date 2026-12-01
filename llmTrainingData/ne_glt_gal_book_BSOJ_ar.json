@@ -224,68 +224,6 @@
     "source": "ne_glt_gal_book 6:17, tW bear, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-ne-gal-2-16-believe-bbgf",
-    "targetLang": "ne",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "believe",
-    "verse": "तर जानेर कि येशू ख्रीष्टमा विश्वास बाहेक कोही मानिस पनि व्यवस्थाका कामहरूद्वारा धर्मी ठहरिँदैन, हामीले पनि ख्रीष्ट येशूमा विश्वास गर्‍यौं ताकि हामी ख्रीष्टमा विश्वासद्वारा धर्मी ठहरिन सकौं तर व्यवस्थाका कामहरूद्वारा होइन। किनकि व्यवस्थाका कामहरूद्वारा कुनै पनि शरीर धर्मी ठहरिनेछैन।",
-    "glPhrase": "آمَنَّا",
-    "history": {
-      "بِإِيمَانِ": {
-        "विश्वास": 1
-      }
-    },
-    "expected": [
-      "हामीले विश्वास:2 गर्‍यौं"
-    ],
-    "selections": [
-      {
-        "text": "हामीले",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "विश्वास",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "गर्‍यौं",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "gal",
-        "chapter": 2,
-        "verse": 16
-      },
-      "tool": "translationWords",
-      "groupId": "believe",
-      "checkId": "bbgf",
-      "quote": "ἐπιστεύσαμεν",
-      "quoteString": "ἐπιστεύσαμεν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐπιστεύσαμεν",
-        "occurrence": 1,
-        "lemma": "πιστεύω",
-        "strong": "G41000",
-        "morph": "Gr,V,IAA1,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "believe"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_gal_book 2:16, tW believe, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-ne-gal-3-2-believe-d3sk",
     "targetLang": "ne",
     "glLang": "ar",
@@ -755,8 +693,7 @@
     "history": {
       "ٱلْمَسِيحِ": {
         "ख्रीष्ट": 1,
-        "ख्रीष्टको": 2,
-        "ख्रीष्टमा": 1
+        "ख्रीष्टको": 2
       },
       "لِلْمَسِيحِ": {
         "ख्रीष्‍टको": 1
@@ -812,9 +749,8 @@
     "occurrence": 2,
     "history": {
       "ٱلْمَسِيحِ": {
-        "ख्रीष्ट": 2,
-        "ख्रीष्टको": 2,
-        "ख्रीष्टमा": 1
+        "ख्रीष्ट": 1,
+        "ख्रीष्टको": 2
       },
       "لِلْمَسِيحِ": {
         "ख्रीष्‍टको": 1
@@ -2225,9 +2161,6 @@
       },
       "مُخْتَتِنٍ": {
         "खतना गरिएका": 1
-      },
-      "ٱلْخِتَانُ": {
-        "खतना": 1
       }
     },
     "expected": [
@@ -2570,7 +2503,7 @@
         "खतना गरिएका": 1
       },
       "ٱلْخِتَانُ": {
-        "खतना": 2
+        "खतना": 1
       },
       "ٱلْغُرْلَةُ": {
         "बेखतना": 1
@@ -2969,9 +2902,6 @@
     "history": {
       "أَنَاثِيمَا": {
         "श्रापित": 2
-      },
-      "لَعْنَةً": {
-        "श्रापबाट": 1
       }
     },
     "expected": [
@@ -4637,118 +4567,6 @@
     "source": "ne_glt_gal_book 6:18, tW jesus, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-ne-gal-2-14-jew-kd8m",
-    "targetLang": "ne",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "jew",
-    "verse": "तर जब मैले तिनीहरू सुसमाचारको सत्यता अनुसार ठीकसँग हिँडिरहेका थिएनन् भन्ने देखे, तब मैले केफासलाई तिनीहरू सबैको अगाडि भनें, “यदि तपाईं यहूदी भएर यहूदीजस्तो होइन, अन्यजातिहरू जस्तै जीवन बिताउनुहुन्छ भने, कसरी तपाईं अन्यजातिहरूलाई यहूदीहरू जस्तै जीवन बिताउन बाध्य पार्नुहुन्छ ?",
-    "glPhrase": "يَهُودِيًّا",
-    "history": {
-      "يَهُودِيٌّ": {
-        "यहूदी": 1
-      }
-    },
-    "expected": [
-      "यहूदीजस्तो"
-    ],
-    "selections": [
-      {
-        "text": "यहूदीजस्तो",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "gal",
-        "chapter": 2,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "jew",
-      "checkId": "kd8m",
-      "quote": "Ἰουδαϊκῶς",
-      "quoteString": "Ἰουδαϊκῶς",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "Ἰουδαϊκῶς",
-        "occurrence": 1,
-        "lemma": "Ἰουδαϊκῶς",
-        "strong": "G24520",
-        "morph": "Gr,D,,,,,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "jew"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_gal_book 2:14, tW jew, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-ne-gal-2-14-jew-kdbt",
-    "targetLang": "ne",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "jew",
-    "verse": "तर जब मैले तिनीहरू सुसमाचारको सत्यता अनुसार ठीकसँग हिँडिरहेका थिएनन् भन्ने देखे, तब मैले केफासलाई तिनीहरू सबैको अगाडि भनें, “यदि तपाईं यहूदी भएर यहूदीजस्तो होइन, अन्यजातिहरू जस्तै जीवन बिताउनुहुन्छ भने, कसरी तपाईं अन्यजातिहरूलाई यहूदीहरू जस्तै जीवन बिताउन बाध्य पार्नुहुन्छ ?",
-    "glPhrase": "أَنْ يَتَهَوَّدُوا",
-    "history": {
-      "يَهُودِيٌّ": {
-        "यहूदी": 1
-      },
-      "يَهُودِيًّا": {
-        "यहूदीजस्तो": 1
-      }
-    },
-    "expected": [
-      "यहूदीहरू जस्तै:2"
-    ],
-    "selections": [
-      {
-        "text": "यहूदीहरू",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "जस्तै",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "gal",
-        "chapter": 2,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "jew",
-      "checkId": "kdbt",
-      "quote": "Ἰουδαΐζειν",
-      "quoteString": "Ἰουδαΐζειν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "Ἰουδαΐζειν",
-        "occurrence": 1,
-        "lemma": "Ἰουδαΐζω",
-        "strong": "G24500",
-        "morph": "Gr,V,NPA,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "jew"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_gal_book 2:14, tW jew, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-ne-gal-2-15-jew-vqdx",
     "targetLang": "ne",
     "glLang": "ar",
@@ -5439,112 +5257,6 @@
     "source": "ne_glt_gal_book 4:13, tW know, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-ne-gal-2-16-lawofmoses-xq6u-2",
-    "targetLang": "ne",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "lawofmoses",
-    "verse": "तर जानेर कि येशू ख्रीष्टमा विश्वास बाहेक कोही मानिस पनि व्यवस्थाका कामहरूद्वारा धर्मी ठहरिँदैन, हामीले पनि ख्रीष्ट येशूमा विश्वास गर्‍यौं ताकि हामी ख्रीष्टमा विश्वासद्वारा धर्मी ठहरिन सकौं तर व्यवस्थाका कामहरूद्वारा होइन। किनकि व्यवस्थाका कामहरूद्वारा कुनै पनि शरीर धर्मी ठहरिनेछैन।",
-    "glPhrase": "ٱلنَّامُوسِ",
-    "occurrence": 2,
-    "history": {
-      "ٱلنَّامُوسِ": {
-        "व्यवस्थाका": 1
-      }
-    },
-    "expected": [
-      "व्यवस्थाका:2"
-    ],
-    "selections": [
-      {
-        "text": "व्यवस्थाका",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "gal",
-        "chapter": 2,
-        "verse": 16
-      },
-      "tool": "translationWords",
-      "groupId": "lawofmoses",
-      "checkId": "xq6u",
-      "quote": "νόμου",
-      "quoteString": "νόμου",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "νόμου",
-        "occurrence": 2,
-        "lemma": "νόμος",
-        "strong": "G35510",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "lawofmoses"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_gal_book 2:16, tW lawofmoses, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-ne-gal-2-16-lawofmoses-seq7-3",
-    "targetLang": "ne",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "lawofmoses",
-    "verse": "तर जानेर कि येशू ख्रीष्टमा विश्वास बाहेक कोही मानिस पनि व्यवस्थाका कामहरूद्वारा धर्मी ठहरिँदैन, हामीले पनि ख्रीष्ट येशूमा विश्वास गर्‍यौं ताकि हामी ख्रीष्टमा विश्वासद्वारा धर्मी ठहरिन सकौं तर व्यवस्थाका कामहरूद्वारा होइन। किनकि व्यवस्थाका कामहरूद्वारा कुनै पनि शरीर धर्मी ठहरिनेछैन।",
-    "glPhrase": "ٱلنَّامُوسِ",
-    "occurrence": 3,
-    "history": {
-      "ٱلنَّامُوسِ": {
-        "व्यवस्थाका": 2
-      }
-    },
-    "expected": [
-      "व्यवस्थाका:3"
-    ],
-    "selections": [
-      {
-        "text": "व्यवस्थाका",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "gal",
-        "chapter": 2,
-        "verse": 16
-      },
-      "tool": "translationWords",
-      "groupId": "lawofmoses",
-      "checkId": "seq7",
-      "quote": "νόμου",
-      "quoteString": "νόμου",
-      "occurrence": 3
-    },
-    "olWords": [
-      {
-        "word": "νόμου",
-        "occurrence": 3,
-        "lemma": "νόμος",
-        "strong": "G35510",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "lawofmoses"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_gal_book 2:16, tW lawofmoses, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-ne-gal-3-2-lawofmoses-he3z",
     "targetLang": "ne",
     "glLang": "ar",
@@ -5933,9 +5645,6 @@
       "كَمَا": {
         "जस्तो": 1,
         "जसरी": 1
-      },
-      "كَأَنَّهُ": {
-        "झै": 1
       }
     },
     "expected": [
@@ -6045,8 +5754,7 @@
     "history": {
       "كَمَا": {
         "जस्तो": 1,
-        "जसरी": 1,
-        "जस्‍तै": 1
+        "जसरी": 1
       },
       "كَأَنَّهُ": {
         "झै": 2
@@ -8015,9 +7723,6 @@
       },
       "أَبْنَاءٌ": {
         "पुत्रहरू": 1
-      },
-      "ٱبْنًا": {
-        "पुत्र": 1
       }
     },
     "expected": [
@@ -8133,9 +7838,6 @@
     "history": {
       "يَزْرَعُهُ": {
         "रोप्दछ": 1
-      },
-      "مَنْ يَزْرَعُ": {
-        "छर्छ": 1
       }
     },
     "expected": [
@@ -8348,69 +8050,6 @@
     "source": "ne_glt_gal_book 6:10, tW time, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-ne-gal-3-4-vain-y4ar-2",
-    "targetLang": "ne",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "vain",
-    "verse": "यदि त्‍यो साँच्‍चै व्यर्थ थियो भने के तिमीहरूले व्यर्थमा यति धेरै कुराहरूको अनुभव गर्‍यौ?",
-    "glPhrase": "عَبَثًا",
-    "occurrence": 2,
-    "history": {
-      "عَبَثًا": {
-        "व्यर्थमा": 1
-      }
-    },
-    "expected": [
-      "त्‍यो व्यर्थ थियो"
-    ],
-    "selections": [
-      {
-        "text": "त्‍यो",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "व्यर्थ",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "थियो",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "gal",
-        "chapter": 3,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "vain",
-      "checkId": "y4ar",
-      "quote": "εἰκῇ",
-      "quoteString": "εἰκῇ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "εἰκῇ",
-        "occurrence": 2,
-        "lemma": "εἰκῇ",
-        "strong": "G15000",
-        "morph": "Gr,D,,,,,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "vain"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_gal_book 3:4, tW vain, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-ne-gal-4-11-vain-ed77",
     "targetLang": "ne",
     "glLang": "ar",
@@ -8536,9 +8175,6 @@
     "history": {
       "غَيْرَةً": {
         "जोशीलो": 1
-      },
-      "يَغَارُونَ": {
-        "तिनीहरू डाही छन्": 1
       }
     },
     "expected": [

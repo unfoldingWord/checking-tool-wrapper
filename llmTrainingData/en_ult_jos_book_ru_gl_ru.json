@@ -458,7 +458,7 @@
     "history": {
       "начальники": {
         "the officers": 1,
-        "the leaders of": 2
+        "the leaders of": 1
       },
       "и начальники": {
         "and officers": 1
@@ -649,7 +649,7 @@
       "начальники": {
         "the officers": 1,
         "the leaders of": 2,
-        "the leaders": 2
+        "the leaders": 1
       },
       "и начальники": {
         "and officers": 1
@@ -1066,8 +1066,7 @@
     "glPhrase": "врагами своими",
     "history": {
       "врагами своими": {
-        "its enemies": 1,
-        "their enemies": 1
+        "its enemies": 1
       }
     },
     "expected": [
@@ -1459,9 +1458,6 @@
       },
       "врагам вашим": {
         "your enemies": 1
-      },
-      "врагов их": {
-        "their enemies": 1
       }
     },
     "expected": [
@@ -1838,9 +1834,6 @@
       },
       "гая": {
         "ai": 2
-      },
-      "на гай": {
-        "to ai": 1
       }
     },
     "expected": [
@@ -2092,9 +2085,6 @@
       },
       "гаю": {
         "to ai": 1
-      },
-      "гаем": {
-        "ai": 1
       }
     },
     "expected": [
@@ -2308,8 +2298,7 @@
         "ai": 1
       },
       "от гая": {
-        "of ai": 1,
-        "ai": 1
+        "of ai": 1
       },
       "к гаю": {
         "to ai": 1
@@ -2971,7 +2960,7 @@
         "to ai": 2
       },
       "гая": {
-        "ai": 8
+        "ai": 7
       },
       "на гай": {
         "to ai": 1
@@ -3822,7 +3811,7 @@
     "glPhrase": "жертвенник",
     "history": {
       "жертвенник": {
-        "an altar": 2,
+        "an altar": 1,
         "an altar of": 1
       },
       "и для жертвенника": {
@@ -4005,7 +3994,7 @@
     "glPhrase": "жертвенника",
     "history": {
       "жертвенник": {
-        "an altar": 5,
+        "an altar": 4,
         "an altar of": 1
       },
       "и для жертвенника": {
@@ -4268,7 +4257,7 @@
     "glPhrase": "жертвенника",
     "history": {
       "жертвенник": {
-        "an altar": 7,
+        "an altar": 6,
         "an altar of": 1
       },
       "и для жертвенника": {
@@ -6261,9 +6250,6 @@
       },
       "равнину": {
         "the arabah": 1
-      },
-      "и аравой": {
-        "and the arabah": 1
       }
     },
     "expected": [
@@ -6474,7 +6460,7 @@
     "history": {
       "аравы": {
         "arabah": 1,
-        "the arabah": 2
+        "the arabah": 1
       },
       "равниной": {
         "the arabah": 2
@@ -6652,9 +6638,6 @@
     "history": {
       "ковчег завета яхве": {
         "the box of the covenant of yahweh": 1
-      },
-      "ковчег завета": {
-        "the box of the covenant": 1
       }
     },
     "expected": [
@@ -7103,9 +7086,6 @@
       },
       "ковчег яхве": {
         "the box of yahweh": 1
-      },
-      "ковчег": {
-        "the box": 1
       }
     },
     "expected": [
@@ -7721,7 +7701,7 @@
         "the box of the covenant of yahweh": 1
       },
       "ковчег завета": {
-        "the box of the covenant": 5,
+        "the box of the covenant": 4,
         "the box of the covenant of": 1
       },
       "ковчег яхве": {
@@ -8272,7 +8252,7 @@
       },
       "ковчегом": {
         "the box": 2,
-        "the box of": 3
+        "the box of": 2
       },
       "и ковчег завета": {
         "and the box of the covenant of": 1
@@ -9325,7 +9305,7 @@
         "that they gathered themselves": 1
       },
       "общества": {
-        "the congregation": 2
+        "the congregation": 1
       }
     },
     "expected": [
@@ -9679,9 +9659,6 @@
       },
       "для общества": {
         "for the congregation": 1
-      },
-      "и собралось": {
-        "then assembled": 1
       }
     },
     "expected": [
@@ -10001,8 +9978,7 @@
         "for the congregation": 1
       },
       "и собралось": {
-        "then assembled": 1,
-        "then gathered themselves": 1
+        "then assembled": 1
       },
       "обществом": {
         "the congregation": 2
@@ -11194,7 +11170,7 @@
         "bashan": 1
       },
       "васан": {
-        "bashan": 2
+        "bashan": 1
       },
       "в васане": {
         "in bashan": 1
@@ -11249,13 +11225,13 @@
     "glPhrase": "в Васане",
     "history": {
       "васана": {
-        "bashan": 3
+        "bashan": 2
       },
       "васаном": {
         "bashan": 1
       },
       "васан": {
-        "bashan": 2
+        "bashan": 1
       },
       "в васане": {
         "in bashan": 1
@@ -12793,8 +12769,7 @@
         "days": 1
       },
       "в день": {
-        "day": 1,
-        "on day": 1
+        "day": 1
       },
       "дня этого": {
         "day": 1
@@ -13019,9 +12994,6 @@
       },
       "дня этого": {
         "day": 1
-      },
-      "сегодня": {
-        "today": 1
       }
     },
     "expected": [
@@ -13567,7 +13539,7 @@
       },
       "в день": {
         "day": 1,
-        "on day": 2
+        "on day": 1
       },
       "дня этого": {
         "day": 2
@@ -13736,8 +13708,7 @@
       },
       "в день": {
         "day": 1,
-        "on day": 2,
-        "on the day": 1
+        "on day": 2
       },
       "дня этого": {
         "day": 2
@@ -14070,7 +14041,7 @@
         "on the day": 1
       },
       "дня этого": {
-        "day": 4
+        "day": 3
       },
       "сегодня": {
         "today": 1
@@ -15228,7 +15199,7 @@
       },
       "в день": {
         "day": 1,
-        "on day": 8,
+        "on day": 7,
         "on the day": 2,
         "on the day of": 1,
         "in the day of": 1
@@ -15876,7 +15847,7 @@
       },
       "в день": {
         "day": 1,
-        "on day": 11,
+        "on day": 10,
         "on the day": 3,
         "on the day of": 1,
         "in the day of": 1
@@ -16311,8 +16282,7 @@
     "history": {
       "дни": {
         "the days of": 3,
-        "the days": 1,
-        "days": 1
+        "the days": 1
       },
       "днём": {
         "day": 1
@@ -16606,7 +16576,7 @@
         "day": 11
       },
       "сегодня": {
-        "today": 3
+        "today": 2
       },
       "день": {
         "day": 2
@@ -17744,9 +17714,6 @@
       },
       "через дней": {
         "from days": 1
-      },
-      "все дни": {
-        "the days of": 1
       }
     },
     "expected": [
@@ -17918,7 +17885,7 @@
         "in year": 1
       },
       "лет": {
-        "years": 2
+        "years": 1
       }
     },
     "expected": [
@@ -18605,9 +18572,6 @@
       },
       "и благословили": {
         "and blessed": 1
-      },
-      "и благословил": {
-        "and he blessed": 1
       }
     },
     "expected": [
@@ -18648,73 +18612,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_jos_book 24:10, tW bless, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-en-jos-2-19-blood-tsvh",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "blood",
-    "verse": "And it will be, anyone who goes out from the doors of your house to the outside, his blood {will be} on his head and we {will be} innocent. But anyone who is with you in the house, his blood {will be} on our head if a hand shall be on him.\n\n\\ts\\*",
-    "glPhrase": "кровь его",
-    "history": {
-      "кровь его": {
-        "his blood will be": 1
-      }
-    },
-    "expected": [
-      "his:3 blood:2 will:4 be:4"
-    ],
-    "selections": [
-      {
-        "text": "his",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "blood",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "will",
-        "occurrence": 4,
-        "occurrences": 4
-      },
-      {
-        "text": "be",
-        "occurrence": 4,
-        "occurrences": 5
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jos",
-        "chapter": 2,
-        "verse": 19
-      },
-      "tool": "translationWords",
-      "groupId": "blood",
-      "checkId": "tsvh",
-      "quote": "דָּמ֣⁠וֹ",
-      "quoteString": "דָּמ֣⁠וֹ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "דָּמ֣⁠וֹ",
-        "occurrence": 1,
-        "lemma": "דָּם",
-        "strong": "H1818",
-        "morph": "He,Ncmsc:Sp3ms"
-      }
-    ],
-    "tags": [
-      "training",
-      "blood"
-    ],
-    "madeUp": false,
-    "source": "en_ult_jos_book 2:19, tW blood, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-en-jos-20-3-blood-sdfq",
@@ -19747,9 +19644,6 @@
       },
       "брата": {
         "the brother of": 1
-      },
-      "братьев наших": {
-        "our brothers": 1
       }
     },
     "expected": [
@@ -23651,9 +23545,6 @@
       },
       "обрезал": {
         "circumcised them": 1
-      },
-      "обрезаны": {
-        "circumcised": 1
       }
     },
     "expected": [
@@ -23785,8 +23676,7 @@
         "and he circumcised": 1
       },
       "обрезал": {
-        "circumcised them": 1,
-        "circumcised": 1
+        "circumcised them": 1
       },
       "обрезаны": {
         "circumcised": 1
@@ -23850,17 +23740,13 @@
         "and he circumcised": 1
       },
       "обрезал": {
-        "circumcised them": 1,
-        "circumcised": 1
+        "circumcised them": 1
       },
       "обрезаны": {
         "circumcised": 1
       },
       "был обрезан": {
         "they did circumcise": 1
-      },
-      "необрезанными": {
-        "uncircumcised": 1
       }
     },
     "expected": [
@@ -23987,68 +23873,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_jos_book 5:8, tW circumcise, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-en-jos-7-14-clan-rpbw",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "clan",
-    "verse": "And you shall be brought near in the morning by your tribes. And it will happen, the tribe that Yahweh takes shall come near by clans, and the clan that Yahweh takes shall come near by houses, and the house that Yahweh takes shall come near by men.",
-    "glPhrase": "и семья",
-    "history": {
-      "по семьям": {
-        "by clans": 1
-      }
-    },
-    "expected": [
-      "And the:3 clan"
-    ],
-    "selections": [
-      {
-        "text": "And",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "the",
-        "occurrence": 3,
-        "occurrences": 4
-      },
-      {
-        "text": "clan",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jos",
-        "chapter": 7,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "clan",
-      "checkId": "rpbw",
-      "quote": "וְ⁠הַ⁠מִּשְׁפָּחָ֞ה",
-      "quoteString": "וְ⁠הַ⁠מִּשְׁפָּחָ֞ה",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "וְ⁠הַ⁠מִּשְׁפָּחָ֞ה",
-        "occurrence": 1,
-        "lemma": "מִשְׁפָּחָה",
-        "strong": "c:d:H4940",
-        "morph": "He,C:Td:Ncfsa"
-      }
-    ],
-    "tags": [
-      "training",
-      "clan"
-    ],
-    "madeUp": false,
-    "source": "en_ult_jos_book 7:14, tW clan, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-en-jos-13-15-clan-trfb",
@@ -24939,7 +24763,7 @@
         "and the clan": 1
       },
       "по семьям их": {
-        "according to their clans": 12
+        "according to their clans": 11
       }
     },
     "expected": [
@@ -27123,7 +26947,7 @@
         "and the clan": 1
       },
       "по семьям их": {
-        "according to their clans": 31,
+        "according to their clans": 30,
         "their clans according to": 1
       },
       "семьям": {
@@ -28219,8 +28043,7 @@
         "and command": 2
       },
       "приказал": {
-        "commanded": 2,
-        "had commanded": 1
+        "commanded": 2
       },
       "приказал ты нам": {
         "you have commanded us": 1
@@ -29749,7 +29572,7 @@
       },
       "приказал": {
         "commanded": 6,
-        "had commanded": 8
+        "had commanded": 7
       },
       "приказал ты нам": {
         "you have commanded us": 1
@@ -29844,7 +29667,7 @@
       },
       "приказал": {
         "commanded": 6,
-        "had commanded": 9
+        "had commanded": 7
       },
       "приказал ты нам": {
         "you have commanded us": 1
@@ -30895,7 +30718,7 @@
         "and command": 2
       },
       "приказал": {
-        "commanded": 9,
+        "commanded": 8,
         "had commanded": 14
       },
       "приказал ты нам": {
@@ -31203,7 +31026,7 @@
         "and command": 2
       },
       "приказал": {
-        "commanded": 10,
+        "commanded": 9,
         "had commanded": 14
       },
       "приказал ты нам": {
@@ -31572,9 +31395,6 @@
     "history": {
       "освятитесь": {
         "consecrate yourselves": 1
-      },
-      "освяти": {
-        "consecrate": 1
       }
     },
     "expected": [
@@ -32477,7 +32297,7 @@
         "will be cut off": 1
       },
       "были отрезаны": {
-        "were cut off": 2
+        "were cut off": 1
       }
     },
     "expected": [
@@ -32874,7 +32694,7 @@
     "glPhrase": "Дана",
     "history": {
       "дана": {
-        "dan": 2
+        "dan": 1
       }
     },
     "expected": [
@@ -32926,7 +32746,7 @@
     "glPhrase": "Даном",
     "history": {
       "дана": {
-        "dan": 3
+        "dan": 1
       }
     },
     "expected": [
@@ -32978,9 +32798,6 @@
     "glPhrase": "Дана",
     "history": {
       "дана": {
-        "dan": 3
-      },
-      "даном": {
         "dan": 1
       }
     },
@@ -33621,9 +33438,6 @@
       },
       "умерли": {
         "had died": 1
-      },
-      "и были они умерщвлены": {
-        "and they died": 1
       }
     },
     "expected": [
@@ -36762,9 +36576,6 @@
       },
       "истребили": {
         "they had destroyed": 1
-      },
-      "уничтожить их": {
-        "devote them": 1
       }
     },
     "expected": [
@@ -37966,7 +37777,7 @@
     "glPhrase": "земли",
     "history": {
       "землю": {
-        "the land": 3
+        "the land": 2
       },
       "земля": {
         "the land of": 1
@@ -38446,9 +38257,6 @@
       "земли": {
         "the land": 1,
         "the earth": 3
-      },
-      "на земле": {
-        "the land": 1
       }
     },
     "expected": [
@@ -38702,7 +38510,7 @@
         "the earth": 1
       },
       "земли": {
-        "the land": 2,
+        "the land": 1,
         "the earth": 3,
         "the land of": 1
       },
@@ -39226,7 +39034,7 @@
     "glPhrase": "земли",
     "history": {
       "землю": {
-        "the land": 4,
+        "the land": 3,
         "a land": 1
       },
       "земля": {
@@ -40027,7 +39835,7 @@
     "glPhrase": "И земля",
     "history": {
       "землю": {
-        "the land": 6,
+        "the land": 5,
         "a land": 1,
         "the land of": 1,
         "land": 1
@@ -42971,8 +42779,7 @@
         "in the land of": 5,
         "the land": 1,
         "in land": 1,
-        "the in land of": 1,
-        "is in the land of": 1
+        "the in land of": 1
       },
       "в землю": {
         "to the land of": 1,
@@ -43087,7 +42894,7 @@
       "землю": {
         "the land": 7,
         "a land": 1,
-        "the land of": 3,
+        "the land of": 2,
         "land": 1,
         "land of": 1
       },
@@ -43100,8 +42907,7 @@
         "in the land of": 5,
         "the land": 1,
         "in land": 1,
-        "the in land of": 1,
-        "is in the land of": 1
+        "the in land of": 1
       },
       "в землю": {
         "to the land of": 1,
@@ -43880,7 +43686,7 @@
         "land of": 1
       },
       "земля": {
-        "the land of": 4,
+        "the land of": 3,
         "the land": 2
       },
       "в земле": {
@@ -44184,8 +43990,7 @@
         "his land": 1
       },
       "из земли": {
-        "from a land": 2,
-        "from the land of": 1
+        "from a land": 2
       },
       "земли нашей": {
         "our land": 1
@@ -45364,7 +45169,7 @@
     "glPhrase": "из Египта",
     "history": {
       "из египта": {
-        "from egypt": 2
+        "from egypt": 1
       }
     },
     "expected": [
@@ -45962,7 +45767,7 @@
     "glPhrase": "египтяне",
     "history": {
       "из египта": {
-        "from egypt": 6
+        "from egypt": 5
       },
       "египта": {
         "egypt": 3
@@ -46114,9 +45919,6 @@
       },
       "египтяне": {
         "egypt": 1
-      },
-      "египтянами": {
-        "the egyptians": 1
       }
     },
     "expected": [
@@ -49197,9 +48999,6 @@
     "history": {
       "и истине": {
         "and faithfulness": 1
-      },
-      "предательство": {
-        "is unfaithfulness": 1
       }
     },
     "expected": [
@@ -49336,9 +49135,6 @@
       },
       "совершили вы": {
         "you have done unfaithfully": 1
-      },
-      "поступил": {
-        "act unfaithfully": 1
       }
     },
     "expected": [
@@ -49552,8 +49348,7 @@
         "is unfaithfulness": 1
       },
       "совершили вы": {
-        "you have done unfaithfully": 1,
-        "you have acted unfaithfully": 1
+        "you have done unfaithfully": 1
       },
       "поступил": {
         "act unfaithfully": 1
@@ -49967,9 +49762,6 @@
       },
       "отца моего": {
         "my father": 1
-      },
-      "отца твоего": {
-        "your father": 1
       }
     },
     "expected": [
@@ -50941,7 +50733,7 @@
         "her father": 3
       },
       "отцов": {
-        "the fathers of": 3
+        "the fathers of": 2
       },
       "отец": {
         "the father of": 1
@@ -51397,9 +51189,6 @@
       },
       "отца своего": {
         "their father": 1
-      },
-      "отца": {
-        "the father": 1
       }
     },
     "expected": [
@@ -51676,9 +51465,6 @@
       },
       "отцы наши": {
         "our fathers": 1
-      },
-      "отцы ваши": {
-        "your fathers": 1
       }
     },
     "expected": [
@@ -51755,7 +51541,7 @@
         "the fathers of": 4
       },
       "отец": {
-        "the father of": 3
+        "the father of": 2
       },
       "отцу": {
         "the father of": 1
@@ -51777,9 +51563,6 @@
       },
       "отцы наши": {
         "our fathers": 1
-      },
-      "отцы ваши": {
-        "your fathers": 1
       }
     },
     "expected": [
@@ -52345,68 +52128,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_jos_book 24:32, tW father, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-en-jos-4-14-fear-zrwv",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "fear",
-    "verse": "On that day Yahweh made Joshua great in the eyes of all of Israel, and they feared him just as they had feared Moses all of the days of his life.\n\\p",
-    "glPhrase": "боялись",
-    "history": {
-      "и боялись они": {
-        "and they feared": 1
-      }
-    },
-    "expected": [
-      "they:2 had feared:2"
-    ],
-    "selections": [
-      {
-        "text": "they",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "had",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "feared",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jos",
-        "chapter": 4,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "fear",
-      "checkId": "zrwv",
-      "quote": "יָרְא֥וּ",
-      "quoteString": "יָרְא֥וּ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "יָרְא֥וּ",
-        "occurrence": 1,
-        "lemma": "יָרֵא",
-        "strong": "H3372",
-        "morph": "He,Vqp3cp"
-      }
-    ],
-    "tags": [
-      "training",
-      "fear"
-    ],
-    "madeUp": false,
-    "source": "en_ult_jos_book 4:14, tW fear, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-en-jos-4-24-fear-uzxu",
@@ -53554,9 +53275,6 @@
     "history": {
       "на перворождённом своём": {
         "with his firstborn": 1
-      },
-      "перворождённым": {
-        "was the firstborn of": 1
       }
     },
     "expected": [
@@ -54122,9 +53840,6 @@
     "history": {
       "источнику": {
         "the spring of": 1
-      },
-      "источники": {
-        "springs of": 1
       }
     },
     "expected": [
@@ -54560,7 +54275,7 @@
         "and to the gadite": 1
       },
       "гада": {
-        "gad": 2
+        "gad": 1
       },
       "гадитам": {
         "and to the gadite": 1
@@ -57402,7 +57117,7 @@
     "glPhrase": "Галаад",
     "history": {
       "галаада": {
-        "gilead": 5
+        "gilead": 4
       },
       "и галаад": {
         "and gilead": 1
@@ -59064,7 +58779,7 @@
         "your god": 2
       },
       "бог ваш": {
-        "your god": 4
+        "your god": 3
       }
     },
     "expected": [
@@ -59453,7 +59168,7 @@
         "your god": 2
       },
       "бог ваш": {
-        "your god": 5
+        "your god": 4
       },
       "бог": {
         "is god": 1,
@@ -61922,9 +61637,6 @@
       },
       "бога нашего": {
         "our god": 1
-      },
-      "сильный": {
-        "god of": 1
       }
     },
     "expected": [
@@ -62479,7 +62191,7 @@
         "your god": 3
       },
       "бог ваш": {
-        "your god": 10
+        "your god": 9
       },
       "бог": {
         "is god": 2,
@@ -62679,7 +62391,7 @@
         "your god": 3
       },
       "бог ваш": {
-        "your god": 12
+        "your god": 11
       },
       "бог": {
         "is god": 2,
@@ -63188,7 +62900,7 @@
         "your god": 3
       },
       "бог ваш": {
-        "your god": 15
+        "your god": 14
       },
       "бог": {
         "is god": 2,
@@ -63497,7 +63209,7 @@
         "your god": 3
       },
       "бог ваш": {
-        "your god": 18
+        "your god": 17
       },
       "бог": {
         "is god": 2,
@@ -64249,8 +63961,7 @@
         "is god": 2,
         "the god": 1,
         "the god of": 6,
-        "gods": 1,
-        "is a god": 1
+        "gods": 1
       },
       "бога вашего": {
         "your god": 8
@@ -65509,9 +65220,6 @@
       },
       "хорошей": {
         "good": 1
-      },
-      "хорошее": {
-        "good": 1
       }
     },
     "expected": [
@@ -66344,9 +66052,6 @@
       },
       "в руку вашу": {
         "into your hand": 1
-      },
-      "в руке твоей": {
-        "is in your hand": 1
       }
     },
     "expected": [
@@ -66417,16 +66122,13 @@
         "in his hand": 1
       },
       "в руку твою": {
-        "into your hand": 3
+        "into your hand": 2
       },
       "в руку": {
         "into the hand of": 1
       },
       "в руку вашу": {
         "into your hand": 1
-      },
-      "в руке твоей": {
-        "is in your hand": 1
       }
     },
     "expected": [
@@ -69068,9 +68770,6 @@
     "history": {
       "повесил он": {
         "he hanged": 1
-      },
-      "и повесил их": {
-        "and hanged them": 1
       }
     },
     "expected": [
@@ -69111,68 +68810,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_jos_book 10:26, tW hang, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-en-jos-2-19-head-e68r",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "head",
-    "verse": "And it will be, anyone who goes out from the doors of your house to the outside, his blood {will be} on his head and we {will be} innocent. But anyone who is with you in the house, his blood {will be} on our head if a hand shall be on him.\n\n\\ts\\*",
-    "glPhrase": "на голове нашей",
-    "history": {
-      "на голове его": {
-        "on his head": 1
-      }
-    },
-    "expected": [
-      "on:2 our head:2"
-    ],
-    "selections": [
-      {
-        "text": "on",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "our",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "head",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jos",
-        "chapter": 2,
-        "verse": 19
-      },
-      "tool": "translationWords",
-      "groupId": "head",
-      "checkId": "e68r",
-      "quote": "בְ⁠רֹאשֵׁ֔⁠נוּ",
-      "quoteString": "בְ⁠רֹאשֵׁ֔⁠נוּ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "בְ⁠רֹאשֵׁ֔⁠נוּ",
-        "occurrence": 1,
-        "lemma": "רֹאשׁ",
-        "strong": "b:H7218a",
-        "morph": "He,R:Ncmsc:Sp1cp"
-      }
-    ],
-    "tags": [
-      "training",
-      "head"
-    ],
-    "madeUp": false,
-    "source": "en_ult_jos_book 2:19, tW head, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-en-jos-7-6-head-xyf6",
@@ -69728,9 +69365,6 @@
       },
       "с вершины": {
         "from the head of": 1
-      },
-      "главы": {
-        "the heads of": 1
       }
     },
     "expected": [
@@ -72308,68 +71942,6 @@
     "source": "en_ult_jos_book 24:19, tW holy, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-jos-6-4-horn-x7hn",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "horn",
-    "verse": "And seven priests shall carry seven shofars of rams to the face of the Box. And on the seventh day you shall circle the city seven times, and the priests shall blow on the shofars.",
-    "glPhrase": "в трубы",
-    "history": {
-      "труб": {
-        "shofars of": 1
-      }
-    },
-    "expected": [
-      "on:2 the:6 shofars:2"
-    ],
-    "selections": [
-      {
-        "text": "on",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "the",
-        "occurrence": 6,
-        "occurrences": 6
-      },
-      {
-        "text": "shofars",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jos",
-        "chapter": 6,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "horn",
-      "checkId": "x7hn",
-      "quote": "בַּ⁠שּׁוֹפָרֽוֹת",
-      "quoteString": "בַּ⁠שּׁוֹפָרֽוֹת",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "בַּ⁠שּׁוֹפָרֽוֹת",
-        "occurrence": 1,
-        "lemma": "שׁוֹפָר",
-        "strong": "b:H7782",
-        "morph": "He,Rd:Ncmpa"
-      }
-    ],
-    "tags": [
-      "training",
-      "horn"
-    ],
-    "madeUp": false,
-    "source": "en_ult_jos_book 6:4, tW horn, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-jos-6-5-horn-vbtx",
     "targetLang": "en",
     "glLang": "ru",
@@ -72453,9 +72025,6 @@
       },
       "в трубы": {
         "on the shofars": 1
-      },
-      "в рог": {
-        "with the horn of": 1
       }
     },
     "expected": [
@@ -72644,7 +72213,7 @@
     "glPhrase": "в трубы",
     "history": {
       "труб": {
-        "shofars of": 3
+        "shofars of": 2
       },
       "в трубы": {
         "on the shofars": 1
@@ -72784,8 +72353,7 @@
         "shofars of": 3
       },
       "в трубы": {
-        "on the shofars": 2,
-        "the shofars": 1
+        "on the shofars": 2
       },
       "в рог": {
         "with the horn of": 1
@@ -72925,8 +72493,7 @@
     "glPhrase": "в трубы",
     "history": {
       "труб": {
-        "shofars of": 3,
-        "the shofars of": 1
+        "shofars of": 3
       },
       "в трубы": {
         "on the shofars": 3,
@@ -72998,11 +72565,10 @@
     "glPhrase": "в трубы",
     "history": {
       "труб": {
-        "shofars of": 3,
-        "the shofars of": 1
+        "shofars of": 3
       },
       "в трубы": {
-        "on the shofars": 4,
+        "on the shofars": 3,
         "the shofars": 1
       },
       "в рог": {
@@ -73221,7 +72787,7 @@
         "the shofars of": 1
       },
       "в трубы": {
-        "on the shofars": 7,
+        "on the shofars": 6,
         "the shofars": 1
       },
       "в рог": {
@@ -73561,9 +73127,6 @@
       },
       "дом её": {
         "her house was": 1
-      },
-      "дом": {
-        "the house of": 1
       }
     },
     "expected": [
@@ -73713,9 +73276,6 @@
       },
       "домой": {
         "at the house": 1
-      },
-      "дома твоего": {
-        "your house": 1
       }
     },
     "expected": [
@@ -74218,9 +73778,6 @@
       },
       "дома": {
         "the house of": 1
-      },
-      "по домам": {
-        "by houses": 1
       }
     },
     "expected": [
@@ -74307,12 +73864,6 @@
       },
       "дома": {
         "the house of": 1
-      },
-      "по домам": {
-        "by houses": 1
-      },
-      "и дом": {
-        "and the house": 1
       }
     },
     "expected": [
@@ -75128,8 +74679,7 @@
         "in the house": 2
       },
       "дома": {
-        "the house of": 1,
-        "to the house of": 1
+        "the house of": 1
       },
       "по домам": {
         "by houses": 1
@@ -75841,9 +75391,6 @@
       },
       "наследие своё": {
         "their inheritance": 1
-      },
-      "наследия": {
-        "an inheritance": 1
       }
     },
     "expected": [
@@ -76222,8 +75769,7 @@
         "their inheritance": 1
       },
       "наследия": {
-        "an inheritance": 1,
-        "inheritance": 1
+        "an inheritance": 1
       },
       "наследие его": {
         "are his inheritance": 1
@@ -76395,9 +75941,6 @@
       },
       "наследие их": {
         "is their inheritance": 1
-      },
-      "унаследовали": {
-        "inherited": 1
       }
     },
     "expected": [
@@ -76664,7 +76207,7 @@
         "are his inheritance": 1
       },
       "наследие": {
-        "the inheritance of": 3
+        "the inheritance of": 2
       },
       "дал в наследие": {
         "caused to inherit": 1
@@ -77635,8 +77178,7 @@
         "are his inheritance": 1
       },
       "наследие": {
-        "the inheritance of": 5,
-        "an inheritance": 1
+        "the inheritance of": 5
       },
       "дал в наследие": {
         "caused to inherit": 1
@@ -77858,9 +77400,6 @@
       },
       "наследия их": {
         "their inheritance": 1
-      },
-      "получили": {
-        "inherited": 1
       }
     },
     "expected": [
@@ -78268,7 +77807,7 @@
         "caused to inherit": 1
       },
       "наследие их": {
-        "is their inheritance": 2
+        "is their inheritance": 1
       },
       "унаследовали": {
         "inherited": 1
@@ -78706,8 +78245,7 @@
         "caused to inherit": 1
       },
       "наследие их": {
-        "is their inheritance": 2,
-        "their inheritance": 1
+        "is their inheritance": 2
       },
       "унаследовали": {
         "inherited": 1
@@ -79163,8 +78701,7 @@
       },
       "наследие": {
         "the inheritance of": 8,
-        "an inheritance": 3,
-        "was the inheritance of": 1
+        "an inheritance": 3
       },
       "дал в наследие": {
         "caused to inherit": 1
@@ -79275,8 +78812,7 @@
       },
       "наследие": {
         "the inheritance of": 8,
-        "an inheritance": 3,
-        "was the inheritance of": 1
+        "an inheritance": 3
       },
       "дал в наследие": {
         "caused to inherit": 1
@@ -79311,9 +78847,6 @@
       },
       "в наследии их": {
         "in their inheritance": 1
-      },
-      "и получили наследие": {
-        "so inherited": 1
       }
     },
     "expected": [
@@ -80369,9 +79902,6 @@
       },
       "и получили наследие": {
         "so inherited": 1
-      },
-      "разделять": {
-        "inheriting": 1
       }
     },
     "expected": [
@@ -80559,8 +80089,7 @@
       "наследия": {
         "an inheritance": 2,
         "inheritance": 1,
-        "the inheritance of": 2,
-        "the inheritances": 1
+        "the inheritance of": 2
       },
       "наследие его": {
         "are his inheritance": 1
@@ -81965,7 +81494,7 @@
     "glPhrase": "Израиля",
     "history": {
       "израиля": {
-        "israel": 10
+        "israel": 9
       },
       "израиль": {
         "israel": 1
@@ -82295,7 +81824,7 @@
     "glPhrase": "Израиля",
     "history": {
       "израиля": {
-        "israel": 15
+        "israel": 14
       },
       "израиль": {
         "israel": 2
@@ -82900,7 +82429,7 @@
     "glPhrase": "Израиля",
     "history": {
       "израиля": {
-        "israel": 26
+        "israel": 25
       },
       "израиль": {
         "israel": 2
@@ -83230,7 +82759,7 @@
     "glPhrase": "Израиль",
     "history": {
       "израиля": {
-        "israel": 30
+        "israel": 29
       },
       "израиль": {
         "israel": 4
@@ -83883,9 +83412,6 @@
       },
       "израилю": {
         "israel": 1
-      },
-      "израилем": {
-        "israel": 1
       }
     },
     "expected": [
@@ -84132,7 +83658,7 @@
         "israel": 35
       },
       "израиль": {
-        "israel": 10
+        "israel": 9
       },
       "в израиле": {
         "in israel": 1
@@ -84516,7 +84042,7 @@
         "israel": 38
       },
       "израиль": {
-        "israel": 13
+        "israel": 12
       },
       "в израиле": {
         "in israel": 1
@@ -84961,7 +84487,7 @@
     "glPhrase": "Израиля",
     "history": {
       "израиля": {
-        "israel": 44
+        "israel": 43
       },
       "израиль": {
         "israel": 13
@@ -85409,7 +84935,7 @@
     "glPhrase": "Израиля",
     "history": {
       "израиля": {
-        "israel": 49
+        "israel": 48
       },
       "израиль": {
         "israel": 13
@@ -85537,7 +85063,7 @@
     "glPhrase": "Израиля",
     "history": {
       "израиля": {
-        "israel": 51
+        "israel": 50
       },
       "израиль": {
         "israel": 13
@@ -86541,7 +86067,7 @@
     "glPhrase": "за Израиль",
     "history": {
       "израиля": {
-        "israel": 59
+        "israel": 58
       },
       "израиль": {
         "israel": 19
@@ -87559,7 +87085,7 @@
     "glPhrase": "Израиля",
     "history": {
       "израиля": {
-        "israel": 68
+        "israel": 67
       },
       "израиль": {
         "israel": 21
@@ -87695,7 +87221,7 @@
     "glPhrase": "Израилю",
     "history": {
       "израиля": {
-        "israel": 70
+        "israel": 69
       },
       "израиль": {
         "israel": 21
@@ -87837,7 +87363,7 @@
     "occurrence": 2,
     "history": {
       "израиля": {
-        "israel": 71
+        "israel": 70
       },
       "израиль": {
         "israel": 21
@@ -88177,7 +87703,7 @@
     "glPhrase": "Израиля",
     "history": {
       "израиля": {
-        "israel": 76
+        "israel": 75
       },
       "израиль": {
         "israel": 21
@@ -89610,7 +89136,7 @@
     "glPhrase": "Израиля",
     "history": {
       "израиля": {
-        "israel": 95
+        "israel": 94
       },
       "израиль": {
         "israel": 22
@@ -89746,7 +89272,7 @@
     "glPhrase": "Израиля",
     "history": {
       "израиля": {
-        "israel": 97
+        "israel": 96
       },
       "израиль": {
         "israel": 22
@@ -89950,7 +89476,7 @@
     "glPhrase": "Израиля",
     "history": {
       "израиля": {
-        "israel": 100
+        "israel": 99
       },
       "израиль": {
         "israel": 22
@@ -90718,7 +90244,7 @@
     "glPhrase": "Израиля",
     "history": {
       "израиля": {
-        "israel": 110
+        "israel": 109
       },
       "израиль": {
         "israel": 22
@@ -91007,7 +90533,7 @@
     "glPhrase": "Израиля",
     "history": {
       "израиля": {
-        "israel": 112
+        "israel": 111
       },
       "израиль": {
         "israel": 23
@@ -91376,7 +90902,7 @@
         "israel": 115
       },
       "израиль": {
-        "israel": 24
+        "israel": 23
       },
       "в израиле": {
         "in israel": 1
@@ -91650,9 +91176,6 @@
       },
       "в иссахаре": {
         "in issachar": 1
-      },
-      "иссахару": {
-        "for issachar": 1
       }
     },
     "expected": [
@@ -92220,7 +91743,7 @@
         "and the jebusite": 1
       },
       "иевусеев": {
-        "the jebusite": 2
+        "the jebusite": 1
       }
     },
     "expected": [
@@ -93588,8 +93111,7 @@
         "jericho": 1
       },
       "иерихона": {
-        "jericho": 9,
-        "at jericho": 1
+        "jericho": 9
       },
       "в иерихоне": {
         "by jericho": 1,
@@ -93660,8 +93182,7 @@
         "jericho": 1
       },
       "иерихона": {
-        "jericho": 10,
-        "at jericho": 1
+        "jericho": 9
       },
       "в иерихоне": {
         "by jericho": 1,
@@ -94129,7 +93650,7 @@
     "glPhrase": "Иерихона",
     "history": {
       "иерихон": {
-        "jericho": 3
+        "jericho": 2
       },
       "иерихона": {
         "jericho": 11,
@@ -94530,7 +94051,7 @@
     "glPhrase": "в Иерусалиме",
     "history": {
       "иерусалима": {
-        "jerusalem": 6
+        "jerusalem": 5
       },
       "иерусалим": {
         "is jerusalem": 1
@@ -95064,9 +94585,6 @@
       },
       "иордану": {
         "the jordan": 1
-      },
-      "иордана": {
-        "the jordan": 1
       }
     },
     "expected": [
@@ -95283,7 +94801,7 @@
         "the jordan": 1
       },
       "иордана": {
-        "the jordan": 2
+        "the jordan": 1
       },
       "то в иордане": {
         "in the jordan": 1
@@ -95434,9 +94952,6 @@
       },
       "через иордан": {
         "in the jordan": 1
-      },
-      "иордан": {
-        "the jordan": 1
       }
     },
     "expected": [
@@ -95819,7 +95334,7 @@
         "the jordan": 1
       },
       "иордана": {
-        "the jordan": 7
+        "the jordan": 6
       },
       "то в иордане": {
         "in the jordan": 1
@@ -95902,13 +95417,13 @@
         "the jordan": 1
       },
       "иордана": {
-        "the jordan": 7
+        "the jordan": 6
       },
       "то в иордане": {
         "in the jordan": 1
       },
       "через иордан": {
-        "in the jordan": 2
+        "in the jordan": 1
       },
       "иордан": {
         "the jordan": 1
@@ -96448,7 +95963,7 @@
         "the jordan": 1
       },
       "иордана": {
-        "the jordan": 14
+        "the jordan": 13
       },
       "то в иордане": {
         "in the jordan": 1
@@ -96829,7 +96344,7 @@
     "glPhrase": "Иордана",
     "history": {
       "иорданом": {
-        "the jordan": 4
+        "the jordan": 3
       },
       "к иордану": {
         "the jordan": 1
@@ -97551,7 +97066,7 @@
         "in the jordan": 2
       },
       "иордан": {
-        "the jordan": 3
+        "the jordan": 2
       },
       "а иордан": {
         "now the jordan": 1
@@ -97858,7 +97373,7 @@
         "the jordan": 1
       },
       "иордана": {
-        "the jordan": 20
+        "the jordan": 19
       },
       "то в иордане": {
         "in the jordan": 1
@@ -99174,7 +98689,7 @@
         "the jordan": 1
       },
       "иордана": {
-        "the jordan": 24
+        "the jordan": 23
       },
       "то в иордане": {
         "in the jordan": 1
@@ -100042,7 +99557,7 @@
     "glPhrase": "Иосифа",
     "history": {
       "иосифа": {
-        "joseph": 11
+        "joseph": 10
       }
     },
     "expected": [
@@ -100919,7 +100434,7 @@
         "joshua": 5
       },
       "иисус": {
-        "joshua": 11
+        "joshua": 10
       }
     },
     "expected": [
@@ -101524,7 +101039,7 @@
         "joshua": 9
       },
       "иисус": {
-        "joshua": 18
+        "joshua": 17
       }
     },
     "expected": [
@@ -101686,7 +101201,7 @@
     "glPhrase": "Иисус",
     "history": {
       "иисусу": {
-        "joshua": 10
+        "joshua": 9
       },
       "иисус": {
         "joshua": 20
@@ -102184,7 +101699,7 @@
         "joshua": 11
       },
       "иисус": {
-        "joshua": 28
+        "joshua": 27
       }
     },
     "expected": [
@@ -103136,7 +102651,7 @@
         "joshua": 13
       },
       "иисус": {
-        "joshua": 39
+        "joshua": 38
       },
       "иисусом": {
         "joshua": 1
@@ -103258,7 +102773,7 @@
         "joshua": 13
       },
       "иисус": {
-        "joshua": 41
+        "joshua": 40
       },
       "иисусом": {
         "joshua": 1
@@ -103621,7 +103136,7 @@
     "glPhrase": "Иисус",
     "history": {
       "иисусу": {
-        "joshua": 14
+        "joshua": 13
       },
       "иисус": {
         "joshua": 45
@@ -104401,7 +103916,7 @@
     "glPhrase": "Иисус",
     "history": {
       "иисусу": {
-        "joshua": 17
+        "joshua": 16
       },
       "иисус": {
         "joshua": 51
@@ -105591,7 +105106,7 @@
         "joshua": 4
       },
       "к иисусу": {
-        "joshua": 3
+        "joshua": 2
       },
       "и иисус": {
         "for joshua": 1,
@@ -107235,7 +106750,7 @@
         "to joshua": 1
       },
       "иисус": {
-        "joshua": 87
+        "joshua": 86
       },
       "иисусом": {
         "joshua": 4
@@ -107367,7 +106882,7 @@
         "to joshua": 1
       },
       "иисус": {
-        "joshua": 89
+        "joshua": 88
       },
       "иисусом": {
         "joshua": 4
@@ -107500,7 +107015,7 @@
         "to joshua": 1
       },
       "иисус": {
-        "joshua": 91
+        "joshua": 90
       },
       "иисусом": {
         "joshua": 4
@@ -108452,7 +107967,7 @@
         "to joshua": 2
       },
       "иисус": {
-        "joshua": 98
+        "joshua": 97
       },
       "иисусом": {
         "joshua": 4
@@ -108998,7 +108513,7 @@
         "to joshua": 3
       },
       "иисус": {
-        "joshua": 102
+        "joshua": 101
       },
       "иисусом": {
         "joshua": 4
@@ -110034,9 +109549,6 @@
         "and joshua": 3,
         "now joshua": 1,
         "that joshua": 1
-      },
-      "иисуса": {
-        "joshua": 1
       }
     },
     "expected": [
@@ -110660,7 +110172,7 @@
     "glPhrase": "Иуды",
     "history": {
       "иуды": {
-        "judah": 12
+        "judah": 11
       }
     },
     "expected": [
@@ -110984,7 +110496,7 @@
     "glPhrase": "Иуды",
     "history": {
       "иуды": {
-        "judah": 17
+        "judah": 16
       },
       "иуда": {
         "judah": 1
@@ -111675,9 +111187,6 @@
       },
       "царям": {
         "the kings of": 1
-      },
-      "цари": {
-        "the kings of": 1
       }
     },
     "expected": [
@@ -111892,9 +111401,6 @@
       },
       "царя его": {
         "its king": 1
-      },
-      "и царю его": {
-        "and its king": 1
       }
     },
     "expected": [
@@ -112347,8 +111853,7 @@
         "the king of": 2
       },
       "царям": {
-        "the kings of": 1,
-        "kings of": 1
+        "the kings of": 1
       },
       "цари": {
         "the kings of": 2,
@@ -112418,15 +111923,13 @@
     "glPhrase": "царю",
     "history": {
       "царю": {
-        "to the king of": 1,
-        "king of": 1
+        "to the king of": 1
       },
       "царь": {
         "the king of": 2
       },
       "царям": {
-        "the kings of": 1,
-        "kings of": 1
+        "the kings of": 1
       },
       "цари": {
         "the kings of": 2,
@@ -112583,7 +112086,7 @@
         "king of": 2
       },
       "царь": {
-        "the king of": 3
+        "the king of": 2
       },
       "царям": {
         "the kings of": 1,
@@ -112671,7 +112174,7 @@
         "king of": 2
       },
       "царь": {
-        "the king of": 3
+        "the king of": 2
       },
       "царям": {
         "the kings of": 1,
@@ -112689,9 +112192,6 @@
       },
       "царя": {
         "the king of": 2
-      },
-      "и царём его": {
-        "and to its king": 1
       }
     },
     "expected": [
@@ -112848,7 +112348,7 @@
         "king of": 2
       },
       "царь": {
-        "the king of": 4
+        "the king of": 3
       },
       "царям": {
         "the kings of": 1,
@@ -112932,11 +112432,10 @@
     "history": {
       "царю": {
         "to the king of": 1,
-        "king of": 2,
-        "the king of": 1
+        "king of": 2
       },
       "царь": {
-        "the king of": 4
+        "the king of": 3
       },
       "царям": {
         "the kings of": 1,
@@ -113020,11 +112519,10 @@
     "history": {
       "царю": {
         "to the king of": 1,
-        "king of": 2,
-        "the king of": 2
+        "king of": 2
       },
       "царь": {
-        "the king of": 4
+        "the king of": 3
       },
       "царям": {
         "the kings of": 1,
@@ -113108,11 +112606,10 @@
     "history": {
       "царю": {
         "to the king of": 1,
-        "king of": 2,
-        "the king of": 3
+        "king of": 2
       },
       "царь": {
-        "the king of": 4
+        "the king of": 3
       },
       "царям": {
         "the kings of": 1,
@@ -113307,9 +112804,6 @@
       },
       "и царём его": {
         "and to its king": 2
-      },
-      "царей": {
-        "the kings of": 1
       }
     },
     "expected": [
@@ -113376,7 +112870,7 @@
         "the king of": 4
       },
       "царь": {
-        "the king of": 5
+        "the king of": 4
       },
       "царям": {
         "the kings of": 1,
@@ -113397,9 +112891,6 @@
       },
       "и царём его": {
         "and to its king": 2
-      },
-      "царей": {
-        "the kings of": 1
       }
     },
     "expected": [
@@ -113467,7 +112958,7 @@
         "the king of": 4
       },
       "царь": {
-        "the king of": 6
+        "the king of": 4
       },
       "царям": {
         "the kings of": 1,
@@ -113488,9 +112979,6 @@
       },
       "и царём его": {
         "and to its king": 2
-      },
-      "царей": {
-        "the kings of": 1
       }
     },
     "expected": [
@@ -113558,7 +113046,7 @@
         "the king of": 4
       },
       "царь": {
-        "the king of": 7
+        "the king of": 4
       },
       "царям": {
         "the kings of": 1,
@@ -113579,9 +113067,6 @@
       },
       "и царём его": {
         "and to its king": 2
-      },
-      "царей": {
-        "the kings of": 1
       }
     },
     "expected": [
@@ -113649,7 +113134,7 @@
         "the king of": 4
       },
       "царь": {
-        "the king of": 8
+        "the king of": 4
       },
       "царям": {
         "the kings of": 1,
@@ -113670,9 +113155,6 @@
       },
       "и царём его": {
         "and to its king": 2
-      },
-      "царей": {
-        "the kings of": 1
       }
     },
     "expected": [
@@ -114355,9 +113837,6 @@
         "the kings of": 1,
         "kings": 4,
         "the kings": 1
-      },
-      "царя её": {
-        "its king": 1
       }
     },
     "expected": [
@@ -114455,12 +113934,6 @@
         "the kings of": 1,
         "kings": 4,
         "the kings": 1
-      },
-      "царя её": {
-        "its king": 1
-      },
-      "с царём": {
-        "to the king of": 1
       }
     },
     "expected": [
@@ -114656,7 +114129,7 @@
         "the kings": 1
       },
       "царя её": {
-        "its king": 2
+        "its king": 1
       },
       "с царём": {
         "to the king of": 1
@@ -114757,16 +114230,13 @@
         "the kings": 1
       },
       "царя её": {
-        "its king": 2
+        "its king": 1
       },
       "с царём": {
         "to the king of": 1
       },
       "царём с": {
         "to the king of": 1
-      },
-      "с царём её": {
-        "to its king": 1
       }
     },
     "expected": [
@@ -115151,7 +114621,7 @@
         "the kings": 1
       },
       "царя его": {
-        "its king": 3
+        "its king": 2
       },
       "и царю его": {
         "and its king": 2
@@ -115260,7 +114730,7 @@
         "the kings": 1
       },
       "царя его": {
-        "its king": 3
+        "its king": 2
       },
       "и царю его": {
         "and its king": 2
@@ -115287,9 +114757,6 @@
       },
       "с царём её": {
         "to its king": 1
-      },
-      "и с царём его": {
-        "and to its king": 1
       }
     },
     "expected": [
@@ -115682,7 +115149,7 @@
         "the king of": 4
       },
       "царь": {
-        "the king of": 11
+        "the king of": 10
       },
       "царям": {
         "the kings of": 1,
@@ -115792,10 +115259,10 @@
       "царю": {
         "to the king of": 1,
         "king of": 2,
-        "the king of": 5
+        "the king of": 4
       },
       "царь": {
-        "the king of": 11
+        "the king of": 10
       },
       "царям": {
         "the kings of": 1,
@@ -115906,10 +115373,10 @@
       "царю": {
         "to the king of": 1,
         "king of": 2,
-        "the king of": 6
+        "the king of": 4
       },
       "царь": {
-        "the king of": 11
+        "the king of": 10
       },
       "царям": {
         "the kings of": 1,
@@ -116475,7 +115942,7 @@
       },
       "царей": {
         "the kings of": 1,
-        "kings": 6,
+        "kings": 5,
         "the kings": 1
       },
       "царя её": {
@@ -117488,7 +116955,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 13
+        "the king of": 12
       },
       "царям": {
         "the kings of": 1,
@@ -117726,7 +117193,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 15
+        "the king of": 14
       },
       "царям": {
         "the kings of": 1,
@@ -117964,7 +117431,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 17
+        "the king of": 16
       },
       "царям": {
         "the kings of": 1,
@@ -118202,7 +117669,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 19
+        "the king of": 18
       },
       "царям": {
         "the kings of": 1,
@@ -118440,7 +117907,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 21
+        "the king of": 20
       },
       "царям": {
         "the kings of": 1,
@@ -118678,7 +118145,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 23
+        "the king of": 22
       },
       "царям": {
         "the kings of": 1,
@@ -118916,7 +118383,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 25
+        "the king of": 24
       },
       "царям": {
         "the kings of": 1,
@@ -119154,7 +118621,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 27
+        "the king of": 26
       },
       "царям": {
         "the kings of": 1,
@@ -119392,7 +118859,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 29
+        "the king of": 28
       },
       "царям": {
         "the kings of": 1,
@@ -119630,7 +119097,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 31
+        "the king of": 30
       },
       "царям": {
         "the kings of": 1,
@@ -119868,7 +119335,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 33
+        "the king of": 32
       },
       "царям": {
         "the kings of": 1,
@@ -120106,7 +119573,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 35
+        "the king of": 34
       },
       "царям": {
         "the kings of": 1,
@@ -120344,7 +119811,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 37
+        "the king of": 36
       },
       "царям": {
         "the kings of": 1,
@@ -120582,7 +120049,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 39
+        "the king of": 38
       },
       "царям": {
         "the kings of": 1,
@@ -120820,7 +120287,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 41
+        "the king of": 40
       },
       "царям": {
         "the kings of": 1,
@@ -121058,7 +120525,7 @@
         "the king of": 7
       },
       "царь": {
-        "the king of": 43
+        "the king of": 42
       },
       "царям": {
         "the kings of": 1,
@@ -123177,9 +122644,6 @@
       "знания": {
         "intent": 1,
         "knowledge": 1
-      },
-      "знает": {
-        "knows": 1
       }
     },
     "expected": [
@@ -123917,7 +123381,7 @@
         "the law": 1
       },
       "закона": {
-        "the law": 2
+        "the law": 1
       },
       "закона моисея": {
         "the law of moses": 2
@@ -127947,8 +127411,7 @@
       "жребий": {
         "the lot": 2,
         "a lot": 4,
-        "lot": 1,
-        "the lot of": 1
+        "lot": 1
       },
       "жребия": {
         "lot": 1
@@ -128590,7 +128053,7 @@
         "by lot": 2
       },
       "жребий": {
-        "the lot": 9,
+        "the lot": 8,
         "a lot": 4,
         "lot": 1,
         "the lot of": 1
@@ -129256,9 +128719,6 @@
     "history": {
       "и маахитов": {
         "and the maakathite": 2
-      },
-      "маахитов": {
-        "the maacathite": 1
       }
     },
     "expected": [
@@ -129523,7 +128983,7 @@
     "glPhrase": "Манассии",
     "history": {
       "манассии": {
-        "manasseh": 5
+        "manasseh": 4
       }
     },
     "expected": [
@@ -129844,7 +129304,7 @@
     "glPhrase": "Манассии",
     "history": {
       "манассии": {
-        "manasseh": 9
+        "manasseh": 8
       },
       "манассия": {
         "manasseh": 2
@@ -129954,7 +129414,7 @@
     "glPhrase": "Манассии",
     "history": {
       "манассии": {
-        "manasseh": 11
+        "manasseh": 10
       },
       "манассия": {
         "manasseh": 2
@@ -130174,7 +129634,7 @@
     "glPhrase": "Манассии",
     "history": {
       "манассии": {
-        "manasseh": 15
+        "manasseh": 14
       },
       "манассия": {
         "manasseh": 2
@@ -130344,8 +129804,7 @@
     "glPhrase": "Манассии",
     "history": {
       "манассии": {
-        "manasseh": 17,
-        "to manasseh": 1
+        "manasseh": 17
       },
       "манассия": {
         "manasseh": 2
@@ -130456,7 +129915,7 @@
     "glPhrase": "Манассии",
     "history": {
       "манассии": {
-        "manasseh": 19,
+        "manasseh": 18,
         "to manasseh": 1
       },
       "манассия": {
@@ -133330,59 +132789,6 @@
     "source": "en_ult_jos_book 18:26, tW mizpah, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-jos-1-1-moses-y7t9-2",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "moses",
-    "verse": "Now it happened after the death of Moses the servant of Yahweh, that Yahweh spoke to Joshua, the son of Nun, the assistant of Moses, saying,",
-    "glPhrase": "Моисею",
-    "occurrence": 2,
-    "history": {
-      "моисея": {
-        "moses": 1
-      }
-    },
-    "expected": [
-      "Moses:2"
-    ],
-    "selections": [
-      {
-        "text": "Moses",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jos",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "moses",
-      "checkId": "y7t9",
-      "quote": "מֹשֶׁ֖ה",
-      "quoteString": "מֹשֶׁ֖ה",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "מֹשֶׁ֖ה",
-        "occurrence": 2,
-        "lemma": "מֹשֶׁה",
-        "strong": "H4872",
-        "morph": "He,Np"
-      }
-    ],
-    "tags": [
-      "training",
-      "moses"
-    ],
-    "madeUp": false,
-    "source": "en_ult_jos_book 1:1, tW moses, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-jos-1-2-moses-b43y",
     "targetLang": "en",
     "glLang": "ru",
@@ -133868,7 +133274,7 @@
     "glPhrase": "Моисеем",
     "history": {
       "моисея": {
-        "moses": 2
+        "moses": 1
       },
       "моисею": {
         "moses": 2
@@ -134545,7 +133951,7 @@
         "moses": 3
       },
       "моисей": {
-        "moses": 13
+        "moses": 12
       },
       "моисеем": {
         "moses": 3
@@ -134667,7 +134073,7 @@
         "moses": 3
       },
       "моисей": {
-        "moses": 15
+        "moses": 14
       },
       "моисеем": {
         "moses": 3
@@ -136883,58 +136289,6 @@
     "source": "en_ult_jos_book 23:7, tW name, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-jos-19-32-naphtali-bk39",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "naphtali",
-    "verse": "The sixth lot came out for the sons of Naphtali, for the sons of Napthali according to their clans.",
-    "glPhrase": "Неффалима",
-    "history": {
-      "неффалима": {
-        "naphtali": 1
-      }
-    },
-    "expected": [
-      "Napthali"
-    ],
-    "selections": [
-      {
-        "text": "Napthali",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jos",
-        "chapter": 19,
-        "verse": 32
-      },
-      "tool": "translationWords",
-      "groupId": "naphtali",
-      "checkId": "bk39",
-      "quote": "נַפְתָּלִ֖י",
-      "quoteString": "נַפְתָּלִ֖י",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "נַפְתָּלִ֖י",
-        "occurrence": 1,
-        "lemma": "נַפְתָּלִי",
-        "strong": "H5321",
-        "morph": "He,Np"
-      }
-    ],
-    "tags": [
-      "training",
-      "naphtali"
-    ],
-    "madeUp": false,
-    "source": "en_ult_jos_book 19:32, tW naphtali, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-jos-19-39-naphtali-vfgq",
     "targetLang": "en",
     "glLang": "ru",
@@ -138155,9 +137509,6 @@
       },
       "поклянитесь": {
         "swear": 1
-      },
-      "от твоей клятвы": {
-        "from oath of yours": 1
       }
     },
     "expected": [
@@ -138310,9 +137661,6 @@
       },
       "ты заставила нас поклясться": {
         "you have made us swear": 1
-      },
-      "от клятвы твоей": {
-        "from your oath": 1
       }
     },
     "expected": [
@@ -138466,9 +137814,6 @@
       },
       "от клятвы твоей": {
         "from your oath": 1
-      },
-      "поклялся": {
-        "had sworn": 1
       }
     },
     "expected": [
@@ -139044,9 +138389,6 @@
       "поклялись": {
         "had sworn": 1,
         "we have sworn": 1
-      },
-      "клятву": {
-        "the oath": 1
       }
     },
     "expected": [
@@ -140033,9 +139375,6 @@
       },
       "народу": {
         "the people": 1
-      },
-      "народом": {
-        "the people": 1
       }
     },
     "expected": [
@@ -140158,8 +139497,7 @@
     "glPhrase": "народом",
     "history": {
       "народ": {
-        "people": 1,
-        "the people": 1
+        "people": 1
       },
       "народа": {
         "the people": 1
@@ -140444,7 +139782,7 @@
         "the people": 2
       },
       "народу": {
-        "the people": 2
+        "the people": 1
       },
       "народом": {
         "the people": 3
@@ -140578,7 +139916,7 @@
     "history": {
       "народ": {
         "people": 1,
-        "the people": 3
+        "the people": 2
       },
       "народа": {
         "the people": 2
@@ -140944,7 +140282,7 @@
     "history": {
       "народ": {
         "people": 1,
-        "the people": 5
+        "the people": 4
       },
       "народа": {
         "the people": 2
@@ -141091,7 +140429,7 @@
     "history": {
       "народ": {
         "people": 1,
-        "the people": 7
+        "the people": 6
       },
       "народа": {
         "the people": 2
@@ -141529,7 +140867,7 @@
     "history": {
       "народ": {
         "people": 1,
-        "the people": 9
+        "the people": 8
       },
       "народа": {
         "the people": 2
@@ -141602,7 +140940,7 @@
     "history": {
       "народ": {
         "people": 1,
-        "the people": 10
+        "the people": 8
       },
       "народа": {
         "the people": 2
@@ -141675,7 +141013,7 @@
     "history": {
       "народ": {
         "people": 1,
-        "the people": 11
+        "the people": 8
       },
       "народа": {
         "the people": 2
@@ -141821,7 +141159,7 @@
     "history": {
       "народ": {
         "people": 1,
-        "the people": 13
+        "the people": 12
       },
       "народа": {
         "the people": 2
@@ -142134,9 +141472,6 @@
       },
       "народы": {
         "the peoples of": 1
-      },
-      "людей": {
-        "the people of": 1
       }
     },
     "expected": [
@@ -145213,68 +144548,6 @@
     "source": "en_ult_jos_book 24:33, tW phinehas, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-jos-1-11-possess-yzsu",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "possess",
-    "verse": "“Pass through the midst of the camp and command the people, saying, ‘Prepare provisions for yourselves because within three days you {will be} crossing over this Jordan to enter to possess the land that Yahweh your God {is} giving to you to possess it.’”\n\n\\ts\\*\n\\p",
-    "glPhrase": "в наследство",
-    "history": {
-      "чтобы унаследовать": {
-        "to possess": 1
-      }
-    },
-    "expected": [
-      "to:4 possess:2 it"
-    ],
-    "selections": [
-      {
-        "text": "to",
-        "occurrence": 4,
-        "occurrences": 4
-      },
-      {
-        "text": "possess",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "it",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jos",
-        "chapter": 1,
-        "verse": 11
-      },
-      "tool": "translationWords",
-      "groupId": "possess",
-      "checkId": "yzsu",
-      "quote": "לְ⁠רִשְׁתָּֽ⁠הּ",
-      "quoteString": "לְ⁠רִשְׁתָּֽ⁠הּ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "לְ⁠רִשְׁתָּֽ⁠הּ",
-        "occurrence": 1,
-        "lemma": "יָרַשׁ",
-        "strong": "l:H3423",
-        "morph": "He,R:Vqc:Sp3fs"
-      }
-    ],
-    "tags": [
-      "training",
-      "possess"
-    ],
-    "madeUp": false,
-    "source": "en_ult_jos_book 1:11, tW possess, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-jos-1-15-possess-ancd",
     "targetLang": "en",
     "glLang": "ru",
@@ -145353,9 +144626,6 @@
       },
       "в наследство": {
         "to possess it": 1
-      },
-      "и завладеют": {
-        "and they possess": 1
       }
     },
     "expected": [
@@ -145416,12 +144686,6 @@
       },
       "в наследство": {
         "to possess it": 1
-      },
-      "и завладеют": {
-        "and they possess": 1
-      },
-      "наследия вашего": {
-        "your possession": 1
       }
     },
     "expected": [
@@ -147960,7 +147224,7 @@
         "and they possessed it": 1
       },
       "владения вашего": {
-        "your possession": 2
+        "your possession": 1
       },
       "владения своего": {
         "their possession": 1
@@ -148092,13 +147356,13 @@
         "as his possession": 1
       },
       "владения": {
-        "the possession of": 2
+        "the possession of": 1
       },
       "и завладели они ей": {
         "and they possessed it": 1
       },
       "владения вашего": {
-        "your possession": 2
+        "your possession": 1
       },
       "владения своего": {
         "their possession": 1
@@ -148384,9 +147648,6 @@
       },
       "и возьмите себе владение": {
         "and possess": 1
-      },
-      "и уничтожит": {
-        "and he will dispossess": 1
       }
     },
     "expected": [
@@ -149730,7 +148991,7 @@
         "and the priests": 2
       },
       "священники": {
-        "the priests": 2
+        "the priests": 1
       }
     },
     "expected": [
@@ -149858,8 +149119,7 @@
         "the priests": 1
       },
       "священников": {
-        "the priests": 5,
-        "priests": 1
+        "the priests": 5
       },
       "и священники": {
         "that the priests": 1,
@@ -150005,7 +149265,7 @@
         "the priests": 1
       },
       "священников": {
-        "the priests": 6,
+        "the priests": 5,
         "priests": 1
       },
       "и священники": {
@@ -152207,9 +151467,6 @@
       },
       "восставать": {
         "rebel": 1
-      },
-      "восставайте": {
-        "do rebel": 1
       }
     },
     "expected": [
@@ -155503,7 +154760,7 @@
         "and to the reubenite": 1
       },
       "рувима": {
-        "reuben": 3
+        "reuben": 2
       },
       "рувимитам": {
         "to the reubenite": 1
@@ -157122,9 +156379,6 @@
       "царствовал": {
         "reigned": 2,
         "had reigned": 1
-      },
-      "начальников": {
-        "leaders": 1
       }
     },
     "expected": [
@@ -157184,12 +156438,6 @@
       "царствовал": {
         "reigned": 2,
         "had reigned": 1
-      },
-      "начальников": {
-        "leaders": 1
-      },
-      "по одному начальнику": {
-        "leader": 1
       }
     },
     "expected": [
@@ -160855,68 +160103,6 @@
     "source": "en_ult_jos_book 24:28, tW send, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-jos-1-1-servant-z24u",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "servant",
-    "verse": "Now it happened after the death of Moses the servant of Yahweh, that Yahweh spoke to Joshua, the son of Nun, the assistant of Moses, saying,",
-    "glPhrase": "прислуживавшему",
-    "history": {
-      "раба": {
-        "the servant of": 1
-      }
-    },
-    "expected": [
-      "the:4 assistant of:4"
-    ],
-    "selections": [
-      {
-        "text": "the",
-        "occurrence": 4,
-        "occurrences": 4
-      },
-      {
-        "text": "assistant",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "of",
-        "occurrence": 4,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jos",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "servant",
-      "checkId": "z24u",
-      "quote": "מְשָׁרֵ֥ת",
-      "quoteString": "מְשָׁרֵ֥ת",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "מְשָׁרֵ֥ת",
-        "occurrence": 1,
-        "lemma": "שָׁרַת",
-        "strong": "H8334",
-        "morph": "He,Vprmsc"
-      }
-    ],
-    "tags": [
-      "training",
-      "servant"
-    ],
-    "madeUp": false,
-    "source": "en_ult_jos_book 1:1, tW servant, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-jos-1-2-servant-jjun",
     "targetLang": "en",
     "glLang": "ru",
@@ -161796,9 +160982,6 @@
       },
       "рабы ваши": {
         "are your servants": 1
-      },
-      "рабам твоим": {
-        "to your servants": 1
       }
     },
     "expected": [
@@ -162205,7 +161388,7 @@
         "my servant": 2
       },
       "раб": {
-        "the servant of": 6,
+        "the servant of": 5,
         "a slave": 1
       },
       "рабу своему": {
@@ -162903,7 +162086,7 @@
         "my servant": 2
       },
       "раб": {
-        "the servant of": 13,
+        "the servant of": 12,
         "a slave": 1
       },
       "рабу своему": {
@@ -163518,9 +162701,6 @@
       },
       "и служили они": {
         "and they served": 1
-      },
-      "и служите": {
-        "and serve": 1
       }
     },
     "expected": [
@@ -163616,12 +162796,6 @@
       },
       "и служили они": {
         "and they served": 1
-      },
-      "и служите": {
-        "and serve": 1
-      },
-      "служили": {
-        "served": 1
       }
     },
     "expected": [
@@ -163846,9 +163020,6 @@
       },
       "служили": {
         "served": 1
-      },
-      "служить": {
-        "to serve": 1
       }
     },
     "expected": [
@@ -163961,12 +163132,6 @@
       },
       "служили": {
         "served": 1
-      },
-      "служить": {
-        "to serve": 1
-      },
-      "вы будете служить": {
-        "you will serve": 1
       }
     },
     "expected": [
@@ -164068,13 +163233,7 @@
         "and you shall serve": 1
       },
       "служили": {
-        "served": 2
-      },
-      "служить": {
-        "to serve": 1
-      },
-      "вы будете служить": {
-        "you will serve": 1
+        "served": 1
       }
     },
     "expected": [
@@ -165626,7 +164785,7 @@
         "to shechem": 1
       },
       "в сихеме": {
-        "in shechem": 2
+        "in shechem": 1
       }
     },
     "expected": [
@@ -166546,9 +165705,6 @@
     "history": {
       "серебро": {
         "the silver": 2
-      },
-      "серебра": {
-        "of silver": 1
       }
     },
     "expected": [
@@ -166795,58 +165951,6 @@
     "source": "en_ult_jos_book 22:8, tW silver, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-jos-19-1-simeon-e4sv",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "simeon",
-    "verse": "And the second lot came out for Simeon, for the tribe of the sons of Simeon according to their clans. And their inheritance was in the midst of the inheritance of the sons of Judah.",
-    "glPhrase": "Симеона",
-    "history": {
-      "симеону": {
-        "for simeon": 1
-      }
-    },
-    "expected": [
-      "Simeon:2"
-    ],
-    "selections": [
-      {
-        "text": "Simeon",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jos",
-        "chapter": 19,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "simeon",
-      "checkId": "e4sv",
-      "quote": "שִׁמְע֖וֹן",
-      "quoteString": "שִׁמְע֖וֹן",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "שִׁמְע֖וֹן",
-        "occurrence": 1,
-        "lemma": "שִׁמְעוֹן",
-        "strong": "H8095",
-        "morph": "He,Np"
-      }
-    ],
-    "tags": [
-      "training",
-      "simeon"
-    ],
-    "madeUp": false,
-    "source": "en_ult_jos_book 19:1, tW simeon, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-jos-19-8-simeon-db8g",
     "targetLang": "en",
     "glLang": "ru",
@@ -166969,7 +166073,7 @@
         "for simeon": 1
       },
       "симеона": {
-        "simeon": 3
+        "simeon": 2
       }
     },
     "expected": [
@@ -168734,7 +167838,7 @@
         "from the sons of": 2
       },
       "сыновья": {
-        "the sons of": 2
+        "the sons of": 1
       },
       "сыновей": {
         "the sons of": 1
@@ -168902,7 +168006,7 @@
         "from the sons of": 2
       },
       "сыновья": {
-        "the sons of": 3
+        "the sons of": 2
       },
       "сыновей": {
         "the sons of": 2
@@ -168991,7 +168095,7 @@
         "from the sons of": 2
       },
       "сыновья": {
-        "the sons of": 3
+        "the sons of": 2
       },
       "сыновей": {
         "the sons of": 2
@@ -169001,9 +168105,6 @@
       },
       "для сыновей": {
         "to the sons of": 1
-      },
-      "и сыновья": {
-        "and the sons of": 1
       }
     },
     "expected": [
@@ -169159,7 +168260,7 @@
       },
       "сыновьям": {
         "to the sons of": 1,
-        "the sons of": 2
+        "the sons of": 1
       },
       "сын": {
         "the son of": 1
@@ -169346,7 +168447,7 @@
         "the sons of": 3
       },
       "сыновей": {
-        "the sons of": 3
+        "the sons of": 2
       },
       "сыновья ваши": {
         "your sons": 2
@@ -170087,7 +169188,7 @@
         "from the sons of": 2
       },
       "сыновья": {
-        "the sons of": 6
+        "the sons of": 5
       },
       "сыновей": {
         "the sons of": 5
@@ -170177,13 +169278,13 @@
         "the sons of": 2
       },
       "сын": {
-        "the son of": 3
+        "the son of": 2
       },
       "из сыновей": {
         "from the sons of": 2
       },
       "сыновья": {
-        "the sons of": 6
+        "the sons of": 5
       },
       "сыновей": {
         "the sons of": 5
@@ -170269,14 +169370,13 @@
         "the sons of": 2
       },
       "сын": {
-        "the son of": 3,
-        "son of": 1
+        "the son of": 2
       },
       "из сыновей": {
         "from the sons of": 2
       },
       "сыновья": {
-        "the sons of": 6
+        "the sons of": 5
       },
       "сыновей": {
         "the sons of": 5
@@ -170366,14 +169466,13 @@
         "the sons of": 2
       },
       "сын": {
-        "the son of": 4,
-        "son of": 1
+        "the son of": 2
       },
       "из сыновей": {
         "from the sons of": 2
       },
       "сыновья": {
-        "the sons of": 6
+        "the sons of": 5
       },
       "сыновей": {
         "the sons of": 5
@@ -170668,7 +169767,7 @@
         "the sons of": 2
       },
       "сын": {
-        "the son of": 5,
+        "the son of": 4,
         "son of": 1
       },
       "из сыновей": {
@@ -170769,7 +169868,7 @@
         "the sons of": 2
       },
       "сын": {
-        "the son of": 6,
+        "the son of": 4,
         "son of": 1
       },
       "из сыновей": {
@@ -171205,9 +170304,6 @@
       },
       "сын мой": {
         "my son": 1
-      },
-      "сына": {
-        "the son of": 1
       }
     },
     "expected": [
@@ -173617,7 +172713,7 @@
         "my son": 1
       },
       "сына": {
-        "the son of": 2
+        "the son of": 1
       },
       "сыновей его": {
         "his sons": 1
@@ -173808,7 +172904,7 @@
         "the sons of": 14
       },
       "сыновей": {
-        "the sons of": 12
+        "the sons of": 11
       },
       "сыновья ваши": {
         "your sons": 2
@@ -174464,8 +173560,7 @@
       },
       "сыновьям": {
         "to the sons of": 2,
-        "the sons of": 3,
-        "were to the sons of": 1
+        "the sons of": 3
       },
       "сын": {
         "the son of": 7,
@@ -174574,8 +173669,7 @@
       },
       "сыновьям": {
         "to the sons of": 2,
-        "the sons of": 3,
-        "were to the sons of": 1
+        "the sons of": 3
       },
       "сын": {
         "the son of": 7,
@@ -174615,7 +173709,7 @@
         "my son": 1
       },
       "сына": {
-        "the son of": 3
+        "the son of": 2
       },
       "сыновей его": {
         "his sons": 1
@@ -174805,7 +173899,7 @@
         "from the sons of": 2
       },
       "сыновья": {
-        "the sons of": 15
+        "the sons of": 14
       },
       "сыновей": {
         "the sons of": 17
@@ -174908,14 +174002,14 @@
         "were to the sons of": 1
       },
       "сын": {
-        "the son of": 8,
+        "the son of": 7,
         "son of": 1
       },
       "из сыновей": {
         "from the sons of": 2
       },
       "сыновья": {
-        "the sons of": 15
+        "the sons of": 14
       },
       "сыновей": {
         "the sons of": 17
@@ -175355,7 +174449,7 @@
         "from the sons of": 2
       },
       "сыновья": {
-        "the sons of": 18
+        "the sons of": 17
       },
       "сыновей": {
         "the sons of": 18
@@ -176243,7 +175337,7 @@
     "glPhrase": "сыновей",
     "history": {
       "сыну": {
-        "the son of": 5
+        "the son of": 4
       },
       "сыновьям": {
         "to the sons of": 2,
@@ -176935,7 +176029,7 @@
         "from the sons of": 2
       },
       "сыновья": {
-        "the sons of": 19
+        "the sons of": 18
       },
       "сыновей": {
         "the sons of": 23,
@@ -177644,8 +176738,7 @@
         "your sons": 2
       },
       "для сыновей": {
-        "to the sons of": 1,
-        "for the sons of": 1
+        "to the sons of": 1
       },
       "и сыновья": {
         "and the sons of": 4
@@ -177862,7 +176955,7 @@
         "to the sons of": 2,
         "the sons of": 3,
         "were to the sons of": 1,
-        "for the sons of": 2
+        "for the sons of": 1
       },
       "сын": {
         "the son of": 10,
@@ -177983,7 +177076,7 @@
         "to the sons of": 2,
         "the sons of": 3,
         "were to the sons of": 1,
-        "for the sons of": 3
+        "for the sons of": 1
       },
       "сын": {
         "the son of": 10,
@@ -178109,7 +177202,7 @@
         "to the sons of": 2,
         "the sons of": 3,
         "were to the sons of": 1,
-        "for the sons of": 3
+        "for the sons of": 1
       },
       "сын": {
         "the son of": 10,
@@ -178158,9 +177251,6 @@
       },
       "и сыновьям твоим": {
         "and for your sons": 1
-      },
-      "и сыновьям": {
-        "and for the sons of": 1
       }
     },
     "expected": [
@@ -178239,7 +177329,7 @@
         "to the sons of": 2,
         "the sons of": 3,
         "were to the sons of": 1,
-        "for the sons of": 3
+        "for the sons of": 1
       },
       "сын": {
         "the son of": 10,
@@ -178288,9 +177378,6 @@
       },
       "и сыновьям твоим": {
         "and for your sons": 1
-      },
-      "и сыновьям": {
-        "and for the sons of": 2
       }
     },
     "expected": [
@@ -178369,7 +177456,7 @@
         "to the sons of": 2,
         "the sons of": 3,
         "were to the sons of": 1,
-        "for the sons of": 3
+        "for the sons of": 1
       },
       "сын": {
         "the son of": 10,
@@ -178418,9 +177505,6 @@
       },
       "и сыновьям твоим": {
         "and for your sons": 1
-      },
-      "и сыновьям": {
-        "and for the sons of": 3
       }
     },
     "expected": [
@@ -178498,7 +177582,7 @@
         "to the sons of": 2,
         "the sons of": 3,
         "were to the sons of": 1,
-        "for the sons of": 3
+        "for the sons of": 1
       },
       "сын": {
         "the son of": 10,
@@ -178547,9 +177631,6 @@
       },
       "и сыновьям твоим": {
         "and for your sons": 1
-      },
-      "и сыновьям": {
-        "and for the sons of": 4
       }
     },
     "expected": [
@@ -178627,7 +177708,7 @@
         "to the sons of": 2,
         "the sons of": 3,
         "were to the sons of": 1,
-        "for the sons of": 3
+        "for the sons of": 1
       },
       "сын": {
         "the son of": 10,
@@ -178676,9 +177757,6 @@
       },
       "и сыновьям твоим": {
         "and for your sons": 1
-      },
-      "и сыновьям": {
-        "and for the sons of": 5
       }
     },
     "expected": [
@@ -178751,7 +177829,7 @@
         "to the sons of": 2,
         "the sons of": 3,
         "were to the sons of": 1,
-        "for the sons of": 3
+        "for the sons of": 1
       },
       "сын": {
         "the son of": 10,
@@ -178761,8 +177839,7 @@
         "from the sons of": 2
       },
       "сыновья": {
-        "the sons of": 20,
-        "were the sons of": 1
+        "the sons of": 20
       },
       "сыновей": {
         "the sons of": 26,
@@ -178801,9 +177878,6 @@
       },
       "и сыновьям твоим": {
         "and for your sons": 1
-      },
-      "и сыновьям": {
-        "and for the sons of": 5
       }
     },
     "expected": [
@@ -179035,7 +178109,7 @@
         "my son": 1
       },
       "сына": {
-        "the son of": 6
+        "the son of": 5
       },
       "сыновей его": {
         "his sons": 1
@@ -179156,7 +178230,7 @@
         "my son": 1
       },
       "сына": {
-        "the son of": 7
+        "the son of": 5
       },
       "сыновей его": {
         "his sons": 1
@@ -179277,7 +178351,7 @@
         "my son": 1
       },
       "сына": {
-        "the son of": 8
+        "the son of": 5
       },
       "сыновей его": {
         "his sons": 1
@@ -179397,7 +178471,7 @@
         "my son": 1
       },
       "сына": {
-        "the son of": 9
+        "the son of": 5
       },
       "сыновей его": {
         "his sons": 1
@@ -179748,7 +178822,7 @@
         "the son of": 9
       },
       "сыновей его": {
-        "his sons": 2
+        "his sons": 1
       },
       "и сыновьям твоим": {
         "and for your sons": 1
@@ -181090,7 +180164,7 @@
         "were the sons of": 1
       },
       "сыновей": {
-        "the sons of": 28,
+        "the sons of": 27,
         "sons of": 1,
         "sons": 1
       },
@@ -181215,7 +180289,7 @@
         "were the sons of": 1
       },
       "сыновей": {
-        "the sons of": 28,
+        "the sons of": 27,
         "sons of": 1,
         "sons": 1
       },
@@ -181230,7 +180304,7 @@
         "and the sons of": 4
       },
       "сыновьями": {
-        "the sons of": 7
+        "the sons of": 6
       },
       "сыновей их": {
         "their sons": 1
@@ -182090,7 +181164,7 @@
         "were the sons of": 1
       },
       "сыновей": {
-        "the sons of": 33,
+        "the sons of": 32,
         "sons of": 1,
         "sons": 1
       },
@@ -182466,7 +181540,7 @@
         "were the sons of": 1
       },
       "сыновей": {
-        "the sons of": 36,
+        "the sons of": 35,
         "sons of": 1,
         "sons": 1
       },
@@ -182591,7 +181665,7 @@
         "were the sons of": 1
       },
       "сыновей": {
-        "the sons of": 37,
+        "the sons of": 35,
         "sons of": 1,
         "sons": 1
       },
@@ -182716,7 +181790,7 @@
         "were the sons of": 1
       },
       "сыновей": {
-        "the sons of": 38,
+        "the sons of": 35,
         "sons of": 1,
         "sons": 1
       },
@@ -183722,7 +182796,7 @@
         "were to the sons of": 1,
         "for the sons of": 5,
         "the was to sons of": 1,
-        "the for sons of": 2
+        "the for sons of": 1
       },
       "сын": {
         "the son of": 10,
@@ -184245,7 +183319,7 @@
         "were the sons of": 1
       },
       "сыновей": {
-        "the sons of": 45,
+        "the sons of": 44,
         "sons of": 1,
         "sons": 1
       },
@@ -184619,7 +183693,7 @@
         "from the sons of": 2
       },
       "сыновья": {
-        "the sons of": 27,
+        "the sons of": 26,
         "were the sons of": 1
       },
       "сыновей": {
@@ -184864,7 +183938,7 @@
         "the for sons of": 3
       },
       "сын": {
-        "the son of": 11,
+        "the son of": 10,
         "son of": 1
       },
       "из сыновей": {
@@ -185357,7 +184431,7 @@
     "glPhrase": "сыновей",
     "history": {
       "сыну": {
-        "the son of": 8
+        "the son of": 7
       },
       "сыновьям": {
         "to the sons of": 3,
@@ -186436,7 +185510,7 @@
         "were the sons of": 1
       },
       "сыновей": {
-        "the sons of": 49,
+        "the sons of": 48,
         "sons of": 1,
         "sons": 1
       },
@@ -186684,7 +185758,7 @@
         "to the sons of": 3,
         "the sons of": 6,
         "were to the sons of": 1,
-        "for the sons of": 7,
+        "for the sons of": 6,
         "the was to sons of": 1,
         "the for sons of": 3,
         "for sons of the": 1
@@ -187368,7 +186442,7 @@
         "were the sons of": 1
       },
       "сыновей": {
-        "the sons of": 52,
+        "the sons of": 51,
         "sons of": 1,
         "sons": 1
       },
@@ -188301,7 +187375,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 30,
+        "the sons of": 29,
         "were the sons of": 1
       },
       "сыновей": {
@@ -188437,7 +187511,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 30,
+        "the sons of": 29,
         "were the sons of": 1
       },
       "сыновей": {
@@ -188453,7 +187527,7 @@
         "for the sons of": 1
       },
       "и сыновья": {
-        "and the sons of": 5
+        "and the sons of": 4
       },
       "сыновьями": {
         "the sons of": 8
@@ -188699,7 +187773,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 31,
+        "the sons of": 30,
         "were the sons of": 1
       },
       "сыновей": {
@@ -188967,7 +188041,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 32,
+        "the sons of": 31,
         "were the sons of": 1
       },
       "сыновей": {
@@ -189098,7 +188172,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 33,
+        "the sons of": 31,
         "were the sons of": 1
       },
       "сыновей": {
@@ -189234,7 +188308,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 33,
+        "the sons of": 31,
         "were the sons of": 1
       },
       "сыновей": {
@@ -189250,7 +188324,7 @@
         "for the sons of": 1
       },
       "и сыновья": {
-        "and the sons of": 7
+        "and the sons of": 6
       },
       "сыновьями": {
         "the sons of": 8
@@ -189496,7 +188570,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 34,
+        "the sons of": 33,
         "were the sons of": 1
       },
       "сыновей": {
@@ -189758,7 +188832,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 35,
+        "the sons of": 34,
         "were the sons of": 1
       },
       "сыновей": {
@@ -189875,7 +188949,7 @@
       },
       "сыновьям": {
         "to the sons of": 3,
-        "the sons of": 7,
+        "the sons of": 6,
         "were to the sons of": 1,
         "for the sons of": 7,
         "the was to sons of": 1,
@@ -189890,7 +188964,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 35,
+        "the sons of": 34,
         "were the sons of": 1
       },
       "сыновей": {
@@ -190006,7 +189080,7 @@
       },
       "сыновьям": {
         "to the sons of": 3,
-        "the sons of": 8,
+        "the sons of": 6,
         "were to the sons of": 1,
         "for the sons of": 7,
         "the was to sons of": 1,
@@ -190021,7 +189095,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 35,
+        "the sons of": 34,
         "were the sons of": 1
       },
       "сыновей": {
@@ -190269,7 +189343,7 @@
       },
       "сыновьям": {
         "to the sons of": 3,
-        "the sons of": 9,
+        "the sons of": 8,
         "were to the sons of": 1,
         "for the sons of": 7,
         "the was to sons of": 1,
@@ -190677,7 +189751,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 36,
+        "the sons of": 35,
         "were the sons of": 1
       },
       "сыновей": {
@@ -190948,7 +190022,7 @@
         "sons": 1
       },
       "сыновья ваши": {
-        "your sons": 3
+        "your sons": 2
       },
       "для сыновей": {
         "to the sons of": 1,
@@ -191195,8 +190269,7 @@
       },
       "сыновья": {
         "the sons of": 36,
-        "were the sons of": 1,
-        "sons of": 1
+        "were the sons of": 1
       },
       "сыновей": {
         "the sons of": 58,
@@ -191330,8 +190403,7 @@
       },
       "сыновья": {
         "the sons of": 36,
-        "were the sons of": 1,
-        "sons of": 1
+        "were the sons of": 1
       },
       "сыновей": {
         "the sons of": 58,
@@ -191346,8 +190418,7 @@
         "for the sons of": 1
       },
       "и сыновья": {
-        "and the sons of": 8,
-        "and sons of": 1
+        "and the sons of": 8
       },
       "сыновьями": {
         "the sons of": 8
@@ -191601,7 +190672,7 @@
         "sons": 1
       },
       "сыновья ваши": {
-        "your sons": 5
+        "your sons": 4
       },
       "для сыновей": {
         "to the sons of": 1,
@@ -191858,7 +190929,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 37,
+        "the sons of": 36,
         "were the sons of": 1,
         "sons of": 1
       },
@@ -191999,7 +191070,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 37,
+        "the sons of": 36,
         "were the sons of": 1,
         "sons of": 1
       },
@@ -192016,7 +191087,7 @@
         "for the sons of": 1
       },
       "и сыновья": {
-        "and the sons of": 9,
+        "and the sons of": 8,
         "and sons of": 1
       },
       "сыновьями": {
@@ -192269,7 +191340,7 @@
         "for sons of the": 1
       },
       "сын": {
-        "the son of": 13,
+        "the son of": 12,
         "son of": 1
       },
       "из сыновей": {
@@ -192398,7 +191469,7 @@
       },
       "сыновьям": {
         "to the sons of": 3,
-        "the sons of": 11,
+        "the sons of": 10,
         "were to the sons of": 1,
         "for the sons of": 7,
         "the was to sons of": 1,
@@ -192406,7 +191477,7 @@
         "for sons of the": 1
       },
       "сын": {
-        "the son of": 13,
+        "the son of": 12,
         "son of": 1
       },
       "из сыновей": {
@@ -192534,7 +191605,7 @@
       },
       "сыновьям": {
         "to the sons of": 3,
-        "the sons of": 12,
+        "the sons of": 10,
         "were to the sons of": 1,
         "for the sons of": 7,
         "the was to sons of": 1,
@@ -192542,7 +191613,7 @@
         "for sons of the": 1
       },
       "сын": {
-        "the son of": 13,
+        "the son of": 12,
         "son of": 1
       },
       "из сыновей": {
@@ -192814,7 +191885,7 @@
         "for sons of the": 1
       },
       "сын": {
-        "the son of": 14,
+        "the son of": 13,
         "son of": 1
       },
       "из сыновей": {
@@ -192950,7 +192021,7 @@
         "for sons of the": 1
       },
       "сын": {
-        "the son of": 14,
+        "the son of": 13,
         "son of": 1
       },
       "из сыновей": {
@@ -192962,7 +192033,7 @@
         "sons of": 1
       },
       "сыновей": {
-        "the sons of": 59,
+        "the sons of": 58,
         "sons of": 1,
         "sons": 1
       },
@@ -193086,7 +192157,7 @@
         "for sons of the": 1
       },
       "сын": {
-        "the son of": 14,
+        "the son of": 13,
         "son of": 1
       },
       "из сыновей": {
@@ -193098,7 +192169,7 @@
         "sons of": 1
       },
       "сыновей": {
-        "the sons of": 60,
+        "the sons of": 58,
         "sons of": 1,
         "sons": 1
       },
@@ -193374,7 +192445,7 @@
         "sons of": 1
       },
       "сыновей": {
-        "the sons of": 61,
+        "the sons of": 60,
         "sons of": 1,
         "sons": 1
       },
@@ -193508,12 +192579,12 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 38,
+        "the sons of": 37,
         "were the sons of": 1,
         "sons of": 1
       },
       "сыновей": {
-        "the sons of": 61,
+        "the sons of": 60,
         "sons of": 1,
         "sons": 1
       },
@@ -193647,12 +192718,12 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 39,
+        "the sons of": 37,
         "were the sons of": 1,
         "sons of": 1
       },
       "сыновей": {
-        "the sons of": 61,
+        "the sons of": 60,
         "sons of": 1,
         "sons": 1
       },
@@ -193930,7 +193001,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 40,
+        "the sons of": 39,
         "were the sons of": 1,
         "sons of": 1
       },
@@ -194349,7 +193420,7 @@
         "for sons of the": 1
       },
       "сын": {
-        "the son of": 15,
+        "the son of": 14,
         "son of": 1
       },
       "из сыновей": {
@@ -194633,7 +193704,7 @@
         "for sons of the": 1
       },
       "сын": {
-        "the son of": 16,
+        "the son of": 15,
         "son of": 1
       },
       "из сыновей": {
@@ -194927,7 +193998,7 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 41,
+        "the sons of": 40,
         "were the sons of": 1,
         "sons of": 1
       },
@@ -195072,12 +194143,12 @@
         "from the sons of": 4
       },
       "сыновья": {
-        "the sons of": 41,
+        "the sons of": 40,
         "were the sons of": 1,
         "sons of": 1
       },
       "сыновей": {
-        "the sons of": 62,
+        "the sons of": 61,
         "sons of": 1,
         "sons": 1
       },
@@ -195360,7 +194431,7 @@
         "for sons of the": 1
       },
       "сын": {
-        "the son of": 17,
+        "the son of": 16,
         "son of": 1
       },
       "из сыновей": {
@@ -195696,7 +194767,7 @@
     "glPhrase": "души",
     "history": {
       "души": {
-        "soul": 5
+        "soul": 4
       }
     },
     "expected": [
@@ -196152,9 +195223,6 @@
       },
       "будьте сильными": {
         "be strong": 1
-      },
-      "крепок": {
-        "strong": 1
       }
     },
     "expected": [
@@ -196225,12 +195293,6 @@
       },
       "будьте сильными": {
         "be strong": 1
-      },
-      "крепок": {
-        "strong": 1
-      },
-      "как сила моя": {
-        "as was my strength": 1
       }
     },
     "expected": [
@@ -196814,7 +195876,7 @@
         "and his sword": 1
       },
       "меча": {
-        "the sword": 2
+        "the sword": 1
       }
     },
     "expected": [
@@ -197896,9 +196958,6 @@
       },
       "моего шатра": {
         "my tent": 1
-      },
-      "в шатёр": {
-        "to the tent": 1
       }
     },
     "expected": [
@@ -198594,9 +197653,6 @@
       },
       "свидетель": {
         "is a witness": 1
-      },
-      "свидетели": {
-        "are witnesses": 1
       }
     },
     "expected": [
@@ -198722,8 +197778,7 @@
     "history": {
       "свидетелем": {
         "will be a witness": 1,
-        "is a witness": 1,
-        "for a witness": 1
+        "is a witness": 1
       },
       "свидетель": {
         "is a witness": 1
@@ -199052,9 +198107,6 @@
     "history": {
       "племени": {
         "the tribe of": 1
-      },
-      "из племён": {
-        "from the tribes of": 1
       }
     },
     "expected": [
@@ -199628,9 +198680,6 @@
       },
       "племён": {
         "the tribes of": 2
-      },
-      "по племенам вашим": {
-        "by your tribes": 1
       }
     },
     "expected": [
@@ -199784,9 +198833,6 @@
       },
       "племя": {
         "the tribe": 1
-      },
-      "по племенам его": {
-        "by its tribes": 1
       }
     },
     "expected": [
@@ -200316,8 +199362,7 @@
         "the tribe of": 1
       },
       "племенам": {
-        "to the tribes of": 1,
-        "the tribes": 1
+        "to the tribes of": 1
       }
     },
     "expected": [
@@ -200769,7 +199814,7 @@
     "glPhrase": "племени",
     "history": {
       "племени": {
-        "the tribe of": 4,
+        "the tribe of": 3,
         "to the tribe of": 3
       },
       "из племён": {
@@ -201188,7 +200233,7 @@
       },
       "племенам": {
         "to the tribes of": 1,
-        "the tribes": 2
+        "the tribes": 1
       },
       "а племени": {
         "but to the tribe of": 1
@@ -201369,8 +200414,7 @@
       },
       "племенам": {
         "to the tribes of": 1,
-        "the tribes": 2,
-        "tribes": 1
+        "the tribes": 2
       },
       "а племени": {
         "but to the tribe of": 1
@@ -203748,9 +202792,6 @@
       },
       "у племени": {
         "the tribe of": 1
-      },
-      "от племени": {
-        "from the tribe of": 1
       }
     },
     "expected": [
@@ -203867,9 +202908,6 @@
       },
       "у племени": {
         "the tribe of": 1
-      },
-      "от племени": {
-        "from the tribe of": 2
       }
     },
     "expected": [
@@ -204221,7 +203259,7 @@
         "the tribe of": 1
       },
       "от племени": {
-        "from the tribe of": 4
+        "from the tribe of": 3
       }
     },
     "expected": [
@@ -204345,10 +203383,7 @@
         "the tribe of": 1
       },
       "от племени": {
-        "from the tribe of": 4
-      },
-      "и от племени": {
-        "and from the tribe of": 1
+        "from the tribe of": 3
       }
     },
     "expected": [
@@ -204537,7 +203572,7 @@
     "glPhrase": "и от племени",
     "history": {
       "племени": {
-        "the tribe of": 16,
+        "the tribe of": 15,
         "to the tribe of": 3,
         "a tribe": 2,
         "for the tribe of": 3,
@@ -204664,7 +203699,7 @@
     "glPhrase": "племени",
     "history": {
       "племени": {
-        "the tribe of": 16,
+        "the tribe of": 15,
         "to the tribe of": 3,
         "a tribe": 2,
         "for the tribe of": 3,
@@ -204719,7 +203754,7 @@
         "from the tribe of": 4
       },
       "и от племени": {
-        "and from the tribe of": 3
+        "and from the tribe of": 2
       }
     },
     "expected": [
@@ -204898,7 +203933,7 @@
     "glPhrase": "и от племени",
     "history": {
       "племени": {
-        "the tribe of": 18,
+        "the tribe of": 17,
         "to the tribe of": 3,
         "a tribe": 2,
         "for the tribe of": 3,
@@ -205025,7 +204060,7 @@
     "glPhrase": "и от племени",
     "history": {
       "племени": {
-        "the tribe of": 18,
+        "the tribe of": 17,
         "to the tribe of": 3,
         "a tribe": 2,
         "for the tribe of": 3,
@@ -205080,7 +204115,7 @@
         "from the tribe of": 4
       },
       "и от племени": {
-        "and from the tribe of": 4
+        "and from the tribe of": 3
       }
     },
     "expected": [
@@ -205152,7 +204187,7 @@
     "glPhrase": "племени",
     "history": {
       "племени": {
-        "the tribe of": 18,
+        "the tribe of": 17,
         "to the tribe of": 3,
         "a tribe": 2,
         "for the tribe of": 3,
@@ -205207,7 +204242,7 @@
         "from the tribe of": 4
       },
       "и от племени": {
-        "and from the tribe of": 5
+        "and from the tribe of": 3
       }
     },
     "expected": [
@@ -205443,7 +204478,7 @@
         "the tribe of": 1
       },
       "от племени": {
-        "from the tribe of": 5
+        "from the tribe of": 4
       },
       "и от племени": {
         "and from the tribe of": 5
@@ -205570,10 +204605,10 @@
         "the tribe of": 1
       },
       "от племени": {
-        "from the tribe of": 5
+        "from the tribe of": 4
       },
       "и от племени": {
-        "and from the tribe of": 6
+        "and from the tribe of": 5
       }
     },
     "expected": [
@@ -205819,7 +204854,7 @@
         "the tribe of": 1
       },
       "от племени": {
-        "from the tribe of": 6
+        "from the tribe of": 5
       },
       "и от племени": {
         "and from the tribe of": 7
@@ -208783,9 +207818,6 @@
       },
       "ахор": {
         "achor": 1
-      },
-      "навёл ты беду на нас": {
-        "have you troubled us": 1
       }
     },
     "expected": [
@@ -209163,9 +208195,6 @@
         "they turned": 1
       },
       "и отвернулся": {
-        "and turned": 1
-      },
-      "и обернулись": {
         "and turned": 1
       }
     },
@@ -209746,8 +208775,7 @@
         "and it turned": 1
       },
       "и возвращается": {
-        "and it turned": 1,
-        "and turned": 1
+        "and it turned": 1
       }
     },
     "expected": [
@@ -210743,9 +209771,6 @@
       },
       "сворачивать": {
         "turn aside": 1
-      },
-      "вправду": {
-        "turning": 1
       }
     },
     "expected": [
@@ -211556,9 +210581,6 @@
       },
       "но сохранили": {
         "you but have kept": 1
-      },
-      "следите": {
-        "watch": 1
       }
     },
     "expected": [
@@ -211956,9 +210978,6 @@
     "history": {
       "вод": {
         "the waters of": 1
-      },
-      "в воды": {
-        "in the waters of": 1
       }
     },
     "expected": [
@@ -212020,12 +211039,6 @@
     "glPhrase": "от вод",
     "history": {
       "вод": {
-        "the waters of": 1
-      },
-      "в воды": {
-        "in the waters of": 1
-      },
-      "воды": {
         "the waters of": 1
       }
     },
@@ -212296,7 +211309,7 @@
         "in the waters of": 1
       },
       "воды": {
-        "the waters of": 2,
+        "the waters of": 1,
         "the waters": 1
       },
       "от вод": {
@@ -213488,58 +212501,6 @@
     "source": "en_ult_jos_book 22:20, tW wrath, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-en-jos-1-1-yahweh-ym72",
-    "targetLang": "en",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "yahweh",
-    "verse": "Now it happened after the death of Moses the servant of Yahweh, that Yahweh spoke to Joshua, the son of Nun, the assistant of Moses, saying,",
-    "glPhrase": "Яхве",
-    "history": {
-      "яхве": {
-        "yahweh": 1
-      }
-    },
-    "expected": [
-      "Yahweh:2"
-    ],
-    "selections": [
-      {
-        "text": "Yahweh",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jos",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "yahweh",
-      "checkId": "ym72",
-      "quote": "יְהוָה֙",
-      "quoteString": "יְהוָה֙",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "יְהוָה֙",
-        "occurrence": 1,
-        "lemma": "יְהֹוָה",
-        "strong": "H3068",
-        "morph": "He,Np"
-      }
-    ],
-    "tags": [
-      "training",
-      "yahweh"
-    ],
-    "madeUp": false,
-    "source": "en_ult_jos_book 1:1, tW yahweh, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-en-jos-1-9-yahweh-vk23",
     "targetLang": "en",
     "glLang": "ru",
@@ -213705,7 +212666,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 5
+        "yahweh": 4
       }
     },
     "expected": [
@@ -213810,7 +212771,7 @@
     "occurrence": 2,
     "history": {
       "яхве": {
-        "yahweh": 7
+        "yahweh": 6
       }
     },
     "expected": [
@@ -213862,7 +212823,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 8
+        "yahweh": 6
       }
     },
     "expected": [
@@ -214832,7 +213793,7 @@
     "occurrence": 2,
     "history": {
       "яхве": {
-        "yahweh": 24,
+        "yahweh": 23,
         "by yahweh": 1,
         "yahweh s": 1
       }
@@ -215102,7 +214063,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 29,
+        "yahweh": 28,
         "by yahweh": 1,
         "yahweh s": 1
       }
@@ -215156,7 +214117,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 30,
+        "yahweh": 28,
         "by yahweh": 1,
         "yahweh s": 1
       }
@@ -215589,7 +214550,7 @@
     "occurrence": 2,
     "history": {
       "яхве": {
-        "yahweh": 38,
+        "yahweh": 37,
         "by yahweh": 1,
         "yahweh s": 1
       }
@@ -215806,7 +214767,7 @@
     "occurrence": 2,
     "history": {
       "яхве": {
-        "yahweh": 42,
+        "yahweh": 41,
         "by yahweh": 1,
         "yahweh s": 1
       }
@@ -216036,9 +214997,6 @@
         "yahweh": 44,
         "by yahweh": 1,
         "yahweh s": 1,
-        "for yahweh": 1
-      },
-      "для яхве": {
         "for yahweh": 1
       }
     },
@@ -216613,7 +215571,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 54,
+        "yahweh": 53,
         "by yahweh": 1,
         "yahweh s": 1,
         "for yahweh": 1
@@ -216671,7 +215629,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 55,
+        "yahweh": 53,
         "by yahweh": 1,
         "yahweh s": 1,
         "for yahweh": 1
@@ -217540,7 +216498,7 @@
     "glPhrase": "для Яхве",
     "history": {
       "яхве": {
-        "yahweh": 66,
+        "yahweh": 65,
         "by yahweh": 1,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -218340,9 +217298,6 @@
       },
       "то яхве": {
         "that yahweh": 1
-      },
-      "к яхве": {
-        "to yahweh": 1
       }
     },
     "expected": [
@@ -218463,7 +217418,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 75,
+        "yahweh": 74,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -219291,7 +218246,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 87,
+        "yahweh": 86,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -219429,7 +218384,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 89,
+        "yahweh": 88,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -219636,7 +218591,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 92,
+        "yahweh": 91,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -220477,7 +219432,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 103,
+        "yahweh": 102,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -220617,7 +219572,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 105,
+        "yahweh": 104,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -220687,7 +219642,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 106,
+        "yahweh": 104,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -220968,7 +219923,7 @@
     "occurrence": 2,
     "history": {
       "яхве": {
-        "yahweh": 110,
+        "yahweh": 109,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -221318,7 +220273,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 115,
+        "yahweh": 114,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -222088,7 +221043,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 126,
+        "yahweh": 125,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -222438,7 +221393,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 131,
+        "yahweh": 130,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -222718,7 +221673,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 135,
+        "yahweh": 134,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -222788,7 +221743,7 @@
     "glPhrase": "против Яхве",
     "history": {
       "яхве": {
-        "yahweh": 136,
+        "yahweh": 134,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -223009,7 +221964,7 @@
     "glPhrase": "против Яхве",
     "history": {
       "яхве": {
-        "yahweh": 138,
+        "yahweh": 137,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -223160,7 +222115,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 139,
+        "yahweh": 138,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -223233,7 +222188,7 @@
     "glPhrase": "но против Яхве",
     "history": {
       "яхве": {
-        "yahweh": 140,
+        "yahweh": 138,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -223316,7 +222271,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 140,
+        "yahweh": 138,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -223338,9 +222293,6 @@
       },
       "против яхве": {
         "against yahweh": 2
-      },
-      "но против яхве": {
-        "but against yahweh": 1
       }
     },
     "expected": [
@@ -223478,8 +222430,7 @@
         "yahweh s": 1,
         "for yahweh": 1,
         "to yahweh": 1,
-        "of yahweh": 1,
-        "yahweh is": 1
+        "of yahweh": 1
       },
       "для яхве": {
         "for yahweh": 1,
@@ -223560,8 +222511,7 @@
         "yahweh s": 1,
         "for yahweh": 1,
         "to yahweh": 1,
-        "of yahweh": 1,
-        "yahweh is": 2
+        "of yahweh": 1
       },
       "для яхве": {
         "for yahweh": 1,
@@ -223714,7 +222664,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 142,
+        "yahweh": 141,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -223958,7 +222908,7 @@
     "glPhrase": "в Яхве",
     "history": {
       "яхве": {
-        "yahweh": 144,
+        "yahweh": 143,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -224126,7 +223076,7 @@
     "glPhrase": "в Яхве",
     "history": {
       "яхве": {
-        "yahweh": 145,
+        "yahweh": 144,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -224407,7 +223357,7 @@
         "to yahweh": 1
       },
       "против яхве": {
-        "against yahweh": 4
+        "against yahweh": 3
       },
       "но против яхве": {
         "but against yahweh": 1
@@ -224468,7 +223418,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 147,
+        "yahweh": 146,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -224490,7 +223440,7 @@
         "to yahweh": 1
       },
       "против яхве": {
-        "against yahweh": 4
+        "against yahweh": 3
       },
       "но против яхве": {
         "but against yahweh": 1
@@ -224634,7 +223584,7 @@
     "glPhrase": "против Яхве",
     "history": {
       "яхве": {
-        "yahweh": 149,
+        "yahweh": 148,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -224722,7 +223672,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 149,
+        "yahweh": 148,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -224744,7 +223694,7 @@
         "to yahweh": 1
       },
       "против яхве": {
-        "against yahweh": 5
+        "against yahweh": 4
       },
       "но против яхве": {
         "but against yahweh": 1
@@ -225054,7 +224004,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 153,
+        "yahweh": 152,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -225257,9 +224207,6 @@
       },
       "в яхве": {
         "in yahweh": 2
-      },
-      "и яхве": {
-        "and yahweh": 1
       }
     },
     "expected": [
@@ -225660,7 +224607,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 158,
+        "yahweh": 157,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -225918,7 +224865,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 161,
+        "yahweh": 160,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -226004,7 +224951,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 162,
+        "yahweh": 160,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,
@@ -226176,7 +225123,7 @@
     "glPhrase": "Яхве",
     "history": {
       "яхве": {
-        "yahweh": 164,
+        "yahweh": 163,
         "by yahweh": 3,
         "yahweh s": 1,
         "for yahweh": 1,

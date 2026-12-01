@@ -78,9 +78,6 @@
     "history": {
       "to abraham": {
         "అబ్రాహాము": 1
-      },
-      "abraham": {
-        "అబ్రాహాము": 1
       }
     },
     "expected": [
@@ -856,59 +853,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_luk_book 20:37, tW abraham, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-luk-16-18-adultery-ckqp-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "adultery",
-    "verse": "తన భార్యను విడిచి పెడుతూ మరియు మరియొకరిని వివాహము చేసికొను ప్రతివాడు వ్యభిచరించుచున్నాడు, మరియు తన భర్తను విడిచిన వానిని వివాహము చేసికొనువాడు వ్యభిచరించుచున్నాడు.",
-    "glPhrase": "commits adultery",
-    "occurrence": 2,
-    "history": {
-      "commits adultery": {
-        "వ్యభిచరించుచున్నాడు": 1
-      }
-    },
-    "expected": [
-      "వ్యభిచరించుచున్నాడు:2"
-    ],
-    "selections": [
-      {
-        "text": "వ్యభిచరించుచున్నాడు",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 16,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "adultery",
-      "checkId": "ckqp",
-      "quote": "μοιχεύει",
-      "quoteString": "μοιχεύει",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "μοιχεύει",
-        "occurrence": 2,
-        "lemma": "μοιχεύω",
-        "strong": "G34310",
-        "morph": "Gr,V,IPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "adultery"
-    ],
-    "madeUp": false,
-    "source": "te_glt_luk_book 16:18, tW adultery, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-luk-18-20-adultery-mf6j",
@@ -3880,8 +3824,7 @@
       "authority": {
         "అధికారం": 4,
         "అధికారం నా": 1,
-        "అధికారివై": 1,
-        "అధికారము": 1
+        "అధికారివై": 1
       }
     },
     "expected": [
@@ -4489,9 +4432,6 @@
       "to be baptized": {
         "బాప్తిస్మం పొందడానికి": 1,
         "బాప్తిస్మం తీసుకోవడానికి": 1
-      },
-      "baptize": {
-        "బాప్తిస్మమిస్తున్నాను": 1
       }
     },
     "expected": [
@@ -4699,9 +4639,6 @@
       },
       "was baptized": {
         "బాప్తిస్మం పొందాడు": 1
-      },
-      "having been baptized": {
-        "పాటుగా బాప్తిస్మంతో": 1
       }
     },
     "expected": [
@@ -4850,8 +4787,7 @@
     "glPhrase": "to be baptized with",
     "history": {
       "a baptism": {
-        "బాప్తిస్మాన్ని": 1,
-        "బాప్తిస్మం": 1
+        "బాప్తిస్మాన్ని": 1
       },
       "to be baptized": {
         "బాప్తిస్మం పొందడానికి": 1,
@@ -8272,7 +8208,7 @@
     "history": {
       "days": {
         "రోజుల": 2,
-        "దినములు": 3,
+        "దినములు": 2,
         "రోజులు": 2,
         "రోజులకు": 1,
         "వారు రోజులలో": 1
@@ -10264,9 +10200,6 @@
         "ఆ గంటలో": 1,
         "గడియ": 1,
         "గంట": 1
-      },
-      "the hour": {
-        "గంట": 1
       }
     },
     "expected": [
@@ -11374,58 +11307,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_luk_book 23:39, tW blasphemy, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-luk-1-42-bless-m2tf",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "bless",
-    "verse": "మరియు ఆమె ఒక పెద్ద స్వరంతో ఆశ్చర్యపడింది మరియు చెప్పింది: “స్త్రీల మధ్య నీవు ధన్యురాలవు, మరియు నీ గర్భం యొక్క ఫలం ఆశీర్వదించబడింది.",
-    "glPhrase": "blessed is",
-    "history": {
-      "blessed are": {
-        "ఆశీర్వదించబడింది": 1
-      }
-    },
-    "expected": [
-      "ధన్యురాలవు"
-    ],
-    "selections": [
-      {
-        "text": "ధన్యురాలవు",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 1,
-        "verse": 42
-      },
-      "tool": "translationWords",
-      "groupId": "bless",
-      "checkId": "m2tf",
-      "quote": "εὐλογημένος",
-      "quoteString": "εὐλογημένος",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "εὐλογημένος",
-        "occurrence": 1,
-        "lemma": "εὐλογέω",
-        "strong": "G21270",
-        "morph": "Gr,V,PEP,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "bless"
-    ],
-    "madeUp": false,
-    "source": "te_glt_luk_book 1:42, tW bless, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-luk-1-45-bless-jnpt",
@@ -14370,9 +14251,6 @@
       },
       "caesar s": {
         "కైసరువి": 1
-      },
-      "of caesar": {
-        "కైసరు యొక్క": 1
       }
     },
     "expected": [
@@ -15057,9 +14935,6 @@
         "అతడు అని పిలువబడతాడు": 1
       },
       "is called": {
-        "పిలువబడింది": 1
-      },
-      "was called": {
         "పిలువబడింది": 1
       }
     },
@@ -18145,9 +18020,6 @@
       },
       "reject": {
         "తొలగించి": 1
-      },
-      "me take out": {
-        "బయటికి": 1
       }
     },
     "expected": [
@@ -18208,12 +18080,6 @@
       },
       "reject": {
         "తొలగించి": 1
-      },
-      "me take out": {
-        "బయటికి": 1
-      },
-      "take out": {
-        "బయటికి తియ్యి": 1
       }
     },
     "expected": [
@@ -18738,8 +18604,7 @@
         "బయటికి వెళ్లగొట్టుచున్నాడు": 1
       },
       "cast out": {
-        "బయటికి": 1,
-        "బయటికి వెళ్ళగొట్టుచున్న": 1
+        "బయటికి": 1
       }
     },
     "expected": [
@@ -20166,59 +20031,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_luk_book 15:30, tW cow, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-luk-23-21-crucify-f6zs-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "crucify",
-    "verse": "అయితే వారు కేకలు వేయుచూ ఉన్నారు, చెప్పారు, \"వీనిని సిలువవేయుము సిలువవేయుము.\"",
-    "glPhrase": "crucify",
-    "occurrence": 2,
-    "history": {
-      "crucify": {
-        "సిలువవేయుము": 1
-      }
-    },
-    "expected": [
-      "సిలువవేయుము:2"
-    ],
-    "selections": [
-      {
-        "text": "సిలువవేయుము",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 23,
-        "verse": 21
-      },
-      "tool": "translationWords",
-      "groupId": "crucify",
-      "checkId": "f6zs",
-      "quote": "σταύρου",
-      "quoteString": "σταύρου",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "σταύρου",
-        "occurrence": 2,
-        "lemma": "σταυρόω",
-        "strong": "G47170",
-        "morph": "Gr,V,MPA2,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "crucify"
-    ],
-    "madeUp": false,
-    "source": "te_glt_luk_book 23:21, tW crucify, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-luk-23-23-crucify-tapw",
@@ -21778,7 +21590,7 @@
     "glPhrase": "of David",
     "history": {
       "of david": {
-        "దావీదు యొక్క": 3
+        "దావీదు యొక్క": 2
       },
       "david": {
         "దావీదు యొక్క": 1
@@ -22872,7 +22684,7 @@
         "అపవిత్ర ఆత్మల": 1
       },
       "demons": {
-        "దయ్యాలు": 2
+        "దయ్యాలు": 1
       },
       "evil spirits": {
         "దుష్ట ఆత్మల": 1
@@ -23594,7 +23406,7 @@
         "దుష్ట ఆత్మలు": 1
       },
       "a demon": {
-        "దయ్యాన్ని": 2
+        "దయ్యాన్ని": 1
       },
       "unclean spirit": {
         "అపవిత్ర ఆత్మ": 1,
@@ -24127,59 +23939,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_luk_book 15:4, tW desert, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-luk-12-56-discernment-d6cp-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "discernment",
-    "verse": "వేషధారులారా! మీరు ఆకాశం యొక్క మరియు భూమి యొక్క ముఖమును అర్థీకరించడానికి మీరు యెరుగుదురు, అయితే ఈ కాలమును మీరు అర్థీకరించడానికి మీకు ఏవిధంగా తెలియదు? \\ts*",
-    "glPhrase": "to interpret",
-    "occurrence": 2,
-    "history": {
-      "to interpret": {
-        "అర్థీకరించడానికి": 1
-      }
-    },
-    "expected": [
-      "అర్థీకరించడానికి:2"
-    ],
-    "selections": [
-      {
-        "text": "అర్థీకరించడానికి",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 12,
-        "verse": 56
-      },
-      "tool": "translationWords",
-      "groupId": "discernment",
-      "checkId": "d6cp",
-      "quote": "δοκιμάζειν",
-      "quoteString": "δοκιμάζειν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "δοκιμάζειν",
-        "occurrence": 2,
-        "lemma": "δοκιμάζω",
-        "strong": "G13810",
-        "morph": "Gr,V,NPA,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "discernment"
-    ],
-    "madeUp": false,
-    "source": "te_glt_luk_book 12:56, tW discernment, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-luk-23-14-discernment-achh",
@@ -24834,8 +24593,7 @@
         "శిష్యుల": 1
       },
       "of disciples": {
-        "శిష్యుల": 1,
-        "శిష్యులలో": 1
+        "శిష్యుల": 1
       },
       "to the disciples": {
         "వాటిని శిష్యులకు": 1
@@ -27267,7 +27025,7 @@
         "ఎలీసబెతు": 1
       },
       "elizabeth": {
-        "ఎలిసబెతు": 4,
+        "ఎలిసబెతు": 3,
         "ఎలిజబెతు": 1,
         "ఎలిసబెతుకు": 1
       }
@@ -27612,9 +27370,6 @@
       },
       "evil": {
         "దుష్టుల": 1
-      },
-      "evil man": {
-        "దుష్టుడైన మనిషి": 1
       }
     },
     "expected": [
@@ -28364,9 +28119,6 @@
       },
       "will be exalted": {
         "హెచ్చింపబడును": 1
-      },
-      "exalting": {
-        "హెచ్చించుకొను": 1
       }
     },
     "expected": [
@@ -30705,8 +30457,7 @@
     "occurrence": 2,
     "history": {
       "fear": {
-        "భయం": 3,
-        "భయపడాలో": 1
+        "భయం": 3
       },
       "do be afraid": {
         "భయపడి ఉండ": 1
@@ -32140,9 +31891,6 @@
       },
       "he forgave": {
         "క్షమించాడో": 1
-      },
-      "have been forgiven": {
-        "క్షమించబడ్డాయి": 1
       }
     },
     "expected": [
@@ -32841,8 +32589,7 @@
     "occurrence": 2,
     "history": {
       "fruit": {
-        "ఫలాలు": 1,
-        "పండ్లను": 1
+        "ఫలాలు": 1
       }
     },
     "expected": [
@@ -34880,8 +34627,7 @@
       },
       "generation": {
         "తరము": 1,
-        "తరమా": 1,
-        "ఆయన తరం": 1
+        "తరమా": 1
       },
       "of generation": {
         "తరం యొక్క": 1
@@ -35670,9 +35416,6 @@
       "to the gentiles": {
         "నీ ప్రజలు": 1,
         "ఆయన అన్యజనులకు": 1
-      },
-      "the nations": {
-        "దేశముల యొక్క": 1
       }
     },
     "expected": [
@@ -38857,7 +38600,7 @@
         "దేవుని యొక్క": 1,
         "దేవుని": 3,
         "దేవుడు": 6,
-        "దేవుణ్ణి": 7
+        "దేవుణ్ణి": 6
       },
       "of god": {
         "దేవుని యొక్క": 4,
@@ -41261,7 +41004,7 @@
         "దేవుని యొక్క": 1,
         "దేవుని": 5,
         "దేవుడు": 12,
-        "దేవుణ్ణి": 10,
+        "దేవుణ్ణి": 9,
         "యొక్క దేవుడు": 1,
         "అతడు దేవుడు": 1,
         "దేవుని యెడల": 1,
@@ -41627,8 +41370,7 @@
         "దేవుని యొక్క": 12,
         "దేవుని": 2,
         "ఆదాము యొక్క దేవుని యొక్క కుమారుడుగా ఉన్నాడు": 1,
-        "తమ దేవుని": 1,
-        "యొక్క దేవుని": 1
+        "తమ దేవుని": 1
       },
       "to god": {
         "దేవునికి": 5
@@ -41773,7 +41515,7 @@
       "god": {
         "దేవుని యొక్క": 1,
         "దేవుని": 5,
-        "దేవుడు": 13,
+        "దేవుడు": 12,
         "దేవుణ్ణి": 11,
         "యొక్క దేవుడు": 1,
         "అతడు దేవుడు": 1,
@@ -41845,7 +41587,7 @@
       "god": {
         "దేవుని యొక్క": 1,
         "దేవుని": 5,
-        "దేవుడు": 13,
+        "దేవుడు": 12,
         "దేవుణ్ణి": 11,
         "యొక్క దేవుడు": 1,
         "అతడు దేవుడు": 1,
@@ -41863,9 +41605,6 @@
       },
       "to god": {
         "దేవునికి": 6
-      },
-      "the god": {
-        "దేవుడు": 1
       }
     },
     "expected": [
@@ -42849,8 +42588,7 @@
         "తండ్రి యొక్క": 1
       },
       "father": {
-        "తండ్రి": 1,
-        "తండ్రీ": 1
+        "తండ్రి": 1
       },
       "of the father": {
         "తండ్రి యొక్కయు": 1
@@ -43776,9 +43514,6 @@
       },
       "well": {
         "మంచిగా": 1
-      },
-      "you do good": {
-        "మేలు చేసిన": 1
       }
     },
     "expected": [
@@ -44053,7 +43788,7 @@
         "మంచి సంగతులతో": 1
       },
       "good": {
-        "మంచి": 3,
+        "మంచి": 2,
         "మేలు": 1
       },
       "to do good": {
@@ -44453,7 +44188,7 @@
         "మంచి సంగతులతో": 1
       },
       "good": {
-        "మంచి": 6,
+        "మంచి": 5,
         "మేలు": 1,
         "మంచి అవి": 1
       },
@@ -45248,9 +44983,6 @@
       },
       "is good": {
         "మంచిదిగా ఉంది": 1
-      },
-      "well done": {
-        "బాగా చేసావు": 1
       }
     },
     "expected": [
@@ -45610,160 +45342,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_luk_book 17:6, tW grain, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-luk-10-2-harvest-jqda",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "harvest",
-    "verse": "మరియు ఆయన వారితో చెప్పాడు, “పంట కోత  విస్తారంగా ఉంది, అయితే పనివారు తక్కువగా ఉన్నారు. కాబట్టి పంట కోత యొక్క ప్రభువును ఆయన పంట కోత లోనికి పనివారిని పంపమని వేడుకొనండి. \\ts*",
-    "glPhrase": "of the harvest",
-    "history": {
-      "harvest": {
-        "కోత": 1
-      }
-    },
-    "expected": [
-      "పంట:2 కోత:2 యొక్క"
-    ],
-    "selections": [
-      {
-        "text": "పంట",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "కోత",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "యొక్క",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 10,
-        "verse": 2
-      },
-      "tool": "translationWords",
-      "groupId": "harvest",
-      "checkId": "jqda",
-      "quote": [
-        {
-          "word": "τοῦ",
-          "occurrence": 2
-        },
-        {
-          "word": "θερισμοῦ",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τοῦ θερισμοῦ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τοῦ",
-        "occurrence": 2,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,GMS,"
-      },
-      {
-        "word": "θερισμοῦ",
-        "occurrence": 1,
-        "lemma": "θερισμός",
-        "strong": "G23260",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "harvest"
-    ],
-    "madeUp": false,
-    "source": "te_glt_luk_book 10:2, tW harvest, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-luk-10-2-harvest-rwd8",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "harvest",
-    "verse": "మరియు ఆయన వారితో చెప్పాడు, “పంట కోత  విస్తారంగా ఉంది, అయితే పనివారు తక్కువగా ఉన్నారు. కాబట్టి పంట కోత యొక్క ప్రభువును ఆయన పంట కోత లోనికి పనివారిని పంపమని వేడుకొనండి. \\ts*",
-    "glPhrase": "harvest",
-    "history": {
-      "harvest": {
-        "కోత": 1
-      },
-      "of the harvest": {
-        "పంట కోత యొక్క": 1
-      }
-    },
-    "expected": [
-      "పంట కోత"
-    ],
-    "selections": [
-      {
-        "text": "పంట",
-        "occurrence": 1,
-        "occurrences": 3
-      },
-      {
-        "text": "కోత",
-        "occurrence": 1,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 10,
-        "verse": 2
-      },
-      "tool": "translationWords",
-      "groupId": "harvest",
-      "checkId": "rwd8",
-      "quote": [
-        {
-          "word": "τὸν",
-          "occurrence": 1
-        },
-        {
-          "word": "θερισμὸν",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τὸν θερισμὸν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τὸν",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,AMS,"
-      },
-      {
-        "word": "θερισμὸν",
-        "occurrence": 1,
-        "lemma": "θερισμός",
-        "strong": "G23260",
-        "morph": "Gr,N,,,,,AMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "harvest"
-    ],
-    "madeUp": false,
-    "source": "te_glt_luk_book 10:2, tW harvest, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-luk-12-24-harvest-pmvh",
@@ -47515,9 +47093,6 @@
         "హేరోదు": 4
       },
       "herod s": {
-        "హేరోదు": 1
-      },
-      "of herod": {
         "హేరోదు": 1
       }
     },
@@ -49589,9 +49164,6 @@
       "house": {
         "ఇంటి": 1,
         "ఇంటిలో": 1
-      },
-      "a house": {
-        "ఒక ఇంటిని": 1
       }
     },
     "expected": [
@@ -50067,8 +49639,7 @@
         "ఇంటి": 1,
         "ఇంటిలో": 1,
         "ఒక ఇంటికి": 1,
-        "ఇంటికి": 2,
-        "ఆ ఇంటిలో": 1
+        "ఇంటికి": 2
       },
       "a house": {
         "ఒక ఇంటిని": 1
@@ -50132,11 +49703,10 @@
         "కుటుంబానికి చెందిన": 1
       },
       "house": {
-        "ఇంటి": 2,
+        "ఇంటి": 1,
         "ఇంటిలో": 1,
         "ఒక ఇంటికి": 1,
-        "ఇంటికి": 2,
-        "ఆ ఇంటిలో": 1
+        "ఇంటికి": 2
       },
       "a house": {
         "ఒక ఇంటిని": 1
@@ -50271,7 +49841,7 @@
         "ఇంటి": 2,
         "ఇంటిలో": 1,
         "ఒక ఇంటికి": 1,
-        "ఇంటికి": 4,
+        "ఇంటికి": 3,
         "ఆ ఇంటిలో": 1
       },
       "a house": {
@@ -50766,7 +50336,7 @@
         "ఒక ఇంటికి": 1,
         "ఇంటికి": 4,
         "ఆ ఇంటిలో": 1,
-        "ఇల్లు": 2,
+        "ఇల్లు": 1,
         "యిల్లు అని": 1,
         "యిల్లు": 1
       },
@@ -51051,7 +50621,7 @@
     "glPhrase": "humbling",
     "history": {
       "will be humbled": {
-        "తగ్గింపబడును": 2
+        "తగ్గింపబడును": 1
       }
     },
     "expected": [
@@ -52774,8 +52344,7 @@
         "యెరూషలేములో": 1,
         "యెరూషలేముకు": 1,
         "యెరూషలేము": 3,
-        "యెరూషలెములో": 1,
-        "యెరూషలేమా": 1
+        "యెరూషలెములో": 1
       },
       "of jerusalem": {
         "యెరూషలేము యొక్క": 2
@@ -55190,7 +54759,7 @@
     "history": {
       "jesus": {
         "యేసు": 18,
-        "యేసును": 3,
+        "యేసును": 2,
         "యేసు ఉన్నవారు": 1,
         "యేసు నేను": 1,
         "యేసుని యొక్క": 1,
@@ -55424,8 +54993,7 @@
         "యేసు నేను": 1,
         "యేసుని యొక్క": 1,
         "మరియు యేసు": 1,
-        "యేసు అతడు": 1,
-        "ఏమి యేసు": 1
+        "యేసు అతడు": 1
       },
       "of jesus": {
         "యేసు": 1
@@ -57931,8 +57499,7 @@
         "యేసుతో ఏమి": 1,
         "యేసు వాడు": 1,
         "యేసూ": 2,
-        "అని యేసును": 1,
-        "వారు యేసు": 1
+        "అని యేసును": 1
       },
       "of jesus": {
         "యేసు": 2,
@@ -60282,9 +59849,6 @@
       },
       "of john": {
         "యోహాను యొక్క": 1
-      },
-      "to john": {
-        "యోహానుకు": 1
       }
     },
     "expected": [
@@ -60580,8 +60144,7 @@
         "వారు యోహానును": 1
       },
       "of john": {
-        "యోహాను యొక్క": 1,
-        "యోహాను": 1
+        "యోహాను యొక్క": 1
       },
       "to john": {
         "యోహానుకు": 2
@@ -61415,7 +60978,7 @@
     "occurrence": 2,
     "history": {
       "of jonah": {
-        "యోనా": 2
+        "యోనా": 1
       },
       "jonah": {
         "యోనా": 1
@@ -61697,58 +61260,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_luk_book 4:22, tW josephnt, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-luk-1-14-joy-uf3c",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "joy",
-    "verse": "మరియు మీకు సంతోషము మరియు ఆనందము కలుగుతుంది. మరియు అనేకులు అతని పుట్టుకను బట్టి సంతోషిస్తారు.",
-    "glPhrase": "will rejoice",
-    "history": {
-      "joy": {
-        "ఆనందము": 1
-      }
-    },
-    "expected": [
-      "సంతోషిస్తారు"
-    ],
-    "selections": [
-      {
-        "text": "సంతోషిస్తారు",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 1,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "joy",
-      "checkId": "uf3c",
-      "quote": "χαρήσονται",
-      "quoteString": "χαρήσονται",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "χαρήσονται",
-        "occurrence": 1,
-        "lemma": "χαίρω",
-        "strong": "G54630",
-        "morph": "Gr,V,IFP3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "joy"
-    ],
-    "madeUp": false,
-    "source": "te_glt_luk_book 1:14, tW joy, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-luk-1-47-joy-bggp",
@@ -64758,8 +64269,7 @@
     "history": {
       "kingdom": {
         "రాజ్యమూ": 1,
-        "రాజ్యం": 1,
-        "రాజ్యముకు": 1
+        "రాజ్యం": 1
       },
       "a kingdom": {
         "ఒక రాజ్యము": 1
@@ -65543,9 +65053,6 @@
     "history": {
       "kissing": {
         "ముద్దుపెడుతూ ఉంది": 1
-      },
-      "a kiss": {
-        "ఒక ముద్దు": 1
       }
     },
     "expected": [
@@ -67754,8 +67261,7 @@
       },
       "know": {
         "తెలుసు": 1,
-        "తెలుసుకోండి": 1,
-        "అర్థం చేసుకోండి": 1
+        "తెలుసుకోండి": 1
       },
       "having come to know": {
         "తెలుసుకొన్నప్పుడు": 1
@@ -67996,9 +67502,6 @@
       },
       "had known": {
         "తెలిసియున్న": 1
-      },
-      "you know how": {
-        "మీరు యెరుగుదురు": 1
       }
     },
     "expected": [
@@ -71367,7 +70870,7 @@
     "history": {
       "of the lord": {
         "ప్రభువు": 3,
-        "ప్రభువు యొక్క": 3
+        "ప్రభువు యొక్క": 2
       },
       "for the lord": {
         "ప్రభువు కోసం": 1
@@ -72804,7 +72307,7 @@
         "ప్రభువు": 1
       },
       "lord": {
-        "ప్రభువా": 4,
+        "ప్రభువా": 3,
         "ప్రభువై": 1
       },
       "master": {
@@ -73046,8 +72549,7 @@
         "ప్రభువై": 1
       },
       "master": {
-        "యజమాని": 1,
-        "ప్రభువా": 1
+        "యజమాని": 1
       }
     },
     "expected": [
@@ -75094,9 +74596,6 @@
       },
       "of master": {
         "యజమానుని యొక్క": 1
-      },
-      "to master": {
-        "ఇంటి యజమానునికి": 1
       }
     },
     "expected": [
@@ -75517,7 +75016,7 @@
         "ఇంటి యొక్క యజమానుడు": 1
       },
       "of master": {
-        "యజమానుని యొక్క": 2
+        "యజమానుని యొక్క": 1
       },
       "to master": {
         "ఇంటి యజమానునికి": 1
@@ -78024,9 +77523,6 @@
     "history": {
       "love": {
         "ప్రేమించండి": 1
-      },
-      "you love": {
-        "మీరు ప్రేమించిన": 1
       }
     },
     "expected": [
@@ -78331,9 +77827,6 @@
       },
       "will love": {
         "ప్రేమిస్తారు": 1
-      },
-      "she loved": {
-        "అధికంగా ప్రేమించింది": 1
       }
     },
     "expected": [
@@ -78880,9 +78373,6 @@
       },
       "a manager": {
         "అతనికి ఒక గృహనిర్వాహకుడు": 1
-      },
-      "of management": {
-        "గృహనిర్వాహకత్వపు": 1
       }
     },
     "expected": [
@@ -78987,8 +78477,7 @@
     "occurrence": 2,
     "history": {
       "martha": {
-        "మార్త": 1,
-        "మార్తా": 1
+        "మార్త": 1
       }
     },
     "expected": [
@@ -79856,9 +79345,6 @@
       },
       "the mercy": {
         "కనికరం": 1
-      },
-      "merciful": {
-        "కరుణగలవాడై": 1
       }
     },
     "expected": [
@@ -81682,8 +81168,7 @@
     "occurrence": 2,
     "history": {
       "nation": {
-        "అతడు దేశాన్ని": 1,
-        "దేశముకు": 1
+        "అతడు దేశాన్ని": 1
       }
     },
     "expected": [
@@ -82499,9 +81984,6 @@
       },
       "with the perfumed oil": {
         "ఆయన సుగంధ తైలముతో": 1
-      },
-      "with oil": {
-        "నూనెతో": 1
       }
     },
     "expected": [
@@ -84025,8 +83507,7 @@
     "glPhrase": "peace",
     "history": {
       "of peace": {
-        "శాంతి": 1,
-        "సమాధానం": 1
+        "శాంతి": 1
       },
       "peace": {
         "సమాధానం": 1
@@ -85084,79 +84565,6 @@
     "source": "te_glt_luk_book 17:29, tW perish, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-te-luk-4-38-peter-e6xu",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "peter",
-    "verse": "అప్పుడు సమాజ మందిరం నుండి లేచి, ఆయన సీమోను యొక్క ఇంటి లోనికి ప్రవేశించాడు. మరియు సీమోను అత్త తీవ్రమైన జ్వరంతో బాధపడుతుంది, మరియు వారు ఆమెను గురించి అడిగారు.",
-    "glPhrase": "Simon s",
-    "history": {
-      "of simon": {
-        "సీమోను": 1
-      }
-    },
-    "expected": [
-      "యొక్క సీమోను:2"
-    ],
-    "selections": [
-      {
-        "text": "యొక్క",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "సీమోను",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 4,
-        "verse": 38
-      },
-      "tool": "translationWords",
-      "groupId": "peter",
-      "checkId": "e6xu",
-      "quote": [
-        {
-          "word": "τοῦ",
-          "occurrence": 1
-        },
-        {
-          "word": "Σίμωνος",
-          "occurrence": 2
-        }
-      ],
-      "quoteString": "τοῦ Σίμωνος",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τοῦ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,GMS,"
-      },
-      {
-        "word": "Σίμωνος",
-        "occurrence": 2,
-        "lemma": "Σίμων",
-        "strong": "G46130",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "peter"
-    ],
-    "madeUp": false,
-    "source": "te_glt_luk_book 4:38, tW peter, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-te-luk-5-5-peter-urd8",
     "targetLang": "te",
     "glLang": "en",
@@ -85367,7 +84775,7 @@
         "యొక్క సీమోను": 1
       },
       "simon": {
-        "సీమోను": 2
+        "సీమోను": 1
       },
       "simon peter": {
         "సీమోను పేతురు": 1
@@ -86069,8 +85477,7 @@
         "యొక్క సీమోను": 1
       },
       "simon": {
-        "సీమోను": 2,
-        "సీమోనూ": 1
+        "సీమోను": 2
       },
       "simon peter": {
         "సీమోను పేతురు": 1
@@ -86467,9 +85874,6 @@
         "పేతురు": 10,
         "పేతురూ": 1,
         "పేతురును యొక్క": 1
-      },
-      "at peter": {
-        "వైపు పేతురు": 1
       }
     },
     "expected": [
@@ -86883,8 +86287,7 @@
       },
       "of the pharisees": {
         "యొక్క పరిసయ్యుల": 1,
-        "పరిసయ్యుల్లో": 1,
-        "పరిసయ్యులలో": 1
+        "పరిసయ్యుల్లో": 1
       }
     },
     "expected": [
@@ -89863,8 +89266,7 @@
       "praying": {
         "ప్రార్థన చేస్తున్నారు": 1,
         "ప్రార్థన చేస్తూ ఉన్నాడు": 1,
-        "ప్రార్థన చేస్తుండగా": 1,
-        "ప్రార్థన చేస్తున్నప్పుడు": 1
+        "ప్రార్థన చేస్తుండగా": 1
       },
       "prayer": {
         "ప్రార్థన": 1
@@ -91573,58 +90975,6 @@
     "source": "te_glt_luk_book 17:14, tW priest, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-te-luk-9-25-profit-rsr3",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "profit",
-    "verse": "ఎందుకంటే లోకం అంతా సంపాదించుకొని, తనను తాను నాశనం చేసుకోవడం లేదా పోగొట్టుకోవడం వలన ఒక మనిషికి ఏమి లాభం? \\ts*",
-    "glPhrase": "having gained",
-    "history": {
-      "does benefit": {
-        "లాభం": 1
-      }
-    },
-    "expected": [
-      "సంపాదించుకొని"
-    ],
-    "selections": [
-      {
-        "text": "సంపాదించుకొని",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 9,
-        "verse": 25
-      },
-      "tool": "translationWords",
-      "groupId": "profit",
-      "checkId": "rsr3",
-      "quote": "κερδήσας",
-      "quoteString": "κερδήσας",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "κερδήσας",
-        "occurrence": 1,
-        "lemma": "κερδαίνω",
-        "strong": "G27700",
-        "morph": "Gr,V,PAA,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "profit"
-    ],
-    "madeUp": false,
-    "source": "te_glt_luk_book 9:25, tW profit, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-te-luk-19-15-profit-refz",
     "targetLang": "te",
     "glLang": "en",
@@ -92111,8 +91461,7 @@
         "ప్రవచించాడు": 1
       },
       "a prophet": {
-        "ప్రవక్త అని": 1,
-        "ఒక ప్రవక్త": 1
+        "ప్రవక్త అని": 1
       },
       "a prophetess": {
         "ఒక ప్రవక్త్రి": 1
@@ -93942,9 +93291,6 @@
     "history": {
       "took": {
         "తీసుకొన్నాడు": 1
-      },
-      "to receive back": {
-        "మీరు తిరిగి పొందాలని": 1
       }
     },
     "expected": [
@@ -94204,9 +93550,6 @@
       },
       "he welcomed": {
         "స్వాగతించాడు": 1
-      },
-      "receives": {
-        "స్వాగతించు": 1
       }
     },
     "expected": [
@@ -95532,9 +94875,6 @@
     "history": {
       "to be rejected": {
         "తిరస్కరించబడి": 1
-      },
-      "rejects": {
-        "తిరస్కరిస్తాడు": 1
       }
     },
     "expected": [
@@ -95588,12 +94928,6 @@
     "history": {
       "to be rejected": {
         "తిరస్కరించబడి": 1
-      },
-      "rejects": {
-        "తిరస్కరిస్తాడు": 1
-      },
-      "rejecting": {
-        "తిరస్కరించేవాడు": 1
       }
     },
     "expected": [
@@ -96023,9 +95357,6 @@
       "you do repent": {
         "మీరు పశ్చాత్తాప పడని": 1,
         "పశ్చాత్తాప పడని": 1
-      },
-      "repenting": {
-        "పశ్చాత్తాపపడు": 1
       }
     },
     "expected": [
@@ -98261,9 +97592,6 @@
       "unrighteous": {
         "అన్యాయస్థుడైన": 1,
         "అన్యాయపు": 1
-      },
-      "who is unrighteous": {
-        "అన్యాయముగా ఉండువాడు": 1
       }
     },
     "expected": [
@@ -101486,9 +100814,6 @@
       },
       "and be saved": {
         "మరియు రక్షింపబడలేరు": 1
-      },
-      "he saved": {
-        "ఇతడు రక్షించాడు": 1
       }
     },
     "expected": [
@@ -105092,9 +104417,6 @@
       },
       "to servant": {
         "అతడు సేవకునితో": 1
-      },
-      "service": {
-        "సేవతో": 1
       }
     },
     "expected": [
@@ -105489,7 +104811,7 @@
         "సేవతో": 1
       },
       "slave": {
-        "సేవకుడు": 2
+        "సేవకుడు": 1
       }
     },
     "expected": [
@@ -105974,7 +105296,7 @@
         "సేవకున్ని": 1,
         "ఆయన సేవకుడిని": 1,
         "నేను సేవకుడు": 1,
-        "సేవకుడు": 2,
+        "సేవకుడు": 1,
         "సేవకుడిని ఇది": 1
       },
       "to serve": {
@@ -106394,7 +105716,7 @@
         "సేవకున్ని": 1,
         "ఆయన సేవకుడిని": 1,
         "నేను సేవకుడు": 1,
-        "సేవకుడు": 3,
+        "సేవకుడు": 2,
         "సేవకుడిని ఇది": 1
       },
       "to serve": {
@@ -106495,13 +105817,12 @@
         "సేవకున్ని": 1,
         "ఆయన సేవకుడిని": 1,
         "నేను సేవకుడు": 1,
-        "సేవకుడు": 3,
+        "సేవకుడు": 2,
         "సేవకుడిని ఇది": 1
       },
       "to serve": {
         "సేవించడానికి": 1,
-        "సేవ చేయడానికి": 1,
-        "సేవింప": 1
+        "సేవ చేయడానికి": 1
       },
       "serving": {
         "సేవ చేస్తూ": 1
@@ -107030,8 +106351,7 @@
     "history": {
       "servants": {
         "సేవకులుగా": 1,
-        "ఉన్న సేవకులు": 1,
-        "సేవకులలో": 1
+        "ఉన్న సేవకులు": 1
       },
       "servant": {
         "తన సేవకుడైన": 1,
@@ -108351,7 +107671,7 @@
       },
       "a sign": {
         "సూచన": 1,
-        "ఒక సూచక క్రియను": 2
+        "ఒక సూచక క్రియను": 1
       }
     },
     "expected": [
@@ -108413,8 +107733,7 @@
       },
       "a sign": {
         "సూచన": 1,
-        "ఒక సూచక క్రియను": 2,
-        "సూచక క్రియ": 1
+        "ఒక సూచక క్రియను": 1
       }
     },
     "expected": [
@@ -109197,8 +108516,7 @@
       "sinners": {
         "పాపులతో": 1,
         "పాపులను": 1,
-        "పాపాత్ములు": 1,
-        "పాపులకు": 1
+        "పాపాత్ములు": 1
       }
     },
     "expected": [
@@ -110559,59 +109877,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_luk_book 24:47, tW sin, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-luk-11-31-solomon-as49-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "solomon",
-    "verse": "దక్షిణం యొక్క రాణి ఈ తరము మనుష్యులతో కలిసి తీర్పులో లేచి నిలబడుతుంది మరియు వారిని ఖండిస్తుంది, ఎందుకంటే ఆమె సొలొమోను యొక్క జ్ఞానాన్ని వినడానికి భూమి యొక్క అంచుల నుండి వచ్చింది, ఇదిగో సొలొమోను కంటే గొప్పవాడు ఇక్కడ ఉన్నాడు. \\ts*",
-    "glPhrase": "Solomon",
-    "occurrence": 2,
-    "history": {
-      "of solomon": {
-        "సొలొమోను యొక్క": 1
-      }
-    },
-    "expected": [
-      "సొలొమోను:2"
-    ],
-    "selections": [
-      {
-        "text": "సొలొమోను",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 11,
-        "verse": 31
-      },
-      "tool": "translationWords",
-      "groupId": "solomon",
-      "checkId": "as49",
-      "quote": "Σολομῶνος",
-      "quoteString": "Σολομῶνος",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Σολομῶνος",
-        "occurrence": 2,
-        "lemma": "Σολομών",
-        "strong": "G46720",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "solomon"
-    ],
-    "madeUp": false,
-    "source": "te_glt_luk_book 11:31, tW solomon, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-luk-12-27-solomon-kzyd",
@@ -112056,9 +111321,6 @@
         "ఆత్మ": 1,
         "ఆత్మను యొక్క": 1,
         "ఆత్మతో": 1
-      },
-      "to soul": {
-        "ప్రాణమా సంగతులు": 1
       }
     },
     "expected": [
@@ -112248,85 +111510,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_luk_book 21:19, tW soul, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-luk-8-5-sow-r8j9",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "sow",
-    "verse": "“విత్తువాడు తన విత్తనాన్ని విత్తడానికి బయటికి వెళ్ళాడు, మరియు అతడు విత్తునప్పుడు కొన్ని త్రోవ ప్రక్కన పడిపోయాయి. మరియు అది పాదాల క్రింద తొక్కబడింది, మరియు ఆకాశం యొక్క పక్షులు దానిని మ్రింగివేసాయి.",
-    "glPhrase": "as sowed",
-    "history": {
-      "to sow": {
-        "విత్తడానికి": 1
-      }
-    },
-    "expected": [
-      "విత్తునప్పుడు"
-    ],
-    "selections": [
-      {
-        "text": "విత్తునప్పుడు",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 8,
-        "verse": 5
-      },
-      "tool": "translationWords",
-      "groupId": "sow",
-      "checkId": "r8j9",
-      "quote": [
-        {
-          "word": "ἐν",
-          "occurrence": 1
-        },
-        {
-          "word": "τῷ",
-          "occurrence": 1
-        },
-        {
-          "word": "σπείρειν",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "ἐν τῷ σπείρειν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐν",
-        "occurrence": 1,
-        "lemma": "ἐν",
-        "strong": "G17220",
-        "morph": "Gr,P,,,,,D,,,"
-      },
-      {
-        "word": "τῷ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,RD,,,,DNS,"
-      },
-      {
-        "word": "σπείρειν",
-        "occurrence": 1,
-        "lemma": "σπείρω",
-        "strong": "G46870",
-        "morph": "Gr,V,NPA,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "sow"
-    ],
-    "madeUp": false,
-    "source": "te_glt_luk_book 8:5, tW sow, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-luk-12-24-sow-rzd9",
@@ -114162,8 +113345,7 @@
         "బోధకుల": 1
       },
       "teacher": {
-        "బోధకుడా": 1,
-        "బోధకుని": 1
+        "బోధకుడా": 1
       },
       "law teachers": {
         "ధర్మశాస్త్ర బోధకులు": 1
@@ -118266,8 +117448,7 @@
     "glPhrase": "Woe",
     "history": {
       "woe": {
-        "శ్రమ": 1,
-        "మీకు శ్రమ": 1
+        "శ్రమ": 1
       }
     },
     "expected": [
@@ -118430,8 +117611,7 @@
     "history": {
       "woe": {
         "శ్రమ": 2,
-        "మీకు శ్రమ": 1,
-        "అయ్యో": 1
+        "మీకు శ్రమ": 1
       },
       "woe to you": {
         "శ్రమ": 1

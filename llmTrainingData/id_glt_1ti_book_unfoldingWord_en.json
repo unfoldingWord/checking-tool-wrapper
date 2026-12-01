@@ -145,9 +145,6 @@
       },
       "an unbeliever": {
         "pada orang yang tidak percaya": 1
-      },
-      "believing": {
-        "yang percaya": 1
       }
     },
     "expected": [
@@ -198,59 +195,6 @@
     ],
     "madeUp": false,
     "source": "id_glt_1ti_book 6:2, tW believe, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-id-1ti-1-1-christ-ekmn-2",
-    "targetLang": "id",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "christ",
-    "verse": "Paulus, seorang rasul Kristus Yesus  menurut perintah dari Allah Juruselamat kita dan Tuhan Yesus Kristus pengharapan kita, \n\\p",
-    "glPhrase": "Christ",
-    "occurrence": 2,
-    "history": {
-      "of christ": {
-        "kristus": 1
-      }
-    },
-    "expected": [
-      "Kristus:2"
-    ],
-    "selections": [
-      {
-        "text": "Kristus",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1ti",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "christ",
-      "checkId": "ekmn",
-      "quote": "Χριστοῦ",
-      "quoteString": "Χριστοῦ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Χριστοῦ",
-        "occurrence": 2,
-        "lemma": "χριστός",
-        "strong": "G55470",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "christ"
-    ],
-    "madeUp": false,
-    "source": "id_glt_1ti_book 1:1, tW christ, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-id-1ti-1-2-christ-np8w",
@@ -829,63 +773,6 @@
     ],
     "madeUp": false,
     "source": "id_glt_1ti_book 4:2, tW conscience, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-id-1ti-2-14-deceive-d8e6",
-    "targetLang": "id",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "deceive",
-    "verse": "Dan bukan Adam yang ditipu, melainkan perempuan yang ditipu telah datang di dalam pelanggaran \n\\p",
-    "glPhrase": "having been deceived",
-    "history": {
-      "was deceived": {
-        "yang ditipu": 1
-      }
-    },
-    "expected": [
-      "yang:2 ditipu:2"
-    ],
-    "selections": [
-      {
-        "text": "yang",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "ditipu",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1ti",
-        "chapter": 2,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "deceive",
-      "checkId": "d8e6",
-      "quote": "ἐξαπατηθεῖσα",
-      "quoteString": "ἐξαπατηθεῖσα",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐξαπατηθεῖσα",
-        "occurrence": 1,
-        "lemma": "ἐξαπατάω",
-        "strong": "G18180",
-        "morph": "Gr,V,PAP,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "deceive"
-    ],
-    "madeUp": false,
-    "source": "id_glt_1ti_book 2:14, tW deceive, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-id-1ti-4-1-deceive-n7yu",
@@ -2041,7 +1928,7 @@
         "allah": 1
       },
       "god": {
-        "allah": 2
+        "allah": 1
       }
     },
     "expected": [
@@ -2160,7 +2047,7 @@
     "history": {
       "of god": {
         "dari allah": 1,
-        "allah": 2,
+        "allah": 1,
         "antara allah": 1
       },
       "the god": {
@@ -2713,83 +2600,6 @@
     ],
     "madeUp": false,
     "source": "id_glt_1ti_book 6:17, tW god, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-id-1ti-1-9-godly-cc7a",
-    "targetLang": "id",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "godly",
-    "verse": "Dan kita tahu ini, hukum tidak dibuat hanya bagi orang yang benar, tetapi untuk orang durhaka dan pemberontak, untuk orang fasik dan orang berdosa,  untuk mereka yang tidak percaya Tuhan dan hidup duniawi. Pembunuh ayahnya dan pembunuh ibunya, bagi para pembunuh, \n\\p",
-    "glPhrase": "the unholy",
-    "history": {
-      "the ungodly": {
-        "untuk orang fasik": 1
-      }
-    },
-    "expected": [
-      "untuk:3 mereka yang:2 tidak:2 percaya Tuhan"
-    ],
-    "selections": [
-      {
-        "text": "untuk",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "mereka",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "yang",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "tidak",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "percaya",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "Tuhan",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1ti",
-        "chapter": 1,
-        "verse": 9
-      },
-      "tool": "translationWords",
-      "groupId": "godly",
-      "checkId": "cc7a",
-      "quote": "ἀνοσίοις",
-      "quoteString": "ἀνοσίοις",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἀνοσίοις",
-        "occurrence": 1,
-        "lemma": "ἀνόσιος",
-        "strong": "G04620",
-        "morph": "Gr,NS,,,,DMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "godly"
-    ],
-    "madeUp": false,
-    "source": "id_glt_1ti_book 1:9, tW godly, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-id-1ti-2-2-godly-k5q6",
@@ -3515,9 +3325,6 @@
       "is good": {
         "itu baik": 1,
         "hal yang baik": 1
-      },
-      "well": {
-        "dengan baik": 1
       }
     },
     "expected": [
@@ -3769,7 +3576,7 @@
     "glPhrase": "good",
     "history": {
       "good": {
-        "yang baik": 4,
+        "yang baik": 3,
         "mulia": 1,
         "baik": 2
       },
@@ -4514,59 +4321,6 @@
     ],
     "madeUp": false,
     "source": "id_glt_1ti_book 5:8, tW household, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-id-1ti-1-1-jesus-xexk-2",
-    "targetLang": "id",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "jesus",
-    "verse": "Paulus, seorang rasul Kristus Yesus  menurut perintah dari Allah Juruselamat kita dan Tuhan Yesus Kristus pengharapan kita, \n\\p",
-    "glPhrase": "Jesus",
-    "occurrence": 2,
-    "history": {
-      "jesus": {
-        "yesus": 1
-      }
-    },
-    "expected": [
-      "Yesus:2"
-    ],
-    "selections": [
-      {
-        "text": "Yesus",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1ti",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "jesus",
-      "checkId": "xexk",
-      "quote": "Ἰησοῦ",
-      "quoteString": "Ἰησοῦ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Ἰησοῦ",
-        "occurrence": 2,
-        "lemma": "Ἰησοῦς",
-        "strong": "G24240",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "jesus"
-    ],
-    "madeUp": false,
-    "source": "id_glt_1ti_book 1:1, tW jesus, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-id-1ti-1-2-jesus-ytew",

@@ -129,7 +129,7 @@
     "glPhrase": "of Abraham",
     "history": {
       "of abraham": {
-        "авраама": 3
+        "авраама": 2
       }
     },
     "expected": [
@@ -699,59 +699,6 @@
     "source": "ru_rlob_jhn_book 14:9, tW age, GL en ult/v92_unfoldingWord"
   },
   {
-    "id": "train-ru-jhn-1-51-amen-t78b-2",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "amen",
-    "verse": "И  ещё сказал ему: «Истину, истину говорю вам: теперь вы будете видеть небо открытым и Божьих ангелов, поднимающихся и спускающихся к Сыну Человеческому».",
-    "glPhrase": "truly",
-    "occurrence": 2,
-    "history": {
-      "truly": {
-        "истину": 1
-      }
-    },
-    "expected": [
-      "Истину"
-    ],
-    "selections": [
-      {
-        "text": "Истину",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 1,
-        "verse": 51
-      },
-      "tool": "translationWords",
-      "groupId": "amen",
-      "checkId": "t78b",
-      "quote": "ἀμὴν",
-      "quoteString": "ἀμὴν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἀμὴν",
-        "occurrence": 2,
-        "lemma": "ἀμήν",
-        "strong": "G02810",
-        "morph": "Gr,IE,,,,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "amen"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 1:51, tW amen, GL en ult/v92_unfoldingWord"
-  },
-  {
     "id": "train-ru-jhn-3-3-amen-q7gh",
     "targetLang": "ru",
     "glLang": "en",
@@ -814,7 +761,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 3
+        "истину": 2
       }
     },
     "expected": [
@@ -919,7 +866,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 5
+        "истину": 4
       }
     },
     "expected": [
@@ -1024,7 +971,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 7
+        "истину": 6
       }
     },
     "expected": [
@@ -1129,7 +1076,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 9
+        "истину": 8
       }
     },
     "expected": [
@@ -1234,7 +1181,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 11
+        "истину": 10
       }
     },
     "expected": [
@@ -1339,7 +1286,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 13
+        "истину": 12
       }
     },
     "expected": [
@@ -1444,7 +1391,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 15
+        "истину": 14
       }
     },
     "expected": [
@@ -1549,7 +1496,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 17
+        "истину": 16
       }
     },
     "expected": [
@@ -1654,7 +1601,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 19
+        "истину": 18
       }
     },
     "expected": [
@@ -1759,7 +1706,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 21
+        "истину": 20
       }
     },
     "expected": [
@@ -1864,7 +1811,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 23
+        "истину": 22
       }
     },
     "expected": [
@@ -1969,7 +1916,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 25
+        "истину": 24
       }
     },
     "expected": [
@@ -2074,7 +2021,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 27
+        "истину": 26
       }
     },
     "expected": [
@@ -2179,7 +2126,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 29
+        "истину": 28
       }
     },
     "expected": [
@@ -2284,7 +2231,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 31
+        "истину": 30
       }
     },
     "expected": [
@@ -2389,7 +2336,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 33
+        "истину": 32
       }
     },
     "expected": [
@@ -2494,7 +2441,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 35
+        "истину": 34
       }
     },
     "expected": [
@@ -2599,7 +2546,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 37
+        "истину": 36
       }
     },
     "expected": [
@@ -2704,7 +2651,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 39
+        "истину": 38
       }
     },
     "expected": [
@@ -2809,7 +2756,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 41
+        "истину": 40
       }
     },
     "expected": [
@@ -2914,7 +2861,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 43
+        "истину": 42
       }
     },
     "expected": [
@@ -3019,7 +2966,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 45
+        "истину": 44
       }
     },
     "expected": [
@@ -3124,7 +3071,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 47
+        "истину": 46
       }
     },
     "expected": [
@@ -3229,7 +3176,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "истину": 49
+        "истину": 48
       }
     },
     "expected": [
@@ -3463,9 +3410,6 @@
       },
       "of andrew": {
         "андреем": 1
-      },
-      "to andrew": {
-        "андрею": 1
       }
     },
     "expected": [
@@ -3793,7 +3737,7 @@
         "власть": 1
       },
       "authority": {
-        "власть": 2
+        "власть": 1
       }
     },
     "expected": [
@@ -3962,7 +3906,7 @@
         "власть": 1
       },
       "authority": {
-        "власть": 4
+        "власть": 3
       },
       "authority over": {
         "власть": 1
@@ -4432,7 +4376,7 @@
         "крещу": 1
       },
       "baptizing": {
-        "крестил": 2,
+        "крестил": 1,
         "крестить": 1
       },
       "to baptize": {
@@ -5390,9 +5334,6 @@
       },
       "they believed": {
         "поверили": 1
-      },
-      "you do believe": {
-        "вы верите": 1
       }
     },
     "expected": [
@@ -6441,9 +6382,6 @@
       },
       "to believe": {
         "верить": 1
-      },
-      "you believed": {
-        "вы верили": 1
       }
     },
     "expected": [
@@ -6630,8 +6568,7 @@
         "поверили": 1
       },
       "you do believe": {
-        "вы верите": 1,
-        "верите": 1
+        "вы верите": 1
       },
       "will you believe": {
         "поверите": 1
@@ -9132,7 +9069,7 @@
       },
       "you do believe": {
         "вы верите": 2,
-        "верите": 3
+        "верите": 2
       },
       "will you believe": {
         "поверите": 2
@@ -9651,7 +9588,7 @@
         "он поверил": 1
       },
       "believing": {
-        "верит": 4
+        "верит": 3
       },
       "do believe": {
         "верите": 3,
@@ -11690,7 +11627,7 @@
       },
       "believe": {
         "поверь": 1,
-        "верьте": 3,
+        "верьте": 2,
         "верю": 1
       },
       "we believe": {
@@ -12130,7 +12067,7 @@
       },
       "believe": {
         "поверь": 1,
-        "верьте": 5,
+        "верьте": 4,
         "верю": 1
       },
       "we believe": {
@@ -13903,9 +13840,6 @@
       },
       "i will believe": {
         "поверю": 1
-      },
-      "unbelieving": {
-        "неверующим": 1
       }
     },
     "expected": [
@@ -14244,9 +14178,6 @@
       },
       "unbelieving": {
         "неверующим": 1
-      },
-      "you have believed": {
-        "ты поверил": 1
       }
     },
     "expected": [
@@ -14510,8 +14441,7 @@
       "you would believe": {
         "вы поверите": 1,
         "то поверили бы": 1,
-        "верьте": 1,
-        "вы поверили": 1
+        "верьте": 1
       },
       "he believed": {
         "он поверил": 1
@@ -18269,63 +18199,6 @@
     "source": "ru_rlob_jhn_book 20:29, tW bless, GL en ult/v92_unfoldingWord"
   },
   {
-    "id": "train-ru-jhn-11-44-bond-pwdv",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "bond",
-    "verse": "И умерший вышел. Он был обвит по рукам и ногам похоронной тканью, и его лицо было обвязано платком. Иисус сказал им: «Развяжите его, пусть он идёт».",
-    "glPhrase": "having been bound",
-    "history": {
-      "having been bound": {
-        "он был обвит": 1
-      }
-    },
-    "expected": [
-      "было обвязано"
-    ],
-    "selections": [
-      {
-        "text": "было",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "обвязано",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 11,
-        "verse": 44
-      },
-      "tool": "translationWords",
-      "groupId": "bond",
-      "checkId": "pwdv",
-      "quote": "περιεδέδετο",
-      "quoteString": "περιεδέδετο",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "περιεδέδετο",
-        "occurrence": 1,
-        "lemma": "περιδέω",
-        "strong": "G40190",
-        "morph": "Gr,V,ILP3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "bond"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 11:44, tW bond, GL en ult/v92_unfoldingWord"
-  },
-  {
     "id": "train-ru-jhn-18-12-bond-xa2p",
     "targetLang": "ru",
     "glLang": "en",
@@ -19159,74 +19032,6 @@
     ],
     "madeUp": false,
     "source": "ru_rlob_jhn_book 21:9, tW bread, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-19-12-caesar-zkgq",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "caesar",
-    "verse": "Из-за этого Пилат искал возможность отпустить Его. Но иудеи кричали: «Если отпустишь Его, ты не друг кесарю. Каждый, кто делает себя царём, – враг кесарю».",
-    "glPhrase": "Caesar",
-    "history": {
-      "of caesar": {
-        "кесарю": 1
-      }
-    },
-    "expected": [
-      "кесарю:2"
-    ],
-    "selections": [
-      {
-        "text": "кесарю",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 19,
-        "verse": 12
-      },
-      "tool": "translationWords",
-      "groupId": "caesar",
-      "checkId": "zkgq",
-      "quote": [
-        {
-          "word": "τῷ",
-          "occurrence": 1
-        },
-        {
-          "word": "Καίσαρι",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τῷ Καίσαρι",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τῷ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,DMS,"
-      },
-      {
-        "word": "Καίσαρι",
-        "occurrence": 1,
-        "lemma": "Καῖσαρ",
-        "strong": "G25410",
-        "morph": "Gr,N,,,,,DMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "caesar"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 19:12, tW caesar, GL en ult/v92_unfoldingWord"
   },
   {
     "id": "train-ru-jhn-19-15-caesar-x7w5",
@@ -20200,8 +20005,7 @@
       "called": {
         "под названием": 1,
         "по имени": 1,
-        "которого называли": 1,
-        "позвала": 1
+        "которого называли": 1
       },
       "call": {
         "позови": 1
@@ -20544,9 +20348,6 @@
       },
       "he called": {
         "он вызвал": 1
-      },
-      "do i call": {
-        "я называю": 1
       }
     },
     "expected": [
@@ -21569,9 +21370,6 @@
       "christ": {
         "христа": 1,
         "христос": 1
-      },
-      "messiah": {
-        "мессия": 1
       }
     },
     "expected": [
@@ -21860,9 +21658,6 @@
     "history": {
       "he might condemn": {
         "судить": 1
-      },
-      "is condemned": {
-        "будет судим": 1
       }
     },
     "expected": [
@@ -21903,59 +21698,6 @@
     ],
     "madeUp": false,
     "source": "ru_rlob_jhn_book 3:18, tW condemn, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-1-20-confess-d3bd-2",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "confess",
-    "verse": "Он признался и не отказался, подтвердив: «Я не Христос».",
-    "glPhrase": "confessed",
-    "occurrence": 2,
-    "history": {
-      "he confessed": {
-        "он признался": 1
-      }
-    },
-    "expected": [
-      "подтвердив"
-    ],
-    "selections": [
-      {
-        "text": "подтвердив",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 1,
-        "verse": 20
-      },
-      "tool": "translationWords",
-      "groupId": "confess",
-      "checkId": "d3bd",
-      "quote": "ὡμολόγησεν",
-      "quoteString": "ὡμολόγησεν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ὡμολόγησεν",
-        "occurrence": 2,
-        "lemma": "ὁμολογέω",
-        "strong": "G36700",
-        "morph": "Gr,V,IAA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "confess"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 1:20, tW confess, GL en ult/v92_unfoldingWord"
   },
   {
     "id": "train-ru-jhn-9-22-confess-u5hr",
@@ -22069,117 +21811,6 @@
     ],
     "madeUp": false,
     "source": "ru_rlob_jhn_book 12:42, tW confess, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-19-6-crucify-ywe6-2",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "crucify",
-    "verse": "Когда первосвященники и служители увидели Его, то закричали: «Распни, распни Его!» Пилат сказал им: «Вы возьмите и распните Его, ведь я не нахожу в Нём вины».",
-    "glPhrase": "crucify him",
-    "occurrence": 2,
-    "history": {
-      "crucify him": {
-        "распни": 1
-      }
-    },
-    "expected": [
-      "Распни Его:2"
-    ],
-    "selections": [
-      {
-        "text": "Распни",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "Его",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 19,
-        "verse": 6
-      },
-      "tool": "translationWords",
-      "groupId": "crucify",
-      "checkId": "ywe6",
-      "quote": "σταύρωσον",
-      "quoteString": "σταύρωσον",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "σταύρωσον",
-        "occurrence": 2,
-        "lemma": "σταυρόω",
-        "strong": "G47170",
-        "morph": "Gr,V,MAA2,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "crucify"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 19:6, tW crucify, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-19-6-crucify-tdx4",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "crucify",
-    "verse": "Когда первосвященники и служители увидели Его, то закричали: «Распни, распни Его!» Пилат сказал им: «Вы возьмите и распните Его, ведь я не нахожу в Нём вины».",
-    "glPhrase": "crucify him",
-    "history": {
-      "crucify him": {
-        "распни": 1,
-        "распни его": 1
-      }
-    },
-    "expected": [
-      "распните"
-    ],
-    "selections": [
-      {
-        "text": "распните",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 19,
-        "verse": 6
-      },
-      "tool": "translationWords",
-      "groupId": "crucify",
-      "checkId": "tdx4",
-      "quote": "σταυρώσατε",
-      "quoteString": "σταυρώσατε",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "σταυρώσατε",
-        "occurrence": 1,
-        "lemma": "σταυρόω",
-        "strong": "G47170",
-        "morph": "Gr,V,MAA2,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "crucify"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 19:6, tW crucify, GL en ult/v92_unfoldingWord"
   },
   {
     "id": "train-ru-jhn-19-10-crucify-jaqf",
@@ -22308,9 +21939,6 @@
       },
       "to crucify": {
         "распять": 1
-      },
-      "crucify": {
-        "распни": 1
       }
     },
     "expected": [
@@ -24923,7 +24551,7 @@
     "glPhrase": "disciples",
     "history": {
       "disciples": {
-        "учениками": 4,
+        "учениками": 3,
         "ученики": 8,
         "учеников": 2
       },
@@ -26092,7 +25720,7 @@
     "glPhrase": "disciples",
     "history": {
       "disciples": {
-        "учениками": 7,
+        "учениками": 6,
         "ученики": 16,
         "учеников": 4
       },
@@ -27879,8 +27507,7 @@
     "glPhrase": "chose",
     "history": {
       "did choose": {
-        "избрал": 1,
-        "избрали": 1
+        "избрал": 1
       },
       "i have chosen": {
         "избрал": 1
@@ -29677,9 +29304,6 @@
     "history": {
       "will free": {
         "сделает свободными": 1
-      },
-      "frees": {
-        "освободит": 1
       }
     },
     "expected": [
@@ -29837,7 +29461,7 @@
     "occurrence": 3,
     "history": {
       "fruit": {
-        "плод": 2,
+        "плод": 1,
         "плода": 1
       }
     },
@@ -30106,7 +29730,7 @@
     "glPhrase": "fruit",
     "history": {
       "fruit": {
-        "плод": 4,
+        "плод": 3,
         "плода": 2,
         "плодов": 2
       }
@@ -31759,7 +31383,7 @@
       "galilee": {
         "галилею": 6,
         "галилее": 2,
-        "галилеи": 2
+        "галилеи": 1
       },
       "of galilee": {
         "галилейском городе": 2,
@@ -32105,9 +31729,6 @@
       },
       "put on": {
         "подпоясался": 1
-      },
-      "you used to gird": {
-        "то подпоясывался": 1
       }
     },
     "expected": [
@@ -32148,59 +31769,6 @@
     ],
     "madeUp": false,
     "source": "ru_rlob_jhn_book 21:18, tW gird, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-1-14-glory-u6sj-2",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "glory",
-    "verse": "Слово стало плотью и находилось с нами, полное благодати и истины. Мы видели Его славу, как славу Единственного от Отца.",
-    "glPhrase": "glory",
-    "occurrence": 2,
-    "history": {
-      "glory": {
-        "славу": 1
-      }
-    },
-    "expected": [
-      "славу:2"
-    ],
-    "selections": [
-      {
-        "text": "славу",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 1,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "glory",
-      "checkId": "u6sj",
-      "quote": "δόξαν",
-      "quoteString": "δόξαν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "δόξαν",
-        "occurrence": 2,
-        "lemma": "δόξα",
-        "strong": "G13910",
-        "morph": "Gr,N,,,,,AFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "glory"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 1:14, tW glory, GL en ult/v92_unfoldingWord"
   },
   {
     "id": "train-ru-jhn-2-11-glory-zz65",
@@ -32646,9 +32214,6 @@
       },
       "had been glorified": {
         "прославлен": 1
-      },
-      "glorify": {
-        "славлю": 1
       }
     },
     "expected": [
@@ -32997,8 +32562,7 @@
         "прославлен": 1
       },
       "glorify": {
-        "славлю": 1,
-        "прославь": 1
+        "славлю": 1
       },
       "may be glorified": {
         "прославился": 1
@@ -33068,8 +32632,7 @@
         "прославлен": 1
       },
       "glorify": {
-        "славлю": 1,
-        "прославь": 1
+        "славлю": 1
       },
       "may be glorified": {
         "прославился": 1
@@ -33079,9 +32642,6 @@
       },
       "might be glorified": {
         "прославиться": 1
-      },
-      "i have glorified it": {
-        "прославил": 1
       }
     },
     "expected": [
@@ -33330,9 +32890,6 @@
       },
       "i will glorify it": {
         "прославлю": 1
-      },
-      "has been glorified": {
-        "прославился": 1
       }
     },
     "expected": [
@@ -33494,9 +33051,6 @@
       },
       "has been glorified": {
         "прославился": 2
-      },
-      "will glorify": {
-        "прославился": 1
       }
     },
     "expected": [
@@ -33910,7 +33464,7 @@
       },
       "glorify": {
         "славлю": 1,
-        "прославь": 2
+        "прославь": 1
       },
       "may be glorified": {
         "прославился": 2
@@ -34740,8 +34294,7 @@
     "history": {
       "god": {
         "бог": 1,
-        "бога": 2,
-        "бога его": 1
+        "бога": 2
       },
       "of god": {
         "божьими": 1
@@ -35081,7 +34634,7 @@
     "history": {
       "god": {
         "бог": 1,
-        "бога": 3,
+        "бога": 2,
         "бога его": 1,
         "сын": 1
       },
@@ -35760,7 +35313,7 @@
     "history": {
       "god": {
         "бог": 4,
-        "бога": 5,
+        "бога": 4,
         "бога его": 1,
         "сын": 1,
         "боге": 1
@@ -36857,7 +36410,7 @@
     "glPhrase": "God",
     "history": {
       "god": {
-        "бог": 6,
+        "бог": 5,
         "бога": 9,
         "бога его": 1,
         "сын": 1,
@@ -37039,7 +36592,7 @@
     "history": {
       "god": {
         "бог": 6,
-        "бога": 11,
+        "бога": 10,
         "бога его": 1,
         "сын": 1,
         "боге": 1
@@ -38009,9 +37562,6 @@
       },
       "by god": {
         "богом": 1
-      },
-      "from god": {
-        "у бога": 1
       }
     },
     "expected": [
@@ -38455,7 +38005,7 @@
     "history": {
       "god": {
         "бог": 9,
-        "бога": 15,
+        "бога": 14,
         "бога его": 1,
         "сын": 1,
         "боге": 1,
@@ -39308,8 +38858,7 @@
         "боге": 1,
         "за бога": 1,
         "он": 1,
-        "богу": 1,
-        "к богу": 1
+        "богу": 1
       },
       "of god": {
         "божьими": 1,
@@ -40331,8 +39880,7 @@
       },
       "father": {
         "отец": 6,
-        "отцом": 1,
-        "отца": 1
+        "отцом": 1
       }
     },
     "expected": [
@@ -40937,7 +40485,7 @@
         "пославшего": 1
       },
       "father": {
-        "отец": 7,
+        "отец": 6,
         "отцом": 2,
         "отца": 5
       },
@@ -42928,8 +42476,7 @@
     "occurrence": 3,
     "history": {
       "the father": {
-        "отца": 1,
-        "моему отцу": 1
+        "отца": 1
       },
       "of father": {
         "отца": 5,
@@ -43144,8 +42691,7 @@
         "хорошее": 1
       },
       "good": {
-        "добро": 1,
-        "добрый": 1
+        "добро": 1
       }
     },
     "expected": [
@@ -43451,9 +42997,6 @@
     "history": {
       "of grace": {
         "благодати": 1
-      },
-      "grace": {
-        "благодать": 1
       }
     },
     "expected": [
@@ -43947,8 +43490,7 @@
     "glPhrase": "heaven",
     "history": {
       "heaven": {
-        "неба": 1,
-        "небо": 1
+        "неба": 1
       },
       "heavenly things": {
         "о небесном": 1
@@ -44308,7 +43850,7 @@
     "occurrence": 2,
     "history": {
       "heaven": {
-        "неба": 6,
+        "неба": 5,
         "небо": 1
       },
       "heavenly things": {
@@ -45197,9 +44739,6 @@
       },
       "of the high priest": {
         "первосвященника": 1
-      },
-      "to the high priest": {
-        "с первосвященником": 1
       }
     },
     "expected": [
@@ -45767,177 +45306,6 @@
     ],
     "madeUp": false,
     "source": "ru_rlob_jhn_book 20:22, tW holyspirit, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-5-23-honor-ta6j-2",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "honor",
-    "verse": "чтобы все почитали Сына, как почитают Отца. Кто не почитает Сына, тот не почитает и Отца, Который послал Его.",
-    "glPhrase": "they honor",
-    "occurrence": 2,
-    "history": {
-      "will honor": {
-        "почитали": 1
-      }
-    },
-    "expected": [
-      "почитают"
-    ],
-    "selections": [
-      {
-        "text": "почитают",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 5,
-        "verse": 23
-      },
-      "tool": "translationWords",
-      "groupId": "honor",
-      "checkId": "ta6j",
-      "quote": "τιμῶσι",
-      "quoteString": "τιμῶσι",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "τιμῶσι",
-        "occurrence": 2,
-        "lemma": "τιμάω",
-        "strong": "G50910",
-        "morph": "Gr,V,IPA3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "honor"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 5:23, tW honor, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-5-23-honor-dgju",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "honor",
-    "verse": "чтобы все почитали Сына, как почитают Отца. Кто не почитает Сына, тот не почитает и Отца, Который послал Его.",
-    "glPhrase": "honoring",
-    "history": {
-      "will honor": {
-        "почитали": 1
-      },
-      "they honor": {
-        "почитают": 1
-      }
-    },
-    "expected": [
-      "почитает"
-    ],
-    "selections": [
-      {
-        "text": "почитает",
-        "occurrence": 1,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 5,
-        "verse": 23
-      },
-      "tool": "translationWords",
-      "groupId": "honor",
-      "checkId": "dgju",
-      "quote": "τιμῶν",
-      "quoteString": "τιμῶν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τιμῶν",
-        "occurrence": 1,
-        "lemma": "τιμάω",
-        "strong": "G50910",
-        "morph": "Gr,V,PPA,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "honor"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 5:23, tW honor, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-5-23-honor-qxa3",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "honor",
-    "verse": "чтобы все почитали Сына, как почитают Отца. Кто не почитает Сына, тот не почитает и Отца, Который послал Его.",
-    "glPhrase": "does honor",
-    "history": {
-      "will honor": {
-        "почитали": 1
-      },
-      "they honor": {
-        "почитают": 1
-      },
-      "honoring": {
-        "почитает": 1
-      }
-    },
-    "expected": [
-      "тот почитает:2"
-    ],
-    "selections": [
-      {
-        "text": "тот",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "почитает",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 5,
-        "verse": 23
-      },
-      "tool": "translationWords",
-      "groupId": "honor",
-      "checkId": "qxa3",
-      "quote": "τιμᾷ",
-      "quoteString": "τιμᾷ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τιμᾷ",
-        "occurrence": 1,
-        "lemma": "τιμάω",
-        "strong": "G50910",
-        "morph": "Gr,V,IPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "honor"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 5:23, tW honor, GL en ult/v92_unfoldingWord"
   },
   {
     "id": "train-ru-jhn-8-49-honor-d5xy",
@@ -47835,7 +47203,7 @@
         "в сына": 1
       },
       "in me": {
-        "в меня": 5
+        "в меня": 4
       },
       "in jesus": {
         "в иисуса": 1
@@ -49889,8 +49257,7 @@
       "jesus": {
         "иисуса": 2,
         "иисус": 2,
-        "за иисусом": 1,
-        "иисусу": 1
+        "за иисусом": 1
       }
     },
     "expected": [
@@ -52134,7 +51501,7 @@
     "history": {
       "jesus": {
         "иисуса": 2,
-        "иисус": 31,
+        "иисус": 30,
         "за иисусом": 1,
         "иисусу": 1,
         "это иисус": 1,
@@ -53513,7 +52880,7 @@
     "glPhrase": "Jesus",
     "history": {
       "jesus": {
-        "иисуса": 5,
+        "иисуса": 4,
         "иисус": 47,
         "за иисусом": 1,
         "иисусу": 1,
@@ -59589,7 +58956,7 @@
         "за иисусом": 1,
         "иисусу": 1,
         "это иисус": 1,
-        "он": 3
+        "он": 2
       },
       "of jesus": {
         "иисуса": 3
@@ -61316,7 +60683,7 @@
       "jesus": {
         "иисуса": 13,
         "иисус": 141,
-        "за иисусом": 2,
+        "за иисусом": 1,
         "иисусу": 1,
         "это иисус": 1,
         "он": 3
@@ -63360,7 +62727,7 @@
         "он": 3
       },
       "of jesus": {
-        "иисуса": 8
+        "иисуса": 7
       },
       "to jesus": {
         "иисусу": 1,
@@ -63851,7 +63218,7 @@
     "history": {
       "jesus": {
         "иисуса": 22,
-        "иисус": 155,
+        "иисус": 154,
         "за иисусом": 3,
         "иисусу": 2,
         "это иисус": 1,
@@ -64747,7 +64114,7 @@
     "history": {
       "jesus": {
         "иисуса": 22,
-        "иисус": 166,
+        "иисус": 165,
         "за иисусом": 3,
         "иисусу": 2,
         "это иисус": 1,
@@ -67684,8 +67051,7 @@
         "перед иудеями": 1,
         "иудеев": 1,
         "иудеи": 2,
-        "иудейские храмовые": 1,
-        "иудейские": 1
+        "иудейские храмовые": 1
       },
       "a jew": {
         "иудеями": 1
@@ -67771,8 +67137,7 @@
         "перед иудеями": 1,
         "иудеев": 1,
         "иудеи": 2,
-        "иудейские храмовые": 1,
-        "иудейские": 2
+        "иудейские храмовые": 1
       },
       "a jew": {
         "иудеями": 1
@@ -69190,7 +68555,7 @@
         "иоанн": 1
       },
       "john": {
-        "иоанн": 10,
+        "иоанн": 9,
         "иоанна": 1,
         "иоанну": 2
       },
@@ -69236,129 +68601,6 @@
     ],
     "madeUp": false,
     "source": "ru_rlob_jhn_book 10:41, tW johnthebaptist, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-3-29-joy-w4t4",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "joy",
-    "verse": "Жених тот, у кого есть невеста, а его друг, который стоит и внимательно слушает голос жениха, наполняется радостью. И вот теперь я переполнен этой радостью.",
-    "glPhrase": "with joy",
-    "history": {
-      "rejoices": {
-        "наполняется": 1
-      }
-    },
-    "expected": [
-      "радостью"
-    ],
-    "selections": [
-      {
-        "text": "радостью",
-        "occurrence": 1,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 3,
-        "verse": 29
-      },
-      "tool": "translationWords",
-      "groupId": "joy",
-      "checkId": "w4t4",
-      "quote": "χαρᾷ",
-      "quoteString": "χαρᾷ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "χαρᾷ",
-        "occurrence": 1,
-        "lemma": "χαρά",
-        "strong": "G54790",
-        "morph": "Gr,N,,,,,DFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "joy"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 3:29, tW joy, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-3-29-joy-avxs",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "joy",
-    "verse": "Жених тот, у кого есть невеста, а его друг, который стоит и внимательно слушает голос жениха, наполняется радостью. И вот теперь я переполнен этой радостью.",
-    "glPhrase": "joy",
-    "history": {
-      "rejoices": {
-        "наполняется": 1
-      },
-      "with joy": {
-        "радостью": 1
-      }
-    },
-    "expected": [
-      "радостью:2"
-    ],
-    "selections": [
-      {
-        "text": "радостью",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 3,
-        "verse": 29
-      },
-      "tool": "translationWords",
-      "groupId": "joy",
-      "checkId": "avxs",
-      "quote": [
-        {
-          "word": "ἡ",
-          "occurrence": 1
-        },
-        {
-          "word": "χαρὰ",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "ἡ χαρὰ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἡ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,NFS,"
-      },
-      {
-        "word": "χαρὰ",
-        "occurrence": 1,
-        "lemma": "χαρά",
-        "strong": "G54790",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "joy"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 3:29, tW joy, GL en ult/v92_unfoldingWord"
   },
   {
     "id": "train-ru-jhn-4-36-joy-stt3",
@@ -69749,8 +68991,7 @@
         "радостью": 1
       },
       "joy": {
-        "радостью": 1,
-        "радость": 1
+        "радостью": 1
       },
       "might rejoice": {
         "радуются": 1
@@ -69926,9 +69167,6 @@
       },
       "you would be glad": {
         "то наполнились бы радостью": 1
-      },
-      "will be glad": {
-        "будет радоваться": 1
       }
     },
     "expected": [
@@ -70097,8 +69335,7 @@
         "то наполнились бы радостью": 1
       },
       "will be glad": {
-        "будет радоваться": 1,
-        "наполнится радостью": 1
+        "будет радоваться": 1
       }
     },
     "expected": [
@@ -71220,74 +70457,6 @@
     "source": "ru_rlob_jhn_book 11:7, tW judea, GL en ult/v92_unfoldingWord"
   },
   {
-    "id": "train-ru-jhn-5-22-judge-a5fn",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "judge",
-    "verse": "Ведь Отец никого не судит, но весь суд отдал Сыну,",
-    "glPhrase": "judgment",
-    "history": {
-      "judges": {
-        "судит": 1
-      }
-    },
-    "expected": [
-      "суд"
-    ],
-    "selections": [
-      {
-        "text": "суд",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 5,
-        "verse": 22
-      },
-      "tool": "translationWords",
-      "groupId": "judge",
-      "checkId": "a5fn",
-      "quote": [
-        {
-          "word": "τὴν",
-          "occurrence": 1
-        },
-        {
-          "word": "κρίσιν",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τὴν κρίσιν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τὴν",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,AFS,"
-      },
-      {
-        "word": "κρίσιν",
-        "occurrence": 1,
-        "lemma": "κρίσις",
-        "strong": "G29200",
-        "morph": "Gr,N,,,,,AFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "judge"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 5:22, tW judge, GL en ult/v92_unfoldingWord"
-  },
-  {
     "id": "train-ru-jhn-5-24-judge-fn4r",
     "targetLang": "ru",
     "glLang": "en",
@@ -71535,9 +70704,6 @@
       },
       "of judgment": {
         "осуждения": 1
-      },
-      "i judge": {
-        "так сужу": 1
       }
     },
     "expected": [
@@ -71679,9 +70845,6 @@
       },
       "i judge": {
         "так сужу": 1
-      },
-      "do judge": {
-        "судите": 1
       }
     },
     "expected": [
@@ -71888,7 +71051,7 @@
         "судите": 1
       },
       "judge": {
-        "судите": 2
+        "судите": 1
       },
       "does judge": {
         "судит": 1
@@ -72032,8 +71195,7 @@
         "сужу": 1
       },
       "judge": {
-        "судите": 2,
-        "сужу": 1
+        "судите": 2
       },
       "does judge": {
         "судит": 1
@@ -72438,7 +71600,7 @@
       },
       "do judge": {
         "судите": 1,
-        "сужу": 2
+        "сужу": 1
       },
       "judge": {
         "судите": 2,
@@ -72774,7 +71936,7 @@
         "судить": 1,
         "то суд": 1,
         "суда": 1,
-        "суде": 2
+        "суде": 1
       },
       "of judgment": {
         "осуждения": 1
@@ -73285,8 +72447,7 @@
     "history": {
       "king": {
         "царём": 1,
-        "царь": 3,
-        "царя": 1
+        "царь": 3
       },
       "a king": {
         "царь": 1
@@ -73388,144 +72549,6 @@
     ],
     "madeUp": false,
     "source": "ru_rlob_jhn_book 19:21, tW king, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-18-36-kingdomofgod-zz9b-2",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "kingdomofgod",
-    "verse": "Иисус ответил: «Моё Царство не от этого мира. Если бы Моё Царство было от этого мира, то Мои служители сражались бы за Меня, чтобы Я не был передан иудеям, но сейчас Моё Царство не отсюда».",
-    "glPhrase": "kingdom",
-    "occurrence": 2,
-    "history": {
-      "kingdom": {
-        "царство": 1
-      }
-    },
-    "expected": [
-      "Царство"
-    ],
-    "selections": [
-      {
-        "text": "Царство",
-        "occurrence": 1,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 18,
-        "verse": 36
-      },
-      "tool": "translationWords",
-      "groupId": "kingdomofgod",
-      "checkId": "zz9b",
-      "quote": [
-        {
-          "word": "ἡ",
-          "occurrence": 1
-        },
-        {
-          "word": "βασιλεία",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "ἡ βασιλεία",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἡ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,NFS,"
-      },
-      {
-        "word": "βασιλεία",
-        "occurrence": 1,
-        "lemma": "βασιλεία",
-        "strong": "G09320",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "kingdomofgod"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 18:36, tW kingdomofgod, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-18-36-kingdomofgod-wdj5-3",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "kingdomofgod",
-    "verse": "Иисус ответил: «Моё Царство не от этого мира. Если бы Моё Царство было от этого мира, то Мои служители сражались бы за Меня, чтобы Я не был передан иудеям, но сейчас Моё Царство не отсюда».",
-    "glPhrase": "kingdom",
-    "occurrence": 3,
-    "history": {
-      "kingdom": {
-        "царство": 2
-      }
-    },
-    "expected": [
-      "Царство"
-    ],
-    "selections": [
-      {
-        "text": "Царство",
-        "occurrence": 1,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 18,
-        "verse": 36
-      },
-      "tool": "translationWords",
-      "groupId": "kingdomofgod",
-      "checkId": "wdj5",
-      "quote": [
-        {
-          "word": "ἡ",
-          "occurrence": 1
-        },
-        {
-          "word": "βασιλεία",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "ἡ βασιλεία",
-      "occurrence": 3
-    },
-    "olWords": [
-      {
-        "word": "ἡ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,NFS,"
-      },
-      {
-        "word": "βασιλεία",
-        "occurrence": 1,
-        "lemma": "βασιλεία",
-        "strong": "G09320",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "kingdomofgod"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 18:36, tW kingdomofgod, GL en ult/v92_unfoldingWord"
   },
   {
     "id": "train-ru-jhn-19-14-kingofthejews-tv6p",
@@ -74024,9 +73047,6 @@
       },
       "do you know": {
         "ты знаешь": 1
-      },
-      "he did know": {
-        "знал": 1
       }
     },
     "expected": [
@@ -74659,8 +73679,7 @@
         "знаем": 1
       },
       "you do know": {
-        "знаешь": 1,
-        "знаете": 1
+        "знаешь": 1
       },
       "you had known": {
         "ты знала": 1
@@ -76523,7 +75542,7 @@
         "знал": 1
       },
       "we know": {
-        "мы знаем": 2,
+        "мы знаем": 1,
         "знаем": 2,
         "узнали": 1
       },
@@ -76808,9 +75827,6 @@
       },
       "knows": {
         "не будет знать": 1
-      },
-      "you know": {
-        "знаете": 1
       }
     },
     "expected": [
@@ -77277,7 +76293,7 @@
       },
       "i know": {
         "знаю": 2,
-        "я знаю": 2
+        "я знаю": 1
       },
       "realized": {
         "понял": 1
@@ -77565,8 +76581,7 @@
         "не узнают": 1
       },
       "you know": {
-        "знаете": 1,
-        "вы не знаете": 1
+        "знаете": 1
       }
     },
     "expected": [
@@ -77658,8 +76673,7 @@
         "знаете": 1
       },
       "you had known": {
-        "ты знала": 1,
-        "вы знали": 1
+        "ты знала": 1
       },
       "i know": {
         "знаю": 2,
@@ -77695,8 +76709,7 @@
         "не узнают": 1
       },
       "you know": {
-        "знаете": 1,
-        "вы не знаете": 1
+        "знаете": 1
       }
     },
     "expected": [
@@ -78385,9 +77398,6 @@
       },
       "will you know": {
         "узнаете": 1
-      },
-      "you have known": {
-        "вы познали": 1
       }
     },
     "expected": [
@@ -78493,7 +77503,7 @@
       },
       "know": {
         "знаем": 1,
-        "знаю": 2
+        "знаю": 1
       },
       "knowing": {
         "зная": 1
@@ -78520,9 +77530,6 @@
       },
       "will you know": {
         "узнаете": 1
-      },
-      "you have known": {
-        "вы познали": 1
       }
     },
     "expected": [
@@ -78628,7 +77635,7 @@
       },
       "know": {
         "знаем": 1,
-        "знаю": 2
+        "знаю": 1
       },
       "knowing": {
         "зная": 1
@@ -78655,12 +77662,6 @@
       },
       "will you know": {
         "узнаете": 1
-      },
-      "you have known": {
-        "вы познали": 1
-      },
-      "i do know": {
-        "знаю": 1
       }
     },
     "expected": [
@@ -79499,7 +78500,7 @@
         "вы познали": 1
       },
       "i do know": {
-        "знаю": 3
+        "знаю": 2
       },
       "we do know": {
         "знаем": 1
@@ -79747,7 +78748,7 @@
         "узнал": 1
       },
       "know": {
-        "знаем": 3,
+        "знаем": 2,
         "знаю": 2
       },
       "knowing": {
@@ -80603,7 +79604,7 @@
       },
       "i know": {
         "знаю": 4,
-        "я знаю": 4
+        "я знаю": 3
       },
       "realized": {
         "понял": 1
@@ -80928,8 +79929,7 @@
       },
       "knows": {
         "не будет знать": 1,
-        "не узнают": 1,
-        "знает": 1
+        "не узнают": 1
       },
       "you know": {
         "знаете": 1,
@@ -84168,7 +83168,7 @@
         "знаю": 3
       },
       "we do know": {
-        "знаем": 3
+        "знаем": 2
       },
       "they know": {
         "знают": 1
@@ -84508,8 +83508,7 @@
         "узнаете": 1
       },
       "you have known": {
-        "вы познали": 1,
-        "вы знали": 1
+        "вы познали": 1
       },
       "i do know": {
         "знаю": 3
@@ -84686,8 +83685,7 @@
         "узнаете": 1
       },
       "you have known": {
-        "вы познали": 1,
-        "вы знали": 1
+        "вы познали": 1
       },
       "i do know": {
         "знаю": 3
@@ -84718,9 +83716,6 @@
       },
       "to know": {
         "знать": 1
-      },
-      "you will know": {
-        "знали бы": 1
       }
     },
     "expected": [
@@ -85261,9 +84256,6 @@
       },
       "you will know": {
         "знали бы": 1
-      },
-      "know him": {
-        "его знает": 1
       }
     },
     "expected": [
@@ -85931,7 +84923,7 @@
       },
       "does know": {
         "может так знать": 1,
-        "знает": 2
+        "знает": 1
       },
       "he will know": {
         "тот поймёт": 1
@@ -87209,8 +86201,7 @@
         "мы знаем": 4,
         "знаем": 2,
         "узнали": 1,
-        "но мы знаем": 1,
-        "видим": 1
+        "но мы знаем": 1
       },
       "you do know": {
         "знаешь": 1,
@@ -88371,8 +87362,7 @@
     "history": {
       "did know": {
         "узнал": 1,
-        "знал": 2,
-        "познал": 1
+        "знал": 2
       },
       "do know": {
         "знаете": 6,
@@ -88574,8 +87564,7 @@
     "history": {
       "did know": {
         "узнал": 1,
-        "знал": 2,
-        "познал": 1
+        "знал": 2
       },
       "do know": {
         "знаете": 6,
@@ -88637,8 +87626,7 @@
         "знаю": 5,
         "знают": 1,
         "знаете": 1,
-        "знайте": 1,
-        "познал": 1
+        "знайте": 1
       },
       "knowing": {
         "зная": 1,
@@ -89141,9 +88129,6 @@
       },
       "may know": {
         "познал": 1
-      },
-      "i made known": {
-        "я открыл": 1
       }
     },
     "expected": [
@@ -92756,7 +91741,7 @@
         "знайте": 1,
         "познал": 1,
         "познали": 1,
-        "знаешь": 3
+        "знаешь": 2
       },
       "knowing": {
         "зная": 3,
@@ -93194,9 +92179,6 @@
     "history": {
       "they have been worked": {
         "они сделаны": 1
-      },
-      "have labored": {
-        "трудились": 1
       }
     },
     "expected": [
@@ -93249,9 +92231,6 @@
     "history": {
       "they have been worked": {
         "они сделаны": 1
-      },
-      "have labored": {
-        "трудились": 2
       }
     },
     "expected": [
@@ -93394,9 +92373,6 @@
       },
       "labor": {
         "плоды труда": 1
-      },
-      "is working": {
-        "это делает": 1
       }
     },
     "expected": [
@@ -93760,9 +92736,6 @@
       },
       "will you work": {
         "ты можешь сделать": 1
-      },
-      "to work": {
-        "творить": 1
       }
     },
     "expected": [
@@ -94324,9 +93297,6 @@
         "закон": 1,
         "законе": 3,
         "закону": 1
-      },
-      "a law": {
-        "закон": 1
       }
     },
     "expected": [
@@ -96072,8 +95042,7 @@
         "да господин": 1
       },
       "lord": {
-        "господин": 8,
-        "господь": 1
+        "господин": 8
       }
     },
     "expected": [
@@ -98097,9 +97066,6 @@
       },
       "they loved": {
         "полюбили": 1
-      },
-      "having loved": {
-        "поэтому показал что полюбив": 1
       }
     },
     "expected": [
@@ -98324,9 +97290,6 @@
       },
       "having loved": {
         "поэтому показал что полюбив": 1
-      },
-      "you would love": {
-        "вы любили": 1
       }
     },
     "expected": [
@@ -98406,12 +97369,6 @@
       },
       "having loved": {
         "поэтому показал что полюбив": 1
-      },
-      "you would love": {
-        "вы любили": 1
-      },
-      "i have loved": {
-        "я полюбил": 1
       }
     },
     "expected": [
@@ -98756,9 +97713,6 @@
       },
       "love": {
         "любовь": 1
-      },
-      "will be loved": {
-        "того полюбит": 1
       }
     },
     "expected": [
@@ -98907,7 +97861,7 @@
         "любил": 2
       },
       "loves": {
-        "любит": 4
+        "любит": 3
       },
       "you would have loved": {
         "то вы любили бы": 1
@@ -99340,9 +98294,6 @@
       },
       "i love": {
         "я люблю": 1
-      },
-      "has loved": {
-        "полюбил": 1
       }
     },
     "expected": [
@@ -99442,12 +98393,6 @@
       },
       "i love": {
         "я люблю": 1
-      },
-      "has loved": {
-        "полюбил": 1
-      },
-      "have loved": {
-        "полюбил": 1
       }
     },
     "expected": [
@@ -99673,7 +98618,7 @@
       },
       "love": {
         "любовь": 1,
-        "любви": 2
+        "любви": 1
       },
       "will be loved": {
         "того полюбит": 1
@@ -99891,8 +98836,7 @@
         "поэтому показал что полюбив": 1
       },
       "you would love": {
-        "вы любили": 1,
-        "любите": 1
+        "вы любили": 1
       },
       "i have loved": {
         "я полюбил": 1
@@ -100304,7 +99248,7 @@
         "любил": 2
       },
       "loves": {
-        "любит": 5
+        "любит": 4
       },
       "you would have loved": {
         "то вы любили бы": 1
@@ -100561,8 +99505,7 @@
         "полюбит": 1
       },
       "you loved": {
-        "вы любили": 1,
-        "возлюбил": 1
+        "вы любили": 1
       },
       "i love": {
         "я люблю": 1
@@ -101259,9 +100202,6 @@
       },
       "you have loved": {
         "ты полюбил": 1
-      },
-      "do you love": {
-        "любишь ли ты": 1
       }
     },
     "expected": [
@@ -101508,7 +100448,7 @@
         "ты полюбил": 1
       },
       "do you love": {
-        "любишь ли ты": 2
+        "любишь ли ты": 1
       }
     },
     "expected": [
@@ -101756,7 +100696,7 @@
         "ты полюбил": 1
       },
       "do you love": {
-        "любишь ли ты": 3
+        "любишь ли ты": 2
       }
     },
     "expected": [
@@ -101877,8 +100817,7 @@
         "ты полюбил": 1
       },
       "do you love": {
-        "любишь ли ты": 3,
-        "любишь ли": 1
+        "любишь ли ты": 2
       }
     },
     "expected": [
@@ -103662,59 +102601,6 @@
     "source": "ru_rlob_jhn_book 9:29, tW moses, GL en ult/v92_unfoldingWord"
   },
   {
-    "id": "train-ru-jhn-14-27-peace-rnn2-2",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "peace",
-    "verse": "Мир оставляю вам. Мой мир даю вам, но не так, как даёт этот мир. Пусть ваше сердце не беспокоится и не боится.",
-    "glPhrase": "peace",
-    "occurrence": 2,
-    "history": {
-      "peace": {
-        "мир": 1
-      }
-    },
-    "expected": [
-      "Мир"
-    ],
-    "selections": [
-      {
-        "text": "Мир",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 14,
-        "verse": 27
-      },
-      "tool": "translationWords",
-      "groupId": "peace",
-      "checkId": "rnn2",
-      "quote": "εἰρήνην",
-      "quoteString": "εἰρήνην",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "εἰρήνην",
-        "occurrence": 2,
-        "lemma": "εἰρήνη",
-        "strong": "G15150",
-        "morph": "Gr,N,,,,,AFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "peace"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 14:27, tW peace, GL en ult/v92_unfoldingWord"
-  },
-  {
     "id": "train-ru-jhn-16-33-peace-u45q",
     "targetLang": "ru",
     "glLang": "en",
@@ -104168,9 +103054,6 @@
       },
       "made complete": {
         "совершенным": 1
-      },
-      "had been completed": {
-        "совершилось": 1
       }
     },
     "expected": [
@@ -104503,9 +103386,6 @@
     "history": {
       "began to persecute": {
         "стали прогонять преследовать его": 1
-      },
-      "they persecuted": {
-        "гнали": 1
       }
     },
     "expected": [
@@ -104672,8 +103552,7 @@
         "симона петра": 1
       },
       "simon": {
-        "симона": 1,
-        "симон": 1
+        "симона": 1
       }
     },
     "expected": [
@@ -104728,11 +103607,7 @@
         "симона петра": 1
       },
       "simon": {
-        "симона": 1,
-        "симон": 1
-      },
-      "cephas": {
-        "кифа": 1
+        "симона": 1
       }
     },
     "expected": [
@@ -106937,7 +105812,7 @@
         "у симона петра": 1
       },
       "to peter": {
-        "петру": 2,
+        "петру": 1,
         "у петра": 1
       },
       "of peter": {
@@ -106997,7 +105872,7 @@
       },
       "simon": {
         "симона": 1,
-        "симон": 2
+        "симон": 1
       },
       "cephas": {
         "кифа": 1
@@ -107016,7 +105891,7 @@
         "у симона петра": 1
       },
       "to peter": {
-        "петру": 2,
+        "петру": 1,
         "у петра": 1
       },
       "of peter": {
@@ -107316,9 +106191,6 @@
       },
       "of peter": {
         "петра": 1
-      },
-      "to simon peter": {
-        "у симона петра": 1
       }
     },
     "expected": [
@@ -107651,7 +106523,7 @@
         "у симона петра": 1
       },
       "simon son of john": {
-        "симон сын иоанна": 3
+        "симон сын иоанна": 2
       }
     },
     "expected": [
@@ -108400,7 +107272,7 @@
     "history": {
       "philip": {
         "филиппа": 2,
-        "филипп": 6,
+        "филипп": 5,
         "к филиппу": 1
       }
     },
@@ -109728,7 +108600,7 @@
     "history": {
       "pilate": {
         "пилат": 15,
-        "пилата": 2
+        "пилата": 1
       },
       "to pilate": {
         "пилату": 1
@@ -111348,7 +110220,7 @@
         "получили": 1
       },
       "you do receive": {
-        "вы принимаете": 2
+        "вы принимаете": 1
       },
       "to receive": {
         "взять на себя": 1
@@ -112051,7 +110923,7 @@
         "примут": 1
       },
       "receives": {
-        "принимает": 2,
+        "принимает": 1,
         "получает": 1
       },
       "welcomed": {
@@ -112144,7 +111016,7 @@
         "примут": 1
       },
       "receives": {
-        "принимает": 2,
+        "принимает": 1,
         "получает": 1
       },
       "welcomed": {
@@ -112161,7 +111033,7 @@
       },
       "receiving": {
         "принимаете": 1,
-        "принимает": 2
+        "принимает": 1
       },
       "might receive": {
         "получил": 1
@@ -113400,7 +112272,7 @@
         "субботу": 1
       },
       "the sabbath": {
-        "субботу": 3
+        "субботу": 2
       }
     },
     "expected": [
@@ -113800,9 +112672,6 @@
       },
       "of samaria": {
         "в самарии": 1
-      },
-      "samaritan": {
-        "самаритянка": 1
       }
     },
     "expected": [
@@ -114113,9 +112982,6 @@
       },
       "sanctify": {
         "освяти": 1
-      },
-      "have sanctified": {
-        "посвящаю": 1
       }
     },
     "expected": [
@@ -115210,7 +114076,7 @@
         "вам нужно": 1
       },
       "seeks": {
-        "ищет": 2
+        "ищет": 1
       },
       "are you seeking": {
         "ты хочешь": 1
@@ -116915,117 +115781,6 @@
     "source": "ru_rlob_jhn_book 20:15, tW seek, GL en ult/v92_unfoldingWord"
   },
   {
-    "id": "train-ru-jhn-7-30-seize-kk5b",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "seize",
-    "verse": "Иисуса хотели схватить, но никто не схватил Его, потому что ещё не пришло Его время.",
-    "glPhrase": "laid a hand on him",
-    "history": {
-      "to arrest": {
-        "схватить": 1
-      }
-    },
-    "expected": [
-      "не схватил Его"
-    ],
-    "selections": [
-      {
-        "text": "не",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "схватил",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "Его",
-        "occurrence": 1,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 7,
-        "verse": 30
-      },
-      "tool": "translationWords",
-      "groupId": "seize",
-      "checkId": "kk5b",
-      "quote": [
-        {
-          "word": "ἐπέβαλεν",
-          "occurrence": 1
-        },
-        {
-          "word": "ἐπ’",
-          "occurrence": 1
-        },
-        {
-          "word": "αὐτὸν",
-          "occurrence": 2
-        },
-        {
-          "word": "τὴν",
-          "occurrence": 1
-        },
-        {
-          "word": "χεῖρα",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "ἐπέβαλεν ἐπ’ αὐτὸν τὴν χεῖρα",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐπέβαλεν",
-        "occurrence": 1,
-        "lemma": "ἐπιβάλλω",
-        "strong": "G19110",
-        "morph": "Gr,V,IAA3,,S,"
-      },
-      {
-        "word": "ἐπ’",
-        "occurrence": 1,
-        "lemma": "ἐπί",
-        "strong": "G19090",
-        "morph": "Gr,P,,,,,A,,,"
-      },
-      {
-        "word": "αὐτὸν",
-        "occurrence": 2,
-        "lemma": "αὐτός",
-        "strong": "G08460",
-        "morph": "Gr,RP,,,3AMS,"
-      },
-      {
-        "word": "τὴν",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EP,,,,AFS,"
-      },
-      {
-        "word": "χεῖρα",
-        "occurrence": 1,
-        "lemma": "χείρ",
-        "strong": "G54950",
-        "morph": "Gr,N,,,,,AFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "seize"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 7:30, tW seize, GL en ult/v92_unfoldingWord"
-  },
-  {
     "id": "train-ru-jhn-7-32-seize-dqmu",
     "targetLang": "ru",
     "glLang": "en",
@@ -117148,7 +115903,7 @@
     "glPhrase": "laid hands on him",
     "history": {
       "to arrest": {
-        "схватить": 2
+        "схватить": 1
       },
       "laid a hand on him": {
         "не схватил его": 1
@@ -118027,9 +116782,6 @@
       },
       "was serving": {
         "служила": 1
-      },
-      "would serve": {
-        "служит": 1
       }
     },
     "expected": [
@@ -118108,12 +116860,6 @@
       },
       "was serving": {
         "служила": 1
-      },
-      "would serve": {
-        "служит": 1
-      },
-      "servant": {
-        "слуга": 1
       }
     },
     "expected": [
@@ -118396,8 +117142,7 @@
         "служит": 1
       },
       "servant": {
-        "слуга": 1,
-        "слугу": 1
+        "слуга": 1
       },
       "serves": {
         "служит": 1
@@ -120229,9 +118974,6 @@
       "sin": {
         "греши": 1,
         "грехе": 1
-      },
-      "sins": {
-        "грехах": 1
       }
     },
     "expected": [
@@ -120372,8 +119114,7 @@
     "history": {
       "sin": {
         "греши": 1,
-        "грехе": 1,
-        "грех": 1
+        "грехе": 1
       },
       "sins": {
         "грехах": 2
@@ -121004,8 +119745,7 @@
         "греши": 1,
         "грехе": 1,
         "грех": 1,
-        "неправде": 1,
-        "на себе греха": 1
+        "неправде": 1
       },
       "sins": {
         "грехах": 2,
@@ -121180,8 +119920,7 @@
         "грех": 1,
         "неправде": 1,
         "на себе греха": 1,
-        "то грех": 1,
-        "греха": 1
+        "то грех": 1
       },
       "sins": {
         "грехах": 2,
@@ -122623,9 +121362,6 @@
     "history": {
       "to throw at him": {
         "бросить в него": 1
-      },
-      "stones": {
-        "камни": 1
       }
     },
     "expected": [
@@ -122981,58 +121717,6 @@
     ],
     "madeUp": false,
     "source": "ru_rlob_jhn_book 20:16, tW teacher, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-1-7-testimony-yck4",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "testimony",
-    "verse": "Он пришёл для свидетельства, чтобы свидетельствовать о Свете, и чтобы все поверили через него.",
-    "glPhrase": "he might testify",
-    "history": {
-      "a witness": {
-        "свидетельства": 1
-      }
-    },
-    "expected": [
-      "свидетельствовать"
-    ],
-    "selections": [
-      {
-        "text": "свидетельствовать",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 1,
-        "verse": 7
-      },
-      "tool": "translationWords",
-      "groupId": "testimony",
-      "checkId": "yck4",
-      "quote": "μαρτυρήσῃ",
-      "quoteString": "μαρτυρήσῃ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "μαρτυρήσῃ",
-        "occurrence": 1,
-        "lemma": "μαρτυρέω",
-        "strong": "G31400",
-        "morph": "Gr,V,SAA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "testimony"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 1:7, tW testimony, GL en ult/v92_unfoldingWord"
   },
   {
     "id": "train-ru-jhn-1-8-testimony-vsfa",
@@ -123441,9 +122125,6 @@
       },
       "would testify": {
         "ему рассказывал": 1
-      },
-      "we testify about": {
-        "свидетельствуем": 1
       }
     },
     "expected": [
@@ -123776,9 +122457,6 @@
       },
       "testify": {
         "свидетели": 1
-      },
-      "he testifies about": {
-        "он свидетельствует": 1
       }
     },
     "expected": [
@@ -124238,8 +122916,7 @@
         "свидетельствовал": 1
       },
       "testify": {
-        "свидетели": 1,
-        "свидетельствую": 1
+        "свидетели": 1
       },
       "he testifies about": {
         "он свидетельствует": 1
@@ -124930,8 +123607,7 @@
       "testify": {
         "свидетели": 1,
         "свидетельствую": 2,
-        "свидетельствуют": 1,
-        "свидетельствуешь": 1
+        "свидетельствуют": 1
       },
       "he testifies about": {
         "он свидетельствует": 1
@@ -125152,7 +123828,7 @@
       },
       "testify": {
         "свидетели": 1,
-        "свидетельствую": 3,
+        "свидетельствую": 2,
         "свидетельствуют": 1,
         "свидетельствуешь": 1
       },
@@ -126400,9 +125076,6 @@
     "history": {
       "a robber": {
         "разбойник": 1
-      },
-      "a thief": {
-        "воры": 1
       }
     },
     "expected": [
@@ -127595,9 +126268,6 @@
       "might understand": {
         "поверить": 1,
         "не поймут": 1
-      },
-      "do understand": {
-        "понимаешь": 1
       }
     },
     "expected": [
@@ -127915,58 +126585,6 @@
     "source": "ru_rlob_jhn_book 19:34, tW warrior, GL en ult/v92_unfoldingWord"
   },
   {
-    "id": "train-ru-jhn-2-3-wine-ugdd",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "wine",
-    "verse": "Когда закончилось вино, мать Иисуса сказала Ему: «У них нет вина».",
-    "glPhrase": "wine",
-    "history": {
-      "of wine": {
-        "вино": 1
-      }
-    },
-    "expected": [
-      "вина"
-    ],
-    "selections": [
-      {
-        "text": "вина",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 2,
-        "verse": 3
-      },
-      "tool": "translationWords",
-      "groupId": "wine",
-      "checkId": "ugdd",
-      "quote": "οἶνον",
-      "quoteString": "οἶνον",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "οἶνον",
-        "occurrence": 1,
-        "lemma": "οἶνος",
-        "strong": "G36310",
-        "morph": "Gr,N,,,,,AMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "wine"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 2:3, tW wine, GL en ult/v92_unfoldingWord"
-  },
-  {
     "id": "train-ru-jhn-2-9-wine-rxyb",
     "targetLang": "ru",
     "glLang": "en",
@@ -128092,8 +126710,7 @@
       },
       "wine": {
         "вина": 1,
-        "вином": 1,
-        "вино": 1
+        "вином": 1
       }
     },
     "expected": [
@@ -129905,8 +128522,7 @@
         "мире": 1
       },
       "of world": {
-        "мира": 1,
-        "мир": 1
+        "мира": 1
       }
     },
     "expected": [
@@ -130534,7 +129150,7 @@
       "world": {
         "мир": 1,
         "мире": 1,
-        "мира": 3
+        "мира": 2
       },
       "of world": {
         "мира": 2,
@@ -130595,58 +129211,6 @@
     ],
     "madeUp": false,
     "source": "ru_rlob_jhn_book 18:36, tW world, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-jhn-4-20-worship-u79d",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "worship",
-    "verse": "Наши отцы поклонялись на этой горе, а вы говорите, что место, где нужно поклоняться, находится в Иерусалиме».",
-    "glPhrase": "to worship",
-    "history": {
-      "worshiped": {
-        "поклонялись": 1
-      }
-    },
-    "expected": [
-      "поклоняться"
-    ],
-    "selections": [
-      {
-        "text": "поклоняться",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 4,
-        "verse": 20
-      },
-      "tool": "translationWords",
-      "groupId": "worship",
-      "checkId": "u79d",
-      "quote": "προσκυνεῖν",
-      "quoteString": "προσκυνεῖν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "προσκυνεῖν",
-        "occurrence": 1,
-        "lemma": "προσκυνέω",
-        "strong": "G43520",
-        "morph": "Gr,V,NPA,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "worship"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_jhn_book 4:20, tW worship, GL en ult/v92_unfoldingWord"
   },
   {
     "id": "train-ru-jhn-4-21-worship-at4g",
@@ -130783,9 +129347,6 @@
       },
       "you will worship": {
         "будете поклоняться": 1
-      },
-      "worship": {
-        "поклоняетесь": 1
       }
     },
     "expected": [
@@ -130910,9 +129471,6 @@
       "worship": {
         "поклоняетесь": 1,
         "поклоняемся": 1
-      },
-      "worshipers": {
-        "поклонники": 1
       }
     },
     "expected": [

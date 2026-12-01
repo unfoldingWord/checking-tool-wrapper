@@ -1698,9 +1698,6 @@
     "history": {
       "la piedad": {
         "lòng tin kính chúa": 1
-      },
-      "a la impiedad": {
-        "sự bất kính": 1
       }
     },
     "expected": [
@@ -2183,8 +2180,7 @@
         "lành": 1
       },
       "buenas": {
-        "giỏi": 1,
-        "thiện lành": 1
+        "giỏi": 1
       },
       "de buenas": {
         "lành": 2
@@ -2941,9 +2937,6 @@
     "history": {
       "en el amor": {
         "trong tình yêu thương": 1
-      },
-      "amadoras de sus esposos": {
-        "những người yêu chồng": 1
       }
     },
     "expected": [
@@ -3192,9 +3185,6 @@
     "history": {
       "son puras": {
         "đều tinh sạch": 1
-      },
-      "que son puros": {
-        "tinh sạch": 1
       }
     },
     "expected": [

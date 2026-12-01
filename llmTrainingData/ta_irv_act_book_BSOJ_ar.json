@@ -4158,9 +4158,6 @@
       },
       "ٱعْتَمَدَتْ هِيَ": {
         "ஞானஸ்நானம்": 1
-      },
-      "ٱعْتَمَدْتُمْ": {
-        "ஞானஸ்நானம் பெற்றீர்கள்": 1
       }
     },
     "expected": [
@@ -6883,8 +6880,7 @@
         "அவர்கள் விசுவாசித்தபோது": 1
       },
       "آمَنَ": {
-        "விசுவாசித்து": 1,
-        "விசுவாசமுள்ளவனானான்": 1
+        "விசுவாசித்து": 1
       },
       "مُؤْمِنِينَ": {
         "விசுவாசித்திருக்கிற": 1
@@ -7866,9 +7862,6 @@
       },
       "بِٱلْإِيمَانِ": {
         "விசுவாசத்தினாலே": 1
-      },
-      "أَتُؤْمِنُ": {
-        "நம்புகிறீரா": 1
       }
     },
     "expected": [
@@ -10568,9 +10561,6 @@
       },
       "وُثُقًا": {
         "கட்டுகளும்": 1
-      },
-      "وَرَبَطَ": {
-        "கட்டியிருந்த": 1
       }
     },
     "expected": [
@@ -11427,7 +11417,7 @@
         "இராயருடைய": 1
       },
       "إِلَى قَيْصَرَ": {
-        "இராயருக்கு": 2
+        "இராயருக்கு": 1
       }
     },
     "expected": [
@@ -11801,58 +11791,6 @@
     ],
     "madeUp": false,
     "source": "ta_irv_act_book 23:33, tW caesarea, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-ta-act-1-23-call-gd8y",
-    "targetLang": "ta",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "call",
-    "verse": "அப்பொழுது அவர்கள் யுஸ்து என்னும் மறுபெயருள்ள பர்சபா என்னப்பட்ட யோசேப்பு, மத்தியா ஆகிய இவ்விரண்டுபேரையும் நிறுத்தி:",
-    "glPhrase": "ٱلْمُلَقَّبَ",
-    "history": {
-      "ٱلَّذِي يُدْعَى": {
-        "என்னப்பட்ட": 1
-      }
-    },
-    "expected": [
-      "மறுபெயருள்ள"
-    ],
-    "selections": [
-      {
-        "text": "மறுபெயருள்ள",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "act",
-        "chapter": 1,
-        "verse": 23
-      },
-      "tool": "translationWords",
-      "groupId": "call",
-      "checkId": "gd8y",
-      "quote": "ἐπεκλήθη",
-      "quoteString": "ἐπεκλήθη",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐπεκλήθη",
-        "occurrence": 1,
-        "lemma": "ἐπικαλέω",
-        "strong": "G19410",
-        "morph": "Gr,V,IAP3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "call"
-    ],
-    "madeUp": false,
-    "source": "ta_irv_act_book 1:23, tW call, GL ar avd/v6.9_BSOJ"
   },
   {
     "id": "train-ta-act-2-39-call-nxsn",
@@ -13109,9 +13047,6 @@
       },
       "وَقَدْ دَعَا": {
         "வரவழைத்து": 1
-      },
-      "وَٱسْتَدْعِ": {
-        "வரவழைப்பாயாக": 1
       }
     },
     "expected": [
@@ -17421,58 +17356,6 @@
     ],
     "madeUp": false,
     "source": "ta_irv_act_book 27:5, tW cilicia, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-ta-act-7-8-circumcise-bvx4",
-    "targetLang": "ta",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "circumcise",
-    "verse": "மேலும் விருத்தசேதன உடன்படிக்கையையும் அவனுக்கு ஏற்படுத்தினார். அந்தப்படியே அவன் ஈசாக்கைப் பெற்றபோது, எட்டாம் நாளிலே அவனுக்கு விருத்தசேதனம்பண்ணினான். ஈசாக்கு யாக்கோபையும், யாக்கோபு பன்னிரண்டு கோத்திரப்பிதாக்களையும் பெற்றார்கள்.",
-    "glPhrase": "وَخَتَنَهُ",
-    "history": {
-      "ٱلْخِتَانِ": {
-        "விருத்தசேதன": 1
-      }
-    },
-    "expected": [
-      "விருத்தசேதனம்பண்ணினான்"
-    ],
-    "selections": [
-      {
-        "text": "விருத்தசேதனம்பண்ணினான்",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "act",
-        "chapter": 7,
-        "verse": 8
-      },
-      "tool": "translationWords",
-      "groupId": "circumcise",
-      "checkId": "bvx4",
-      "quote": "περιέτεμεν",
-      "quoteString": "περιέτεμεν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "περιέτεμεν",
-        "occurrence": 1,
-        "lemma": "περιτέμνω",
-        "strong": "G40590",
-        "morph": "Gr,V,IAA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "circumcise"
-    ],
-    "madeUp": false,
-    "source": "ta_irv_act_book 7:8, tW circumcise, GL ar avd/v6.9_BSOJ"
   },
   {
     "id": "train-ta-act-11-3-circumcise-bfzw",
@@ -27618,8 +27501,7 @@
         "தேவன்": 1
       },
       "إِلَهُ": {
-        "தேவன்": 2,
-        "கர்த்தர்": 1
+        "தேவன்": 2
       }
     },
     "expected": [
@@ -35754,7 +35636,7 @@
       },
       "ٱلرُّوحَ ٱلْقُدُسَ": {
         "பரிசுத்த ஆவியானவருக்கு": 1,
-        "பரிசுத்த ஆவியானவரைப்": 5,
+        "பரிசுத்த ஆவியானவரைப்": 4,
         "பரிசுத்த ஆவியானவரை": 1
       },
       "رُوحُ ٱلرَّبِّ": {
@@ -36280,134 +36162,6 @@
     ],
     "madeUp": false,
     "source": "ta_irv_act_book 21:11, tW holyspirit, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-ta-act-28-10-honor-x6n5",
-    "targetLang": "ta",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "honor",
-    "verse": "அவர்கள் எங்களுக்கு அதிக மரியாதை செய்து, நாங்கள் கப்பல் ஏறிப்போகிறபோது எங்களுக்குத் தேவையானவைகளை ஏற்றினார்கள்.\n\\s ரோமுக்கு வந்துசேர்தல்\n\\p",
-    "glPhrase": "فَأَكْرَمَنَا",
-    "history": {
-      "إِكْرَامَاتٍ": {
-        "மரியாதை": 1
-      }
-    },
-    "expected": [
-      "செய்து"
-    ],
-    "selections": [
-      {
-        "text": "செய்து",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "act",
-        "chapter": 28,
-        "verse": 10
-      },
-      "tool": "translationWords",
-      "groupId": "honor",
-      "checkId": "x6n5",
-      "quote": "ἐτίμησαν",
-      "quoteString": "ἐτίμησαν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐτίμησαν",
-        "occurrence": 1,
-        "lemma": "τιμάω",
-        "strong": "G50910",
-        "morph": "Gr,V,IAA3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "honor"
-    ],
-    "madeUp": false,
-    "source": "ta_irv_act_book 28:10, tW honor, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-ta-act-28-10-honor-ujnd",
-    "targetLang": "ta",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "honor",
-    "verse": "அவர்கள் எங்களுக்கு அதிக மரியாதை செய்து, நாங்கள் கப்பல் ஏறிப்போகிறபோது எங்களுக்குத் தேவையானவைகளை ஏற்றினார்கள்.\n\\s ரோமுக்கு வந்துசேர்தல்\n\\p",
-    "glPhrase": "فَأَكْرَمَنَا إِكْرَامَاتٍ",
-    "history": {
-      "إِكْرَامَاتٍ": {
-        "மரியாதை": 1
-      },
-      "فَأَكْرَمَنَا": {
-        "செய்து": 1
-      }
-    },
-    "expected": [
-      "மரியாதை செய்து"
-    ],
-    "selections": [
-      {
-        "text": "மரியாதை",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "செய்து",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "act",
-        "chapter": 28,
-        "verse": 10
-      },
-      "tool": "translationWords",
-      "groupId": "honor",
-      "checkId": "ujnd",
-      "quote": [
-        {
-          "word": "τιμαῖς",
-          "occurrence": 1
-        },
-        {
-          "word": "ἐτίμησαν",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τιμαῖς ἐτίμησαν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τιμαῖς",
-        "occurrence": 1,
-        "lemma": "τιμή",
-        "strong": "G50920",
-        "morph": "Gr,N,,,,,DFP,"
-      },
-      {
-        "word": "ἐτίμησαν",
-        "occurrence": 1,
-        "lemma": "τιμάω",
-        "strong": "G50910",
-        "morph": "Gr,V,IAA3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "honor"
-    ],
-    "madeUp": false,
-    "source": "ta_irv_act_book 28:10, tW honor, GL ar avd/v6.9_BSOJ"
   },
   {
     "id": "train-ta-act-24-26-hope-wpne",
@@ -47436,9 +47190,6 @@
       },
       "عَارِفًا": {
         "தெரிந்தவனாக": 1
-      },
-      "فَأَنَا أَعْرِفُهُ": {
-        "அறிவேன்": 1
       }
     },
     "expected": [
@@ -50745,7 +50496,7 @@
         "கர்த்தாவே": 1
       },
       "ٱلرَّبِّ": {
-        "கர்த்தருடைய": 5
+        "கர்த்தருடைய": 4
       },
       "إِلَى ٱللهِ": {
         "தேவனை": 1
@@ -53773,8 +53524,7 @@
     "history": {
       "شَاوُلُ": {
         "சவுல்": 3,
-        "சவுலும்": 1,
-        "சவுலே": 1
+        "சவுலும்": 1
       }
     },
     "expected": [
@@ -54153,7 +53903,7 @@
     "glPhrase": "بُولُسُ",
     "history": {
       "شَاوُلُ": {
-        "சவுல்": 7,
+        "சவுல்": 6,
         "சவுலும்": 1,
         "சவுலே": 3
       },
@@ -56532,7 +56282,7 @@
       "شَاوُلُ": {
         "சவுல்": 7,
         "சவுலும்": 1,
-        "சவுலே": 4
+        "சவுலே": 3
       },
       "شَاوُلَ": {
         "சவுலைத்": 1
@@ -58254,7 +58004,7 @@
       "شَاوُلُ": {
         "சவுல்": 7,
         "சவுலும்": 1,
-        "சவுலே": 7
+        "சவுலே": 6
       },
       "شَاوُلَ": {
         "சவுலைத்": 1
@@ -61498,9 +61248,6 @@
         "பேதுருவையும்": 2,
         "பேதுருவும்": 1,
         "பேதுரு": 2
-      },
-      "سِمْعَانَ": {
-        "சீமோனை": 1
       }
     },
     "expected": [
@@ -61815,9 +61562,6 @@
       },
       "يَا بُطْرُسُ": {
         "பேதுருவே": 1
-      },
-      "سِمْعَانُ": {
-        "சீமோன்": 1
       }
     },
     "expected": [
@@ -62620,7 +62364,7 @@
         "பேதுரு": 5
       },
       "سِمْعَانَ": {
-        "சீமோனை": 2
+        "சீமோனை": 1
       },
       "يَا بُطْرُسُ": {
         "பேதுருவே": 2
@@ -64906,58 +64650,6 @@
     ],
     "madeUp": false,
     "source": "ta_irv_act_book 28:31, tW preach, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-ta-act-7-17-promise-vkdr",
-    "targetLang": "ta",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "promise",
-    "verse": "ஆபிரகாமுக்கு தேவன் ஆணையிட்டு அருளின வாக்குத்தத்தம் நிறைவேறும் நேரம் நெருங்கியபோது,",
-    "glPhrase": "أَقْسَمَ",
-    "history": {
-      "ٱلْمَوْعِدِ": {
-        "வாக்குத்தத்தம்": 1
-      }
-    },
-    "expected": [
-      "ஆணையிட்டு"
-    ],
-    "selections": [
-      {
-        "text": "ஆணையிட்டு",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "act",
-        "chapter": 7,
-        "verse": 17
-      },
-      "tool": "translationWords",
-      "groupId": "promise",
-      "checkId": "vkdr",
-      "quote": "ὡμολόγησεν",
-      "quoteString": "ὡμολόγησεν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ὡμολόγησεν",
-        "occurrence": 1,
-        "lemma": "ὁμολογέω",
-        "strong": "G36700",
-        "morph": "Gr,V,IAA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "promise"
-    ],
-    "madeUp": false,
-    "source": "ta_irv_act_book 7:17, tW promise, GL ar avd/v6.9_BSOJ"
   },
   {
     "id": "train-ta-act-26-6-promise-zjsz",
@@ -68187,8 +67879,7 @@
         "மனம்திரும்பி": 1
       },
       "أَنْ يَتُوبُوا": {
-        "மாறவேண்டும்": 1,
-        "மனம்திரும்பி": 1
+        "மாறவேண்டும்": 1
       },
       "ٱلتَّوْبَةِ": {
         "மனந்திரும்புதலுக்கு": 1
@@ -72757,9 +72448,6 @@
     "history": {
       "فَتَاكَ": {
         "பிள்ளையாகிய ஊழியக்காரர்கள்": 1
-      },
-      "يُسْتَعْبَدُونَ": {
-        "அவர்களை அடிமைப்படுத்தும்": 1
       }
     },
     "expected": [
@@ -76955,9 +76643,6 @@
       },
       "شَهِيدِكَ": {
         "சாட்சியாக": 1
-      },
-      "شَهِدْتَ": {
-        "சாட்சிகொடுத்ததுபோல": 1
       }
     },
     "expected": [

@@ -253,8 +253,7 @@
         "ایمان آورده": 1
       },
       "верующих": {
-        "مؤمنین را": 1,
-        "مؤمن": 1
+        "مؤمنین را": 1
       },
       "неверующего": {
         "از بی ایمان": 1
@@ -479,59 +478,6 @@
     ],
     "madeUp": false,
     "source": "fa_glt_1ti_book 5:10, tW children, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-fa-1ti-1-1-christ-ekmn-2",
-    "targetLang": "fa",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "christ",
-    "verse": "پولُس، رسول عیسی مسیح به حکم نجات‌دهندهٔ ما خدا و مسیح عیسی خداوند که امید ما است،",
-    "glPhrase": "Христа",
-    "occurrence": 2,
-    "history": {
-      "христа": {
-        "مسیح": 1
-      }
-    },
-    "expected": [
-      "مسیح:2"
-    ],
-    "selections": [
-      {
-        "text": "مسیح",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1ti",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "christ",
-      "checkId": "ekmn",
-      "quote": "Χριστοῦ",
-      "quoteString": "Χριστοῦ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Χριστοῦ",
-        "occurrence": 2,
-        "lemma": "χριστός",
-        "strong": "G55470",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "christ"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_1ti_book 1:1, tW christ, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-fa-1ti-1-2-christ-np8w",
@@ -3250,9 +3196,6 @@
       },
       "богу": {
         "خدای حکیم": 1
-      },
-      "бог": {
-        "خدا": 1
       }
     },
     "expected": [
@@ -3455,9 +3398,6 @@
         "خدا": 1
       },
       "богом": {
-        "خدا": 1
-      },
-      "божьем": {
         "خدا": 1
       }
     },
@@ -4617,7 +4557,7 @@
         "صالح را": 1
       },
       "хорошо": {
-        "نیکو": 2
+        "نیکو": 1
       },
       "добрыми": {
         "صالحه": 1
@@ -4918,9 +4858,6 @@
       },
       "хорошим": {
         "نیکوی": 1
-      },
-      "добрых": {
-        "صالح": 1
       }
     },
     "expected": [
@@ -5848,59 +5785,6 @@
     ],
     "madeUp": false,
     "source": "fa_glt_1ti_book 5:8, tW household, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-fa-1ti-1-1-jesus-xexk-2",
-    "targetLang": "fa",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "jesus",
-    "verse": "پولُس، رسول عیسی مسیح به حکم نجات‌دهندهٔ ما خدا و مسیح عیسی خداوند که امید ما است،",
-    "glPhrase": "Иисуса",
-    "occurrence": 2,
-    "history": {
-      "иисуса": {
-        "عیسی": 1
-      }
-    },
-    "expected": [
-      "عیسی:2"
-    ],
-    "selections": [
-      {
-        "text": "عیسی",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1ti",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "jesus",
-      "checkId": "xexk",
-      "quote": "Ἰησοῦ",
-      "quoteString": "Ἰησοῦ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Ἰησοῦ",
-        "occurrence": 2,
-        "lemma": "Ἰησοῦς",
-        "strong": "G24240",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "jesus"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_1ti_book 1:1, tW jesus, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-fa-1ti-1-2-jesus-ytew",
@@ -7481,8 +7365,7 @@
     "occurrence": 2,
     "history": {
       "как": {
-        "چنانکه": 1,
-        "چون": 1
+        "چنانکه": 1
       },
       "подобным образом": {
         "و همچنین": 1
@@ -7603,7 +7486,7 @@
     "history": {
       "как": {
         "چنانکه": 1,
-        "چون": 3
+        "چون": 2
       },
       "подобным образом": {
         "و همچنین": 1
@@ -10430,9 +10313,6 @@
       },
       "истины": {
         "راستی": 1
-      },
-      "истину": {
-        "راستی": 1
       }
     },
     "expected": [
@@ -10595,9 +10475,6 @@
       },
       "дела": {
         "کار": 1
-      },
-      "делах": {
-        "اعمال": 1
       }
     },
     "expected": [

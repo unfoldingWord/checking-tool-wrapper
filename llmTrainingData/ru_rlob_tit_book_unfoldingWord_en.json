@@ -535,59 +535,6 @@
     "source": "ru_rlob_tit_book 3:15, tW faith, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-ru-tit-1-1-god-f44k-2",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "god",
-    "verse": "Павел, раб Бога, апостол же Иисуса Христа по вере избранных Бога и познанию истины, согласно благочестию,",
-    "glPhrase": "of God",
-    "occurrence": 2,
-    "history": {
-      "of god": {
-        "бога": 1
-      }
-    },
-    "expected": [
-      "Бога:2"
-    ],
-    "selections": [
-      {
-        "text": "Бога",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "god",
-      "checkId": "f44k",
-      "quote": "Θεοῦ",
-      "quoteString": "Θεοῦ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Θεοῦ",
-        "occurrence": 2,
-        "lemma": "θεός",
-        "strong": "G23160",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "god"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_tit_book 1:1, tW god, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-ru-tit-1-2-god-hmks",
     "targetLang": "ru",
     "glLang": "en",
@@ -1449,7 +1396,7 @@
       "good": {
         "доброму": 2,
         "добрыми": 1,
-        "добрых": 3,
+        "добрых": 2,
         "добрую": 1
       }
     },
@@ -1926,58 +1873,6 @@
     ],
     "madeUp": false,
     "source": "ru_rlob_tit_book 3:11, tW know, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-ru-tit-1-15-purify-vg9y",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "purify",
-    "verse": "Всё чисто для чистых, а для осквернённых и неверующих нет ничего чистого, но осквернены и ум их, и совесть.",
-    "glPhrase": "is pure",
-    "history": {
-      "are pure": {
-        "чисто": 1
-      }
-    },
-    "expected": [
-      "чистого"
-    ],
-    "selections": [
-      {
-        "text": "чистого",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "purify",
-      "checkId": "vg9y",
-      "quote": "καθαρόν",
-      "quoteString": "καθαρόν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καθαρόν",
-        "occurrence": 1,
-        "lemma": "καθαρός",
-        "strong": "G25130",
-        "morph": "Gr,NP,,,,NNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "purify"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_tit_book 1:15, tW purify, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-ru-tit-2-5-purify-j8nj",

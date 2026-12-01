@@ -22,7 +22,8 @@
  *  - the GL phrase is the GL bible text aligned to the check's quote, cleaned as the app cleans it
  *    (`getAlignedTextFromBible` and `cleanGlQuote`). The GL bible is the first bible of the
  *    gateway language, in `bibleIdSort` order, that has a version for the GL owner;
- *  - the history holds only the correct answers of the checks before it in the same group,
+ *  - the history holds only the correct answers of the checks before it in the same group, other than
+ *    checks in the same verse (since 2026-12-01: their answers would give this check's words away),
  *    tallied with the app's `getSelectionsForBook`: `{ glPhrase: { selectedText: count } }`. A
  *    check with an empty history (the first check of a group, or one whose earlier checks have no
  *    GL phrase) teaches nothing about using history, so it is not saved, but its answer is still
@@ -229,8 +230,11 @@ function buildProject(name) {
       }
 
       // only the correct answers of the checks before this one in the group, counted as the app counts
-      // them: GL keys and renderings lowercased (`getSelectionHistoryKey`)
-      const history = getSelectionsForBook(checks.slice(0, index), glLang, null, glBook, {}, null, undefined, targetLang);
+      // them: GL keys and renderings lowercased (`getSelectionHistoryKey`). Checks in the same verse are
+      // left out (2026-12-01): in the app an earlier check of the verse may be selected already, but
+      // here its answer would give this check's words away, so it helps neither training nor testing
+      const earlier = checks.slice(0, index).filter(other => !isSameVerse(other.contextId, check.contextId));
+      const history = getSelectionsForBook(earlier, glLang, null, glBook, {}, null, undefined, targetLang);
 
       if (!Object.keys(history).length) {
         return null;
@@ -256,6 +260,16 @@ function buildProject(name) {
   return {
     file: outFile, entries, groups, total, answered,
   };
+}
+
+/**
+ * Whether two checks are in the same verse (same book, chapter and verse, as their references give them).
+ * @param {object} a - contextId
+ * @param {object} b - contextId
+ * @returns {boolean}
+ */
+export function isSameVerse(a, b) {
+  return ['bookId', 'chapter', 'verse'].every(key => String(a?.reference?.[key]) === String(b?.reference?.[key]));
 }
 
 /**

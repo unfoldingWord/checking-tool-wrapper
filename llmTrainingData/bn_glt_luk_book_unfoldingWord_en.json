@@ -135,8 +135,7 @@
         "অব্রাহাম": 1
       },
       "abraham": {
-        "অব্রাহামের": 1,
-        "আব্রাহাম": 1
+        "অব্রাহামের": 1
       }
     },
     "expected": [
@@ -648,9 +647,6 @@
     "history": {
       "an opportune time": {
         "একটি উপযুক্ত সময়": 1
-      },
-      "a time": {
-        "তারা কিছু সময়ের": 1
       }
     },
     "expected": [
@@ -2022,8 +2018,7 @@
     "glPhrase": "to be baptized with",
     "history": {
       "a baptism": {
-        "বাপ্তিস্ম": 1,
-        "বাপ্তাইজিত হওয়ার মতো": 1
+        "বাপ্তিস্ম": 1
       },
       "to be baptized": {
         "বাপ্তিস্ম নিতে": 1
@@ -5308,58 +5303,6 @@
     "source": "bn_glt_luk_book 12:19, tW biblicaltimeyear, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-bn-luk-1-42-bless-m2tf",
-    "targetLang": "bn",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "bless",
-    "verse": "আর তিনি উচ্চস্বরে চিৎকার করে বললেন, “নারীদের মধ্যে তুমি ধন্য এবং ধন্য তোমার গর্ভের ফল।",
-    "glPhrase": "blessed is",
-    "history": {
-      "blessed are": {
-        "ধন্য": 1
-      }
-    },
-    "expected": [
-      "ধন্য:2"
-    ],
-    "selections": [
-      {
-        "text": "ধন্য",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 1,
-        "verse": 42
-      },
-      "tool": "translationWords",
-      "groupId": "bless",
-      "checkId": "m2tf",
-      "quote": "εὐλογημένος",
-      "quoteString": "εὐλογημένος",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "εὐλογημένος",
-        "occurrence": 1,
-        "lemma": "εὐλογέω",
-        "strong": "G21270",
-        "morph": "Gr,V,PEP,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "bless"
-    ],
-    "madeUp": false,
-    "source": "bn_glt_luk_book 1:42, tW bless, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-bn-luk-1-48-bless-j7ue",
     "targetLang": "bn",
     "glLang": "en",
@@ -5753,7 +5696,7 @@
     "occurrence": 2,
     "history": {
       "blessed are": {
-        "ধন্য": 3
+        "ধন্য": 2
       },
       "blessed is": {
         "ধন্য": 1
@@ -7966,9 +7909,6 @@
       },
       "reject": {
         "প্রত্যাখ্যান করে": 1
-      },
-      "take out": {
-        "বের কর": 1
       }
     },
     "expected": [
@@ -8960,64 +8900,6 @@
     "source": "bn_glt_luk_book 20:47, tW condemn, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-bn-luk-23-21-crucify-f6zs-2",
-    "targetLang": "bn",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "crucify",
-    "verse": "কিন্তু তারা চিৎকার করে বলছিল, “ক্রুশে দাও, তাকে ক্রুশে দাও।”",
-    "glPhrase": "crucify",
-    "occurrence": 2,
-    "history": {
-      "crucify": {
-        "ক্রুশে দাও": 1
-      }
-    },
-    "expected": [
-      "দাও ক্রুশে:2"
-    ],
-    "selections": [
-      {
-        "text": "দাও",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "ক্রুশে",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 23,
-        "verse": 21
-      },
-      "tool": "translationWords",
-      "groupId": "crucify",
-      "checkId": "f6zs",
-      "quote": "σταύρου",
-      "quoteString": "σταύρου",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "σταύρου",
-        "occurrence": 2,
-        "lemma": "σταυρόω",
-        "strong": "G47170",
-        "morph": "Gr,V,MPA2,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "crucify"
-    ],
-    "madeUp": false,
-    "source": "bn_glt_luk_book 23:21, tW crucify, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-bn-luk-23-23-crucify-tapw",
     "targetLang": "bn",
     "glLang": "en",
@@ -9786,8 +9668,7 @@
     "history": {
       "of david": {
         "দাউদের": 1,
-        "দায়ুদের": 1,
-        "দায়ূদের": 1
+        "দায়ুদের": 1
       },
       "david": {
         "দায়ূদের": 1
@@ -10093,8 +9974,7 @@
         "অশুচি ভূতের আত্মা": 1
       },
       "demons": {
-        "ভূতরাও": 1,
-        "ভূত": 1
+        "ভূতরাও": 1
       }
     },
     "expected": [
@@ -11146,9 +11026,6 @@
       },
       "to the disciples": {
         "শিষ্যদের": 1
-      },
-      "of disciples": {
-        "শিষ্য": 1
       }
     },
     "expected": [
@@ -11784,7 +11661,7 @@
         "ইলীশাবেৎ": 1
       },
       "elizabeth": {
-        "ইলীশাবেৎ": 4,
+        "ইলীশাবেৎ": 3,
         "ইলীশাবেৎকে": 1
       }
     },
@@ -15398,9 +15275,6 @@
     "history": {
       "generations": {
         "প্রজন্ম": 1
-      },
-      "generation": {
-        "পরম্পরায় বর্ত্তে": 1
       }
     },
     "expected": [
@@ -15604,8 +15478,7 @@
       },
       "generation": {
         "পরম্পরায় বর্ত্তে": 1,
-        "বংশ": 1,
-        "প্রজন্ম": 1
+        "বংশ": 1
       },
       "of generation": {
         "প্রজন্মের": 1
@@ -20217,9 +20090,6 @@
       },
       "good": {
         "ভাল": 1
-      },
-      "you do good": {
-        "উপকার করে": 1
       }
     },
     "expected": [
@@ -20495,8 +20365,7 @@
         "ভাল": 1
       },
       "good": {
-        "ভাল": 2,
-        "ভাল যে": 1
+        "ভাল": 2
       },
       "you do good": {
         "উপকার করে": 1
@@ -22650,9 +22519,6 @@
     "history": {
       "house": {
         "সেই বাড়ি": 1
-      },
-      "a house": {
-        "একটি ঘর": 1
       }
     },
     "expected": [
@@ -22993,8 +22859,7 @@
       "house": {
         "সেই বাড়ি": 1,
         "বাড়ির": 1,
-        "ঘরেই": 1,
-        "ঘরের": 1
+        "ঘরেই": 1
       },
       "a house": {
         "একটি ঘর": 1,
@@ -29355,63 +29220,6 @@
     "source": "bn_glt_luk_book 4:22, tW josephnt, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-bn-luk-1-14-joy-uf3c",
-    "targetLang": "bn",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "joy",
-    "verse": "আর তোমার আনন্দ এবং উল্লাস হবে, এবং অনেকেই তার জন্মে আনন্দ করবে।",
-    "glPhrase": "will rejoice",
-    "history": {
-      "joy": {
-        "আনন্দ": 1
-      }
-    },
-    "expected": [
-      "আনন্দ:2 করবে"
-    ],
-    "selections": [
-      {
-        "text": "আনন্দ",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "করবে",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 1,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "joy",
-      "checkId": "uf3c",
-      "quote": "χαρήσονται",
-      "quoteString": "χαρήσονται",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "χαρήσονται",
-        "occurrence": 1,
-        "lemma": "χαίρω",
-        "strong": "G54630",
-        "morph": "Gr,V,IFP3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "joy"
-    ],
-    "madeUp": false,
-    "source": "bn_glt_luk_book 1:14, tW joy, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-bn-luk-1-47-joy-bggp",
     "targetLang": "bn",
     "glLang": "en",
@@ -34795,7 +34603,7 @@
     "occurrence": 2,
     "history": {
       "of the lord": {
-        "প্রভুর": 4
+        "প্রভুর": 3
       },
       "the lord": {
         "সদাপ্রভুর": 1,
@@ -35679,7 +35487,7 @@
       },
       "lord": {
         "হে প্রভু": 1,
-        "প্রভু": 4
+        "প্রভু": 3
       },
       "master": {
         "গুরু": 1
@@ -36550,8 +36358,7 @@
         "মালিক": 1
       },
       "of master": {
-        "মনিবের": 1,
-        "তার মনিবের": 1
+        "মনিবের": 1
       },
       "to master": {
         "মনিবকে": 1
@@ -36881,9 +36688,6 @@
     "history": {
       "love": {
         "ভালবাস": 1
-      },
-      "you love": {
-        "ভালোবাসেন": 1
       }
     },
     "expected": [
@@ -36936,11 +36740,7 @@
     "occurrence": 2,
     "history": {
       "love": {
-        "ভালবাস": 1,
-        "ভালোবাসে": 1
-      },
-      "you love": {
-        "ভালোবাসেন": 1
+        "ভালবাস": 1
       }
     },
     "expected": [
@@ -37196,9 +36996,6 @@
       },
       "will love": {
         "বেশি ভালোবাসবে": 1
-      },
-      "she loved": {
-        "অনেক ভালবাসত": 1
       }
     },
     "expected": [
@@ -40659,7 +40456,7 @@
         "শিমোনের": 1
       },
       "simon": {
-        "শিমোন": 2
+        "শিমোন": 1
       },
       "simon peter": {
         "শিমোন পিতর": 1
@@ -41344,8 +41141,7 @@
         "ফরীশী": 1
       },
       "of the pharisees": {
-        "ফরীশীদের মধ্যে": 1,
-        "ফরীশী": 1
+        "ফরীশীদের মধ্যে": 1
       }
     },
     "expected": [
@@ -45492,9 +45288,6 @@
     "history": {
       "took": {
         "নিয়ে": 1
-      },
-      "to receive back": {
-        "ফেরত পাওয়ার": 1
       }
     },
     "expected": [
@@ -45767,9 +45560,6 @@
       },
       "he welcomed": {
         "স্বাগত জানালেন": 1
-      },
-      "receives": {
-        "গ্রহণ করে": 1
       }
     },
     "expected": [
@@ -45840,10 +45630,6 @@
       },
       "he welcomed": {
         "স্বাগত জানালেন": 1
-      },
-      "receives": {
-        "গ্রহণ করে": 1,
-        "স্বাগত জানায়": 1
       }
     },
     "expected": [
@@ -45924,11 +45710,6 @@
       },
       "he welcomed": {
         "স্বাগত জানালেন": 1
-      },
-      "receives": {
-        "গ্রহণ করে": 1,
-        "স্বাগত জানায়": 1,
-        "স্বাগত জানায় স্বাগত জানায়": 1
       }
     },
     "expected": [
@@ -47120,9 +46901,6 @@
       },
       "to be rejected": {
         "প্রত্যাখ্যাত হওয়া": 1
-      },
-      "rejecting": {
-        "প্রত্যাখ্যান করে সে": 1
       }
     },
     "expected": [
@@ -47189,12 +46967,6 @@
       },
       "to be rejected": {
         "প্রত্যাখ্যাত হওয়া": 1
-      },
-      "rejecting": {
-        "প্রত্যাখ্যান করে সে": 1
-      },
-      "rejects": {
-        "তাকে প্রত্যাখ্যান করে": 1
       }
     },
     "expected": [
@@ -51780,9 +51552,6 @@
       },
       "service": {
         "পরিচর্যা করতে": 1
-      },
-      "servants": {
-        "দাসেরা": 1
       }
     },
     "expected": [
@@ -53347,7 +53116,7 @@
         "পাপ": 2
       },
       "sinners": {
-        "পাপীরাও": 2
+        "পাপীরাও": 1
       }
     },
     "expected": [
@@ -55810,118 +55579,6 @@
     "source": "bn_glt_luk_book 11:48, tW testimony, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-bn-luk-3-1-tetrarch-wmp8-2",
-    "targetLang": "bn",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "tetrarch",
-    "verse": "এবং তিবিরিয় কৈসরের রাজত্বের পঞ্চদশ বছরে - যখন পন্তীয় পীলাত ছিলেন যিহূদিয়ার অধ্যক্ষ, এবং হেরোদ ছিলেন গালীলের শাসনকর্তা, আর তার ভাই ফিলিপ ছিলেন যিতূরিয়া ও ত্রাখোনীতিয়া অঞ্চলের দায়িত্বপ্রাপ্ত শাসক, এবং লুষাণিয় ছিলেন অবিলীনীর শাসনকর্তা,",
-    "glPhrase": "being tetrarch",
-    "occurrence": 2,
-    "history": {
-      "being tetrarch": {
-        "অধ্যক্ষ": 1
-      }
-    },
-    "expected": [
-      "দায়িত্বপ্রাপ্ত শাসক"
-    ],
-    "selections": [
-      {
-        "text": "দায়িত্বপ্রাপ্ত",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "শাসক",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 3,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "tetrarch",
-      "checkId": "wmp8",
-      "quote": "τετραρχοῦντος",
-      "quoteString": "τετραρχοῦντος",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "τετραρχοῦντος",
-        "occurrence": 2,
-        "lemma": "τετραρχέω",
-        "strong": "G50750",
-        "morph": "Gr,V,PPA,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "tetrarch"
-    ],
-    "madeUp": false,
-    "source": "bn_glt_luk_book 3:1, tW tetrarch, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-bn-luk-3-1-tetrarch-zbf4-3",
-    "targetLang": "bn",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "tetrarch",
-    "verse": "এবং তিবিরিয় কৈসরের রাজত্বের পঞ্চদশ বছরে - যখন পন্তীয় পীলাত ছিলেন যিহূদিয়ার অধ্যক্ষ, এবং হেরোদ ছিলেন গালীলের শাসনকর্তা, আর তার ভাই ফিলিপ ছিলেন যিতূরিয়া ও ত্রাখোনীতিয়া অঞ্চলের দায়িত্বপ্রাপ্ত শাসক, এবং লুষাণিয় ছিলেন অবিলীনীর শাসনকর্তা,",
-    "glPhrase": "being tetrarch",
-    "occurrence": 3,
-    "history": {
-      "being tetrarch": {
-        "অধ্যক্ষ": 1,
-        "দায়িত্বপ্রাপ্ত শাসক": 1
-      }
-    },
-    "expected": [
-      "শাসনকর্তা:2"
-    ],
-    "selections": [
-      {
-        "text": "শাসনকর্তা",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 3,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "tetrarch",
-      "checkId": "zbf4",
-      "quote": "τετραρχοῦντος",
-      "quoteString": "τετραρχοῦντος",
-      "occurrence": 3
-    },
-    "olWords": [
-      {
-        "word": "τετραρχοῦντος",
-        "occurrence": 3,
-        "lemma": "τετραρχέω",
-        "strong": "G50750",
-        "morph": "Gr,V,PPA,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "tetrarch"
-    ],
-    "madeUp": false,
-    "source": "bn_glt_luk_book 3:1, tW tetrarch, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-bn-luk-22-3-thetwelve-a2yf",
     "targetLang": "bn",
     "glLang": "en",
@@ -57286,8 +56943,7 @@
     "glPhrase": "Woe",
     "history": {
       "woe": {
-        "ধিক": 1,
-        "ধিক্": 1
+        "ধিক": 1
       }
     },
     "expected": [

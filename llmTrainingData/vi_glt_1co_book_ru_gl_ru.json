@@ -73,9 +73,6 @@
     "history": {
       "адаме": {
         "a đam": 1
-      },
-      "адам": {
-        "là a đam": 1
       }
     },
     "expected": [
@@ -322,7 +319,7 @@
     "occurrence": 2,
     "history": {
       "века": {
-        "của đời": 2
+        "của đời": 1
       }
     },
     "expected": [
@@ -617,69 +614,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_1co_book 10:11, tW age, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-9-13-altar-evyw-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "altar",
-    "verse": "Anh chị em không biết rằng những ai phục vụ trong đền thờ thì ăn những thứ thuộc đền thờ, những người phục vụ tại bàn thờ thì có phần nơi bàn thờ, hay sao?",
-    "glPhrase": "от жертвенника",
-    "occurrence": 2,
-    "history": {
-      "жертвеннику": {
-        "tại bàn thờ": 1
-      }
-    },
-    "expected": [
-      "nơi bàn:2 thờ:4"
-    ],
-    "selections": [
-      {
-        "text": "nơi",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "bàn",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "thờ",
-        "occurrence": 4,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 9,
-        "verse": 13
-      },
-      "tool": "translationWords",
-      "groupId": "altar",
-      "checkId": "evyw",
-      "quote": "θυσιαστηρίῳ",
-      "quoteString": "θυσιαστηρίῳ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "θυσιαστηρίῳ",
-        "occurrence": 2,
-        "lemma": "θυσιαστήριον",
-        "strong": "G23790",
-        "morph": "Gr,N,,,,,DNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "altar"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 9:13, tW altar, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-vi-1co-10-18-altar-w3sw",
@@ -1540,8 +1474,7 @@
     "history": {
       "апостол": {
         "làm sứ đồ": 1,
-        "một sứ đồ": 1,
-        "sứ đồ": 1
+        "một sứ đồ": 1
       },
       "апостолов": {
         "làm các sứ đồ": 1
@@ -2008,9 +1941,6 @@
       },
       "апостолам": {
         "cho các sứ đồ": 1
-      },
-      "из апостолов": {
-        "trong các sứ đồ": 1
       }
     },
     "expected": [
@@ -2583,69 +2513,6 @@
     "source": "vi_glt_1co_book 14:26, tW assembly, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-7-4-authority-dn7c-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "authority",
-    "verse": "Vợ không có quyền trên thân thể của mình, nhưng là chồng. Mà giống như vậy, chồng cũng không có quyền trên thân thể của mình, nhưng là vợ.",
-    "glPhrase": "имеет власти над",
-    "occurrence": 2,
-    "history": {
-      "имеет власти над": {
-        "có quyền trên": 1
-      }
-    },
-    "expected": [
-      "có:2 quyền:2 trên:2"
-    ],
-    "selections": [
-      {
-        "text": "có",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "quyền",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "trên",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 7,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "authority",
-      "checkId": "dn7c",
-      "quote": "ἐξουσιάζει",
-      "quoteString": "ἐξουσιάζει",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἐξουσιάζει",
-        "occurrence": 2,
-        "lemma": "ἐξουσιάζω",
-        "strong": "G18500",
-        "morph": "Gr,V,IPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "authority"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 7:4, tW authority, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-7-37-authority-wrha",
     "targetLang": "vi",
     "glLang": "ru",
@@ -3019,8 +2886,7 @@
       },
       "власть": {
         "quyền": 1,
-        "quyền tự do": 1,
-        "về quyền đó": 1
+        "quyền tự do": 1
       },
       "власти": {
         "quyền": 3
@@ -3518,9 +3384,6 @@
       },
       "были крещены": {
         "anh chị em đã chịu báp têm": 1
-      },
-      "крестил": {
-        "tôi đã làm báp têm": 1
       }
     },
     "expected": [
@@ -3933,9 +3796,6 @@
       },
       "были погружены": {
         "được làm báp têm": 1
-      },
-      "крестящиеся": {
-        "chịu báp têm": 1
       }
     },
     "expected": [
@@ -4228,9 +4088,6 @@
       },
       "покрывает": {
         "tình yêu thương bao dung": 1
-      },
-      "мы носили": {
-        "chúng ta đã mang": 1
       }
     },
     "expected": [
@@ -4655,9 +4512,6 @@
         "chưa tin": 1
       },
       "неверующего": {
-        "chưa tin": 1
-      },
-      "неверующий": {
         "chưa tin": 1
       }
     },
@@ -5129,9 +4983,6 @@
       },
       "верит": {
         "tin tưởng": 1
-      },
-      "для верующих": {
-        "tin": 1
       }
     },
     "expected": [
@@ -5225,12 +5076,6 @@
       },
       "верит": {
         "tin tưởng": 1
-      },
-      "для верующих": {
-        "tin": 1
-      },
-      "для неверующих": {
-        "cho người chưa tin": 1
       }
     },
     "expected": [
@@ -5324,12 +5169,6 @@
       },
       "верит": {
         "tin tưởng": 1
-      },
-      "для верующих": {
-        "tin": 1
-      },
-      "для неверующих": {
-        "cho người chưa tin": 2
       }
     },
     "expected": [
@@ -6381,9 +6220,6 @@
       },
       "более счастлива": {
         "phước hơn": 1
-      },
-      "благословения": {
-        "phước lành": 1
       }
     },
     "expected": [
@@ -6749,9 +6585,6 @@
     "history": {
       "могла похвалиться": {
         "thể khoe khoang": 1
-      },
-      "хвалящийся": {
-        "khoe mình": 1
       }
     },
     "expected": [
@@ -7410,9 +7243,6 @@
     "history": {
       "телом": {
         "trong thân xác": 1
-      },
-      "тело": {
-        "thân thể": 1
       }
     },
     "expected": [
@@ -7680,7 +7510,7 @@
         "dành cho thân thể": 1
       },
       "тела": {
-        "thân thể": 2
+        "thân thể": 1
       }
     },
     "expected": [
@@ -7943,8 +7773,7 @@
     "history": {
       "телом": {
         "trong thân xác": 1,
-        "thịt": 1,
-        "thân thể": 1
+        "thịt": 1
       },
       "тело": {
         "thân thể": 2
@@ -8716,8 +8545,7 @@
         "thân": 1
       },
       "тело": {
-        "thân thể": 4,
-        "thân": 1
+        "thân thể": 4
       },
       "для тела": {
         "dành cho thân thể": 1
@@ -8803,15 +8631,13 @@
         "thân": 1
       },
       "тело": {
-        "thân thể": 4,
-        "thân": 1
+        "thân thể": 4
       },
       "для тела": {
         "dành cho thân thể": 1
       },
       "тела": {
-        "thân thể": 3,
-        "của thân": 1
+        "thân thể": 3
       },
       "теле": {
         "thân thể": 1
@@ -9140,8 +8966,7 @@
       },
       "тела": {
         "thân thể": 3,
-        "của thân": 1,
-        "thân": 1
+        "của thân": 1
       },
       "теле": {
         "thân thể": 1
@@ -9308,7 +9133,7 @@
       "тела": {
         "thân thể": 3,
         "của thân": 1,
-        "thân": 3
+        "thân": 2
       },
       "теле": {
         "thân thể": 1
@@ -10545,8 +10370,7 @@
       "тело": {
         "thân thể": 6,
         "thân": 8,
-        "hình thể": 1,
-        "một hình thể": 1
+        "hình thể": 1
       },
       "для тела": {
         "dành cho thân thể": 1
@@ -10756,8 +10580,7 @@
         "thân thể": 3,
         "của thân": 1,
         "thân": 4,
-        "trong thân": 1,
-        "các hình thể": 1
+        "trong thân": 1
       },
       "теле": {
         "thân thể": 2,
@@ -10950,8 +10773,7 @@
         "thân thể": 6,
         "thân": 8,
         "hình thể": 1,
-        "một hình thể": 2,
-        "là thân thể": 1
+        "một hình thể": 2
       },
       "для тела": {
         "dành cho thân thể": 1
@@ -11053,8 +10875,7 @@
         "thân thể": 6,
         "thân": 8,
         "hình thể": 1,
-        "một hình thể": 2,
-        "là thân thể": 2
+        "một hình thể": 2
       },
       "для тела": {
         "dành cho thân thể": 1
@@ -11334,8 +11155,7 @@
     "glPhrase": "хлеба",
     "history": {
       "хлеб": {
-        "bánh": 1,
-        "ổ bánh": 1
+        "bánh": 1
       }
     },
     "expected": [
@@ -12230,8 +12050,7 @@
     "glPhrase": "братом",
     "history": {
       "брат": {
-        "người anh em": 1,
-        "anh em này": 1
+        "người anh em": 1
       },
       "братья": {
         "thưa anh chị em": 6
@@ -13041,8 +12860,7 @@
         "với anh chị em mình": 1
       },
       "брата": {
-        "người anh em": 1,
-        "một người anh em": 1
+        "người anh em": 1
       },
       "братьев": {
         "các anh chị em": 1
@@ -14490,7 +14308,7 @@
         "với anh chị em mình": 1
       },
       "брата": {
-        "người anh em": 2,
+        "người anh em": 1,
         "một người anh em": 1,
         "cho người anh em": 1
       },
@@ -14821,9 +14639,6 @@
     "glPhrase": "призывающими",
     "history": {
       "призванный": {
-        "được kêu gọi": 1
-      },
-      "призванным": {
         "được kêu gọi": 1
       }
     },
@@ -15459,9 +15274,6 @@
       },
       "призвал": {
         "đã kêu gọi": 2
-      },
-      "призван": {
-        "đã được gọi": 1
       }
     },
     "expected": [
@@ -15629,9 +15441,6 @@
       },
       "призван": {
         "đã được gọi": 2
-      },
-      "звании": {
-        "tiếng gọi": 1
       }
     },
     "expected": [
@@ -15900,7 +15709,7 @@
     "occurrence": 2,
     "history": {
       "призванный": {
-        "được kêu gọi": 2
+        "được kêu gọi": 1
       },
       "призванным": {
         "được kêu gọi": 1
@@ -16531,9 +16340,6 @@
       },
       "дети": {
         "con cái": 1
-      },
-      "младенцем": {
-        "trẻ con": 1
       }
     },
     "expected": [
@@ -16601,12 +16407,6 @@
       },
       "дети": {
         "con cái": 1
-      },
-      "младенцем": {
-        "trẻ con": 1
-      },
-      "младенец": {
-        "trẻ con": 1
       }
     },
     "expected": [
@@ -16674,12 +16474,6 @@
       },
       "дети": {
         "con cái": 1
-      },
-      "младенцем": {
-        "trẻ con": 1
-      },
-      "младенец": {
-        "trẻ con": 2
       }
     },
     "expected": [
@@ -16746,12 +16540,6 @@
       },
       "дети": {
         "con cái": 1
-      },
-      "младенцем": {
-        "trẻ con": 1
-      },
-      "младенец": {
-        "trẻ con": 3
       }
     },
     "expected": [
@@ -16907,9 +16695,6 @@
       },
       "младенческое": {
         "của trẻ con": 1
-      },
-      "детьми": {
-        "trẻ con": 1
       }
     },
     "expected": [
@@ -17039,9 +16824,6 @@
     "history": {
       "христа": {
         "của chúa cứu thế": 1
-      },
-      "христе": {
-        "chúa cứu thế": 1
       }
     },
     "expected": [
@@ -17781,7 +17563,7 @@
         "chúa cứu thế": 2
       },
       "христос": {
-        "chúa cứu thế": 2
+        "chúa cứu thế": 1
       }
     },
     "expected": [
@@ -18432,9 +18214,6 @@
       },
       "христос": {
         "chúa cứu thế": 3
-      },
-      "христовы": {
-        "thuộc về chúa cứu thế": 1
       }
     },
     "expected": [
@@ -18648,7 +18427,7 @@
     "history": {
       "христа": {
         "của chúa cứu thế": 4,
-        "chúa cứu thế": 11,
+        "chúa cứu thế": 10,
         "thế về chúa cứu": 1
       },
       "христе": {
@@ -18799,7 +18578,7 @@
         "thế về chúa cứu": 1
       },
       "христе": {
-        "chúa cứu thế": 6
+        "chúa cứu thế": 5
       },
       "христос": {
         "chúa cứu thế": 4
@@ -19238,7 +19017,7 @@
     "occurrence": 2,
     "history": {
       "христа": {
-        "của chúa cứu thế": 5,
+        "của chúa cứu thế": 4,
         "chúa cứu thế": 13,
         "thế về chúa cứu": 1
       },
@@ -19921,7 +19700,7 @@
     "occurrence": 2,
     "history": {
       "христа": {
-        "của chúa cứu thế": 10,
+        "của chúa cứu thế": 9,
         "chúa cứu thế": 14,
         "thế về chúa cứu": 1
       },
@@ -20156,7 +19935,7 @@
         "chúa cứu thế": 8
       },
       "христос": {
-        "chúa cứu thế": 9
+        "chúa cứu thế": 8
       },
       "христовы": {
         "thuộc về chúa cứu thế": 1
@@ -21336,7 +21115,7 @@
         "chúa cứu thế": 10
       },
       "христос": {
-        "chúa cứu thế": 17
+        "chúa cứu thế": 16
       },
       "христовы": {
         "thuộc về chúa cứu thế": 1
@@ -22967,7 +22746,7 @@
       "церкви": {
         "gửi cho hội thánh": 1,
         "hội thánh": 8,
-        "các hội thánh": 2
+        "các hội thánh": 1
       },
       "церквах": {
         "các hội thánh": 1,
@@ -23026,236 +22805,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_1co_book 16:19, tW church, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-7-18-circumcise-tqhz",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "circumcise",
-    "verse": "Ai đã được gọi sau khi chịu cắt bì chăng? Người ấy đừng như chưa cắt bì. Ai đã được gọi trong tình trạng chưa cắt bì chăng? Người đó đừng chịu cắt bì.",
-    "glPhrase": "вытягивай себе",
-    "history": {
-      "обрезанным ли": {
-        "sau khi chịu cắt bì": 1
-      }
-    },
-    "expected": [
-      "Người ấy như chưa cắt:2 bì:2"
-    ],
-    "selections": [
-      {
-        "text": "Người",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "ấy",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "như",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "chưa",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "cắt",
-        "occurrence": 2,
-        "occurrences": 4
-      },
-      {
-        "text": "bì",
-        "occurrence": 2,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 7,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "circumcise",
-      "checkId": "tqhz",
-      "quote": "ἐπισπάσθω",
-      "quoteString": "ἐπισπάσθω",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐπισπάσθω",
-        "occurrence": 1,
-        "lemma": "ἐπισπάομαι",
-        "strong": "G19860",
-        "morph": "Gr,V,MPM3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "circumcise"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 7:18, tW circumcise, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-7-18-circumcise-uf53",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "circumcise",
-    "verse": "Ai đã được gọi sau khi chịu cắt bì chăng? Người ấy đừng như chưa cắt bì. Ai đã được gọi trong tình trạng chưa cắt bì chăng? Người đó đừng chịu cắt bì.",
-    "glPhrase": "крайней плотью ли",
-    "history": {
-      "обрезанным ли": {
-        "sau khi chịu cắt bì": 1
-      },
-      "вытягивай себе": {
-        "người ấy như chưa cắt bì": 1
-      }
-    },
-    "expected": [
-      "tình trạng chưa:2 cắt:3 bì:3"
-    ],
-    "selections": [
-      {
-        "text": "tình",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "trạng",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "chưa",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "cắt",
-        "occurrence": 3,
-        "occurrences": 4
-      },
-      {
-        "text": "bì",
-        "occurrence": 3,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 7,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "circumcise",
-      "checkId": "uf53",
-      "quote": "ἀκροβυστίᾳ",
-      "quoteString": "ἀκροβυστίᾳ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἀκροβυστίᾳ",
-        "occurrence": 1,
-        "lemma": "ἀκροβυστία",
-        "strong": "G02030",
-        "morph": "Gr,N,,,,,DFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "circumcise"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 7:18, tW circumcise, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-7-18-circumcise-fhd8",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "circumcise",
-    "verse": "Ai đã được gọi sau khi chịu cắt bì chăng? Người ấy đừng như chưa cắt bì. Ai đã được gọi trong tình trạng chưa cắt bì chăng? Người đó đừng chịu cắt bì.",
-    "glPhrase": "обрезывайся",
-    "history": {
-      "обрезанным ли": {
-        "sau khi chịu cắt bì": 1
-      },
-      "вытягивай себе": {
-        "người ấy như chưa cắt bì": 1
-      },
-      "крайней плотью ли": {
-        "tình trạng chưa cắt bì": 1
-      }
-    },
-    "expected": [
-      "Người:2 đó chịu:2 cắt:4 bì:4"
-    ],
-    "selections": [
-      {
-        "text": "Người",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "đó",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "chịu",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "cắt",
-        "occurrence": 4,
-        "occurrences": 4
-      },
-      {
-        "text": "bì",
-        "occurrence": 4,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 7,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "circumcise",
-      "checkId": "fhd8",
-      "quote": "περιτεμνέσθω",
-      "quoteString": "περιτεμνέσθω",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "περιτεμνέσθω",
-        "occurrence": 1,
-        "lemma": "περιτέμνω",
-        "strong": "G40590",
-        "morph": "Gr,V,MPP3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "circumcise"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 7:18, tW circumcise, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-vi-1co-7-19-circumcise-ec2w",
@@ -23343,9 +22892,6 @@
       },
       "обрезывайся": {
         "người đó chịu cắt bì": 1
-      },
-      "обрезание": {
-        "cắt bì": 1
       }
     },
     "expected": [
@@ -23396,64 +22942,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_1co_book 7:19, tW circumcise, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-15-53-clothed-tg59-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "clothed",
-    "verse": "Vì bắt buộc thân thể hư hoại này mặc lấy sự bất diệt, và thân thể phải chết này mặc lấy sự bất tử.",
-    "glPhrase": "одеться",
-    "occurrence": 2,
-    "history": {
-      "одеться": {
-        "mặc lấy": 1
-      }
-    },
-    "expected": [
-      "mặc:2 lấy:2"
-    ],
-    "selections": [
-      {
-        "text": "mặc",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "lấy",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 15,
-        "verse": 53
-      },
-      "tool": "translationWords",
-      "groupId": "clothed",
-      "checkId": "tg59",
-      "quote": "ἐνδύσασθαι",
-      "quoteString": "ἐνδύσασθαι",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἐνδύσασθαι",
-        "occurrence": 2,
-        "lemma": "ἐνδύω",
-        "strong": "G17460",
-        "morph": "Gr,V,NAM,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "clothed"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 15:53, tW clothed, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-vi-1co-15-54-clothed-c3hk",
@@ -23529,9 +23017,6 @@
     "history": {
       "одеться": {
         "mặc lấy": 2
-      },
-      "оденется": {
-        "đã mặc lấy": 1
       }
     },
     "expected": [
@@ -23912,63 +23397,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_1co_book 14:37, tW command, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-8-7-conscience-j6p8",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "conscience",
-    "verse": "Tuy nhiên, tri thức này không ở trong mọi người. Nhưng nhiều người nọ theo thói quen từ trước đến nay với thần tượng, họ ăn những thứ ấy như thể đồ đã cúng cho thần tượng, rồi lương tâm vốn yếu đuối của họ bị ô uế.",
-    "glPhrase": "совесть",
-    "history": {
-      "по привычке": {
-        "theo thói quen": 1
-      }
-    },
-    "expected": [
-      "lương tâm"
-    ],
-    "selections": [
-      {
-        "text": "lương",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "tâm",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 8,
-        "verse": 7
-      },
-      "tool": "translationWords",
-      "groupId": "conscience",
-      "checkId": "j6p8",
-      "quote": "συνείδησις",
-      "quoteString": "συνείδησις",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "συνείδησις",
-        "occurrence": 1,
-        "lemma": "συνείδησις",
-        "strong": "G48930",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "conscience"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 8:7, tW conscience, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-vi-1co-8-10-conscience-sc9f",
@@ -24363,8 +23791,7 @@
         "theo thói quen": 1
       },
       "совесть": {
-        "lương tâm": 2,
-        "về lương tâm": 1
+        "lương tâm": 2
       },
       "совести": {
         "lương tâm": 3
@@ -25009,9 +24436,6 @@
     "history": {
       "день господа": {
         "ngày của chúa": 1
-      },
-      "господа": {
-        "của chúa": 1
       }
     },
     "expected": [
@@ -25582,9 +25006,6 @@
       },
       "умереть": {
         "chết": 1
-      },
-      "мёртвых": {
-        "cõi chết": 1
       }
     },
     "expected": [
@@ -26025,7 +25446,7 @@
     "glPhrase": "мёртвых",
     "history": {
       "смерть": {
-        "sự chết": 3
+        "sự chết": 2
       },
       "приговорённых к смерти": {
         "những kẻ bị kết án tử hình": 1
@@ -26367,8 +25788,7 @@
       "мёртвых": {
         "cõi chết": 2,
         "của người chết": 2,
-        "của kẻ chết": 1,
-        "người chết": 1
+        "của kẻ chết": 1
       },
       "мёртвые": {
         "người chết": 2
@@ -26620,8 +26040,7 @@
         "người chết": 1
       },
       "мёртвые": {
-        "người chết": 3,
-        "kẻ chết": 1
+        "người chết": 3
       },
       "умирают": {
         "đều chết": 1
@@ -27251,8 +26670,7 @@
     "history": {
       "смерть": {
         "sự chết": 4,
-        "là sự chết": 1,
-        "hỡi sự chết": 1
+        "là sự chết": 1
       },
       "приговорённых к смерти": {
         "những kẻ bị kết án tử hình": 1
@@ -27572,68 +26990,6 @@
     "source": "vi_glt_1co_book 15:33, tW deceive, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-10-20-demon-wd7k",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "demon",
-    "verse": "Dẫu vậy, những thứ mà các dân ngoại quốc cúng tế là cúng tế cho ma quỷ, không phải cho Thiên Chúa. Mà tôi không muốn anh chị em trở thành những kẻ dự phần với các quỷ!",
-    "glPhrase": "демонов",
-    "history": {
-      "демонам": {
-        "cho ma quỷ": 1
-      }
-    },
-    "expected": [
-      "với các:2 quỷ:2"
-    ],
-    "selections": [
-      {
-        "text": "với",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "các",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "quỷ",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 10,
-        "verse": 20
-      },
-      "tool": "translationWords",
-      "groupId": "demon",
-      "checkId": "wd7k",
-      "quote": "δαιμονίων",
-      "quoteString": "δαιμονίων",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "δαιμονίων",
-        "occurrence": 1,
-        "lemma": "δαιμόνιον",
-        "strong": "G11400",
-        "morph": "Gr,N,,,,,GNP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "demon"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 10:20, tW demon, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-10-21-demon-q3yu",
     "targetLang": "vi",
     "glLang": "ru",
@@ -27712,8 +27068,7 @@
         "cho ma quỷ": 1
       },
       "демонов": {
-        "với các quỷ": 1,
-        "của ma quỷ": 1
+        "với các quỷ": 1
       }
     },
     "expected": [
@@ -27833,9 +27188,6 @@
     "history": {
       "надо рассуждать": {
         "chúng phải được thẩm định": 1
-      },
-      "рассуждает": {
-        "thẩm định": 1
       }
     },
     "expected": [
@@ -27987,9 +27339,6 @@
       },
       "может рассуждать": {
         "bị thẩm định": 1
-      },
-      "быть судимым": {
-        "tôi có thể bị thẩm tra": 1
       }
     },
     "expected": [
@@ -28943,9 +28292,6 @@
       },
       "земля": {
         "đất": 1
-      },
-      "наземные": {
-        "dưới đất": 1
       }
     },
     "expected": [
@@ -29261,64 +28607,6 @@
     "source": "vi_glt_1co_book 15:49, tW earth, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-1-27-elect-zeqm-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "elect",
-    "verse": "Tuy nhiên, Thiên Chúa đã chọn những điều rồ dại của thế gian để Ngài có thể làm cho các kẻ khôn ngoan hổ thẹn, Thiên Chúa đã chọn những điều yếu đuối của thế gian để Ngài có thể làm cho các kẻ mạnh sức xấu hổ,",
-    "glPhrase": "избрал",
-    "occurrence": 2,
-    "history": {
-      "избрал": {
-        "đã chọn": 1
-      }
-    },
-    "expected": [
-      "đã:2 chọn:2"
-    ],
-    "selections": [
-      {
-        "text": "đã",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "chọn",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 1,
-        "verse": 27
-      },
-      "tool": "translationWords",
-      "groupId": "elect",
-      "checkId": "zeqm",
-      "quote": "ἐξελέξατο",
-      "quoteString": "ἐξελέξατο",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἐξελέξατο",
-        "occurrence": 2,
-        "lemma": "ἐκλέγω",
-        "strong": "G15860",
-        "morph": "Gr,V,IAM3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "elect"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 1:27, tW elect, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-1-28-elect-y68p",
     "targetLang": "vi",
     "glLang": "ru",
@@ -29496,63 +28784,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_1co_book 6:10, tW envy, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-5-8-evil-eftq",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "evil",
-    "verse": "Thế nên, chúng ta cần dự lễ, không phải với men cũ, cũng chẳng phải với men gian tà và độc ác, nhưng là với bánh không men của sự thành thật và chân lý.\n\\p",
-    "glPhrase": "злобы",
-    "history": {
-      "порока": {
-        "gian tà": 1
-      }
-    },
-    "expected": [
-      "độc ác"
-    ],
-    "selections": [
-      {
-        "text": "độc",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "ác",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 5,
-        "verse": 8
-      },
-      "tool": "translationWords",
-      "groupId": "evil",
-      "checkId": "eftq",
-      "quote": "πονηρίας",
-      "quoteString": "πονηρίας",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "πονηρίας",
-        "occurrence": 1,
-        "lemma": "πονηρία",
-        "strong": "G41890",
-        "morph": "Gr,N,,,,,GFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "evil"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 5:8, tW evil, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-vi-1co-5-13-evil-vutn",
@@ -30177,59 +29408,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_1co_book 16:15, tW exhort, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-13-12-face-ynxs-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "face",
-    "verse": "Vì lúc này, chúng ta nhìn thấy qua gương với bóng mờ, nhưng đến lúc đó thì mặt đối mặt. Hiện giờ, tôi có hiểu biết phần nào, nhưng đến lúc đó, tôi sẽ nhận biết cách đầy đủ, cũng như tôi đã được nhận biết cách đầy đủ.",
-    "glPhrase": "лицу",
-    "occurrence": 2,
-    "history": {
-      "лицом": {
-        "mặt": 1
-      }
-    },
-    "expected": [
-      "mặt:2"
-    ],
-    "selections": [
-      {
-        "text": "mặt",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 13,
-        "verse": 12
-      },
-      "tool": "translationWords",
-      "groupId": "face",
-      "checkId": "ynxs",
-      "quote": "πρόσωπον",
-      "quoteString": "πρόσωπον",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "πρόσωπον",
-        "occurrence": 2,
-        "lemma": "πρόσωπον",
-        "strong": "G43830",
-        "morph": "Gr,N,,,,,ANS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "face"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 13:12, tW face, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-vi-1co-14-25-face-fe9b",
@@ -31478,68 +30656,6 @@
     "source": "vi_glt_1co_book 12:2, tW falsegod, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-4-15-father-xpzd",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "father",
-    "verse": "Vì dù anh chị em có hàng vạn người hướng dẫn trong Chúa Cứu Thế, thì vẫn không có nhiều cha; bởi tôi đã sinh ra anh chị em trong Chúa Cứu Thế Giê-xu nhờ Phúc Âm.",
-    "glPhrase": "родил",
-    "history": {
-      "отцов": {
-        "cha": 1
-      }
-    },
-    "expected": [
-      "đã sinh ra"
-    ],
-    "selections": [
-      {
-        "text": "đã",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "sinh",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "ra",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 4,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "father",
-      "checkId": "xpzd",
-      "quote": "ἐγέννησα",
-      "quoteString": "ἐγέννησα",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐγέννησα",
-        "occurrence": 1,
-        "lemma": "γεννάω",
-        "strong": "G10800",
-        "morph": "Gr,V,IAA1,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "father"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 4:15, tW father, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-5-1-father-qeup",
     "targetLang": "vi",
     "glLang": "ru",
@@ -31736,9 +30852,6 @@
     "history": {
       "общение": {
         "mối thông công": 1
-      },
-      "приобщением": {
-        "sự dự phần": 1
       }
     },
     "expected": [
@@ -31789,58 +30902,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_1co_book 10:16, tW fellowship, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-3-13-fire-hs5c",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "fire",
-    "verse": "thì công việc của mỗi người sẽ trở nên rõ ràng, vì ngày ấy sẽ tỏ ra; bởi nó được phơi bày trong lửa, và chính lửa sẽ kiểm nghiệm công việc của mỗi người có tính chất gì.",
-    "glPhrase": "огонь",
-    "history": {
-      "огне": {
-        "lửa": 1
-      }
-    },
-    "expected": [
-      "lửa:2"
-    ],
-    "selections": [
-      {
-        "text": "lửa",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 3,
-        "verse": 13
-      },
-      "tool": "translationWords",
-      "groupId": "fire",
-      "checkId": "hs5c",
-      "quote": "πῦρ",
-      "quoteString": "πῦρ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "πῦρ",
-        "occurrence": 1,
-        "lemma": "πῦρ",
-        "strong": "G44420",
-        "morph": "Gr,N,,,,,NNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "fire"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 3:13, tW fire, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-vi-1co-3-15-fire-jyet",
@@ -32247,9 +31308,6 @@
       },
       "плотским": {
         "với những người xác thịt": 1
-      },
-      "плотскими": {
-        "tính xác thịt": 1
       }
     },
     "expected": [
@@ -32661,7 +31719,7 @@
         "phần xác": 1
       },
       "плоть": {
-        "xác thịt": 2
+        "xác thịt": 1
       },
       "плотским": {
         "với những người xác thịt": 1
@@ -32735,7 +31793,7 @@
         "phần xác": 1
       },
       "плоть": {
-        "xác thịt": 3
+        "xác thịt": 1
       },
       "плотским": {
         "với những người xác thịt": 1
@@ -32809,7 +31867,7 @@
         "phần xác": 1
       },
       "плоть": {
-        "xác thịt": 4
+        "xác thịt": 1
       },
       "плотским": {
         "với những người xác thịt": 1
@@ -33669,64 +32727,6 @@
     "source": "vi_glt_1co_book 15:36, tW foolish, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-5-1-fornication-u45h-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "fornication",
-    "verse": "Vấn đề thực sự được nghe nói ở giữa vòng anh chị em là một việc gian dâm, và kiểu gian dâm như thế là điều thậm chí không có giữa vòng các dân ngoại quốc — đến mức mà một kẻ nọ lấy vợ của cha mình.",
-    "glPhrase": "разврат",
-    "occurrence": 2,
-    "history": {
-      "разврат": {
-        "là một việc gian dâm": 1
-      }
-    },
-    "expected": [
-      "gian:2 dâm:2"
-    ],
-    "selections": [
-      {
-        "text": "gian",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "dâm",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 5,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "fornication",
-      "checkId": "u45h",
-      "quote": "πορνεία",
-      "quoteString": "πορνεία",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "πορνεία",
-        "occurrence": 2,
-        "lemma": "πορνεία",
-        "strong": "G42020",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "fornication"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 5:1, tW fornication, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-5-9-fornication-rbpj",
     "targetLang": "vi",
     "glLang": "ru",
@@ -34191,9 +33191,6 @@
       },
       "для разврата": {
         "dành cho sự dâm dục": 1
-      },
-      "разврата": {
-        "sự gian dâm": 1
       }
     },
     "expected": [
@@ -34468,9 +33465,6 @@
       },
       "развратник": {
         "làm sự gian dâm": 1
-      },
-      "будем жить развратно": {
-        "chúng ta nên phạm tội tà dâm": 1
       }
     },
     "expected": [
@@ -34706,8 +33700,7 @@
     "glPhrase": "свободный",
     "history": {
       "свободным": {
-        "tự do": 1,
-        "người tự do": 1
+        "tự do": 1
       }
     },
     "expected": [
@@ -35837,9 +34830,6 @@
       },
       "славу": {
         "sự vinh hiển": 1
-      },
-      "славой": {
-        "vinh quang": 1
       }
     },
     "expected": [
@@ -36201,7 +35191,7 @@
         "vinh quang": 1
       },
       "слава": {
-        "vinh quang": 4
+        "vinh quang": 3
       },
       "прославляется": {
         "được tôn trọng": 1
@@ -36275,7 +35265,7 @@
         "vinh quang": 1
       },
       "слава": {
-        "vinh quang": 5
+        "vinh quang": 3
       },
       "прославляется": {
         "được tôn trọng": 1
@@ -36348,7 +35338,7 @@
         "vinh quang": 1
       },
       "слава": {
-        "vinh quang": 6
+        "vinh quang": 3
       },
       "прославляется": {
         "được tôn trọng": 1
@@ -36604,9 +35594,6 @@
     "history": {
       "божьей": {
         "của thiên chúa": 2
-      },
-      "бога": {
-        "thiên chúa": 1
       }
     },
     "expected": [
@@ -36934,7 +35921,7 @@
     "glPhrase": "Бога",
     "history": {
       "божьей": {
-        "của thiên chúa": 4
+        "của thiên chúa": 3
       },
       "бога": {
         "thiên chúa": 1
@@ -37000,10 +35987,10 @@
     "glPhrase": "Бог",
     "history": {
       "божьей": {
-        "của thiên chúa": 4
+        "của thiên chúa": 3
       },
       "бога": {
-        "thiên chúa": 2
+        "thiên chúa": 1
       },
       "божью": {
         "của ngài": 1
@@ -37144,8 +36131,7 @@
         "thiên chúa": 2
       },
       "божью": {
-        "của ngài": 1,
-        "của thiên chúa": 1
+        "của ngài": 1
       },
       "бог": {
         "thiên chúa": 3
@@ -37286,8 +36272,7 @@
         "của thiên chúa": 4
       },
       "бога": {
-        "thiên chúa": 2,
-        "của thiên chúa": 1
+        "thiên chúa": 2
       },
       "божью": {
         "của ngài": 1,
@@ -37436,7 +36421,7 @@
         "của thiên chúa": 2
       },
       "бог": {
-        "thiên chúa": 4
+        "thiên chúa": 3
       }
     },
     "expected": [
@@ -37942,7 +36927,7 @@
       },
       "божью": {
         "của ngài": 1,
-        "của thiên chúa": 3
+        "của thiên chúa": 2
       },
       "бог": {
         "thiên chúa": 6
@@ -38167,7 +37152,7 @@
         "của thiên chúa": 3
       },
       "бог": {
-        "thiên chúa": 9
+        "thiên chúa": 8
       },
       "богом": {
         "thiên chúa": 1
@@ -38333,9 +37318,6 @@
       },
       "божье": {
         "của thiên chúa": 1
-      },
-      "у бога": {
-        "thuộc thiên chúa": 1
       }
     },
     "expected": [
@@ -38478,7 +37460,7 @@
         "của thiên chúa": 4
       },
       "бога": {
-        "thiên chúa": 4,
+        "thiên chúa": 3,
         "của thiên chúa": 5
       },
       "божью": {
@@ -38800,8 +37782,7 @@
     "occurrence": 2,
     "history": {
       "божьей": {
-        "của thiên chúa": 4,
-        "thuộc về thiên chúa": 1
+        "của thiên chúa": 4
       },
       "бога": {
         "thiên chúa": 5,
@@ -38885,12 +37866,11 @@
     "occurrence": 3,
     "history": {
       "божьей": {
-        "của thiên chúa": 4,
-        "thuộc về thiên chúa": 1
+        "của thiên chúa": 4
       },
       "бога": {
         "thiên chúa": 5,
-        "của thiên chúa": 6
+        "của thiên chúa": 5
       },
       "божью": {
         "của ngài": 1,
@@ -39235,7 +38215,7 @@
       },
       "бога": {
         "thiên chúa": 5,
-        "của thiên chúa": 9
+        "của thiên chúa": 8
       },
       "божью": {
         "của ngài": 1,
@@ -39318,14 +38298,14 @@
       },
       "бога": {
         "thiên chúa": 5,
-        "của thiên chúa": 9
+        "của thiên chúa": 8
       },
       "божью": {
         "của ngài": 1,
         "của thiên chúa": 3
       },
       "бог": {
-        "thiên chúa": 11,
+        "thiên chúa": 10,
         "là thiên chúa": 1
       },
       "богом": {
@@ -40971,9 +39951,6 @@
       },
       "божий": {
         "thuộc về thiên chúa": 1
-      },
-      "богами": {
-        "thần": 1
       }
     },
     "expected": [
@@ -43295,8 +42272,7 @@
       },
       "богу": {
         "cho thiên chúa": 1,
-        "với thiên chúa": 2,
-        "thiên chúa": 1
+        "với thiên chúa": 2
       },
       "божьи": {
         "của thiên chúa": 1
@@ -43799,7 +42775,7 @@
     "occurrence": 2,
     "history": {
       "божьей": {
-        "của thiên chúa": 6,
+        "của thiên chúa": 5,
         "thuộc về thiên chúa": 1
       },
       "бога": {
@@ -44072,9 +43048,6 @@
       },
       "духом": {
         "bằng tâm linh": 1
-      },
-      "о боге": {
-        "của thiên chúa": 1
       }
     },
     "expected": [
@@ -44928,9 +43901,6 @@
       },
       "хорошо": {
         "là tốt": 1
-      },
-      "хорошим": {
-        "tốt": 1
       }
     },
     "expected": [
@@ -45237,7 +44207,7 @@
         "rao giảng phúc âm": 1
       },
       "благовестие": {
-        "phúc âm": 2
+        "phúc âm": 1
       },
       "благовестию": {
         "cho phúc âm": 1
@@ -45389,9 +44359,6 @@
       },
       "благовестия": {
         "phúc âm": 1
-      },
-      "благовествую": {
-        "tôi rao giảng phúc âm": 1
       }
     },
     "expected": [
@@ -45560,9 +44527,6 @@
       },
       "благовествую": {
         "tôi rao giảng phúc âm": 2
-      },
-      "благовествуя": {
-        "khi rao giảng phúc âm": 1
       }
     },
     "expected": [
@@ -45622,7 +44586,7 @@
         "rao giảng phúc âm": 1
       },
       "благовестие": {
-        "phúc âm": 3
+        "phúc âm": 2
       },
       "благовестию": {
         "cho phúc âm": 1
@@ -45632,9 +44596,6 @@
       },
       "благовествую": {
         "tôi rao giảng phúc âm": 2
-      },
-      "благовествуя": {
-        "khi rao giảng phúc âm": 1
       }
     },
     "expected": [
@@ -45849,8 +44810,7 @@
         "rao giảng phúc âm": 1
       },
       "благовестие": {
-        "phúc âm": 3,
-        "về phúc âm": 1
+        "phúc âm": 3
       },
       "благовестию": {
         "cho phúc âm": 1
@@ -46204,9 +45164,6 @@
       },
       "благодати": {
         "ân điển": 1
-      },
-      "благодатью": {
-        "bởi ân điển": 1
       }
     },
     "expected": [
@@ -46264,13 +45221,10 @@
     "occurrence": 2,
     "history": {
       "благодать": {
-        "ân điển": 3
+        "ân điển": 2
       },
       "благодати": {
         "ân điển": 1
-      },
-      "благодатью": {
-        "bởi ân điển": 1
       }
     },
     "expected": [
@@ -46746,125 +45700,6 @@
     "source": "vi_glt_1co_book 16:21, tW hand, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-11-3-head-rcdx-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "head",
-    "verse": "Tuy nhiên, tôi muốn anh chị em hiểu rằng Chúa Cứu Thế là đầu của mọi người đàn ông, mà đàn ông là đầu của người phụ nữ, còn Thiên Chúa là đầu của Chúa Cứu Thế.",
-    "glPhrase": "главой",
-    "occurrence": 2,
-    "history": {
-      "глава": {
-        "đầu": 1
-      }
-    },
-    "expected": [
-      "là:2 đầu:2"
-    ],
-    "selections": [
-      {
-        "text": "là",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "đầu",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 11,
-        "verse": 3
-      },
-      "tool": "translationWords",
-      "groupId": "head",
-      "checkId": "rcdx",
-      "quote": "κεφαλὴ",
-      "quoteString": "κεφαλὴ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "κεφαλὴ",
-        "occurrence": 2,
-        "lemma": "κεφαλή",
-        "strong": "G27760",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "head"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 11:3, tW head, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-11-3-head-rzpe-3",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "head",
-    "verse": "Tuy nhiên, tôi muốn anh chị em hiểu rằng Chúa Cứu Thế là đầu của mọi người đàn ông, mà đàn ông là đầu của người phụ nữ, còn Thiên Chúa là đầu của Chúa Cứu Thế.",
-    "glPhrase": "глава",
-    "occurrence": 3,
-    "history": {
-      "глава": {
-        "đầu": 1
-      },
-      "главой": {
-        "là đầu": 1
-      }
-    },
-    "expected": [
-      "là:3 đầu:3"
-    ],
-    "selections": [
-      {
-        "text": "là",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "đầu",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 11,
-        "verse": 3
-      },
-      "tool": "translationWords",
-      "groupId": "head",
-      "checkId": "rzpe",
-      "quote": "κεφαλὴ",
-      "quoteString": "κεφαλὴ",
-      "occurrence": 3
-    },
-    "olWords": [
-      {
-        "word": "κεφαλὴ",
-        "occurrence": 3,
-        "lemma": "κεφαλή",
-        "strong": "G27760",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "head"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 11:3, tW head, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-11-4-head-csyz",
     "targetLang": "vi",
     "glLang": "ru",
@@ -46935,9 +45770,6 @@
       },
       "главой": {
         "là đầu": 1
-      },
-      "голову": {
-        "đầu": 1
       }
     },
     "expected": [
@@ -47061,9 +45893,6 @@
       },
       "голову": {
         "đầu": 2
-      },
-      "головой": {
-        "với đầu": 1
       }
     },
     "expected": [
@@ -47529,7 +46358,7 @@
     "occurrence": 2,
     "history": {
       "сердце": {
-        "lòng": 2
+        "lòng": 1
       },
       "сердец": {
         "trong lòng": 1
@@ -47702,9 +46531,6 @@
     "history": {
       "небе": {
         "trời": 1
-      },
-      "небесные": {
-        "trên trời": 1
       }
     },
     "expected": [
@@ -47910,9 +46736,6 @@
       },
       "неба": {
         "trời": 1
-      },
-      "небесный": {
-        "đấng thuộc về trời": 1
       }
     },
     "expected": [
@@ -48348,9 +47171,6 @@
     "history": {
       "духа": {
         "của thánh linh": 1
-      },
-      "дух": {
-        "thánh linh": 1
       }
     },
     "expected": [
@@ -49279,9 +48099,6 @@
       },
       "святого духа": {
         "của chúa thánh linh": 1
-      },
-      "божьим духом": {
-        "thánh linh của thiên chúa": 1
       }
     },
     "expected": [
@@ -49621,7 +48438,7 @@
         "linh thánh": 1
       },
       "дух": {
-        "thánh linh": 4
+        "thánh linh": 3
       },
       "от духа": {
         "của thánh linh": 1
@@ -49818,9 +48635,6 @@
         "chúa thánh linh": 1
       },
       "духу": {
-        "thánh linh": 1
-      },
-      "духе": {
         "thánh linh": 1
       }
     },
@@ -50092,9 +48906,6 @@
       },
       "духе": {
         "thánh linh": 2
-      },
-      "духом": {
-        "thánh linh": 1
       }
     },
     "expected": [
@@ -50267,69 +49078,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_1co_book 12:24, tW honor, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-9-10-hope-cs5n-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "hope",
-    "verse": "Hay Ngài phán hoàn toàn vì ích lợi của chúng ta? Thật, lời được chép vì ích lợi của chúng ta, rằng người cày ruộng phải cày trong hy vọng, và người đập lúa thì làm trong sự mong đợi về phần chia cho mình.",
-    "glPhrase": "надеждой",
-    "occurrence": 2,
-    "history": {
-      "надеждой": {
-        "hy vọng": 1
-      }
-    },
-    "expected": [
-      "sự mong đợi"
-    ],
-    "selections": [
-      {
-        "text": "sự",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "mong",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "đợi",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 9,
-        "verse": 10
-      },
-      "tool": "translationWords",
-      "groupId": "hope",
-      "checkId": "cs5n",
-      "quote": "ἐλπίδι",
-      "quoteString": "ἐλπίδι",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἐλπίδι",
-        "occurrence": 2,
-        "lemma": "ἐλπίς",
-        "strong": "G16800",
-        "morph": "Gr,N,,,,,DFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "hope"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 9:10, tW hope, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-vi-1co-13-7-hope-pvqs",
@@ -50816,9 +49564,6 @@
     "occurrence": 2,
     "history": {
       "образом": {
-        "hình ảnh": 1
-      },
-      "образ": {
         "hình ảnh": 1
       }
     },
@@ -51445,7 +50190,7 @@
         "trong chúa": 1
       },
       "во христе": {
-        "trong chúa cứu thế": 3
+        "trong chúa cứu thế": 2
       }
     },
     "expected": [
@@ -51656,7 +50401,7 @@
         "trong chúa cứu thế giê xu": 2
       },
       "в господе": {
-        "trong chúa": 2
+        "trong chúa": 1
       },
       "во христе": {
         "trong chúa cứu thế": 3
@@ -53036,9 +51781,6 @@
       },
       "не наследуют": {
         "sẽ thừa hưởng": 1
-      },
-      "наследовать": {
-        "hưởng được": 1
       }
     },
     "expected": [
@@ -53952,9 +52694,6 @@
     "history": {
       "иисуса христа": {
         "của chúa cứu thế giê xu": 1
-      },
-      "иисусе": {
-        "giê xu": 1
       }
     },
     "expected": [
@@ -54863,7 +53602,7 @@
         "giê xu": 5
       },
       "иисуса": {
-        "giê xu": 7
+        "giê xu": 6
       },
       "господа иисуса христа": {
         "chúa chúa cứu thế giê xu": 1
@@ -55301,9 +54040,6 @@
       },
       "иисус": {
         "giê xu": 3
-      },
-      "на иисуса": {
-        "giê xu": 1
       }
     },
     "expected": [
@@ -55870,7 +54606,7 @@
         "người do thái": 1
       },
       "для иудеев": {
-        "đối với người do thái": 2
+        "đối với người do thái": 1
       },
       "иудеев": {
         "do thái": 1
@@ -55938,13 +54674,10 @@
         "người do thái": 1
       },
       "для иудеев": {
-        "đối với người do thái": 2
+        "đối với người do thái": 1
       },
       "иудеев": {
         "do thái": 1
-      },
-      "иудей": {
-        "người do thái": 1
       }
     },
     "expected": [
@@ -56149,59 +54882,6 @@
     "source": "vi_glt_1co_book 12:13, tW jew, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-7-30-joy-kqrs-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "joy",
-    "verse": "những ai khóc, thì như không khóc; ai vui mừng, thì như chẳng vui; những ai mua sắm, thì như chẳng sở hữu gì;",
-    "glPhrase": "радующиеся",
-    "occurrence": 2,
-    "history": {
-      "радующиеся": {
-        "vui mừng": 1
-      }
-    },
-    "expected": [
-      "vui:2"
-    ],
-    "selections": [
-      {
-        "text": "vui",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 7,
-        "verse": 30
-      },
-      "tool": "translationWords",
-      "groupId": "joy",
-      "checkId": "kqrs",
-      "quote": "χαίροντες",
-      "quoteString": "χαίροντες",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "χαίροντες",
-        "occurrence": 2,
-        "lemma": "χαίρω",
-        "strong": "G54630",
-        "morph": "Gr,V,PPA,NMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "joy"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 7:30, tW joy, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-12-26-joy-znha",
     "targetLang": "vi",
     "glLang": "ru",
@@ -56340,9 +55020,6 @@
       },
       "сорадуются": {
         "chung vui với nó": 1
-      },
-      "радуется": {
-        "mừng": 1
       }
     },
     "expected": [
@@ -56738,9 +55415,6 @@
       },
       "судите": {
         "xét đoán": 1
-      },
-      "судить": {
-        "xét đoán": 1
       }
     },
     "expected": [
@@ -57044,9 +55718,6 @@
       },
       "судиться": {
         "để bị xét đoán": 1
-      },
-      "будут судить": {
-        "sẽ xét đoán": 1
       }
     },
     "expected": [
@@ -58274,9 +56945,6 @@
       },
       "в осуждение": {
         "sự đoán xét": 1
-      },
-      "мы судили": {
-        "chúng ta tra xét": 1
       }
     },
     "expected": [
@@ -59318,9 +57986,6 @@
       },
       "быть знающим": {
         "biết": 1
-      },
-      "знает": {
-        "biết được": 1
       }
     },
     "expected": [
@@ -60528,9 +59193,6 @@
       },
       "узнаю": {
         "tôi sẽ nhận biết": 1
-      },
-      "ты узнаешь": {
-        "chị em biết": 1
       }
     },
     "expected": [
@@ -60711,9 +59373,6 @@
       "ты узнаешь": {
         "chị em biết": 1,
         "anh em biết": 1
-      },
-      "мы знаем": {
-        "chúng ta biết": 1
       }
     },
     "expected": [
@@ -60799,12 +59458,6 @@
       "ты узнаешь": {
         "chị em biết": 1,
         "anh em biết": 1
-      },
-      "мы знаем": {
-        "chúng ta biết": 1
-      },
-      "знание": {
-        "tri thức": 1
       }
     },
     "expected": [
@@ -60987,9 +59640,6 @@
       },
       "знание": {
         "tri thức": 2
-      },
-      "что он знает": {
-        "mình biết": 1
       }
     },
     "expected": [
@@ -61086,12 +59736,6 @@
       },
       "знание": {
         "tri thức": 2
-      },
-      "что он знает": {
-        "mình biết": 1
-      },
-      "тот знает": {
-        "người ấy biết": 1
       }
     },
     "expected": [
@@ -63021,9 +61665,6 @@
       },
       "знания": {
         "tri thức": 1
-      },
-      "я знаю": {
-        "tôi có hiểu biết": 1
       }
     },
     "expected": [
@@ -63170,12 +61811,6 @@
       },
       "знания": {
         "tri thức": 1
-      },
-      "я знаю": {
-        "tôi có hiểu biết": 1
-      },
-      "познаю": {
-        "tôi sẽ nhận biết cách đầy đủ": 1
       }
     },
     "expected": [
@@ -64057,9 +62692,6 @@
       },
       "он знает": {
         "người ấy biết": 1
-      },
-      "не понимает": {
-        "không chịu nhìn biết": 1
       }
     },
     "expected": [
@@ -64846,9 +63478,6 @@
     "history": {
       "труду": {
         "sự lao nhọc": 1
-      },
-      "трудимся": {
-        "lao nhọc vất vả": 1
       }
     },
     "expected": [
@@ -65344,69 +63973,6 @@
     "source": "vi_glt_1co_book 16:16, tW labor, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-6-12-lawful-kkvn-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "lawful",
-    "verse": "“Mọi sự đối với tôi là được phép,” nhưng không phải mọi sự đem đến ích lợi. “Mọi sự đối với tôi là được phép,” nhưng tôi sẽ không bị nô dịch bởi bất kỳ điều gì.",
-    "glPhrase": "можно",
-    "occurrence": 2,
-    "history": {
-      "можно": {
-        "là được phép": 1
-      }
-    },
-    "expected": [
-      "là:2 được:2 phép:2"
-    ],
-    "selections": [
-      {
-        "text": "là",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "được",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "phép",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 6,
-        "verse": 12
-      },
-      "tool": "translationWords",
-      "groupId": "lawful",
-      "checkId": "kkvn",
-      "quote": "ἔξεστιν",
-      "quoteString": "ἔξεστιν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἔξεστιν",
-        "occurrence": 2,
-        "lemma": "ἔξειμι",
-        "strong": "G18260",
-        "morph": "Gr,V,IPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "lawful"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 6:12, tW lawful, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-9-21-lawful-jg76",
     "targetLang": "vi",
     "glLang": "ru",
@@ -65484,9 +64050,6 @@
     "history": {
       "можно": {
         "là được phép": 2
-      },
-      "вне закона": {
-        "không có luật pháp": 1
       }
     },
     "expected": [
@@ -65555,9 +64118,6 @@
     "history": {
       "можно": {
         "là được phép": 2
-      },
-      "вне закона": {
-        "không có luật pháp": 2
       }
     },
     "expected": [
@@ -65625,9 +64185,6 @@
     "history": {
       "можно": {
         "là được phép": 2
-      },
-      "вне закона": {
-        "không có luật pháp": 3
       }
     },
     "expected": [
@@ -65760,8 +64317,7 @@
     "occurrence": 2,
     "history": {
       "можно": {
-        "là được phép": 2,
-        "thì được phép": 1
+        "là được phép": 2
       },
       "вне закона": {
         "không có luật pháp": 4
@@ -65974,9 +64530,6 @@
       },
       "законе моисея": {
         "luật pháp môi se": 1
-      },
-      "законом": {
-        "luật pháp": 1
       }
     },
     "expected": [
@@ -66038,12 +64591,6 @@
       },
       "законе моисея": {
         "luật pháp môi se": 1
-      },
-      "законом": {
-        "luật pháp": 1
-      },
-      "подзаконный": {
-        "luật pháp": 1
       }
     },
     "expected": [
@@ -66105,15 +64652,6 @@
       },
       "законе моисея": {
         "luật pháp môi se": 1
-      },
-      "законом": {
-        "luật pháp": 1
-      },
-      "подзаконный": {
-        "luật pháp": 1
-      },
-      "подзаконным": {
-        "luật pháp": 1
       }
     },
     "expected": [
@@ -66811,9 +65349,6 @@
       },
       "оживёт": {
         "được làm cho sống": 1
-      },
-      "живущей": {
-        "sống": 1
       }
     },
     "expected": [
@@ -67041,7 +65576,7 @@
         "y như": 1
       },
       "как": {
-        "như": 3
+        "như": 2
       }
     },
     "expected": [
@@ -67097,7 +65632,7 @@
         "y như": 1
       },
       "как": {
-        "như": 4
+        "như": 2
       }
     },
     "expected": [
@@ -68292,8 +66827,7 @@
         "như": 11,
         "giống như": 2,
         "như thể": 2,
-        "y như": 1,
-        "ra sao": 1
+        "y như": 1
       },
       "насколько": {
         "tùy vào chỗ": 1
@@ -68757,7 +67291,7 @@
         "y như": 1
       },
       "как": {
-        "như": 13,
+        "như": 12,
         "giống như": 2,
         "như thể": 2,
         "y như": 1,
@@ -68837,7 +67371,7 @@
         "y như": 1
       },
       "как": {
-        "như": 14,
+        "như": 12,
         "giống như": 2,
         "như thể": 2,
         "y như": 1,
@@ -69422,7 +67956,7 @@
         "y như": 1
       },
       "как": {
-        "như": 18,
+        "như": 17,
         "giống như": 2,
         "như thể": 3,
         "y như": 1,
@@ -69678,7 +68212,7 @@
         "y như": 1
       },
       "как": {
-        "như": 21,
+        "như": 20,
         "giống như": 2,
         "như thể": 3,
         "y như": 1,
@@ -69974,8 +68508,7 @@
         "giống như": 1
       },
       "подобно как": {
-        "giống như": 1,
-        "như": 1
+        "giống như": 1
       }
     },
     "expected": [
@@ -71226,7 +69759,7 @@
         "y như": 1
       },
       "как": {
-        "như": 24,
+        "như": 23,
         "giống như": 2,
         "như thể": 4,
         "y như": 2,
@@ -71328,7 +69861,7 @@
         "y như": 1
       },
       "как": {
-        "như": 25,
+        "như": 23,
         "giống như": 2,
         "như thể": 4,
         "y như": 2,
@@ -73276,7 +71809,7 @@
     "occurrence": 2,
     "history": {
       "господа": {
-        "chúa": 5,
+        "chúa": 4,
         "của chúa": 4
       },
       "господе": {
@@ -73476,9 +72009,6 @@
       },
       "господь": {
         "chúa": 5
-      },
-      "для господа": {
-        "dành cho chúa": 1
       }
     },
     "expected": [
@@ -73923,7 +72453,7 @@
         "của chúa": 5
       },
       "господе": {
-        "chúa": 3
+        "chúa": 2
       },
       "господь": {
         "chúa": 9
@@ -74061,7 +72591,7 @@
     "history": {
       "господа": {
         "chúa": 7,
-        "của chúa": 7
+        "của chúa": 6
       },
       "господе": {
         "chúa": 3
@@ -74214,9 +72744,6 @@
       },
       "к господу": {
         "với chúa": 1
-      },
-      "господне": {
-        "thuộc về chúa": 1
       }
     },
     "expected": [
@@ -74719,7 +73246,7 @@
     "glPhrase": "Господе",
     "history": {
       "господа": {
-        "chúa": 9,
+        "chúa": 8,
         "của chúa": 7
       },
       "господе": {
@@ -75181,7 +73708,7 @@
     "history": {
       "господа": {
         "chúa": 10,
-        "của chúa": 9
+        "của chúa": 8
       },
       "господе": {
         "chúa": 6
@@ -75576,7 +74103,7 @@
     "glPhrase": "Господь",
     "history": {
       "господа": {
-        "chúa": 12,
+        "chúa": 11,
         "của chúa": 10
       },
       "господе": {
@@ -75822,7 +74349,7 @@
     "history": {
       "господа": {
         "chúa": 12,
-        "của chúa": 12
+        "của chúa": 11
       },
       "господе": {
         "chúa": 7
@@ -76565,7 +75092,7 @@
     "glPhrase": "Господом",
     "history": {
       "господа": {
-        "chúa": 14,
+        "chúa": 13,
         "của chúa": 14
       },
       "господе": {
@@ -77552,7 +76079,7 @@
         "tình yêu thương": 1
       },
       "любовь": {
-        "tình yêu thương": 2
+        "tình yêu thương": 1
       },
       "любит": {
         "kính mến": 1
@@ -77627,7 +76154,7 @@
         "tình yêu thương": 1
       },
       "любовь": {
-        "tình yêu thương": 3
+        "tình yêu thương": 1
       },
       "любит": {
         "kính mến": 1
@@ -77855,8 +76382,7 @@
         "tình yêu thương": 1
       },
       "любовь": {
-        "tình yêu thương": 5,
-        "và tình yêu thương": 1
+        "tình yêu thương": 5
       },
       "любит": {
         "kính mến": 1
@@ -78353,125 +76879,6 @@
     "source": "vi_glt_1co_book 9:17, tW manager, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-6-15-member-adbh-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "member",
-    "verse": "Anh chị em không biết rằng thân thể mình là chi thể của Chúa Cứu Thế sao? Vậy thì, sau khi lấy chi thể của Chúa Cứu Thế, tôi nên biến chúng thành chi thể của đĩ điếm không? Không bao giờ có chuyện đó!",
-    "glPhrase": "члены",
-    "occurrence": 2,
-    "history": {
-      "членами": {
-        "chi thể": 1
-      }
-    },
-    "expected": [
-      "chi:2 thể:3"
-    ],
-    "selections": [
-      {
-        "text": "chi",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "thể",
-        "occurrence": 3,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 6,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "member",
-      "checkId": "adbh",
-      "quote": "μέλη",
-      "quoteString": "μέλη",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "μέλη",
-        "occurrence": 2,
-        "lemma": "μέλος",
-        "strong": "G31960",
-        "morph": "Gr,N,,,,,ANP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "member"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 6:15, tW member, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-6-15-member-rxdd-3",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "member",
-    "verse": "Anh chị em không biết rằng thân thể mình là chi thể của Chúa Cứu Thế sao? Vậy thì, sau khi lấy chi thể của Chúa Cứu Thế, tôi nên biến chúng thành chi thể của đĩ điếm không? Không bao giờ có chuyện đó!",
-    "glPhrase": "членами",
-    "occurrence": 3,
-    "history": {
-      "членами": {
-        "chi thể": 1
-      },
-      "члены": {
-        "chi thể": 1
-      }
-    },
-    "expected": [
-      "chi:3 thể:4"
-    ],
-    "selections": [
-      {
-        "text": "chi",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "thể",
-        "occurrence": 4,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 6,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "member",
-      "checkId": "rxdd",
-      "quote": "μέλη",
-      "quoteString": "μέλη",
-      "occurrence": 3
-    },
-    "olWords": [
-      {
-        "word": "μέλη",
-        "occurrence": 3,
-        "lemma": "μέλος",
-        "strong": "G31960",
-        "morph": "Gr,N,,,,,ANP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "member"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 6:15, tW member, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-12-12-member-yqha",
     "targetLang": "vi",
     "glLang": "ru",
@@ -78545,9 +76952,6 @@
         "chi thể": 2
       },
       "члены": {
-        "chi thể": 1
-      },
-      "членов": {
         "chi thể": 1
       }
     },
@@ -79116,7 +77520,7 @@
         "chi thể": 2
       },
       "член": {
-        "chi thể": 2
+        "chi thể": 1
       },
       "членом": {
         "chi thể": 1
@@ -79186,14 +77590,14 @@
       },
       "члены": {
         "chi thể": 1,
-        "các chi thể": 4,
+        "các chi thể": 3,
         "những chi thể": 1
       },
       "членов": {
         "chi thể": 2
       },
       "член": {
-        "chi thể": 2
+        "chi thể": 1
       },
       "членом": {
         "chi thể": 1
@@ -79263,15 +77667,14 @@
       },
       "члены": {
         "chi thể": 1,
-        "các chi thể": 4,
+        "các chi thể": 3,
         "những chi thể": 1
       },
       "членов": {
         "chi thể": 2
       },
       "член": {
-        "chi thể": 2,
-        "một chi thể": 1
+        "chi thể": 1
       },
       "членом": {
         "chi thể": 1
@@ -79589,9 +77992,6 @@
     "history": {
       "разумении": {
         "tâm trí": 1
-      },
-      "разум": {
-        "tâm trí": 1
       }
     },
     "expected": [
@@ -79784,9 +78184,6 @@
       },
       "ум": {
         "tâm trí": 1
-      },
-      "умом": {
-        "bằng tâm trí": 1
       }
     },
     "expected": [
@@ -81133,7 +79530,7 @@
     "glPhrase": "Павла",
     "history": {
       "павел": {
-        "phao lô": 2
+        "phao lô": 1
       },
       "павловым": {
         "về phao lô": 1
@@ -83024,9 +81421,6 @@
       },
       "может": {
         "kẻ ấy có khả năng": 1
-      },
-      "вы можете": {
-        "anh chị em có thể": 1
       }
     },
     "expected": [
@@ -83618,9 +82012,6 @@
       "хвалю": {
         "tôi khen": 1,
         "tôi khen anh chị em": 1
-      },
-      "похвалю ли": {
-        "nên khen ngợi": 1
       }
     },
     "expected": [
@@ -84030,9 +82421,6 @@
       },
       "пусть молится": {
         "hãy cầu nguyện": 1
-      },
-      "я молюсь": {
-        "tôi cầu nguyện": 1
       }
     },
     "expected": [
@@ -84194,9 +82582,6 @@
       },
       "молится": {
         "cầu nguyện": 1
-      },
-      "буду молиться": {
-        "tôi sẽ cầu nguyện": 1
       }
     },
     "expected": [
@@ -85156,7 +83541,7 @@
         "ích lợi": 1
       },
       "приобрести": {
-        "tôi có thể chinh phục": 2
+        "tôi có thể chinh phục": 1
       }
     },
     "expected": [
@@ -86763,9 +85148,6 @@
       },
       "пророчествовать": {
         "anh chị em có thể nói tiên tri": 1
-      },
-      "пророчествовали": {
-        "anh chị em có thể nói tiên tri": 1
       }
     },
     "expected": [
@@ -87440,9 +85822,6 @@
       },
       "пророчествуют": {
         "nói tiên tri": 1
-      },
-      "пророческие": {
-        "của các tiên tri": 1
       }
     },
     "expected": [
@@ -88037,73 +86416,6 @@
     "source": "vi_glt_1co_book 13:4, tW puffed, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-6-14-raise-jzp4",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "raise",
-    "verse": "Thiên Chúa đã khiến Chúa sống lại, cũng sẽ khiến chúng ta sống lại bởi năng quyền của Ngài.",
-    "glPhrase": "воскресит",
-    "history": {
-      "воскресил": {
-        "đã khiến sống lại": 1
-      }
-    },
-    "expected": [
-      "sẽ khiến:2 sống:2 lại:2"
-    ],
-    "selections": [
-      {
-        "text": "sẽ",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "khiến",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "sống",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "lại",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 6,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "raise",
-      "checkId": "jzp4",
-      "quote": "ἐξεγερεῖ",
-      "quoteString": "ἐξεγερεῖ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐξεγερεῖ",
-        "occurrence": 1,
-        "lemma": "ἐξεγείρω",
-        "strong": "G18250",
-        "morph": "Gr,V,IFA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "raise"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 6:14, tW raise, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-10-7-raise-xt44",
     "targetLang": "vi",
     "glLang": "ru",
@@ -88592,8 +86904,7 @@
     "occurrence": 2,
     "history": {
       "воскресил": {
-        "đã khiến sống lại": 1,
-        "ngài đã khiến sống lại": 1
+        "đã khiến sống lại": 1
       },
       "воскресит": {
         "sẽ khiến sống lại": 1
@@ -88681,8 +86992,7 @@
     "glPhrase": "воскресают",
     "history": {
       "воскресил": {
-        "đã khiến sống lại": 1,
-        "ngài đã khiến sống lại": 1
+        "đã khiến sống lại": 1
       },
       "воскресит": {
         "sẽ khiến sống lại": 1
@@ -88699,9 +87009,6 @@
       "был воскрешён": {
         "đã được khiến sống lại": 1,
         "được khiến sống lại": 1
-      },
-      "воскрешал": {
-        "ngài đã khiến sống lại": 1
       }
     },
     "expected": [
@@ -88891,7 +87198,7 @@
         "ngài đã khiến sống lại": 1
       },
       "воскресают": {
-        "được làm cho sống lại": 2
+        "được làm cho sống lại": 1
       }
     },
     "expected": [
@@ -89657,8 +87964,7 @@
         "được khiến sống lại": 2
       },
       "восстаёт": {
-        "thân thể được sống lại": 1,
-        "được sống lại": 1
+        "thân thể được sống lại": 1
       }
     },
     "expected": [
@@ -90204,9 +88510,6 @@
       "получит": {
         "sẽ nhận được": 1,
         "người đó sẽ nhận được": 1
-      },
-      "получил": {
-        "mình đã nhận lấy": 1
       }
     },
     "expected": [
@@ -90286,10 +88589,6 @@
       "получит": {
         "sẽ nhận được": 1,
         "người đó sẽ nhận được": 1
-      },
-      "получил": {
-        "mình đã nhận lấy": 1,
-        "anh chị em đã nhận": 1
       }
     },
     "expected": [
@@ -90843,159 +89142,6 @@
     "source": "vi_glt_1co_book 15:3, tW receive, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-4-8-reign-webz-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "reign",
-    "verse": "Anh chị em thì đã được thỏa mãn rồi! Anh chị em đã trở nên giàu có rồi! Anh chị em đã bắt đầu cai trị mà không cần chúng tôi, và tôi ước anh chị em thật sự cai trị, để chúng tôi cũng có thể cai trị chung với anh chị em.",
-    "glPhrase": "вы царствовали",
-    "occurrence": 2,
-    "history": {
-      "царствовали": {
-        "anh chị em đã bắt đầu cai trị": 1
-      }
-    },
-    "expected": [
-      "Anh chị:4 em:4 cai:2 trị:2"
-    ],
-    "selections": [
-      {
-        "text": "Anh",
-        "occurrence": 1,
-        "occurrences": 3
-      },
-      {
-        "text": "chị",
-        "occurrence": 4,
-        "occurrences": 5
-      },
-      {
-        "text": "em",
-        "occurrence": 4,
-        "occurrences": 5
-      },
-      {
-        "text": "cai",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "trị",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 4,
-        "verse": 8
-      },
-      "tool": "translationWords",
-      "groupId": "reign",
-      "checkId": "webz",
-      "quote": "ἐβασιλεύσατε",
-      "quoteString": "ἐβασιλεύσατε",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἐβασιλεύσατε",
-        "occurrence": 2,
-        "lemma": "βασιλεύω",
-        "strong": "G09360",
-        "morph": "Gr,V,IAA2,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "reign"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 4:8, tW reign, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-4-8-reign-f6a5",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "reign",
-    "verse": "Anh chị em thì đã được thỏa mãn rồi! Anh chị em đã trở nên giàu có rồi! Anh chị em đã bắt đầu cai trị mà không cần chúng tôi, và tôi ước anh chị em thật sự cai trị, để chúng tôi cũng có thể cai trị chung với anh chị em.",
-    "glPhrase": "царствовать",
-    "history": {
-      "царствовали": {
-        "anh chị em đã bắt đầu cai trị": 1
-      },
-      "вы царствовали": {
-        "anh chị em cai trị": 1
-      }
-    },
-    "expected": [
-      "có:2 thể cai:3 trị:3 chung với"
-    ],
-    "selections": [
-      {
-        "text": "có",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "thể",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "cai",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "trị",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "chung",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "với",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 4,
-        "verse": 8
-      },
-      "tool": "translationWords",
-      "groupId": "reign",
-      "checkId": "f6a5",
-      "quote": "συνβασιλεύσωμεν",
-      "quoteString": "συνβασιλεύσωμεν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "συνβασιλεύσωμεν",
-        "occurrence": 1,
-        "lemma": "συνβασιλεύω",
-        "strong": "G48210",
-        "morph": "Gr,V,SAA1,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "reign"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 4:8, tW reign, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-15-25-reign-f9ef",
     "targetLang": "vi",
     "glLang": "ru",
@@ -91469,9 +89615,6 @@
       },
       "открыл": {
         "đã mạc khải": 1
-      },
-      "явлено": {
-        "rõ ràng": 1
       }
     },
     "expected": [
@@ -92610,9 +90753,6 @@
     "history": {
       "убегайте": {
         "hãy lánh xa": 1
-      },
-      "бегущие": {
-        "chạy": 1
       }
     },
     "expected": [
@@ -92665,12 +90805,6 @@
     "history": {
       "убегайте": {
         "hãy lánh xa": 1
-      },
-      "бегущие": {
-        "chạy": 1
-      },
-      "бегут": {
-        "chạy": 1
       }
     },
     "expected": [
@@ -92984,9 +91118,6 @@
       },
       "жертвы": {
         "sinh tế": 1
-      },
-      "когда приносят жертвы": {
-        "cúng tế": 1
       }
     },
     "expected": [
@@ -93524,9 +91655,6 @@
       },
       "были освящены": {
         "đã được thánh hóa": 1
-      },
-      "освящается": {
-        "được thánh hóa": 1
       }
     },
     "expected": [
@@ -93880,9 +92008,6 @@
       },
       "был спасён": {
         "có thể được cứu": 1
-      },
-      "спасёшь": {
-        "chị em sẽ cứu được": 1
       }
     },
     "expected": [
@@ -94268,9 +92393,6 @@
     "history": {
       "ищут": {
         "thì tìm kiếm": 1
-      },
-      "ищи": {
-        "tìm": 1
       }
     },
     "expected": [
@@ -94937,9 +93059,6 @@
     "history": {
       "рабом": {
         "trong thân phận nô lệ": 1
-      },
-      "раб": {
-        "là nô lệ": 1
       }
     },
     "expected": [
@@ -95197,89 +93316,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_1co_book 12:13, tW servant, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-1-27-shame-naya-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "shame",
-    "verse": "Tuy nhiên, Thiên Chúa đã chọn những điều rồ dại của thế gian để Ngài có thể làm cho các kẻ khôn ngoan hổ thẹn, Thiên Chúa đã chọn những điều yếu đuối của thế gian để Ngài có thể làm cho các kẻ mạnh sức xấu hổ,",
-    "glPhrase": "обратить в стыд",
-    "occurrence": 2,
-    "history": {
-      "обратить в стыд": {
-        "ngài có thể làm cho hổ thẹn": 1
-      }
-    },
-    "expected": [
-      "Ngài:2 có:2 thể:2 làm:2 cho:2 xấu hổ:2"
-    ],
-    "selections": [
-      {
-        "text": "Ngài",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "có",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "thể",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "làm",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "cho",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "xấu",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "hổ",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 1,
-        "verse": 27
-      },
-      "tool": "translationWords",
-      "groupId": "shame",
-      "checkId": "naya",
-      "quote": "καταισχύνῃ",
-      "quoteString": "καταισχύνῃ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "καταισχύνῃ",
-        "occurrence": 2,
-        "lemma": "καταισχύνω",
-        "strong": "G26170",
-        "morph": "Gr,V,SPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "shame"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 1:27, tW shame, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-vi-1co-4-14-shame-m5me",
@@ -95720,68 +93756,6 @@
     "source": "vi_glt_1co_book 15:34, tW shame, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-6-18-sin-wdb8",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "sin",
-    "verse": "Hãy lánh xa sự gian dâm! Mọi tội mà người ta phạm có chăng là ở bên ngoài thân thể, nhưng kẻ làm sự gian dâm thì phạm tội với chính thân thể mình.",
-    "glPhrase": "грешит",
-    "history": {
-      "грех": {
-        "tội": 1
-      }
-    },
-    "expected": [
-      "thì phạm:2 tội:2"
-    ],
-    "selections": [
-      {
-        "text": "thì",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "phạm",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "tội",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 6,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "sin",
-      "checkId": "wdb8",
-      "quote": "ἁμαρτάνει",
-      "quoteString": "ἁμαρτάνει",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἁμαρτάνει",
-        "occurrence": 1,
-        "lemma": "ἁμαρτάνω",
-        "strong": "G02640",
-        "morph": "Gr,V,IPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "sin"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 6:18, tW sin, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-7-28-sin-kkz3",
     "targetLang": "vi",
     "glLang": "ru",
@@ -95865,9 +93839,6 @@
       },
       "грешит": {
         "thì phạm tội": 1
-      },
-      "согрешишь": {
-        "anh em phạm tội": 1
       }
     },
     "expected": [
@@ -96093,9 +94064,6 @@
       "согрешит": {
         "cô ấy phạm tội": 1,
         "người ấy phạm tội": 1
-      },
-      "согрешая": {
-        "khi phạm tội": 1
       }
     },
     "expected": [
@@ -96492,8 +94460,7 @@
     "glPhrase": "греха",
     "history": {
       "грех": {
-        "tội": 1,
-        "là tội lỗi": 1
+        "tội": 1
       },
       "грешит": {
         "thì phạm tội": 1
@@ -96968,9 +94935,6 @@
       },
       "сеешь": {
         "anh đem gieo": 1
-      },
-      "ты сеешь": {
-        "anh đem gieo": 1
       }
     },
     "expected": [
@@ -97191,8 +95155,7 @@
         "anh đem gieo": 2
       },
       "сеется": {
-        "thân thể được gieo xuống": 1,
-        "được gieo xuống": 1
+        "thân thể được gieo xuống": 1
       }
     },
     "expected": [
@@ -97453,9 +95416,6 @@
       "духа": {
         "tâm thần thánh linh": 1,
         "linh thánh": 1
-      },
-      "духовное": {
-        "linh những điều thuộc": 1
       }
     },
     "expected": [
@@ -98499,7 +96459,7 @@
       },
       "духовное": {
         "linh những điều thuộc": 1,
-        "thuộc linh": 2
+        "thuộc linh": 1
       },
       "с духовным": {
         "linh bởi các lời thuộc": 1
@@ -99328,8 +97288,7 @@
         "trong tâm thần": 2,
         "tâm thần": 1,
         "thể thuộc linh": 1,
-        "trong tâm linh": 1,
-        "bằng tâm linh": 1
+        "trong tâm linh": 1
       },
       "дух": {
         "tâm linh": 2
@@ -99731,8 +97690,7 @@
       },
       "духовное": {
         "linh những điều thuộc": 1,
-        "thuộc linh": 2,
-        "thiêng liêng": 1
+        "thuộc linh": 2
       },
       "с духовным": {
         "linh bởi các lời thuộc": 1
@@ -100068,7 +98026,7 @@
       "духовное": {
         "linh những điều thuộc": 1,
         "thuộc linh": 2,
-        "thiêng liêng": 2,
+        "thiêng liêng": 1,
         "thân thể thiêng liêng": 1
       },
       "с духовным": {
@@ -100468,9 +98426,6 @@
     "history": {
       "преткновением": {
         "cớ vấp phạm": 1
-      },
-      "соблазняет": {
-        "cho làm phạm tội": 1
       }
     },
     "expected": [
@@ -100600,9 +98555,6 @@
     "history": {
       "покоряются": {
         "chịu phục": 1
-      },
-      "подчинил": {
-        "ngài đã đặt": 1
       }
     },
     "expected": [
@@ -100665,12 +98617,6 @@
     "history": {
       "покоряются": {
         "chịu phục": 1
-      },
-      "подчинил": {
-        "ngài đã đặt": 1
-      },
-      "подчинено": {
-        "ngài đã đặt": 1
       }
     },
     "expected": [
@@ -100823,9 +98769,6 @@
       },
       "подчинившего": {
         "khiến thuận phục": 1
-      },
-      "будет подчинено": {
-        "đã bị bắt phải phục": 1
       }
     },
     "expected": [
@@ -100897,12 +98840,6 @@
       },
       "подчинившего": {
         "khiến thuận phục": 1
-      },
-      "будет подчинено": {
-        "đã bị bắt phải phục": 1
-      },
-      "подчинится": {
-        "sẽ chịu phục": 1
       }
     },
     "expected": [
@@ -101097,9 +99034,6 @@
     "history": {
       "потерпит урон": {
         "người đó sẽ chịu thiệt hại": 1
-      },
-      "страдает": {
-        "bị đau": 1
       }
     },
     "expected": [
@@ -101145,69 +99079,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_1co_book 12:26, tW suffer, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-vi-1co-2-13-teach-gwjh-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "teach",
-    "verse": "cũng là những điều mà chúng tôi giảng, chẳng phải bằng sự dạy bảo bởi các lời lẽ khôn ngoan của con người, nhưng là bằng sự dạy bảo của Thánh Linh, khi giãi bày những điều thuộc linh bởi các lời thuộc linh.",
-    "glPhrase": "изученными",
-    "occurrence": 2,
-    "history": {
-      "изученными": {
-        "sự dạy bảo": 1
-      }
-    },
-    "expected": [
-      "sự:2 dạy:2 bảo:2"
-    ],
-    "selections": [
-      {
-        "text": "sự",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "dạy",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "bảo",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 2,
-        "verse": 13
-      },
-      "tool": "translationWords",
-      "groupId": "teach",
-      "checkId": "gwjh",
-      "quote": "διδακτοῖς",
-      "quoteString": "διδακτοῖς",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "διδακτοῖς",
-        "occurrence": 2,
-        "lemma": "διδακτός",
-        "strong": "G13180",
-        "morph": "Gr,NS,,,,DMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "teach"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 2:13, tW teach, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-vi-1co-4-17-teach-bzcf",
@@ -101607,9 +99478,6 @@
     "history": {
       "храмом": {
         "đền thờ": 1
-      },
-      "храм": {
-        "đền thờ": 1
       }
     },
     "expected": [
@@ -101871,9 +99739,6 @@
       },
       "идольском храме": {
         "đền thờ thần tượng": 1
-      },
-      "святилища": {
-        "trong đền thờ": 1
       }
     },
     "expected": [
@@ -101993,9 +99858,6 @@
     "history": {
       "искушал": {
         "có thể cám dỗ": 1
-      },
-      "искушение": {
-        "sự cám dỗ": 1
       }
     },
     "expected": [
@@ -102058,12 +99920,6 @@
     "history": {
       "искушал": {
         "có thể cám dỗ": 1
-      },
-      "искушение": {
-        "sự cám dỗ": 1
-      },
-      "быть искушёнными": {
-        "bị cám dỗ": 1
       }
     },
     "expected": [
@@ -102183,9 +100039,6 @@
     "history": {
       "испытает": {
         "sẽ kiểm nghiệm": 1
-      },
-      "будем искушать": {
-        "nên thử": 1
       }
     },
     "expected": [
@@ -102704,69 +100557,6 @@
     "source": "vi_glt_1co_book 16:12, tW time, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-12-10-tongue-bmg9-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "tongue",
-    "verse": "rồi cho người này, những công việc quyền năng; cho người kia, lời nói tiên tri; cho người nọ, khả năng phân biệt các thần; cho người khác, các kiểu thứ tiếng khác nhau; mà cho người khác nữa, sự thông giải các thứ tiếng.",
-    "glPhrase": "языков",
-    "occurrence": 2,
-    "history": {
-      "языки": {
-        "thứ tiếng": 1
-      }
-    },
-    "expected": [
-      "các:3 thứ:2 tiếng:2"
-    ],
-    "selections": [
-      {
-        "text": "các",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "thứ",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "tiếng",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 12,
-        "verse": 10
-      },
-      "tool": "translationWords",
-      "groupId": "tongue",
-      "checkId": "bmg9",
-      "quote": "γλωσσῶν",
-      "quoteString": "γλωσσῶν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "γλωσσῶν",
-        "occurrence": 2,
-        "lemma": "γλῶσσα",
-        "strong": "G11000",
-        "morph": "Gr,N,,,,,GFP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "tongue"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 12:10, tW tongue, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-12-28-tongue-nhq5",
     "targetLang": "vi",
     "glLang": "ru",
@@ -103265,7 +101055,7 @@
         "các thứ tiếng": 2
       },
       "на языках": {
-        "tiếng lạ": 2
+        "tiếng lạ": 1
       },
       "языками": {
         "các thứ tiếng": 1
@@ -104256,9 +102046,6 @@
     "history": {
       "разум": {
         "sự thông sáng": 1
-      },
-      "познал": {
-        "hiểu được": 1
       }
     },
     "expected": [
@@ -105505,9 +103292,6 @@
     "history": {
       "мудрости": {
         "khôn ngoan": 1
-      },
-      "мудрость": {
-        "sự khôn ngoan": 1
       }
     },
     "expected": [
@@ -105654,9 +103438,6 @@
       },
       "мудрых": {
         "của những kẻ khôn ngoan": 1
-      },
-      "мудрый": {
-        "người khôn ngoan": 1
       }
     },
     "expected": [
@@ -105789,8 +103570,7 @@
     "glPhrase": "мудрость",
     "history": {
       "мудрости": {
-        "khôn ngoan": 1,
-        "sự khôn ngoan": 1
+        "khôn ngoan": 1
       },
       "мудрость": {
         "sự khôn ngoan": 2
@@ -106669,7 +104449,7 @@
         "của tâm trí khôn khéo": 1
       },
       "мудрость": {
-        "sự khôn ngoan": 5
+        "sự khôn ngoan": 4
       },
       "мудрых": {
         "của những kẻ khôn ngoan": 1,
@@ -107093,9 +104873,6 @@
       },
       "мудростью": {
         "sự khôn ngoan": 1
-      },
-      "мудрым": {
-        "khôn ngoan": 1
       }
     },
     "expected": [
@@ -107246,7 +105023,7 @@
         "của tâm trí khôn khéo": 1
       },
       "мудрость": {
-        "sự khôn ngoan": 8
+        "sự khôn ngoan": 7
       },
       "мудрых": {
         "của những kẻ khôn ngoan": 1,
@@ -107821,64 +105598,6 @@
     "source": "vi_glt_1co_book 15:4, tW wordofgod, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-3-13-works-j44g-2",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "works",
-    "verse": "thì công việc của mỗi người sẽ trở nên rõ ràng, vì ngày ấy sẽ tỏ ra; bởi nó được phơi bày trong lửa, và chính lửa sẽ kiểm nghiệm công việc của mỗi người có tính chất gì.",
-    "glPhrase": "дело",
-    "occurrence": 2,
-    "history": {
-      "дело": {
-        "công việc": 1
-      }
-    },
-    "expected": [
-      "công:2 việc:2"
-    ],
-    "selections": [
-      {
-        "text": "công",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "việc",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 3,
-        "verse": 13
-      },
-      "tool": "translationWords",
-      "groupId": "works",
-      "checkId": "j44g",
-      "quote": "ἔργον",
-      "quoteString": "ἔργον",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἔργον",
-        "occurrence": 2,
-        "lemma": "ἔργον",
-        "strong": "G20410",
-        "morph": "Gr,N,,,,,ANS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "works"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 3:13, tW works, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-3-14-works-k8av",
     "targetLang": "vi",
     "glLang": "ru",
@@ -108360,7 +106079,7 @@
     "occurrence": 2,
     "history": {
       "мира": {
-        "của thế gian": 2
+        "của thế gian": 1
       },
       "мир": {
         "thế gian": 1
@@ -108891,7 +106610,7 @@
     "occurrence": 2,
     "history": {
       "мира": {
-        "của thế gian": 7,
+        "của thế gian": 6,
         "trong thế gian": 1
       },
       "мир": {
@@ -109027,7 +106746,7 @@
         "thế gian": 1
       },
       "мир": {
-        "thế gian": 2,
+        "thế gian": 1,
         "thế giới": 1
       },
       "для мира": {
@@ -109174,9 +106893,6 @@
       },
       "для мира": {
         "cho thế gian": 1
-      },
-      "миром": {
-        "của cải thế gian": 1
       }
     },
     "expected": [
@@ -110444,63 +108160,6 @@
     "source": "vi_glt_1co_book 13:5, tW wrong, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-vi-1co-5-6-yeast-snfa",
-    "targetLang": "vi",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "yeast",
-    "verse": "Sự khoe khoang của anh chị em chẳng tốt lành gì. Anh chị em không biết rằng một ít men làm dậy cả tảng bột sao?",
-    "glPhrase": "заквашивает",
-    "history": {
-      "закваска": {
-        "men": 1
-      }
-    },
-    "expected": [
-      "làm dậy"
-    ],
-    "selections": [
-      {
-        "text": "làm",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "dậy",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 5,
-        "verse": 6
-      },
-      "tool": "translationWords",
-      "groupId": "yeast",
-      "checkId": "snfa",
-      "quote": "ζυμοῖ",
-      "quoteString": "ζυμοῖ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ζυμοῖ",
-        "occurrence": 1,
-        "lemma": "ζυμόω",
-        "strong": "G22200",
-        "morph": "Gr,V,IPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "yeast"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_1co_book 5:6, tW yeast, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-vi-1co-5-7-yeast-maz2",
     "targetLang": "vi",
     "glLang": "ru",
@@ -110569,9 +108228,6 @@
       },
       "заквашивает": {
         "làm dậy": 1
-      },
-      "закваску": {
-        "men": 1
       }
     },
     "expected": [
@@ -110705,9 +108361,6 @@
       },
       "бесквасным хлебом": {
         "bánh không men": 1
-      },
-      "закваской": {
-        "men": 1
       }
     },
     "expected": [
@@ -110769,9 +108422,6 @@
       },
       "бесквасным хлебом": {
         "bánh không men": 1
-      },
-      "закваской": {
-        "men": 2
       }
     },
     "expected": [

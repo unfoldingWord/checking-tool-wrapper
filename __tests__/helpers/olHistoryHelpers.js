@@ -167,7 +167,9 @@ function increment(tally, key, rendering) {
 
 /**
  * Builds, for every case of one case file, histories from the cases before it in the same group
- * (in file order, which is the order of the group's checks):
+ * (in file order, which is the order of the group's checks), other than cases in the same verse (same
+ * book, chapter and verse)
+ * (since 2026-12-01, as the case files' `history`: their answers would give the case's words away):
  *  - `lemma`: `{ lemmaKey: { rendering: count } }`
  *  - `form`: `{ formKey: { rendering: count } }`
  *  - `gl`: `{ glPhrase: { rendering: count } }` from the same earlier cases, for comparing like with
@@ -179,6 +181,7 @@ function increment(tally, key, rendering) {
  *   keys: object|null}>} - by case id; `keys` is the case's own OL keys (`getOlKeys`)
  */
 export function buildOlHistories(entries) {
+  // the earlier cases of each group: { verse, keys, rendering, glKey }
   const byGroup = new Map();
   const result = new Map();
 
@@ -188,30 +191,31 @@ export function buildOlHistories(entries) {
     }
 
     const groupId = entry.groupId || entry.contextId.groupId;
+    const {
+      bookId, chapter, verse: verseId,
+    } = entry.contextId.reference || {};
+    const verse = `${bookId} ${chapter}:${verseId}`;
+    const keys = getOlKeys(entry.olWords, entry.contextId.reference?.bookId);
+    const tallies = {
+      lemma: {}, form: {}, gl: {}, glForm: {},
+    };
+
+    for (const earlier of byGroup.get(groupId) || []) {
+      if (earlier.verse !== verse) {
+        increment(tallies.lemma, earlier.keys?.lemma, earlier.rendering);
+        increment(tallies.form, earlier.keys?.form, earlier.rendering);
+        increment(tallies.gl, earlier.glKey, earlier.rendering);
+        increment(tallies.glForm, earlier.keys && getGlFormKey(earlier.glKey, earlier.keys), earlier.rendering);
+      }
+    }
+    result.set(entry.id, { ...tallies, keys });
 
     if (!byGroup.has(groupId)) {
-      byGroup.set(groupId, {
-        lemma: {}, form: {}, gl: {}, glForm: {},
-      });
+      byGroup.set(groupId, []);
     }
-
-    const tallies = byGroup.get(groupId);
-    const keys = getOlKeys(entry.olWords, entry.contextId.reference?.bookId);
-
-    result.set(entry.id, {
-      lemma: cloneTally(tallies.lemma),
-      form: cloneTally(tallies.form),
-      gl: cloneTally(tallies.gl),
-      glForm: cloneTally(tallies.glForm),
-      keys,
+    byGroup.get(groupId).push({
+      verse, keys, rendering: getCaseRendering(entry), glKey: getSelectionHistoryKey(entry.glPhrase || '', entry.glLang),
     });
-
-    const rendering = getCaseRendering(entry);
-    increment(tallies.lemma, keys?.lemma, rendering);
-    increment(tallies.form, keys?.form, rendering);
-    const glKey = getSelectionHistoryKey(entry.glPhrase || '', entry.glLang);
-    increment(tallies.gl, glKey, rendering);
-    increment(tallies.glForm, keys && getGlFormKey(glKey, keys), rendering);
   }
   return result;
 }

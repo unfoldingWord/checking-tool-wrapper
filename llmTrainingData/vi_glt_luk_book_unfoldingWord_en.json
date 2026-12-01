@@ -140,7 +140,7 @@
         "với áp ra ham": 1
       },
       "abraham": {
-        "áp ra ham": 2
+        "áp ra ham": 1
       }
     },
     "expected": [
@@ -2086,9 +2086,6 @@
       },
       "an opportune time": {
         "dịp khác": 1
-      },
-      "a time": {
-        "nhất thời": 1
       }
     },
     "expected": [
@@ -2837,8 +2834,7 @@
         "thời điểm": 1,
         "đúng giờ": 1,
         "thời kỳ": 1,
-        "lúc": 1,
-        "đời": 1
+        "lúc": 1
       },
       "of time": {
         "lát": 1
@@ -5564,9 +5560,6 @@
       },
       "anointing them": {
         "xức cho": 1
-      },
-      "you did anoint": {
-        "ông xức": 1
       }
     },
     "expected": [
@@ -7033,7 +7026,7 @@
     "glPhrase": "authority",
     "history": {
       "authority": {
-        "thẩm quyền": 6,
+        "thẩm quyền": 5,
         "uy quyền": 1,
         "quyền": 3
       },
@@ -7895,9 +7888,6 @@
       "to be baptized": {
         "để chịu làm báp têm": 1,
         "để chịu báp têm": 1
-      },
-      "baptize": {
-        "làm báp têm": 1
       }
     },
     "expected": [
@@ -8047,9 +8037,6 @@
       },
       "will baptize": {
         "sẽ làm báp têm": 1
-      },
-      "were being baptized": {
-        "chịu báp têm": 1
       }
     },
     "expected": [
@@ -8211,9 +8198,6 @@
       },
       "was baptized": {
         "chịu báp têm": 1
-      },
-      "having been baptized": {
-        "lúc chịu báp têm": 1
       }
     },
     "expected": [
@@ -8464,8 +8448,7 @@
     "glPhrase": "to be baptized with",
     "history": {
       "a baptism": {
-        "phép báp têm": 1,
-        "một phép báp têm": 1
+        "phép báp têm": 1
       },
       "to be baptized": {
         "để chịu làm báp têm": 1,
@@ -12346,9 +12329,6 @@
       },
       "day s": {
         "một ngày": 1
-      },
-      "for days": {
-        "trong ngày": 1
       }
     },
     "expected": [
@@ -12779,7 +12759,7 @@
         "tuổi": 3,
         "những ngày": 6,
         "các ngày": 1,
-        "ngày": 4,
+        "ngày": 3,
         "mấy ngày lễ": 1
       },
       "day": {
@@ -14117,7 +14097,7 @@
         "tuổi": 3,
         "những ngày": 9,
         "các ngày": 1,
-        "ngày": 7,
+        "ngày": 6,
         "mấy ngày lễ": 1
       },
       "day": {
@@ -14761,7 +14741,7 @@
       "days": {
         "thời": 2,
         "tuổi": 3,
-        "những ngày": 10,
+        "những ngày": 9,
         "các ngày": 1,
         "ngày": 8,
         "mấy ngày lễ": 1
@@ -14957,7 +14937,7 @@
     "occurrence": 2,
     "history": {
       "days": {
-        "thời": 3,
+        "thời": 2,
         "tuổi": 3,
         "những ngày": 10,
         "các ngày": 1,
@@ -18883,9 +18863,6 @@
       },
       "an hour": {
         "giờ": 1
-      },
-      "the hour": {
-        "giờ": 1
       }
     },
     "expected": [
@@ -21005,8 +20982,7 @@
     "history": {
       "blessed are": {
         "được phước thay": 1,
-        "phước cho anh chị em": 1,
-        "phước cho": 1
+        "phước cho anh chị em": 1
       },
       "blessed is": {
         "được phước": 1,
@@ -22880,9 +22856,6 @@
       },
       "he bound up": {
         "anh băng bó": 1
-      },
-      "bound": {
-        "đã trói buộc": 1
       }
     },
     "expected": [
@@ -24548,9 +24521,6 @@
       },
       "caesar s": {
         "của sê sa": 1
-      },
-      "of caesar": {
-        "của sê sa": 1
       }
     },
     "expected": [
@@ -25441,9 +25411,6 @@
       },
       "is called": {
         "được đặt": 1,
-        "được gọi là": 1
-      },
-      "was called": {
         "được gọi là": 1
       }
     },
@@ -29713,9 +29680,6 @@
       },
       "reject": {
         "loại bỏ": 1
-      },
-      "me take out": {
-        "tôi lấy ra": 1
       }
     },
     "expected": [
@@ -29781,12 +29745,6 @@
       },
       "reject": {
         "loại bỏ": 1
-      },
-      "me take out": {
-        "tôi lấy ra": 1
-      },
-      "take out": {
-        "hãy lấy ra": 1
       }
     },
     "expected": [
@@ -30316,7 +30274,7 @@
         "ông ta trừ": 1
       },
       "cast out": {
-        "đuổi": 2
+        "đuổi": 1
       }
     },
     "expected": [
@@ -34561,7 +34519,7 @@
     "glPhrase": "of David",
     "history": {
       "of david": {
-        "đa vít": 3
+        "đa vít": 2
       },
       "david": {
         "đa vít": 1
@@ -35903,7 +35861,7 @@
         "các quỷ": 1
       },
       "evil spirits": {
-        "tà linh": 2
+        "tà linh": 1
       },
       "a demon": {
         "quỷ ám": 1
@@ -36153,9 +36111,6 @@
       },
       "a demon": {
         "quỷ ám": 1
-      },
-      "unclean spirit": {
-        "uế linh": 1
       }
     },
     "expected": [
@@ -36766,7 +36721,7 @@
         "linh của quỷ ô uế": 1
       },
       "demon": {
-        "quỷ": 2,
+        "quỷ": 1,
         "ma quỷ": 1
       },
       "unclean spirits": {
@@ -37228,8 +37183,7 @@
         "tà linh": 2
       },
       "a demon": {
-        "quỷ ám": 1,
-        "một con quỷ": 1
+        "quỷ ám": 1
       },
       "unclean spirit": {
         "uế linh": 2
@@ -37403,9 +37357,6 @@
       },
       "spirits": {
         "các linh": 1
-      },
-      "of demons": {
-        "quỷ": 1
       }
     },
     "expected": [
@@ -39440,7 +39391,7 @@
     "glPhrase": "of disciples",
     "history": {
       "disciples": {
-        "các môn đồ": 6,
+        "các môn đồ": 5,
         "môn đồ": 1
       },
       "of disciples": {
@@ -40232,8 +40183,7 @@
       },
       "of disciples": {
         "các môn đồ": 1,
-        "môn đồ": 1,
-        "trong các môn đồ": 1
+        "môn đồ": 1
       },
       "a disciple": {
         "môn đồ": 1
@@ -43852,7 +43802,7 @@
         "là ê li sa bét": 1
       },
       "elizabeth": {
-        "ê li sa bét": 6
+        "ê li sa bét": 5
       }
     },
     "expected": [
@@ -44353,9 +44303,6 @@
       "evil": {
         "kẻ tà ác": 1,
         "tà ác": 1
-      },
-      "evil man": {
-        "kẻ ác": 1
       }
     },
     "expected": [
@@ -44416,11 +44363,7 @@
       },
       "evil": {
         "kẻ tà ác": 1,
-        "tà ác": 1,
-        "điều ác": 1
-      },
-      "evil man": {
-        "kẻ ác": 1
+        "tà ác": 1
       }
     },
     "expected": [
@@ -45206,9 +45149,6 @@
       },
       "you will be exalted": {
         "ngươi sẽ được nhấc lên": 1
-      },
-      "exalting": {
-        "tôn lên": 1
       }
     },
     "expected": [
@@ -45416,7 +45356,7 @@
         "ngươi sẽ được nhấc lên": 1
       },
       "exalting": {
-        "tôn lên": 2
+        "tôn lên": 1
       },
       "will be exalted": {
         "sẽ được tôn lên": 1
@@ -46206,9 +46146,6 @@
     "glPhrase": "faithful",
     "history": {
       "faithful": {
-        "trung tín": 1
-      },
-      "who is faithful": {
         "trung tín": 1
       }
     },
@@ -48432,9 +48369,6 @@
       },
       "you should be afraid": {
         "bị khiếp sợ": 1
-      },
-      "to fear": {
-        "phải sợ": 1
       }
     },
     "expected": [
@@ -48494,8 +48428,7 @@
       "fear": {
         "sự sợ hãi": 1,
         "sự kinh hãi": 1,
-        "sự kinh khiếp": 1,
-        "hãy sợ": 1
+        "sự kinh khiếp": 1
       },
       "do be afraid": {
         "sợ": 3,
@@ -48526,9 +48459,6 @@
       },
       "you should be afraid": {
         "bị khiếp sợ": 1
-      },
-      "to fear": {
-        "phải sợ": 1
       }
     },
     "expected": [
@@ -50928,9 +50858,6 @@
       },
       "he forgave": {
         "chủ nợ đã tha": 2
-      },
-      "have been forgiven": {
-        "đã được tha thứ": 1
       }
     },
     "expected": [
@@ -51247,9 +51174,6 @@
       },
       "forgives": {
         "tha": 1
-      },
-      "forgive": {
-        "xin tha thứ": 1
       }
     },
     "expected": [
@@ -51418,9 +51342,6 @@
       "forgive": {
         "xin tha thứ": 1,
         "tha thứ": 1
-      },
-      "it will be forgiven": {
-        "sẽ được tha": 1
       }
     },
     "expected": [
@@ -52090,7 +52011,7 @@
     "history": {
       "fruit": {
         "thai nhi": 1,
-        "trái": 2
+        "trái": 1
       },
       "fruits": {
         "quả": 1
@@ -54129,7 +54050,7 @@
         "trong vùng ga li lê": 1
       },
       "galileans": {
-        "những người ga li lê": 2
+        "những người ga li lê": 1
       }
     },
     "expected": [
@@ -54810,9 +54731,6 @@
     "history": {
       "generations": {
         "thế hệ": 1
-      },
-      "generation": {
-        "thế hệ này": 1
       }
     },
     "expected": [
@@ -55080,8 +54998,7 @@
       "generation": {
         "thế hệ này": 1,
         "thế hệ khác": 1,
-        "cái thế hệ": 1,
-        "thế hệ": 1
+        "cái thế hệ": 1
       },
       "of generation": {
         "thế thuộc hệ": 1
@@ -55872,9 +55789,6 @@
     "history": {
       "to the gentiles": {
         "đến với các dân ngoại quốc": 1,
-        "các dân ngoại quốc": 1
-      },
-      "the nations": {
         "các dân ngoại quốc": 1
       }
     },
@@ -59554,7 +59468,7 @@
     "glPhrase": "God",
     "history": {
       "god": {
-        "thiên chúa": 17,
+        "thiên chúa": 16,
         "là thiên chúa": 3,
         "cho thiên chúa": 1
       },
@@ -61057,7 +60971,7 @@
     "glPhrase": "God",
     "history": {
       "god": {
-        "thiên chúa": 28,
+        "thiên chúa": 27,
         "là thiên chúa": 4,
         "cho thiên chúa": 1
       },
@@ -61861,7 +61775,7 @@
       "god": {
         "thiên chúa": 35,
         "là thiên chúa": 4,
-        "cho thiên chúa": 2,
+        "cho thiên chúa": 1,
         "lạy thiên chúa": 2
       },
       "of god": {
@@ -62163,7 +62077,7 @@
         "lạy thiên chúa": 2
       },
       "of god": {
-        "của thiên chúa": 11,
+        "của thiên chúa": 10,
         "con thiên chúa": 1,
         "thiên chúa": 2,
         "thiên của chúa": 3
@@ -62307,7 +62221,7 @@
     "occurrence": 2,
     "history": {
       "god": {
-        "thiên chúa": 37,
+        "thiên chúa": 36,
         "là thiên chúa": 4,
         "cho thiên chúa": 2,
         "lạy thiên chúa": 2
@@ -62380,7 +62294,7 @@
     "occurrence": 3,
     "history": {
       "god": {
-        "thiên chúa": 37,
+        "thiên chúa": 36,
         "là thiên chúa": 4,
         "cho thiên chúa": 2,
         "lạy thiên chúa": 2
@@ -62396,9 +62310,6 @@
         "thiên chúa": 2,
         "với thiên chúa": 1,
         "cho thiên chúa": 2
-      },
-      "the god": {
-        "thiên chúa": 1
       }
     },
     "expected": [
@@ -63250,8 +63161,7 @@
         "cha": 1
       },
       "father": {
-        "cha": 1,
-        "lạy cha": 1
+        "cha": 1
       },
       "of the father": {
         "của cha": 1
@@ -63379,7 +63289,7 @@
         "cha": 1
       },
       "father": {
-        "cha": 2,
+        "cha": 1,
         "lạy cha": 2
       },
       "of the father": {
@@ -63441,7 +63351,7 @@
         "cha": 1
       },
       "father": {
-        "cha": 3,
+        "cha": 1,
         "lạy cha": 2
       },
       "of the father": {
@@ -64285,9 +64195,6 @@
       },
       "well": {
         "tốt": 1
-      },
-      "you do good": {
-        "anh chị em đối xử tốt": 1
       }
     },
     "expected": [
@@ -64588,7 +64495,7 @@
         "vật tốt": 1
       },
       "good": {
-        "tốt": 2,
+        "tốt": 1,
         "cách tốt lành": 1,
         "hậu hỉ": 1
       },
@@ -64734,8 +64641,7 @@
       "good": {
         "tốt": 3,
         "cách tốt lành": 1,
-        "hậu hỉ": 1,
-        "thiện": 1
+        "hậu hỉ": 1
       },
       "to do good": {
         "làm lành": 1
@@ -64812,9 +64718,7 @@
       "good": {
         "tốt": 3,
         "cách tốt lành": 1,
-        "hậu hỉ": 1,
-        "thiện": 1,
-        "thiện lành": 1
+        "hậu hỉ": 1
       },
       "to do good": {
         "làm lành": 1
@@ -65126,7 +65030,7 @@
         "vật tốt": 1
       },
       "good": {
-        "tốt": 5,
+        "tốt": 4,
         "cách tốt lành": 1,
         "hậu hỉ": 1,
         "thiện": 1,
@@ -65973,7 +65877,7 @@
         "thiện lành": 1,
         "điều thiện": 1,
         "thiện ý": 1,
-        "nhân lành": 2
+        "nhân lành": 1
       },
       "to do good": {
         "làm lành": 1
@@ -66187,9 +66091,6 @@
       "is good": {
         "giá trị": 1,
         "là nhân lành": 1
-      },
-      "well done": {
-        "được lắm": 1
       }
     },
     "expected": [
@@ -66800,9 +66701,6 @@
     "history": {
       "harvest": {
         "mùa gặt": 1
-      },
-      "of the harvest": {
-        "của mùa gặt": 1
       }
     },
     "expected": [
@@ -68541,7 +68439,7 @@
         "các tầng trời": 1
       },
       "sky": {
-        "trời": 2
+        "trời": 1
       },
       "of the sky": {
         "trời": 3,
@@ -69429,7 +69327,7 @@
     "occurrence": 2,
     "history": {
       "herod": {
-        "hê rốt": 2
+        "hê rốt": 1
       }
     },
     "expected": [
@@ -69796,9 +69694,6 @@
         "hê rốt": 6
       },
       "herod s": {
-        "của hê rốt": 1
-      },
-      "of herod": {
         "của hê rốt": 1
       }
     },
@@ -72411,9 +72306,6 @@
       },
       "spirit": {
         "thánh linh": 1
-      },
-      "of the holy spirit": {
-        "chúa thánh linh": 1
       }
     },
     "expected": [
@@ -73899,9 +73791,6 @@
       },
       "house": {
         "nhà": 8
-      },
-      "a house": {
-        "nhà": 1
       }
     },
     "expected": [
@@ -74027,7 +73916,7 @@
         "nhà": 9
       },
       "a house": {
-        "nhà": 2
+        "nhà": 1
       }
     },
     "expected": [
@@ -74905,7 +74794,7 @@
         "gia tộc": 1
       },
       "house": {
-        "nhà": 18,
+        "nhà": 17,
         "ngôi nhà": 1
       },
       "a house": {
@@ -75048,7 +74937,7 @@
       },
       "house": {
         "nhà": 18,
-        "ngôi nhà": 2
+        "ngôi nhà": 1
       },
       "a house": {
         "nhà": 3
@@ -75123,8 +75012,7 @@
       },
       "house": {
         "nhà": 18,
-        "ngôi nhà": 2,
-        "nhà này": 1
+        "ngôi nhà": 1
       },
       "a house": {
         "nhà": 3
@@ -75270,7 +75158,7 @@
         "gia tộc": 1
       },
       "house": {
-        "nhà": 19,
+        "nhà": 18,
         "ngôi nhà": 2,
         "nhà này": 1,
         "nhà khác": 1
@@ -76607,7 +76495,7 @@
         "gia tộc": 1
       },
       "house": {
-        "nhà": 32,
+        "nhà": 31,
         "ngôi nhà": 2,
         "nhà này": 1,
         "nhà khác": 1
@@ -77141,7 +77029,7 @@
     "glPhrase": "humbling",
     "history": {
       "will be humbled": {
-        "sẽ bị hạ xuống": 2
+        "sẽ bị hạ xuống": 1
       },
       "humbling": {
         "hạ xuống": 1
@@ -80408,8 +80296,7 @@
     "history": {
       "jerusalem": {
         "giê ru sa lem": 10,
-        "thành giê ru sa lem": 2,
-        "ôi giê ru sa lem": 1
+        "thành giê ru sa lem": 2
       },
       "of jerusalem": {
         "của giê ru sa lem": 1,
@@ -83367,7 +83254,7 @@
       "jesus": {
         "là giê xu": 1,
         "giê xu": 4,
-        "chúa giê xu": 22
+        "chúa giê xu": 21
       },
       "of jesus": {
         "chúa giê xu": 1
@@ -83579,7 +83466,7 @@
       "jesus": {
         "là giê xu": 1,
         "giê xu": 4,
-        "chúa giê xu": 24,
+        "chúa giê xu": 23,
         "ôi giê xu": 1
       },
       "of jesus": {
@@ -86126,7 +86013,7 @@
       "jesus": {
         "là giê xu": 1,
         "giê xu": 6,
-        "chúa giê xu": 54,
+        "chúa giê xu": 53,
         "ôi giê xu": 2
       },
       "of jesus": {
@@ -88406,9 +88293,6 @@
       },
       "of john": {
         "của giăng": 1
-      },
-      "to john": {
-        "cho ông": 1
       }
     },
     "expected": [
@@ -88696,7 +88580,7 @@
         "giăng": 7
       },
       "of john": {
-        "của giăng": 2
+        "của giăng": 1
       },
       "to john": {
         "cho ông": 1,
@@ -89537,7 +89421,7 @@
     "occurrence": 2,
     "history": {
       "of jonah": {
-        "của giô na": 2
+        "của giô na": 1
       },
       "jonah": {
         "giô na": 1
@@ -90433,9 +90317,6 @@
       },
       "rejoice": {
         "hãy hân hoan": 1
-      },
-      "do rejoice": {
-        "vui mừng": 1
       }
     },
     "expected": [
@@ -93170,9 +93051,6 @@
       },
       "a judge": {
         "quan tòa": 1
-      },
-      "judge": {
-        "quan tòa": 1
       }
     },
     "expected": [
@@ -94128,8 +94006,7 @@
     "glPhrase": "with king",
     "history": {
       "king": {
-        "vua": 1,
-        "vị vua": 1
+        "vua": 1
       },
       "kings": {
         "vua chúa": 1
@@ -94957,8 +94834,7 @@
       "kingdom": {
         "nước": 1,
         "vương quốc": 1,
-        "vương quyền": 1,
-        "nước này": 1
+        "vương quyền": 1
       },
       "a kingdom": {
         "vương quyền": 1
@@ -97486,7 +97362,7 @@
         "vương quyền": 1
       },
       "kingdom of god": {
-        "vương quốc của thiên chúa": 8,
+        "vương quốc của thiên chúa": 7,
         "vương quốc thiên chúa": 8,
         "về vương quốc của thiên chúa": 1,
         "về vương quốc thiên chúa": 1
@@ -99466,9 +99342,6 @@
     "history": {
       "kissing": {
         "hôn": 1
-      },
-      "a kiss": {
-        "cái hôn nào": 1
       }
     },
     "expected": [
@@ -102740,8 +102613,7 @@
       "know": {
         "biết": 1,
         "hãy biết": 1,
-        "đã biết": 1,
-        "phải hiểu": 1
+        "đã biết": 1
       },
       "having come to know": {
         "khi nhận ra được": 1
@@ -103427,9 +103299,6 @@
       },
       "having known": {
         "biết": 2
-      },
-      "you know how": {
-        "anh chị em biết": 1
       }
     },
     "expected": [
@@ -107350,9 +107219,6 @@
     "history": {
       "we worked": {
         "dù làm việc": 1
-      },
-      "laborers": {
-        "thợ gặt": 1
       }
     },
     "expected": [
@@ -110647,7 +110513,7 @@
       "of the lord": {
         "chúa": 2,
         "của thiên chúa": 1,
-        "của chúa": 3
+        "của chúa": 2
       },
       "lord": {
         "thiên chúa": 1,
@@ -110995,7 +110861,7 @@
       "of the lord": {
         "chúa": 3,
         "của thiên chúa": 1,
-        "của chúa": 4
+        "của chúa": 3
       },
       "lord": {
         "thiên chúa": 1,
@@ -112246,7 +112112,7 @@
       },
       "lord": {
         "thiên chúa": 1,
-        "chúa": 5,
+        "chúa": 4,
         "lạy chúa": 3
       },
       "the lord": {
@@ -112661,8 +112527,7 @@
         "của chúa": 1
       },
       "master": {
-        "thưa thầy": 1,
-        "thầy ơi": 1
+        "thưa thầy": 1
       }
     },
     "expected": [
@@ -114366,7 +114231,7 @@
       },
       "lord": {
         "thiên chúa": 1,
-        "chúa": 13,
+        "chúa": 12,
         "lạy chúa": 11,
         "là chúa": 1
       },
@@ -115169,7 +115034,7 @@
         "chủ": 6
       },
       "master of the house": {
-        "chủ nhà": 2
+        "chủ nhà": 1
       },
       "of master": {
         "chủ": 1
@@ -115441,9 +115306,6 @@
         "chủ nhà": 2
       },
       "of master": {
-        "chủ": 1
-      },
-      "to master": {
         "chủ": 1
       }
     },
@@ -115935,8 +115797,7 @@
         "người chủ nhà": 1
       },
       "of master": {
-        "chủ": 1,
-        "của ông chủ": 1
+        "chủ": 1
       },
       "to master": {
         "chủ": 1
@@ -116906,7 +116767,7 @@
       },
       "lord": {
         "thiên chúa": 1,
-        "chúa": 17,
+        "chúa": 16,
         "lạy chúa": 13,
         "là chúa": 1,
         "chủ ơi": 1,
@@ -118262,7 +118123,7 @@
       },
       "lord": {
         "thiên chúa": 1,
-        "chúa": 20,
+        "chúa": 19,
         "lạy chúa": 14,
         "là chúa": 1,
         "chủ ơi": 1,
@@ -119040,7 +118901,7 @@
       },
       "lord": {
         "thiên chúa": 1,
-        "chúa": 22,
+        "chúa": 21,
         "lạy chúa": 17,
         "là chúa": 1,
         "chủ ơi": 1,
@@ -119549,9 +119410,6 @@
     "history": {
       "love": {
         "hãy yêu": 1
-      },
-      "you love": {
-        "anh chị em yêu": 1
       }
     },
     "expected": [
@@ -119605,12 +119463,6 @@
     "history": {
       "love": {
         "hãy yêu": 1
-      },
-      "you love": {
-        "anh chị em yêu": 1
-      },
-      "loving": {
-        "yêu": 1
       }
     },
     "expected": [
@@ -119663,12 +119515,6 @@
     "history": {
       "love": {
         "hãy yêu": 1
-      },
-      "you love": {
-        "anh chị em yêu": 1
-      },
-      "loving": {
-        "yêu": 2
       }
     },
     "expected": [
@@ -120019,9 +119865,6 @@
       },
       "will love": {
         "sẽ yêu mến": 1
-      },
-      "she loved": {
-        "chị yêu mến": 1
       }
     },
     "expected": [
@@ -120697,9 +120540,6 @@
       },
       "a manager": {
         "một viên quản lý": 1
-      },
-      "of management": {
-        "về việc quản lý": 1
       }
     },
     "expected": [
@@ -120834,8 +120674,7 @@
     "history": {
       "manager": {
         "quản gia": 1,
-        "người quản gia": 1,
-        "viên quản lý": 1
+        "người quản gia": 1
       },
       "a manager": {
         "một viên quản lý": 1
@@ -121178,8 +121017,7 @@
     "occurrence": 2,
     "history": {
       "martha": {
-        "ma thê": 2,
-        "ma thê ơi": 1
+        "ma thê": 2
       }
     },
     "expected": [
@@ -122389,9 +122227,6 @@
         "lòng thương xót": 1
       },
       "the mercy": {
-        "lòng thương xót": 1
-      },
-      "merciful": {
         "lòng thương xót": 1
       }
     },
@@ -123688,7 +123523,7 @@
         "phục vụ": 1
       },
       "serving": {
-        "phục vụ": 2
+        "phục vụ": 1
       }
     },
     "expected": [
@@ -125120,8 +124955,7 @@
     "occurrence": 2,
     "history": {
       "nation": {
-        "dân tộc": 1,
-        "dân này": 1
+        "dân tộc": 1
       },
       "nations": {
         "dân tộc": 1
@@ -126495,9 +126329,6 @@
       },
       "with the perfumed oil": {
         "dầu thơm": 1
-      },
-      "with oil": {
-        "dầu": 1
       }
     },
     "expected": [
@@ -128681,8 +128512,7 @@
     "glPhrase": "peace",
     "history": {
       "of peace": {
-        "bình an": 1,
-        "của sự bình an": 1
+        "bình an": 1
       },
       "peace": {
         "bình an": 3,
@@ -130569,9 +130399,6 @@
       },
       "simon peter": {
         "si môn phi e rơ": 1
-      },
-      "with simon": {
-        "của si môn": 1
       }
     },
     "expected": [
@@ -130703,7 +130530,7 @@
         "của si môn": 2
       },
       "simon": {
-        "si môn": 4
+        "si môn": 3
       },
       "simon peter": {
         "si môn phi e rơ": 1
@@ -131548,8 +131375,7 @@
         "của si môn": 2
       },
       "simon": {
-        "si môn": 4,
-        "si môn ơi": 1
+        "si môn": 4
       },
       "simon peter": {
         "si môn phi e rơ": 1
@@ -132111,9 +131937,6 @@
       "peter": {
         "phi e rơ": 14,
         "phi e rơ ơi": 1
-      },
-      "at peter": {
-        "phi e rơ": 1
       }
     },
     "expected": [
@@ -132859,8 +132682,7 @@
       },
       "of the pharisees": {
         "của người pha ri si": 1,
-        "người pha ri si": 1,
-        "trong số những người pha ri si": 1
+        "người pha ri si": 1
       }
     },
     "expected": [
@@ -136531,9 +136353,6 @@
       },
       "as he was praying": {
         "trong lúc ngài đang cầu nguyện": 1
-      },
-      "to pray": {
-        "để cầu nguyện": 1
       }
     },
     "expected": [
@@ -136985,7 +136804,7 @@
     "glPhrase": "to pray",
     "history": {
       "praying": {
-        "cầu nguyện": 4
+        "cầu nguyện": 3
       },
       "prayer": {
         "lời cầu nguyện": 1,
@@ -139938,8 +139757,7 @@
       },
       "a prophet": {
         "tiên tri": 1,
-        "một đấng tiên tri": 1,
-        "một nhà tiên tri": 1
+        "một đấng tiên tri": 1
       },
       "a prophetess": {
         "nữ tiên tri": 1
@@ -142794,9 +142612,6 @@
     "history": {
       "took": {
         "bế": 1
-      },
-      "to receive back": {
-        "nhận lại": 1
       }
     },
     "expected": [
@@ -143144,9 +142959,6 @@
       },
       "he welcomed": {
         "ngài tiếp đón": 1
-      },
-      "receives": {
-        "tiếp": 1
       }
     },
     "expected": [
@@ -143225,10 +143037,6 @@
       },
       "he welcomed": {
         "ngài tiếp đón": 1
-      },
-      "receives": {
-        "tiếp": 1,
-        "người đó tiếp": 1
       }
     },
     "expected": [
@@ -143297,10 +143105,6 @@
       },
       "he welcomed": {
         "ngài tiếp đón": 1
-      },
-      "receives": {
-        "tiếp": 2,
-        "người đó tiếp": 1
       }
     },
     "expected": [
@@ -145547,9 +145351,6 @@
       },
       "to be rejected": {
         "bị khước từ": 1
-      },
-      "rejecting": {
-        "khước từ": 1
       }
     },
     "expected": [
@@ -145616,12 +145417,6 @@
       },
       "to be rejected": {
         "bị khước từ": 1
-      },
-      "rejecting": {
-        "khước từ": 1
-      },
-      "rejects": {
-        "là khước từ": 1
       }
     },
     "expected": [
@@ -145683,12 +145478,6 @@
       },
       "to be rejected": {
         "bị khước từ": 1
-      },
-      "rejecting": {
-        "khước từ": 2
-      },
-      "rejects": {
-        "là khước từ": 1
       }
     },
     "expected": [
@@ -146403,9 +146192,6 @@
       },
       "you do repent": {
         "các ông ăn năn": 2
-      },
-      "repenting": {
-        "ăn năn": 1
       }
     },
     "expected": [
@@ -149028,9 +148814,6 @@
       },
       "unrighteous": {
         "bất chính": 2
-      },
-      "who is unrighteous": {
-        "bất chính": 1
       }
     },
     "expected": [
@@ -151210,7 +150993,7 @@
         "của ngày sa bát": 1
       },
       "on the sabbath": {
-        "trong ngày sa bát": 2
+        "trong ngày sa bát": 1
       }
     },
     "expected": [
@@ -153334,7 +153117,7 @@
         "sự cứu rỗi": 2
       },
       "to save": {
-        "cứu": 2
+        "cứu": 1
       },
       "has saved": {
         "đã cứu": 1
@@ -153822,9 +153605,6 @@
       },
       "to be saved": {
         "được cứu": 1
-      },
-      "he saved": {
-        "hắn đã cứu": 1
       }
     },
     "expected": [
@@ -159088,9 +158868,6 @@
       },
       "to servant": {
         "với đầy tớ": 1
-      },
-      "service": {
-        "công tác chuẩn bị": 1
       }
     },
     "expected": [
@@ -159236,8 +159013,7 @@
     "glPhrase": "and serve",
     "history": {
       "servants": {
-        "đầy tớ": 1,
-        "những đầy tớ": 1
+        "đầy tớ": 1
       },
       "servant": {
         "tôi tớ": 3,
@@ -159539,7 +159315,7 @@
         "chủ phục vụ": 1
       },
       "slave": {
-        "đầy tớ": 2
+        "đầy tớ": 1
       }
     },
     "expected": [
@@ -159635,10 +159411,7 @@
         "chủ phục vụ": 1
       },
       "slave": {
-        "đầy tớ": 2
-      },
-      "male servants": {
-        "các tôi trai": 1
+        "đầy tớ": 1
       }
     },
     "expected": [
@@ -160108,7 +159881,7 @@
       "servant": {
         "tôi tớ": 3,
         "đầy tớ": 3,
-        "người đầy tớ": 2
+        "người đầy tớ": 1
       },
       "to serve": {
         "hầu cho phục vụ": 1,
@@ -161078,8 +160851,7 @@
       "servant": {
         "tôi tớ": 3,
         "đầy tớ": 5,
-        "người đầy tớ": 2,
-        "một đầy tớ": 1
+        "người đầy tớ": 2
       },
       "to serve": {
         "hầu cho phục vụ": 1,
@@ -161193,12 +160965,11 @@
       "servant": {
         "tôi tớ": 3,
         "đầy tớ": 5,
-        "người đầy tớ": 2,
-        "một đầy tớ": 1
+        "người đầy tớ": 2
       },
       "to serve": {
         "hầu cho phục vụ": 1,
-        "phục vụ": 2
+        "phục vụ": 1
       },
       "serving": {
         "cứ phục vụ": 1
@@ -161899,7 +161670,7 @@
     "glPhrase": "of his servants",
     "history": {
       "servants": {
-        "đầy tớ": 2,
+        "đầy tớ": 1,
         "những đầy tớ": 2,
         "các đầy tớ": 1
       },
@@ -163846,7 +163617,7 @@
         "dấu hiệu": 1
       },
       "a sign": {
-        "một dấu hiệu": 2,
+        "một dấu hiệu": 1,
         "một dấu lạ": 1
       }
     },
@@ -163913,9 +163684,8 @@
         "dấu hiệu": 1
       },
       "a sign": {
-        "một dấu hiệu": 2,
-        "một dấu lạ": 1,
-        "dấu hiệu nào": 1
+        "một dấu hiệu": 1,
+        "một dấu lạ": 1
       }
     },
     "expected": [
@@ -165185,7 +164955,7 @@
       },
       "sinners": {
         "những kẻ tội lỗi": 1,
-        "kẻ có tội": 4
+        "kẻ có tội": 3
       }
     },
     "expected": [
@@ -167871,9 +167641,6 @@
       },
       "son of god": {
         "con thiên chúa": 2
-      },
-      "son": {
-        "con": 1
       }
     },
     "expected": [
@@ -167940,9 +167707,6 @@
       },
       "son of god": {
         "con thiên chúa": 2
-      },
-      "son": {
-        "con": 2
       }
     },
     "expected": [
@@ -170411,9 +170175,6 @@
     "history": {
       "soul": {
         "linh hồn": 3
-      },
-      "to soul": {
-        "linh hồn": 1
       }
     },
     "expected": [
@@ -170655,9 +170416,6 @@
     "history": {
       "sower": {
         "một người gieo hạt": 1
-      },
-      "to sow": {
-        "để gieo": 1
       }
     },
     "expected": [
@@ -172850,9 +172608,6 @@
     "history": {
       "tax collectors": {
         "giới thu thuế": 1
-      },
-      "a tax collector": {
-        "một người thu thuế": 1
       }
     },
     "expected": [
@@ -173930,8 +173685,7 @@
         "các giáo sư": 1
       },
       "teacher": {
-        "thưa thầy": 1,
-        "thầy": 1
+        "thưa thầy": 1
       },
       "law teachers": {
         "thầy dạy luật": 1
@@ -176917,7 +176671,7 @@
     "occurrence": 3,
     "history": {
       "being tetrarch": {
-        "làm vua chư hầu": 2
+        "làm vua chư hầu": 1
       }
     },
     "expected": [
@@ -178055,9 +177809,6 @@
     "glPhrase": "thorns",
     "history": {
       "a thornbush": {
-        "bụi gai": 1
-      },
-      "of the thorns": {
         "bụi gai": 1
       }
     },
@@ -180013,9 +179764,6 @@
       },
       "did understand": {
         "hiểu": 1
-      },
-      "to know": {
-        "để hiểu biết": 1
       }
     },
     "expected": [
@@ -180154,9 +179902,6 @@
       },
       "they may understand": {
         "họ hiểu": 1
-      },
-      "were not understanding": {
-        "không hiểu": 1
       }
     },
     "expected": [
@@ -180398,9 +180143,6 @@
       },
       "intelligent": {
         "các kẻ thông hiểu": 1
-      },
-      "understood": {
-        "hiểu": 1
       }
     },
     "expected": [
@@ -180978,7 +180720,7 @@
     "occurrence": 2,
     "history": {
       "vineyard": {
-        "vườn nho": 2
+        "vườn nho": 1
       },
       "a vineyard": {
         "một vườn nho": 1
@@ -182002,7 +181744,7 @@
     "glPhrase": "wineskins",
     "history": {
       "wine": {
-        "rượu": 2
+        "rượu": 1
       }
     },
     "expected": [
@@ -182059,10 +181801,7 @@
     "glPhrase": "wine",
     "history": {
       "wine": {
-        "rượu": 2
-      },
-      "wineskins": {
-        "bầu da": 1
+        "rượu": 1
       }
     },
     "expected": [
@@ -182114,10 +181853,7 @@
     "glPhrase": "wineskins",
     "history": {
       "wine": {
-        "rượu": 3
-      },
-      "wineskins": {
-        "bầu da": 1
+        "rượu": 1
       }
     },
     "expected": [
@@ -182174,10 +181910,7 @@
     "glPhrase": "wineskins",
     "history": {
       "wine": {
-        "rượu": 3
-      },
-      "wineskins": {
-        "bầu da": 2
+        "rượu": 1
       }
     },
     "expected": [
@@ -182285,7 +182018,7 @@
     "glPhrase": "wineskins",
     "history": {
       "wine": {
-        "rượu": 4
+        "rượu": 3
       },
       "wineskins": {
         "bầu da": 2,
@@ -183083,7 +182816,7 @@
     "glPhrase": "Woe",
     "history": {
       "woe": {
-        "khốn": 2
+        "khốn": 1
       }
     },
     "expected": [
@@ -183263,7 +182996,7 @@
     "occurrence": 2,
     "history": {
       "woe": {
-        "khốn": 4
+        "khốn": 3
       },
       "woe to you": {
         "khốn cho anh chị em": 1
@@ -185998,7 +185731,7 @@
     "glPhrase": "was leavened",
     "history": {
       "yeast": {
-        "men": 2
+        "men": 1
       }
     },
     "expected": [

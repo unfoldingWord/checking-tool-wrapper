@@ -1902,8 +1902,7 @@
     "glPhrase": "and the harvest of",
     "history": {
       "the harvest of": {
-        "de la cosecha": 1,
-        "la cosecha de": 1
+        "de la cosecha": 1
       },
       "to the reapers": {
         "a los segadores": 1
@@ -2378,7 +2377,7 @@
     "glPhrase": "Moab",
     "history": {
       "moab": {
-        "de moab": 2,
+        "de moab": 1,
         "moab": 1
       },
       "from the women of moab": {
@@ -2742,9 +2741,6 @@
     "history": {
       "a kinsman redeemer": {
         "un pariente redentor": 2
-      },
-      "he will redeem you": {
-        "él te redimiere": 1
       }
     },
     "expected": [
@@ -2807,12 +2803,6 @@
     "history": {
       "a kinsman redeemer": {
         "un pariente redentor": 2
-      },
-      "he will redeem you": {
-        "él te redimiere": 1
-      },
-      "let him redeem": {
-        "que te redima": 1
       }
     },
     "expected": [
@@ -2950,9 +2940,6 @@
       },
       "to redeem you": {
         "redimir": 1
-      },
-      "you will redeem it": {
-        "la vas a redimir": 1
       }
     },
     "expected": [
@@ -3019,12 +3006,6 @@
       },
       "to redeem you": {
         "redimir": 1
-      },
-      "you will redeem it": {
-        "la vas a redimir": 1
-      },
-      "to redeem it": {
-        "para redimirla": 1
       }
     },
     "expected": [
@@ -3166,8 +3147,7 @@
         "la vas a redimir": 1
       },
       "to redeem it": {
-        "para redimirla": 1,
-        "redimirlo": 1
+        "para redimirla": 1
       },
       "i will redeem it": {
         "la redimiré": 1
@@ -3946,9 +3926,6 @@
       },
       "his young female workers": {
         "sus sirvientas jóvenes": 1
-      },
-      "your female servant": {
-        "tu sierva": 1
       }
     },
     "expected": [
@@ -4432,7 +4409,7 @@
     "glPhrase": "But as for Yahweh",
     "history": {
       "yahweh": {
-        "jehová": 6
+        "jehová": 5
       }
     },
     "expected": [
@@ -4544,7 +4521,7 @@
     "glPhrase": "Yahweh",
     "history": {
       "yahweh": {
-        "jehová": 7
+        "jehová": 6
       },
       "but as for yahweh": {
         "pues jehová": 1
@@ -4654,7 +4631,7 @@
     "glPhrase": "Yahweh",
     "history": {
       "yahweh": {
-        "jehová": 9
+        "jehová": 8
       },
       "but as for yahweh": {
         "pues jehová": 1

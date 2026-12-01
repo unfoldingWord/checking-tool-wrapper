@@ -324,75 +324,6 @@
     "source": "te_glt_1co_book 16:7, tW age, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-te-1co-9-13-altar-evyw-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "altar",
-    "verse": "ఆలయములో పని చేసేవారు ఆలయములోని వస్తువుల నుండి తింటారు అని మీకు తెలియదా; బలిపీఠం వద్ద సేవ చేసేవారు బలిపీఠం నుండి పాలుపంచుకుంటారు?",
-    "glPhrase": "at the altar",
-    "occurrence": 2,
-    "history": {
-      "at the altar": {
-        "బలిపీఠం": 1
-      }
-    },
-    "expected": [
-      "బలిపీఠం"
-    ],
-    "selections": [
-      {
-        "text": "బలిపీఠం",
-        "occurrence": 1,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 9,
-        "verse": 13
-      },
-      "tool": "translationWords",
-      "groupId": "altar",
-      "checkId": "evyw",
-      "quote": [
-        {
-          "word": "τῷ",
-          "occurrence": 1
-        },
-        {
-          "word": "θυσιαστηρίῳ",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τῷ θυσιαστηρίῳ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "τῷ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,DNS,"
-      },
-      {
-        "word": "θυσιαστηρίῳ",
-        "occurrence": 1,
-        "lemma": "θυσιαστήριον",
-        "strong": "G23790",
-        "morph": "Gr,N,,,,,DNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "altar"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 9:13, tW altar, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-te-1co-10-18-altar-w3sw",
     "targetLang": "te",
     "glLang": "en",
@@ -1199,7 +1130,7 @@
         "అపొస్తలులమైన": 1
       },
       "an apostle": {
-        "అపొస్తలుడను": 2
+        "అపొస్తలుడను": 1
       }
     },
     "expected": [
@@ -1568,9 +1499,6 @@
       },
       "by the apostles": {
         "అపొస్తలులకు": 1
-      },
-      "of the apostles": {
-        "అపొస్తలులలో": 1
       }
     },
     "expected": [
@@ -1996,69 +1924,6 @@
     "source": "te_glt_1co_book 14:23, tW assembly, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-te-1co-7-4-authority-dn7c-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "authority",
-    "verse": "భార్యకు {ఆమె} సొంత దేహము మీద అధికారము లేదు, అయితే భర్తకు {ఉంది}. మరియు అలాగే, భర్తకు కూడా {అతని} స్వంత శరీరం మీద అధికారం లేదు, అయితే భార్యకు {ఉంది}.",
-    "glPhrase": "does have authority over",
-    "occurrence": 2,
-    "history": {
-      "does have authority over": {
-        "మీద అధికారము ఉంది": 1
-      }
-    },
-    "expected": [
-      "మీద:2 అధికారం ఉంది:2"
-    ],
-    "selections": [
-      {
-        "text": "మీద",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "అధికారం",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "ఉంది",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 7,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "authority",
-      "checkId": "dn7c",
-      "quote": "ἐξουσιάζει",
-      "quoteString": "ἐξουσιάζει",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἐξουσιάζει",
-        "occurrence": 2,
-        "lemma": "ἐξουσιάζω",
-        "strong": "G18500",
-        "morph": "Gr,V,IPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "authority"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 7:4, tW authority, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-te-1co-7-37-authority-wrha",
     "targetLang": "te",
     "glLang": "en",
@@ -2362,9 +2227,6 @@
       },
       "a right": {
         "హక్కు": 3
-      },
-      "right": {
-        "హక్కును": 1
       }
     },
     "expected": [
@@ -2837,8 +2699,7 @@
         "మీరు బాప్తిస్మము పొందారా": 1
       },
       "i baptized": {
-        "నేను బాప్తిస్మమియ్య": 1,
-        "నేను బాప్తిస్మమిచ్చాను": 1
+        "నేను బాప్తిస్మమియ్య": 1
       },
       "you were baptized": {
         "మీరు బాప్తిస్మము పొందారు": 1
@@ -3194,9 +3055,6 @@
       },
       "were baptized": {
         "బాప్తిస్మము పొందితిమి": 1
-      },
-      "being baptized": {
-        "బాప్తిస్మము పొందు": 1
       }
     },
     "expected": [
@@ -3311,9 +3169,6 @@
     "history": {
       "it bears": {
         "ఇది భరిస్తుంది": 1
-      },
-      "we have borne": {
-        "మనము ధరించిన": 1
       }
     },
     "expected": [
@@ -3694,8 +3549,7 @@
       },
       "unbelieving": {
         "అవిశ్వాసురాలైన": 1,
-        "అవిశ్వాసియైన": 1,
-        "అవిశ్వాసి అయిన": 1
+        "అవిశ్వాసియైన": 1
       }
     },
     "expected": [
@@ -4054,8 +3908,7 @@
     "glPhrase": "to the unbelievers",
     "history": {
       "believing": {
-        "విశ్వసించిన": 1,
-        "విశ్వసించు": 1
+        "విశ్వసించిన": 1
       },
       "you believed": {
         "మీరు విశ్వసించిన": 1
@@ -4144,8 +3997,7 @@
     "occurrence": 2,
     "history": {
       "believing": {
-        "విశ్వసించిన": 1,
-        "విశ్వసించు": 1
+        "విశ్వసించిన": 1
       },
       "you believed": {
         "మీరు విశ్వసించిన": 1
@@ -4166,9 +4018,6 @@
       },
       "believes": {
         "విశ్వసిస్తుంది": 1
-      },
-      "to the unbelievers": {
-        "అవిశ్వాసుల": 1
       }
     },
     "expected": [
@@ -5135,58 +4984,6 @@
     "source": "te_glt_1co_book 7:39, tW bond, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-te-1co-10-17-bread-fztm",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "bread",
-    "verse": "ఒక్క రొట్టె {ఉన్న} కారణంగా, అనేకులమైన మనము ఒక్క శరీరమై {యున్నాము}; ఎందుకంటే మనం అందరం ఆ యొకటే రొట్టె నుండి పాలుపుచ్చుకొనుచున్నాము.",
-    "glPhrase": "bread",
-    "history": {
-      "bread": {
-        "రొట్టె": 1
-      }
-    },
-    "expected": [
-      "రొట్టె:2"
-    ],
-    "selections": [
-      {
-        "text": "రొట్టె",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 10,
-        "verse": 17
-      },
-      "tool": "translationWords",
-      "groupId": "bread",
-      "checkId": "fztm",
-      "quote": "ἄρτου",
-      "quoteString": "ἄρτου",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἄρτου",
-        "occurrence": 1,
-        "lemma": "ἄρτος",
-        "strong": "G07400",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "bread"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 10:17, tW bread, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-te-1co-11-23-bread-tezr",
     "targetLang": "te",
     "glLang": "en",
@@ -5776,9 +5573,6 @@
       "has called": {
         "పిలిచాడు": 1,
         "పిలిచిన": 1
-      },
-      "was called": {
-        "పిలువబడినాడా": 1
       }
     },
     "expected": [
@@ -6001,9 +5795,6 @@
       },
       "were you called": {
         "నీవు పిలువబడితివా": 1
-      },
-      "having been called as": {
-        "పిలువబడిన": 1
       }
     },
     "expected": [
@@ -6898,7 +6689,7 @@
         "క్రీస్తు వాడను": 1
       },
       "christ": {
-        "క్రీస్తు": 8
+        "క్రీస్తు": 7
       }
     },
     "expected": [
@@ -7395,9 +7186,6 @@
         "క్రీస్తు": 10,
         "క్రీస్తును": 2,
         "క్రీస్తే": 1
-      },
-      "christ s": {
-        "క్రీస్తు వారు": 1
       }
     },
     "expected": [
@@ -7993,7 +7781,7 @@
     "history": {
       "of christ": {
         "క్రీస్తు": 1,
-        "క్రీస్తు యొక్క": 5,
+        "క్రీస్తు యొక్క": 4,
         "క్రీస్తు వాడను": 1
       },
       "christ": {
@@ -8606,7 +8394,7 @@
     "history": {
       "of christ": {
         "క్రీస్తు": 1,
-        "క్రీస్తు యొక్క": 10,
+        "క్రీస్తు యొక్క": 9,
         "క్రీస్తు వాడను": 1
       },
       "christ": {
@@ -8858,7 +8646,7 @@
         "క్రీస్తు వాడనై": 1
       },
       "christ": {
-        "క్రీస్తు": 17,
+        "క్రీస్తు": 16,
         "క్రీస్తును": 2,
         "క్రీస్తే": 1,
         "క్రీస్తు యొక్క": 1,
@@ -10132,68 +9920,6 @@
     "source": "te_glt_1co_book 14:12, tW church, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-te-1co-7-18-circumcise-fhd8",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "circumcise",
-    "verse": "సున్నతి చేయబడి, ఎవడైనను పిలువబడినాడా? అతడు సున్నతి పొందనివాడుగా ఉండనివ్వకండి. సున్నతి పొందని స్థితిలో ఎవడైనను పిలువబడెనా? అతనిని సున్నతి పొందనివ్వ వద్దు.",
-    "glPhrase": "Let him be circumcised",
-    "history": {
-      "having been circumcised": {
-        "సున్నతి చేయబడి": 1
-      }
-    },
-    "expected": [
-      "అతనిని సున్నతి:4 పొందనివ్వ"
-    ],
-    "selections": [
-      {
-        "text": "అతనిని",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "సున్నతి",
-        "occurrence": 4,
-        "occurrences": 4
-      },
-      {
-        "text": "పొందనివ్వ",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 7,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "circumcise",
-      "checkId": "fhd8",
-      "quote": "περιτεμνέσθω",
-      "quoteString": "περιτεμνέσθω",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "περιτεμνέσθω",
-        "occurrence": 1,
-        "lemma": "περιτέμνω",
-        "strong": "G40590",
-        "morph": "Gr,V,MPP3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "circumcise"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 7:18, tW circumcise, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-te-1co-7-19-circumcise-ec2w",
     "targetLang": "te",
     "glLang": "en",
@@ -10278,9 +10004,6 @@
       },
       "let him be circumcised": {
         "అతనిని సున్నతి పొందనివ్వ": 1
-      },
-      "circumcision": {
-        "సున్నతి": 1
       }
     },
     "expected": [
@@ -10631,9 +10354,6 @@
       },
       "consciences": {
         "మనస్సాక్షిని": 1
-      },
-      "the conscience": {
-        "మనస్సాక్షి": 1
       }
     },
     "expected": [
@@ -10922,74 +10642,6 @@
     "source": "te_glt_1co_book 2:2, tW crucify, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-te-1co-10-20-demon-wd7k",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "demon",
-    "verse": "బదులుగా, అన్యజనులు అది ఏమి బలి ఇస్తున్నారు, వారు దయ్యములకే బలి అర్పించుచున్నారు మరియు దేవునికి కాదు.  అయితే మీరు దయ్యములతో పాలివారై ఉండుట  నాకిష్టము లేదు.",
-    "glPhrase": "with the demons",
-    "history": {
-      "to demons": {
-        "దయ్యములకే": 1
-      }
-    },
-    "expected": [
-      "దయ్యములతో"
-    ],
-    "selections": [
-      {
-        "text": "దయ్యములతో",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 10,
-        "verse": 20
-      },
-      "tool": "translationWords",
-      "groupId": "demon",
-      "checkId": "wd7k",
-      "quote": [
-        {
-          "word": "τῶν",
-          "occurrence": 1
-        },
-        {
-          "word": "δαιμονίων",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τῶν δαιμονίων",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τῶν",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,GNP,"
-      },
-      {
-        "word": "δαιμονίων",
-        "occurrence": 1,
-        "lemma": "δαιμόνιον",
-        "strong": "G11400",
-        "morph": "Gr,N,,,,,GNP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "demon"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 10:20, tW demon, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-te-1co-10-21-demon-q3yu",
     "targetLang": "te",
     "glLang": "en",
@@ -11064,9 +10716,6 @@
       },
       "with the demons": {
         "దయ్యములతో": 1
-      },
-      "of demons": {
-        "దయ్యముల యొక్క": 1
       }
     },
     "expected": [
@@ -11176,9 +10825,6 @@
     "history": {
       "they are discerned": {
         "అవి వివేచింపబడును": 1
-      },
-      "discerns": {
-        "వివేచించును": 1
       }
     },
     "expected": [
@@ -11854,59 +11500,6 @@
     "source": "te_glt_1co_book 15:49, tW earth, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-te-1co-1-27-elect-zeqm-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "elect",
-    "verse": "అయితే జ్ఞానులను అయన సిగ్గుపరచే క్రమంలో దేవుడు లోకము యొక్క బుద్ధిహీనమైన సంగతులను ఏర్పరచుకొనియున్నాడు, మరియు బలవంతులైనవారిని ఆయన సిగ్గుపరచే క్రమంలో లోకము యొక్క బలహీనమైన సంగతులను దేవుడు ఏర్పరచుకొనియున్నాడు.",
-    "glPhrase": "chose",
-    "occurrence": 2,
-    "history": {
-      "chose": {
-        "ఏర్పరచుకొనియున్నాడు": 1
-      }
-    },
-    "expected": [
-      "ఏర్పరచుకొనియున్నాడు:2"
-    ],
-    "selections": [
-      {
-        "text": "ఏర్పరచుకొనియున్నాడు",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 1,
-        "verse": 27
-      },
-      "tool": "translationWords",
-      "groupId": "elect",
-      "checkId": "zeqm",
-      "quote": "ἐξελέξατο",
-      "quoteString": "ἐξελέξατο",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἐξελέξατο",
-        "occurrence": 2,
-        "lemma": "ἐκλέγω",
-        "strong": "G15860",
-        "morph": "Gr,V,IAM3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "elect"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 1:27, tW elect, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-te-1co-1-28-elect-y68p",
     "targetLang": "te",
     "glLang": "en",
@@ -11962,58 +11555,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_1co_book 1:28, tW elect, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-1co-5-8-evil-eftq",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "evil",
-    "verse": "కాబట్టి అప్పుడు, పాతదైన పులిపిండితోనైనను, దుర్మార్గతయు మరియు దుష్టత్వమునను పులిపిండితోనైనను కాదు, అయితే యధార్ధత మరియు సత్యమునను పులియని రొట్టెతో మనం పండుగ ఆచరింతము.",
-    "glPhrase": "wickedness",
-    "history": {
-      "of evil": {
-        "దుర్మార్గతయు": 1
-      }
-    },
-    "expected": [
-      "దుష్టత్వమునను"
-    ],
-    "selections": [
-      {
-        "text": "దుష్టత్వమునను",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 5,
-        "verse": 8
-      },
-      "tool": "translationWords",
-      "groupId": "evil",
-      "checkId": "eftq",
-      "quote": "πονηρίας",
-      "quoteString": "πονηρίας",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "πονηρίας",
-        "occurrence": 1,
-        "lemma": "πονηρία",
-        "strong": "G41890",
-        "morph": "Gr,N,,,,,GFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "evil"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 5:8, tW evil, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-1co-10-6-evil-vaux",
@@ -13257,9 +12798,6 @@
     "history": {
       "the fellowship": {
         "సహవాసము": 1
-      },
-      "a sharing": {
-        "భాగస్వామ్యం": 1
       }
     },
     "expected": [
@@ -13769,64 +13307,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_1co_book 15:36, tW foolish, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-1co-5-1-fornication-u45h-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "fornication",
-    "verse": "నిజానికి మీ మధ్య లైంగిక దుర్నీతి ఉన్నది మరియు అటువంటి లైంగిక దుర్నీతి అన్యజనుల  మధ్య సహితం లేదు అని - ఒకడు తన తండ్రి భార్యను ఉంచుకొన్నాడు అని ఇది నివేదించబడింది.",
-    "glPhrase": "immorality",
-    "occurrence": 2,
-    "history": {
-      "there is sexual immorality": {
-        "లైంగిక దుర్నీతి ఉన్నది": 1
-      }
-    },
-    "expected": [
-      "లైంగిక:2 దుర్నీతి:2"
-    ],
-    "selections": [
-      {
-        "text": "లైంగిక",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "దుర్నీతి",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 5,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "fornication",
-      "checkId": "u45h",
-      "quote": "πορνεία",
-      "quoteString": "πορνεία",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "πορνεία",
-        "occurrence": 2,
-        "lemma": "πορνεία",
-        "strong": "G42020",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "fornication"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 5:1, tW fornication, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-1co-5-9-fornication-rbpj",
@@ -14412,9 +13892,6 @@
       },
       "sexual immorality": {
         "లైంగిక దుర్నీతి నుండి": 1
-      },
-      "should we commit sexual immorality": {
-        "లైంగిక దుర్నీతికి మనము పాల్పడక": 1
       }
     },
     "expected": [
@@ -14539,9 +14016,6 @@
     "history": {
       "free": {
         "స్వేచ్ఛగా": 1
-      },
-      "a freedman": {
-        "ఒక స్వేచ్ఛపొందిన మనుష్యుడుగా": 1
       }
     },
     "expected": [
@@ -15186,8 +14660,7 @@
     "occurrence": 2,
     "history": {
       "glory": {
-        "మహిమ": 1,
-        "మహిమయునై": 1
+        "మహిమ": 1
       },
       "of glory": {
         "మహిమ యొక్క": 1
@@ -15508,7 +14981,7 @@
     "occurrence": 2,
     "history": {
       "glory": {
-        "మహిమ": 3,
+        "మహిమ": 2,
         "మహిమయునై": 1,
         "మహిమయై": 1
       },
@@ -15575,7 +15048,7 @@
     "occurrence": 3,
     "history": {
       "glory": {
-        "మహిమ": 4,
+        "మహిమ": 2,
         "మహిమయునై": 1,
         "మహిమయై": 1
       },
@@ -15783,9 +15256,6 @@
     "history": {
       "of god": {
         "దేవుని యొక్క": 2
-      },
-      "to god": {
-        "దేవునికి": 1
       }
     },
     "expected": [
@@ -16145,7 +15615,7 @@
     "glPhrase": "God",
     "history": {
       "of god": {
-        "దేవుని యొక్క": 5
+        "దేవుని యొక్క": 4
       },
       "to god": {
         "దేవునికి": 1
@@ -16219,13 +15689,13 @@
     "glPhrase": "God",
     "history": {
       "of god": {
-        "దేవుని యొక్క": 5
+        "దేవుని యొక్క": 4
       },
       "to god": {
         "దేవునికి": 1
       },
       "god": {
-        "దేవుడు": 3
+        "దేవుడు": 2
       }
     },
     "expected": [
@@ -16358,7 +15828,7 @@
     "occurrence": 2,
     "history": {
       "of god": {
-        "దేవుని యొక్క": 6
+        "దేవుని యొక్క": 5
       },
       "to god": {
         "దేవునికి": 1
@@ -16503,7 +15973,7 @@
     "occurrence": 2,
     "history": {
       "of god": {
-        "దేవుని యొక్క": 8
+        "దేవుని యొక్క": 7
       },
       "to god": {
         "దేవునికి": 1
@@ -16665,7 +16135,7 @@
         "దేవునికి": 1
       },
       "god": {
-        "దేవుడు": 4,
+        "దేవుడు": 3,
         "దేవుణ్ణి": 1
       }
     },
@@ -17155,7 +16625,7 @@
     "glPhrase": "God",
     "history": {
       "of god": {
-        "దేవుని యొక్క": 12
+        "దేవుని యొక్క": 11
       },
       "to god": {
         "దేవునికి": 1
@@ -17389,7 +16859,7 @@
         "దేవునికి": 1
       },
       "god": {
-        "దేవుడు": 9,
+        "దేవుడు": 8,
         "దేవుణ్ణి": 1,
         "దేవుని": 2
       }
@@ -17546,7 +17016,7 @@
     "occurrence": 2,
     "history": {
       "of god": {
-        "దేవుని యొక్క": 14
+        "దేవుని యొక్క": 13
       },
       "to god": {
         "దేవునికి": 1
@@ -17712,7 +17182,7 @@
       "god": {
         "దేవుడు": 9,
         "దేవుణ్ణి": 1,
-        "దేవుని": 3
+        "దేవుని": 2
       }
     },
     "expected": [
@@ -17988,9 +17458,6 @@
         "దేవుణ్ణి": 1,
         "దేవుని": 4,
         "దేవుడే": 1
-      },
-      "god s": {
-        "దేవుని": 1
       }
     },
     "expected": [
@@ -18053,9 +17520,6 @@
         "దేవుణ్ణి": 1,
         "దేవుని": 4,
         "దేవుడే": 1
-      },
-      "god s": {
-        "దేవుని": 2
       }
     },
     "expected": [
@@ -18343,7 +17807,7 @@
     "glPhrase": "God",
     "history": {
       "of god": {
-        "దేవుని యొక్క": 17,
+        "దేవుని యొక్క": 16,
         "దేవుడు": 1
       },
       "to god": {
@@ -18425,14 +17889,14 @@
     "occurrence": 2,
     "history": {
       "of god": {
-        "దేవుని యొక్క": 17,
+        "దేవుని యొక్క": 16,
         "దేవుడు": 1
       },
       "to god": {
         "దేవునికి": 1
       },
       "god": {
-        "దేవుడు": 11,
+        "దేవుడు": 10,
         "దేవుణ్ణి": 1,
         "దేవుని": 4,
         "దేవుడే": 1
@@ -19673,9 +19137,6 @@
       "god s": {
         "దేవుని": 3,
         "దేవుని వాడు": 1
-      },
-      "gods": {
-        "దేవతలని": 1
       }
     },
     "expected": [
@@ -21635,7 +21096,7 @@
       },
       "god": {
         "దేవుడు": 24,
-        "దేవుణ్ణి": 2,
+        "దేవుణ్ణి": 1,
         "దేవుని": 10,
         "దేవుడే": 1,
         "దేవునికి": 1,
@@ -22088,7 +21549,7 @@
     "glPhrase": "of God",
     "history": {
       "of god": {
-        "దేవుని యొక్క": 27,
+        "దేవుని యొక్క": 26,
         "దేవుడు": 1,
         "దేవుని విషయమై": 1
       },
@@ -22287,7 +21748,7 @@
     "occurrence": 2,
     "history": {
       "of god": {
-        "దేవుని యొక్క": 29,
+        "దేవుని యొక్క": 28,
         "దేవుడు": 1,
         "దేవుని విషయమై": 1
       },
@@ -22886,9 +22347,6 @@
       "it is good": {
         "ఇది మంచిది": 1,
         "ఇది మేలు అని": 1
-      },
-      "good": {
-        "మంచిదిగా": 1
       }
     },
     "expected": [
@@ -23407,9 +22865,6 @@
     "history": {
       "grace": {
         "కృప": 1
-      },
-      "by the grace": {
-        "కృప చేతనే": 1
       }
     },
     "expected": [
@@ -24556,7 +24011,7 @@
         "పరిశుద్ధ ఆత్మ": 1
       },
       "spirit": {
-        "ఆత్మ": 3
+        "ఆత్మ": 2
       }
     },
     "expected": [
@@ -24757,7 +24212,7 @@
         "పరిశుద్ధ ఆత్మ": 1
       },
       "spirit": {
-        "ఆత్మ": 6
+        "ఆత్మ": 5
       }
     },
     "expected": [
@@ -25580,7 +25035,7 @@
         "ప్రభువులో": 1
       },
       "in christ": {
-        "క్రీస్తులో": 3
+        "క్రీస్తులో": 2
       }
     },
     "expected": [
@@ -25760,7 +25215,7 @@
         "క్రీస్తు యేసులో": 2
       },
       "in the lord": {
-        "ప్రభువులో": 2
+        "ప్రభువులో": 1
       },
       "in christ": {
         "క్రీస్తులో": 3
@@ -28027,7 +27482,7 @@
         "క్రీస్తు యేసు": 1
       },
       "jesus": {
-        "యేసు": 8,
+        "యేసు": 7,
         "యేసులో": 1
       },
       "the lord jesus christ": {
@@ -28384,7 +27839,7 @@
         "క్రీస్తు యేసు": 1
       },
       "jesus": {
-        "యేసు": 13,
+        "యేసు": 12,
         "యేసులో": 1,
         "యేసును": 1
       },
@@ -28682,9 +28137,6 @@
     "history": {
       "jews": {
         "యూదులు": 2
-      },
-      "to the jews": {
-        "యూదులకు": 1
       }
     },
     "expected": [
@@ -28737,12 +28189,6 @@
     "history": {
       "jews": {
         "యూదులు": 2
-      },
-      "to the jews": {
-        "యూదులకు": 1
-      },
-      "a jew": {
-        "యూదుడి": 1
       }
     },
     "expected": [
@@ -28842,59 +28288,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_1co_book 10:32, tW jew, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-1co-7-30-joy-kqrs-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "joy",
-    "verse": "మరియు ఏడ్చువారు, ఏడ్వని వారి వలె; మరియు సంతోషించే వారు, సంతోష పడని వారి వలె; మరియు కొనువారు, కలిగి ఉండని వారి వలె;",
-    "glPhrase": "rejoicing",
-    "occurrence": 2,
-    "history": {
-      "rejoicing": {
-        "సంతోషించే వారు": 1
-      }
-    },
-    "expected": [
-      "సంతోష"
-    ],
-    "selections": [
-      {
-        "text": "సంతోష",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 7,
-        "verse": 30
-      },
-      "tool": "translationWords",
-      "groupId": "joy",
-      "checkId": "kqrs",
-      "quote": "χαίροντες",
-      "quoteString": "χαίροντες",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "χαίροντες",
-        "occurrence": 2,
-        "lemma": "χαίρω",
-        "strong": "G54630",
-        "morph": "Gr,V,PPA,NMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "joy"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 7:30, tW joy, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-1co-12-26-joy-znha",
@@ -29487,9 +28880,6 @@
       },
       "to go to court": {
         "వాడు న్యాయస్థానముకు వెళ్ళడానికి": 1
-      },
-      "will judge": {
-        "తీర్పు తీర్చుదురు": 1
       }
     },
     "expected": [
@@ -31420,8 +30810,7 @@
         "మనము తెలుసుకొంటాము": 1
       },
       "do you know": {
-        "మీరు": 2,
-        "నీకు తెలుసు": 1
+        "మీరు": 2
       },
       "i will find out": {
         "నేను కనుగొంటాను": 1
@@ -31582,9 +30971,6 @@
       },
       "you know": {
         "మీరు": 1
-      },
-      "we know": {
-        "మనం యెరుగుదుము": 1
       }
     },
     "expected": [
@@ -31636,8 +31022,7 @@
     "glPhrase": "Knowledge",
     "history": {
       "knowledge": {
-        "జ్ఞానములోను": 1,
-        "జ్ఞానము": 1
+        "జ్ఞానములోను": 1
       },
       "did know": {
         "తెలుసుకో": 1
@@ -31658,9 +31043,6 @@
       },
       "you know": {
         "మీరు": 1
-      },
-      "we know": {
-        "మనం యెరుగుదుము": 1
       }
     },
     "expected": [
@@ -31839,9 +31221,6 @@
       },
       "we know": {
         "మనం యెరుగుదుము": 1
-      },
-      "he knows": {
-        "తనకు తెలుసు అని": 1
       }
     },
     "expected": [
@@ -33493,9 +32872,6 @@
       },
       "of knowledge": {
         "జ్ఞానము యొక్క": 1
-      },
-      "i know": {
-        "నేను యెరిగియున్నాను": 1
       }
     },
     "expected": [
@@ -33609,12 +32985,6 @@
       },
       "of knowledge": {
         "జ్ఞానము యొక్క": 1
-      },
-      "i know": {
-        "నేను యెరిగియున్నాను": 1
-      },
-      "i will know fully": {
-        "నేను పూర్తిగా ఎరుగుదును": 1
       }
     },
     "expected": [
@@ -34089,9 +33459,6 @@
       },
       "will be known": {
         "తెలుస్తుంది": 1
-      },
-      "is ignorant": {
-        "తెలియని వాడైన": 1
       }
     },
     "expected": [
@@ -34721,9 +34088,6 @@
     "history": {
       "labor": {
         "కష్టం": 1
-      },
-      "are working hard": {
-        "కష్టపడి": 1
       }
     },
     "expected": [
@@ -35105,59 +34469,6 @@
     "source": "te_glt_1co_book 16:16, tW labor, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-te-1co-6-12-lawful-kkvn-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "lawful",
-    "verse": "“ప్రతీది నా కోసం చట్టబద్ధమైనది,” అయితే ప్రతీది ప్రయోజనకరమైన కాదు. “ప్రతీది నా కోసం చట్టబద్ధమైనది,” అయితే నేను దేని చేతను లోపరచుకొనబడను.",
-    "glPhrase": "is lawful",
-    "occurrence": 2,
-    "history": {
-      "is lawful": {
-        "చట్టబద్ధమైనది": 1
-      }
-    },
-    "expected": [
-      "చట్టబద్ధమైనది:2"
-    ],
-    "selections": [
-      {
-        "text": "చట్టబద్ధమైనది",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 6,
-        "verse": 12
-      },
-      "tool": "translationWords",
-      "groupId": "lawful",
-      "checkId": "kkvn",
-      "quote": "ἔξεστιν",
-      "quoteString": "ἔξεστιν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἔξεστιν",
-        "occurrence": 2,
-        "lemma": "ἔξειμι",
-        "strong": "G18260",
-        "morph": "Gr,V,IPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "lawful"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 6:12, tW lawful, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-te-1co-9-21-lawful-jg76",
     "targetLang": "te",
     "glLang": "en",
@@ -35231,9 +34542,6 @@
     "history": {
       "is lawful": {
         "చట్టబద్ధమైనది": 2
-      },
-      "without law": {
-        "లేని వాని ధర్మశాస్త్రము": 1
       }
     },
     "expected": [
@@ -35356,9 +34664,6 @@
       },
       "without the law": {
         "ధర్మశాస్త్రము లేని": 1
-      },
-      "are lawful": {
-        "న్యాయబద్దమైనవి": 1
       }
     },
     "expected": [
@@ -35399,165 +34704,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_1co_book 10:23, tW lawful, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-1co-9-20-lawofmoses-p9sm-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "lawofmoses",
-    "verse": "మరియు యూదులను సంపాదించుకొనుటకు నేను యూదులకు యూదుడి వలె మారాను. ధర్మశాస్త్రమునకు లోబడినవారికి, ధర్మశాస్త్రమునకు లోబడినవారిని సంపాదించడం కోసం నా మట్టుకు నేను ధర్మశాస్త్రమునకు లోబడి యుండక పోయినా ధర్మశాస్త్రమునకు లోబడినవాని వలే,",
-    "glPhrase": "law",
-    "occurrence": 2,
-    "history": {
-      "law": {
-        "ధర్మశాస్త్రమునకు": 1
-      }
-    },
-    "expected": [
-      "ధర్మశాస్త్రమునకు"
-    ],
-    "selections": [
-      {
-        "text": "ధర్మశాస్త్రమునకు",
-        "occurrence": 1,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 9,
-        "verse": 20
-      },
-      "tool": "translationWords",
-      "groupId": "lawofmoses",
-      "checkId": "p9sm",
-      "quote": "νόμον",
-      "quoteString": "νόμον",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "νόμον",
-        "occurrence": 2,
-        "lemma": "νόμος",
-        "strong": "G35510",
-        "morph": "Gr,N,,,,,AMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "lawofmoses"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 9:20, tW lawofmoses, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-1co-9-20-lawofmoses-fb8v-3",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "lawofmoses",
-    "verse": "మరియు యూదులను సంపాదించుకొనుటకు నేను యూదులకు యూదుడి వలె మారాను. ధర్మశాస్త్రమునకు లోబడినవారికి, ధర్మశాస్త్రమునకు లోబడినవారిని సంపాదించడం కోసం నా మట్టుకు నేను ధర్మశాస్త్రమునకు లోబడి యుండక పోయినా ధర్మశాస్త్రమునకు లోబడినవాని వలే,",
-    "glPhrase": "law",
-    "occurrence": 3,
-    "history": {
-      "law": {
-        "ధర్మశాస్త్రమునకు": 2
-      }
-    },
-    "expected": [
-      "ధర్మశాస్త్రమునకు:4"
-    ],
-    "selections": [
-      {
-        "text": "ధర్మశాస్త్రమునకు",
-        "occurrence": 4,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 9,
-        "verse": 20
-      },
-      "tool": "translationWords",
-      "groupId": "lawofmoses",
-      "checkId": "fb8v",
-      "quote": "νόμον",
-      "quoteString": "νόμον",
-      "occurrence": 3
-    },
-    "olWords": [
-      {
-        "word": "νόμον",
-        "occurrence": 3,
-        "lemma": "νόμος",
-        "strong": "G35510",
-        "morph": "Gr,N,,,,,AMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "lawofmoses"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 9:20, tW lawofmoses, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-1co-9-20-lawofmoses-az7b-4",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "lawofmoses",
-    "verse": "మరియు యూదులను సంపాదించుకొనుటకు నేను యూదులకు యూదుడి వలె మారాను. ధర్మశాస్త్రమునకు లోబడినవారికి, ధర్మశాస్త్రమునకు లోబడినవారిని సంపాదించడం కోసం నా మట్టుకు నేను ధర్మశాస్త్రమునకు లోబడి యుండక పోయినా ధర్మశాస్త్రమునకు లోబడినవాని వలే,",
-    "glPhrase": "law",
-    "occurrence": 4,
-    "history": {
-      "law": {
-        "ధర్మశాస్త్రమునకు": 3
-      }
-    },
-    "expected": [
-      "ధర్మశాస్త్రమునకు:2"
-    ],
-    "selections": [
-      {
-        "text": "ధర్మశాస్త్రమునకు",
-        "occurrence": 2,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 9,
-        "verse": 20
-      },
-      "tool": "translationWords",
-      "groupId": "lawofmoses",
-      "checkId": "az7b",
-      "quote": "νόμον",
-      "quoteString": "νόμον",
-      "occurrence": 4
-    },
-    "olWords": [
-      {
-        "word": "νόμον",
-        "occurrence": 4,
-        "lemma": "νόμος",
-        "strong": "G35510",
-        "morph": "Gr,N,,,,,AMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "lawofmoses"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 9:20, tW lawofmoses, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-1co-1-3-lord-jskr",
@@ -36137,7 +35283,7 @@
     "history": {
       "of lord": {
         "ప్రభువు": 1,
-        "ప్రభువు యొక్క": 4
+        "ప్రభువు యొక్క": 3
       },
       "the lord": {
         "ప్రభువు": 2
@@ -36622,7 +35768,7 @@
         "ప్రభువు": 1
       },
       "of the lord": {
-        "ప్రభువు యొక్క": 3,
+        "ప్రభువు యొక్క": 2,
         "ప్రభువు": 1
       },
       "for the lord": {
@@ -37372,7 +36518,7 @@
         "ప్రభువు": 3
       },
       "of the lord": {
-        "ప్రభువు యొక్క": 6,
+        "ప్రభువు యొక్క": 5,
         "ప్రభువు": 1,
         "ప్రభువు యొక్క విషయాల గురించి": 1
       },
@@ -37639,7 +36785,7 @@
         "ప్రభువు": 3
       },
       "of the lord": {
-        "ప్రభువు యొక్క": 9,
+        "ప్రభువు యొక్క": 8,
         "ప్రభువు": 1,
         "ప్రభువు యొక్క విషయాల గురించి": 1
       },
@@ -38803,7 +37949,7 @@
         "ప్రేమించిన": 1
       },
       "love": {
-        "ప్రేమ": 4
+        "ప్రేమ": 3
       }
     },
     "expected": [
@@ -38875,7 +38021,7 @@
         "ప్రేమించిన": 1
       },
       "love": {
-        "ప్రేమ": 5
+        "ప్రేమ": 3
       }
     },
     "expected": [
@@ -39073,9 +38219,6 @@
       },
       "love": {
         "ప్రేమ": 7
-      },
-      "and love": {
-        "ప్రేమ": 1
       }
     },
     "expected": [
@@ -39292,59 +38435,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_1co_book 16:24, tW love, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-1co-6-15-member-rxdd-3",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "member",
-    "verse": "మీ దేహములు క్రీస్తు యొక్క అవయవములై యున్నవి అని మీరు ఎరుగరా? కాబట్టి క్రీస్తు యొక్క అవయవములను తీసివేసియుండగా, నేను వాటిని వేశ్య యొక్క అవయవములుగా చేయుదునా? అది ఎన్నడు ఉండదు!",
-    "glPhrase": "members",
-    "occurrence": 3,
-    "history": {
-      "members": {
-        "అవయవములై": 1
-      }
-    },
-    "expected": [
-      "అవయవములుగా"
-    ],
-    "selections": [
-      {
-        "text": "అవయవములుగా",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 6,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "member",
-      "checkId": "rxdd",
-      "quote": "μέλη",
-      "quoteString": "μέλη",
-      "occurrence": 3
-    },
-    "olWords": [
-      {
-        "word": "μέλη",
-        "occurrence": 3,
-        "lemma": "μέλος",
-        "strong": "G31960",
-        "morph": "Gr,N,,,,,ANP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "member"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 6:15, tW member, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-1co-12-12-member-yqha",
@@ -39583,7 +38673,7 @@
         "అవయవములు": 2
       },
       "member": {
-        "అవయవము": 2
+        "అవయవము": 1
       }
     },
     "expected": [
@@ -39803,59 +38893,6 @@
     "source": "te_glt_1co_book 10:22, tW mighty, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-te-1co-2-16-mind-ecve-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "mind",
-    "verse": "ఎందుకంటే ప్రభువు యొక్క మనస్సును ఎరిగిన వాడు ఎవడు - ఆయనకు బోధింప గలవాడెవడు? అయితే మనము క్రీస్తు యొక్క మనస్సు కలిగినవారము.",
-    "glPhrase": "the mind",
-    "occurrence": 2,
-    "history": {
-      "the mind": {
-        "మనస్సును": 1
-      }
-    },
-    "expected": [
-      "మనస్సు"
-    ],
-    "selections": [
-      {
-        "text": "మనస్సు",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 2,
-        "verse": 16
-      },
-      "tool": "translationWords",
-      "groupId": "mind",
-      "checkId": "ecve",
-      "quote": "νοῦν",
-      "quoteString": "νοῦν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "νοῦν",
-        "occurrence": 2,
-        "lemma": "νοῦς",
-        "strong": "G35630",
-        "morph": "Gr,N,,,,,AMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "mind"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 2:16, tW mind, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-te-1co-14-15-mind-n568",
     "targetLang": "te",
     "glLang": "en",
@@ -39942,9 +38979,6 @@
       "the mind": {
         "మనస్సును": 1,
         "మనస్సు": 1
-      },
-      "with my mind": {
-        "నా మనస్సుతో": 1
       }
     },
     "expected": [
@@ -40577,8 +39611,7 @@
     "glPhrase": "of Paul",
     "history": {
       "paul": {
-        "పౌలును": 1,
-        "పౌలు": 1
+        "పౌలును": 1
       },
       "of paul": {
         "పౌలు": 1
@@ -41636,9 +40669,6 @@
       },
       "let pray": {
         "ప్రార్థన చేయనివ్వండి": 1
-      },
-      "i would pray": {
-        "నేను ప్రార్థన చేసిన": 1
       }
     },
     "expected": [
@@ -41786,9 +40816,6 @@
       },
       "prays": {
         "ప్రార్థనచేయును": 1
-      },
-      "i will pray": {
-        "నేను ప్రార్థన చేతును": 1
       }
     },
     "expected": [
@@ -43677,9 +42704,6 @@
       },
       "they would prophesy": {
         "వారు ప్రవచించుచున్న": 1
-      },
-      "of prophets": {
-        "ప్రవక్తల యొక్క": 1
       }
     },
     "expected": [
@@ -44095,9 +43119,6 @@
       },
       "he will receive": {
         "వాడు పుచ్చు కొనును": 1
-      },
-      "you received it": {
-        "నీవు పొంది యుండిన": 1
       }
     },
     "expected": [
@@ -44592,64 +43613,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_1co_book 15:3, tW receive, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-1co-4-8-reign-webz-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "reign",
-    "verse": "ఇదివరకే మీరు సంతృప్తి చెందారు! ఇదివరకే మీరు ఐశ్వర్యవంతులైతిరి! మా నుండి వేరుగా మీరు పాలించడం ఆరంభించారు, మరియు మీరు నిజంగా పరిపాలించాలని నేను కోరుకొంటున్నాను, తద్వారా మేము కూడా మీతో పరిపాలిస్తాము.",
-    "glPhrase": "you did reign",
-    "occurrence": 2,
-    "history": {
-      "you began to reign": {
-        "మీరు పాలించడం ఆరంభించారు": 1
-      }
-    },
-    "expected": [
-      "మీరు:4 పరిపాలించాలని"
-    ],
-    "selections": [
-      {
-        "text": "మీరు",
-        "occurrence": 4,
-        "occurrences": 4
-      },
-      {
-        "text": "పరిపాలించాలని",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 4,
-        "verse": 8
-      },
-      "tool": "translationWords",
-      "groupId": "reign",
-      "checkId": "webz",
-      "quote": "ἐβασιλεύσατε",
-      "quoteString": "ἐβασιλεύσατε",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἐβασιλεύσατε",
-        "occurrence": 2,
-        "lemma": "βασιλεύω",
-        "strong": "G09360",
-        "morph": "Gr,V,IAA2,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "reign"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 4:8, tW reign, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-1co-15-25-reign-f9ef",
@@ -45234,9 +44197,6 @@
     "history": {
       "has been sacrificed": {
         "వధింప బడెను": 1
-      },
-      "sacrifice": {
-        "బలి ఇస్తున్నారు": 1
       }
     },
     "expected": [
@@ -45625,9 +44585,6 @@
       },
       "you were sanctified": {
         "మీరు పరిశుద్ధపరచబడ్డారు": 1
-      },
-      "is sanctified": {
-        "పరిశుద్ధపరచబడతాడు": 1
       }
     },
     "expected": [
@@ -46100,9 +45057,6 @@
     "history": {
       "seek": {
         "వెదకుచున్నారు": 1
-      },
-      "do seek": {
-        "వెదక": 1
       }
     },
     "expected": [
@@ -46457,9 +45411,6 @@
     "history": {
       "as a slave": {
         "ఒక దాసుడువుగా": 1
-      },
-      "a slave": {
-        "బానిసగా ఉన్నాడు": 1
       }
     },
     "expected": [
@@ -46869,9 +45820,6 @@
     "history": {
       "sins": {
         "పాపం చేస్తున్నాడు": 1
-      },
-      "you have sinned": {
-        "నీవు పాపము చేయ": 1
       }
     },
     "expected": [
@@ -47077,9 +46025,6 @@
       },
       "he is sinning": {
         "అతను పాపం చేయడం": 1
-      },
-      "sinning": {
-        "పాపము చేయుటవలనను": 1
       }
     },
     "expected": [
@@ -47404,9 +46349,6 @@
       },
       "do keep sinning": {
         "పాపం చేస్తూ": 1
-      },
-      "is sin": {
-        "పాపము": 1
       }
     },
     "expected": [
@@ -47668,9 +46610,6 @@
       },
       "what is sown": {
         "ఉంటుంది విత్తబడినది": 1
-      },
-      "it is sown": {
-        "ఇది విత్తబడింది": 1
       }
     },
     "expected": [
@@ -47782,63 +46721,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_1co_book 15:44, tW sow, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-1co-2-13-spirit-jfgp",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "spirit",
-    "verse": "మరియు మనుష్య జ్ఞానము చేత బోధింపబడిన మాటలలో మేము ఈ సంగతులు బోధించడం లేదు అయితే ఆత్మ చేత బోధించబడిన వాటిలో  ఆత్మీయ పదాలతో . ఆత్మీయ సంగతులను కలుపుతున్నాము.",
-    "glPhrase": "with spiritual words",
-    "history": {
-      "spiritual things": {
-        "ఆత్మీయ పదాలతో": 1
-      }
-    },
-    "expected": [
-      "ఆత్మీయ:2 సంగతులను"
-    ],
-    "selections": [
-      {
-        "text": "ఆత్మీయ",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "సంగతులను",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 2,
-        "verse": 13
-      },
-      "tool": "translationWords",
-      "groupId": "spirit",
-      "checkId": "jfgp",
-      "quote": "πνευματικὰ",
-      "quoteString": "πνευματικὰ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "πνευματικὰ",
-        "occurrence": 1,
-        "lemma": "πνευματικός",
-        "strong": "G41520",
-        "morph": "Gr,NS,,,,ANP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "spirit"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 2:13, tW spirit, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-1co-2-14-spirit-apck",
@@ -48525,7 +47407,7 @@
         "ఆత్మయై": 1
       },
       "spiritual": {
-        "ఆత్మ సంబంధమైన": 2
+        "ఆత్మ సంబంధమైన": 1
       }
     },
     "expected": [
@@ -49074,9 +47956,6 @@
       },
       "for spiritual gifts": {
         "ఆత్మసంబంధమైన వరముల": 1
-      },
-      "with my spirit": {
-        "నా ఆత్మతో": 1
       }
     },
     "expected": [
@@ -49456,8 +48335,7 @@
       },
       "spiritual": {
         "ఆత్మ సంబంధమైన": 2,
-        "ఆత్మసంబంధినని యైనను": 1,
-        "ఆత్మసంబంధమైన": 1
+        "ఆత్మసంబంధినని యైనను": 1
       },
       "a spiritual": {
         "ఆత్మసంబంధమైన": 1
@@ -49699,9 +48577,6 @@
     "history": {
       "a stumbling block": {
         "అడ్డు బండగా": 1
-      },
-      "causes to stumble": {
-        "తొట్రుపడడానికి": 1
       }
     },
     "expected": [
@@ -49996,9 +48871,6 @@
     "history": {
       "he will suffer loss": {
         "వానికి నష్టము కలుగును": 1
-      },
-      "suffers": {
-        "శ్రమపడిన": 1
       }
     },
     "expected": [
@@ -50118,9 +48990,6 @@
     "history": {
       "will test": {
         "పరీక్షించును": 1
-      },
-      "should we put to the test": {
-        "మనము పరీక్షకు ఉంచ": 1
       }
     },
     "expected": [
@@ -50229,64 +49098,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_1co_book 11:28, tW test, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-1co-12-10-tongue-bmg9-2",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "tongue",
-    "verse": "మరియు మరియొకనికి, కార్యములను చేయడం యొక్క శక్తియు, మరియొకనికి ప్రవచనము, మరియొకనికి, ఆత్మల యొక్క వివేచనయు, మరియొకనికి, నానావిధ భాషలును; మరియొకనికి భాషల యొక్క రకాలు; మరియు మరియొకనికి భాషల యొక్క అర్థము.",
-    "glPhrase": "of tongues",
-    "occurrence": 2,
-    "history": {
-      "of tongues": {
-        "మరియొకనికి భాషల యొక్క రకాలు": 1
-      }
-    },
-    "expected": [
-      "భాషల:2 యొక్క:4"
-    ],
-    "selections": [
-      {
-        "text": "భాషల",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "యొక్క",
-        "occurrence": 4,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 12,
-        "verse": 10
-      },
-      "tool": "translationWords",
-      "groupId": "tongue",
-      "checkId": "bmg9",
-      "quote": "γλωσσῶν",
-      "quoteString": "γλωσσῶν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "γλωσσῶν",
-        "occurrence": 2,
-        "lemma": "γλῶσσα",
-        "strong": "G11000",
-        "morph": "Gr,N,,,,,GFP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "tongue"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 12:10, tW tongue, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-1co-12-28-tongue-nhq5",
@@ -50739,7 +49550,7 @@
         "భాషలు": 1
       },
       "in tongues": {
-        "భాషలలో": 2
+        "భాషలలో": 1
       },
       "with the tongues": {
         "భాషలతోను": 1
@@ -51336,73 +50147,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_1co_book 14:39, tW tongue, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-te-1co-2-8-understand-sp5m",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "understand",
-    "verse": "అది ఈ యుగము యొక్క అధికారులలో ఎవరూ అర్థం చేసుకోలేదు, ఎందుకంటే వారు దానిని అర్థం చేసుకొన్న యెడల, వారు మహిమ యొక్క ప్రభువును సిలువ వేసి ఉండే వారు కాదు.",
-    "glPhrase": "they had understood it",
-    "history": {
-      "understood": {
-        "అర్థం చేసుకోలేదు": 1
-      }
-    },
-    "expected": [
-      "వారు దానిని అర్థం:2 చేసుకొన్న"
-    ],
-    "selections": [
-      {
-        "text": "వారు",
-        "occurrence": 1,
-        "occurrences": 3
-      },
-      {
-        "text": "దానిని",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "అర్థం",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "చేసుకొన్న",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 2,
-        "verse": 8
-      },
-      "tool": "translationWords",
-      "groupId": "understand",
-      "checkId": "sp5m",
-      "quote": "ἔγνωσαν",
-      "quoteString": "ἔγνωσαν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἔγνωσαν",
-        "occurrence": 1,
-        "lemma": "γινώσκω",
-        "strong": "G10970",
-        "morph": "Gr,V,IAA3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "understand"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 2:8, tW understand, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-te-1co-10-15-understand-fy43",
@@ -52379,7 +51123,7 @@
       },
       "wisdom": {
         "జ్ఞానము": 2,
-        "జ్ఞానమును": 2
+        "జ్ఞానమును": 1
       },
       "the wisdom": {
         "జ్ఞానమునై యున్నాడు": 1
@@ -52780,8 +51524,7 @@
         "జ్ఞానము చేత": 1
       },
       "wise": {
-        "జ్ఞాన వంతుడైన": 1,
-        "జ్ఞానిని": 1
+        "జ్ఞాన వంతుడైన": 1
       }
     },
     "expected": [
@@ -53281,8 +52024,7 @@
     "occurrence": 2,
     "history": {
       "of the world": {
-        "లోకం యొక్క": 1,
-        "లోకము యొక్క": 1
+        "లోకం యొక్క": 1
       }
     },
     "expected": [
@@ -54039,58 +52781,6 @@
     "source": "te_glt_1co_book 7:33, tW world, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-te-1co-5-6-yeast-snfa",
-    "targetLang": "te",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "yeast",
-    "verse": "మీ అతిశయము మంచిది కాదు. పులిసిన పిండి కొంచెమైనను ముద్ద అంతయు పులియజేయును అని మీరు యెరుగరా?",
-    "glPhrase": "leavens",
-    "history": {
-      "a yeast": {
-        "పులిసిన పిండి": 1
-      }
-    },
-    "expected": [
-      "పులియజేయును"
-    ],
-    "selections": [
-      {
-        "text": "పులియజేయును",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1co",
-        "chapter": 5,
-        "verse": 6
-      },
-      "tool": "translationWords",
-      "groupId": "yeast",
-      "checkId": "snfa",
-      "quote": "ζυμοῖ",
-      "quoteString": "ζυμοῖ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ζυμοῖ",
-        "occurrence": 1,
-        "lemma": "ζυμόω",
-        "strong": "G22200",
-        "morph": "Gr,V,IPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "yeast"
-    ],
-    "madeUp": false,
-    "source": "te_glt_1co_book 5:6, tW yeast, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-te-1co-5-7-yeast-maz2",
     "targetLang": "te",
     "glLang": "en",
@@ -54159,9 +52849,6 @@
       },
       "leavens": {
         "పులియజేయును": 1
-      },
-      "yeast": {
-        "పులిపిండిని": 1
       }
     },
     "expected": [

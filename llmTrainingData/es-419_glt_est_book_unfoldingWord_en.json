@@ -67,9 +67,6 @@
     "history": {
       "the adversary of": {
         "el adversario de": 1
-      },
-      "an adversary": {
-        "un adversario": 1
       }
     },
     "expected": [
@@ -883,9 +880,6 @@
     "history": {
       "months": {
         "meses": 1
-      },
-      "and from month": {
-        "y de mes": 1
       }
     },
     "expected": [
@@ -943,12 +937,6 @@
     "history": {
       "months": {
         "meses": 1
-      },
-      "and from month": {
-        "y de mes": 1
-      },
-      "to month": {
-        "en mes": 1
       }
     },
     "expected": [
@@ -2227,7 +2215,7 @@
         "está encantado": 1
       },
       "delights": {
-        "se deleita": 2
+        "se deleita": 1
       }
     },
     "expected": [
@@ -2700,126 +2688,6 @@
     "source": "es-419_glt_est_book 9:25, tW evil, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-es-419-est-2-6-exile-udvc",
-    "targetLang": "es-419",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "exile",
-    "verse": "que había sido exiliado de Jerusalén con los exiliados que habían sido exiliados junto con Jeconías, el rey de Judá, a quien Nabucodonosor el rey de Babilonia había exiliado).",
-    "glPhrase": "had been exiled",
-    "history": {
-      "had been exiled": {
-        "había sido exiliado": 1
-      }
-    },
-    "expected": [
-      "habían sido:2 exiliados:2"
-    ],
-    "selections": [
-      {
-        "text": "habían",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "sido",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "exiliados",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "est",
-        "chapter": 2,
-        "verse": 6
-      },
-      "tool": "translationWords",
-      "groupId": "exile",
-      "checkId": "udvc",
-      "quote": "הָגְלְתָ֔ה",
-      "quoteString": "הָגְלְתָ֔ה",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "הָגְלְתָ֔ה",
-        "occurrence": 1,
-        "lemma": "גָּלָה",
-        "strong": "H1540",
-        "morph": "He,VHp3fs"
-      }
-    ],
-    "tags": [
-      "training",
-      "exile"
-    ],
-    "madeUp": false,
-    "source": "es-419_glt_est_book 2:6, tW exile, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-es-419-est-2-6-exile-kmqp",
-    "targetLang": "es-419",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "exile",
-    "verse": "que había sido exiliado de Jerusalén con los exiliados que habían sido exiliados junto con Jeconías, el rey de Judá, a quien Nabucodonosor el rey de Babilonia había exiliado).",
-    "glPhrase": "had exiled",
-    "history": {
-      "had been exiled": {
-        "había sido exiliado": 1,
-        "habían sido exiliados": 1
-      }
-    },
-    "expected": [
-      "había:2 exiliado:2"
-    ],
-    "selections": [
-      {
-        "text": "había",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "exiliado",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "est",
-        "chapter": 2,
-        "verse": 6
-      },
-      "tool": "translationWords",
-      "groupId": "exile",
-      "checkId": "kmqp",
-      "quote": "הֶגְלָ֔ה",
-      "quoteString": "הֶגְלָ֔ה",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "הֶגְלָ֔ה",
-        "occurrence": 1,
-        "lemma": "גָּלָה",
-        "strong": "H1540",
-        "morph": "He,Vhp3ms"
-      }
-    ],
-    "tags": [
-      "training",
-      "exile"
-    ],
-    "madeUp": false,
-    "source": "es-419_glt_est_book 2:6, tW exile, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-es-419-est-4-16-fast-ee2s",
     "targetLang": "es-419",
     "glLang": "en",
@@ -2887,9 +2755,6 @@
     "history": {
       "and fasting": {
         "y ayuno": 1
-      },
-      "and fast": {
-        "y ayunen": 1
       }
     },
     "expected": [
@@ -3772,7 +3637,7 @@
         "agradable de": 1
       },
       "it is good": {
-        "es bueno": 5,
+        "es bueno": 4,
         "le es bueno": 1
       },
       "and pleasing of": {
@@ -4420,9 +4285,6 @@
     "history": {
       "and a horse": {
         "y un caballo": 1
-      },
-      "and this horse": {
-        "y este caballo": 1
       }
     },
     "expected": [
@@ -4664,68 +4526,6 @@
     ],
     "madeUp": false,
     "source": "es-419_glt_est_book 8:17, tW jew, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-es-419-est-2-6-king-fyq4",
-    "targetLang": "es-419",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "king",
-    "verse": "que había sido exiliado de Jerusalén con los exiliados que habían sido exiliados junto con Jeconías, el rey de Judá, a quien Nabucodonosor el rey de Babilonia había exiliado).",
-    "glPhrase": "king of",
-    "history": {
-      "king of": {
-        "el rey de": 1
-      }
-    },
-    "expected": [
-      "el:2 rey:2 de:3"
-    ],
-    "selections": [
-      {
-        "text": "el",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "rey",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "de",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "est",
-        "chapter": 2,
-        "verse": 6
-      },
-      "tool": "translationWords",
-      "groupId": "king",
-      "checkId": "fyq4",
-      "quote": "מֶ֥לֶךְ",
-      "quoteString": "מֶ֥לֶךְ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "מֶ֥לֶךְ",
-        "occurrence": 1,
-        "lemma": "מֶלֶךְ",
-        "strong": "H4428",
-        "morph": "He,Ncmsc"
-      }
-    ],
-    "tags": [
-      "training",
-      "king"
-    ],
-    "madeUp": false,
-    "source": "es-419_glt_est_book 2:6, tW king, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-es-419-est-10-2-king-jp9v",
@@ -5106,78 +4906,6 @@
     ],
     "madeUp": false,
     "source": "es-419_glt_est_book 9:30, tW kingdom, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-es-419-est-1-13-know-pe6f",
-    "targetLang": "es-419",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "know",
-    "verse": "Entonces el rey dijo a los sabios, que eran conocedores de los tiempos (porque esa era la costumbre del rey ante el rostro de todos aquellos que eran conocedores de ley y juicio,",
-    "glPhrase": "those who were knowers of",
-    "history": {
-      "who were knowers of": {
-        "que eran conocedores de": 1
-      }
-    },
-    "expected": [
-      "aquellos que:2 eran:2 conocedores:2 de:3"
-    ],
-    "selections": [
-      {
-        "text": "aquellos",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "que",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "eran",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "conocedores",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "de",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "est",
-        "chapter": 1,
-        "verse": 13
-      },
-      "tool": "translationWords",
-      "groupId": "know",
-      "checkId": "pe6f",
-      "quote": "יֹדְעֵ֖י",
-      "quoteString": "יֹדְעֵ֖י",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "יֹדְעֵ֖י",
-        "occurrence": 1,
-        "lemma": "יָדַע",
-        "strong": "H3045",
-        "morph": "He,Vqrmpc"
-      }
-    ],
-    "tags": [
-      "training",
-      "know"
-    ],
-    "madeUp": false,
-    "source": "es-419_glt_est_book 1:13, tW know, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-es-419-est-2-11-know-npzx",
@@ -6346,9 +6074,6 @@
       },
       "provinces of": {
         "las provincias": 1
-      },
-      "province": {
-        "provincia": 1
       }
     },
     "expected": [
@@ -6857,7 +6582,7 @@
         "las provincias": 1
       },
       "province": {
-        "provincia": 2
+        "provincia": 1
       },
       "by province": {
         "por provincia": 1
@@ -7790,7 +7515,7 @@
         "su realeza": 2
       },
       "royalty": {
-        "la realeza": 3
+        "la realeza": 2
       },
       "and her royalty": {
         "la realeza de ella": 1
@@ -7898,73 +7623,6 @@
     ],
     "madeUp": false,
     "source": "es-419_glt_est_book 8:15, tW royal, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-es-419-est-8-8-seal-gfs5",
-    "targetLang": "es-419",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "seal",
-    "verse": "Así que, en el nombre del rey, ustedes escriban por los judíos como sea bueno en ojo de ustedes, y séllenlo con el anillo de sellar del rey. Porque no hay nadie que tome de vuelta una escritura que ha sido escrita en el nombre del rey y ha sido sellada con el anillo de sellar del rey\".\n\\p",
-    "glPhrase": "and has been sealed",
-    "history": {
-      "and seal it": {
-        "y séllenlo": 1
-      }
-    },
-    "expected": [
-      "y:2 ha:2 sido:2 sellada"
-    ],
-    "selections": [
-      {
-        "text": "y",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "ha",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "sido",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "sellada",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "est",
-        "chapter": 8,
-        "verse": 8
-      },
-      "tool": "translationWords",
-      "groupId": "seal",
-      "checkId": "gfs5",
-      "quote": "וְ⁠נַחְתּ֛וֹם",
-      "quoteString": "וְ⁠נַחְתּ֛וֹם",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "וְ⁠נַחְתּ֛וֹם",
-        "occurrence": 1,
-        "lemma": "חָתַם",
-        "strong": "c:H2856",
-        "morph": "He,C:VNa"
-      }
-    ],
-    "tags": [
-      "training",
-      "seal"
-    ],
-    "madeUp": false,
-    "source": "es-419_glt_est_book 8:8, tW seal, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-es-419-est-9-31-seed-bz9k",

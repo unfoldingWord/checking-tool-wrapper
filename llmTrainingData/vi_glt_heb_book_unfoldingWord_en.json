@@ -2053,9 +2053,6 @@
       },
       "the angels": {
         "các thiên sứ": 1
-      },
-      "angels": {
-        "các thiên sứ": 1
       }
     },
     "expected": [
@@ -5249,9 +5246,6 @@
     "history": {
       "of chains": {
         "xiềng xích": 1
-      },
-      "prisoners": {
-        "những người bị cầm tù": 1
       }
     },
     "expected": [
@@ -7707,9 +7701,6 @@
       },
       "a covenant": {
         "một giao ước": 1
-      },
-      "covenant": {
-        "giao ước": 1
       }
     },
     "expected": [
@@ -7932,9 +7923,6 @@
       },
       "covenant": {
         "giao ước": 3
-      },
-      "of the covenant": {
-        "giao ước": 1
       }
     },
     "expected": [
@@ -8078,8 +8066,7 @@
     "glPhrase": "covenant",
     "history": {
       "of a covenant": {
-        "của một giao ước": 2,
-        "của giao ước": 1
+        "của một giao ước": 2
       },
       "a covenant": {
         "một giao ước": 1
@@ -9589,7 +9576,7 @@
     "history": {
       "earth": {
         "trái đất": 1,
-        "đất": 4
+        "đất": 3
       },
       "earthly": {
         "dưới đất": 1
@@ -10901,9 +10888,6 @@
       },
       "i encourage you": {
         "tôi khích lệ anh chị em": 1
-      },
-      "i encourage": {
-        "tôi nài khuyên": 1
       }
     },
     "expected": [
@@ -11732,7 +11716,7 @@
         "đức tin": 4
       },
       "by faith": {
-        "bởi đức tin": 4
+        "bởi đức tin": 3
       }
     },
     "expected": [
@@ -13852,9 +13836,6 @@
       },
       "having feared": {
         "sợ": 1
-      },
-      "fearful": {
-        "kinh khiếp": 1
       }
     },
     "expected": [
@@ -15223,7 +15204,7 @@
     "occurrence": 2,
     "history": {
       "god": {
-        "thiên chúa": 2,
+        "thiên chúa": 1,
         "lạy thiên chúa": 1
       },
       "of god": {
@@ -17362,8 +17343,7 @@
         "của thiên chúa": 1
       },
       "to god": {
-        "thiên chúa": 1,
-        "cho thiên chúa": 1
+        "thiên chúa": 1
       }
     },
     "expected": [
@@ -18250,7 +18230,7 @@
     "glPhrase": "God",
     "history": {
       "god": {
-        "thiên chúa": 22,
+        "thiên chúa": 21,
         "lạy thiên chúa": 1,
         "thưa thiên chúa": 1
       },
@@ -18438,7 +18418,7 @@
     "glPhrase": "to God",
     "history": {
       "god": {
-        "thiên chúa": 24,
+        "thiên chúa": 23,
         "lạy thiên chúa": 1,
         "thưa thiên chúa": 1
       },
@@ -18830,7 +18810,7 @@
     "occurrence": 2,
     "history": {
       "god": {
-        "thiên chúa": 25,
+        "thiên chúa": 24,
         "lạy thiên chúa": 1,
         "thưa thiên chúa": 1
       },
@@ -20255,123 +20235,6 @@
     "source": "vi_glt_heb_book 13:20, tW god, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-vi-heb-9-4-gold-f347",
-    "targetLang": "vi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "gold",
-    "verse": "có một bàn thờ xông hương bằng vàng, và hòm giao ước được bao bọc toàn bộ bằng vàng, bên trong đó là một bình bằng vàng chứa ma-na, cây gậy trổ hoa của A-rôn, và các bảng giao ước,",
-    "glPhrase": "with gold",
-    "history": {
-      "golden": {
-        "bằng vàng": 1
-      }
-    },
-    "expected": [
-      "bằng:2 vàng:2"
-    ],
-    "selections": [
-      {
-        "text": "bằng",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "vàng",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "heb",
-        "chapter": 9,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "gold",
-      "checkId": "f347",
-      "quote": "χρυσίῳ",
-      "quoteString": "χρυσίῳ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "χρυσίῳ",
-        "occurrence": 1,
-        "lemma": "χρυσίον",
-        "strong": "G55530",
-        "morph": "Gr,N,,,,,DNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "gold"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_heb_book 9:4, tW gold, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-vi-heb-9-4-gold-fv8v",
-    "targetLang": "vi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "gold",
-    "verse": "có một bàn thờ xông hương bằng vàng, và hòm giao ước được bao bọc toàn bộ bằng vàng, bên trong đó là một bình bằng vàng chứa ma-na, cây gậy trổ hoa của A-rôn, và các bảng giao ước,",
-    "glPhrase": "golden",
-    "history": {
-      "golden": {
-        "bằng vàng": 1
-      },
-      "with gold": {
-        "bằng vàng": 1
-      }
-    },
-    "expected": [
-      "bằng:3 vàng:3"
-    ],
-    "selections": [
-      {
-        "text": "bằng",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "vàng",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "heb",
-        "chapter": 9,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "gold",
-      "checkId": "fv8v",
-      "quote": "χρυσῆ",
-      "quoteString": "χρυσῆ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "χρυσῆ",
-        "occurrence": 1,
-        "lemma": "χρυσοῦς",
-        "strong": "G55520",
-        "morph": "Gr,AA,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "gold"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_heb_book 9:4, tW gold, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-vi-heb-6-5-good-zvm8",
     "targetLang": "vi",
     "glLang": "en",
@@ -20935,9 +20798,6 @@
     "history": {
       "by the grace": {
         "bởi ân điển": 1
-      },
-      "of grace": {
-        "ân điển": 1
       }
     },
     "expected": [
@@ -22041,8 +21901,7 @@
     "glPhrase": "heavenly things",
     "history": {
       "heavens": {
-        "các tầng trời": 4,
-        "trời": 1
+        "các tầng trời": 4
       },
       "heavenly": {
         "thiên thượng": 2
@@ -26462,7 +26321,7 @@
     "glPhrase": "house",
     "history": {
       "house": {
-        "nhà": 3,
+        "nhà": 2,
         "ngôi nhà": 2
       }
     },
@@ -26569,7 +26428,7 @@
     "occurrence": 2,
     "history": {
       "house": {
-        "nhà": 5,
+        "nhà": 4,
         "ngôi nhà": 2
       }
     },
@@ -28660,79 +28519,6 @@
     "source": "vi_glt_heb_book 13:4, tW judge, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-vi-heb-7-1-king-zv86",
-    "targetLang": "vi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "king",
-    "verse": "Vì Mên-chi-xê-đéc này, tức là vua của Sa-lem, thầy tế lễ của Thiên Chúa Chí Cao, người đã gặp Áp-ra-ham đang khi trở về từ trận chiến đánh hạ các vua, và đã chúc phước cho ông,",
-    "glPhrase": "of the kings",
-    "history": {
-      "king": {
-        "vua": 1
-      }
-    },
-    "expected": [
-      "các vua:2"
-    ],
-    "selections": [
-      {
-        "text": "các",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "vua",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "heb",
-        "chapter": 7,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "king",
-      "checkId": "zv86",
-      "quote": [
-        {
-          "word": "τῶν",
-          "occurrence": 1
-        },
-        {
-          "word": "βασιλέων",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τῶν βασιλέων",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τῶν",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,GMP,"
-      },
-      {
-        "word": "βασιλέων",
-        "occurrence": 1,
-        "lemma": "βασιλεύς",
-        "strong": "G09350",
-        "morph": "Gr,N,,,,,GMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "king"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_heb_book 7:1, tW king, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-vi-heb-7-2-king-cxzu",
     "targetLang": "vi",
     "glLang": "en",
@@ -28798,7 +28584,7 @@
     "occurrence": 2,
     "history": {
       "king": {
-        "vua": 2
+        "vua": 1
       },
       "of the kings": {
         "các vua": 1
@@ -28854,7 +28640,7 @@
     "occurrence": 3,
     "history": {
       "king": {
-        "vua": 3
+        "vua": 1
       },
       "of the kings": {
         "các vua": 1
@@ -29190,9 +28976,6 @@
       },
       "being ignorant": {
         "ngu muội": 1
-      },
-      "know": {
-        "hãy nhận biết": 1
       }
     },
     "expected": [
@@ -30039,7 +29822,7 @@
     "glPhrase": "law",
     "history": {
       "law": {
-        "luật pháp": 3
+        "luật pháp": 2
       }
     },
     "expected": [
@@ -32704,9 +32487,6 @@
     "history": {
       "servants": {
         "các tôi tớ": 1
-      },
-      "ministering": {
-        "phục vụ": 1
       }
     },
     "expected": [
@@ -32848,9 +32628,6 @@
       },
       "service": {
         "việc chăm sóc": 1
-      },
-      "having served": {
-        "khi từng phục vụ": 1
       }
     },
     "expected": [
@@ -33919,9 +33696,6 @@
       },
       "did he swear that": {
         "ngài đã thề": 1
-      },
-      "to swear": {
-        "để thề": 1
       }
     },
     "expected": [
@@ -34054,9 +33828,6 @@
       },
       "swore": {
         "thì đã thề": 1
-      },
-      "swear": {
-        "thề": 1
       }
     },
     "expected": [
@@ -34290,9 +34061,6 @@
       },
       "with an oath": {
         "bằng một lời thề": 1
-      },
-      "swearing an oath": {
-        "lời thề": 1
       }
     },
     "expected": [
@@ -34454,9 +34222,6 @@
       },
       "swearing an oath": {
         "lời thề": 2
-      },
-      "an oath taking": {
-        "một lời thề": 1
       }
     },
     "expected": [
@@ -36558,7 +36323,7 @@
         "thầy tế lễ": 1
       },
       "priesthood": {
-        "chức tế lễ": 2
+        "chức tế lễ": 1
       }
     },
     "expected": [
@@ -38387,8 +38152,7 @@
         "lời hứa": 3
       },
       "of the promise": {
-        "lời hứa": 1,
-        "hứa": 1
+        "lời hứa": 1
       }
     },
     "expected": [
@@ -41249,9 +41013,6 @@
       },
       "he was rejected": {
         "ông đã bị loại ra": 1
-      },
-      "you do refuse": {
-        "anh chị em khước từ": 1
       }
     },
     "expected": [
@@ -41571,8 +41332,7 @@
     "occurrence": 2,
     "history": {
       "resurrection": {
-        "sự sống lại": 1,
-        "việc sống lại": 1
+        "sự sống lại": 1
       }
     },
     "expected": [
@@ -42579,8 +42339,7 @@
         "bằng các sinh tế": 1
       },
       "sacrifice": {
-        "sự hy sinh": 1,
-        "sinh tế": 1
+        "sự hy sinh": 1
       }
     },
     "expected": [
@@ -42706,7 +42465,7 @@
     "glPhrase": "offerings",
     "history": {
       "sacrifices": {
-        "sinh tế": 3,
+        "sinh tế": 2,
         "tế sinh": 1,
         "các sinh tế": 1
       },
@@ -43466,68 +43225,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_heb_book 13:16, tW sacrifice, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-vi-heb-2-11-sanctify-fkk2",
-    "targetLang": "vi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "sanctify",
-    "verse": "Bởi cả Đấng thánh hóa lẫn tất cả những người được thánh hóa xuất phát từ một nguồn. Vì lý do này, Ngài không hổ thẹn để gọi họ là anh em,",
-    "glPhrase": "being sanctified",
-    "history": {
-      "sanctifying": {
-        "thánh hóa": 1
-      }
-    },
-    "expected": [
-      "được thánh:2 hóa:2"
-    ],
-    "selections": [
-      {
-        "text": "được",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "thánh",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "hóa",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "heb",
-        "chapter": 2,
-        "verse": 11
-      },
-      "tool": "translationWords",
-      "groupId": "sanctify",
-      "checkId": "fkk2",
-      "quote": "ἁγιαζόμενοι",
-      "quoteString": "ἁγιαζόμενοι",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἁγιαζόμενοι",
-        "occurrence": 1,
-        "lemma": "ἁγιάζω",
-        "strong": "G00370",
-        "morph": "Gr,V,PPP,NMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "sanctify"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_heb_book 2:11, tW sanctify, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-vi-heb-9-13-sanctify-r8y4",
@@ -46462,9 +46159,6 @@
       },
       "sinners": {
         "những kẻ tội lỗi": 1
-      },
-      "the sins": {
-        "tội lỗi": 1
       }
     },
     "expected": [
@@ -47335,9 +47029,6 @@
       },
       "sin offerings": {
         "chuộc tội": 1
-      },
-      "keep on sinning": {
-        "nếu cứ phạm tội": 1
       }
     },
     "expected": [
@@ -49273,9 +48964,6 @@
     "history": {
       "that god subjected": {
         "thiên mà chúa bắt phục": 1
-      },
-      "you subjected": {
-        "ngài đặt": 1
       }
     },
     "expected": [
@@ -50486,68 +50174,6 @@
     "source": "vi_glt_heb_book 13:10, tW tabernacle, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-vi-heb-2-18-tempt-aw6n",
-    "targetLang": "vi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "tempt",
-    "verse": "Sau khi chịu cám dỗ, Ngài có thể cứu giúp những ai bị cám dỗ, bởi chính Ngài đã trải nghiệm suốt điều đó.",
-    "glPhrase": "being tempted",
-    "history": {
-      "having been tempted": {
-        "sau khi chịu cám dỗ": 1
-      }
-    },
-    "expected": [
-      "bị cám:2 dỗ:2"
-    ],
-    "selections": [
-      {
-        "text": "bị",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "cám",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "dỗ",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "heb",
-        "chapter": 2,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "tempt",
-      "checkId": "aw6n",
-      "quote": "πειραζομένοις",
-      "quoteString": "πειραζομένοις",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "πειραζομένοις",
-        "occurrence": 1,
-        "lemma": "πειράζω",
-        "strong": "G39850",
-        "morph": "Gr,V,PPP,DMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "tempt"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_heb_book 2:18, tW tempt, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-vi-heb-4-15-tempt-h52n",
     "targetLang": "vi",
     "glLang": "en",
@@ -50989,8 +50615,7 @@
         "đã thu nhận phần mười": 1
       },
       "tithes": {
-        "phần mười": 1,
-        "các phần mười": 1
+        "phần mười": 1
       }
     },
     "expected": [
@@ -51125,9 +50750,6 @@
     "history": {
       "of testing": {
         "thử nghiệm": 1
-      },
-      "tested me": {
-        "đã thử ta": 1
       }
     },
     "expected": [
@@ -51793,9 +51415,6 @@
       },
       "witnesses": {
         "người làm chứng": 1
-      },
-      "he was testified": {
-        "ông được chứng nhận": 1
       }
     },
     "expected": [

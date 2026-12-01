@@ -121,9 +121,6 @@
       "of abraham": {
         "हम तो अब्राहम": 1,
         "अब्राहम के": 1
-      },
-      "abraham": {
-        "अब्राहम": 1
       }
     },
     "expected": [
@@ -878,59 +875,6 @@
     "source": "hi_glt_jhn_book 14:9, tW age, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-hi-jhn-1-51-amen-t78b-2",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "amen",
-    "verse": "और वह उससे कहता है, “मैं तुझ से सच-सच कहता हूँ कि तू स्वर्ग को खुला हुआ, और परमेश्वर के स्वर्गदूतों को ऊपर जाते और मनुष्य के पुत्र के ऊपर उतरते देखेगा।”",
-    "glPhrase": "truly",
-    "occurrence": 2,
-    "history": {
-      "truly": {
-        "सच": 1
-      }
-    },
-    "expected": [
-      "सच:2"
-    ],
-    "selections": [
-      {
-        "text": "सच",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 1,
-        "verse": 51
-      },
-      "tool": "translationWords",
-      "groupId": "amen",
-      "checkId": "t78b",
-      "quote": "ἀμὴν",
-      "quoteString": "ἀμὴν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἀμὴν",
-        "occurrence": 2,
-        "lemma": "ἀμήν",
-        "strong": "G02810",
-        "morph": "Gr,IE,,,,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "amen"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 1:51, tW amen, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-hi-jhn-3-3-amen-q7gh",
     "targetLang": "hi",
     "glLang": "en",
@@ -993,7 +937,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 3
+        "सच": 2
       }
     },
     "expected": [
@@ -1098,7 +1042,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 5
+        "सच": 4
       }
     },
     "expected": [
@@ -1203,7 +1147,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 7
+        "सच": 6
       }
     },
     "expected": [
@@ -1308,7 +1252,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 9
+        "सच": 8
       }
     },
     "expected": [
@@ -1413,7 +1357,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 11
+        "सच": 10
       }
     },
     "expected": [
@@ -1518,7 +1462,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 13
+        "सच": 12
       }
     },
     "expected": [
@@ -1623,7 +1567,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 15
+        "सच": 14
       }
     },
     "expected": [
@@ -1728,7 +1672,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 17
+        "सच": 16
       }
     },
     "expected": [
@@ -1833,7 +1777,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 19
+        "सच": 18
       }
     },
     "expected": [
@@ -1938,7 +1882,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 21
+        "सच": 20
       }
     },
     "expected": [
@@ -2043,7 +1987,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 23
+        "सच": 22
       }
     },
     "expected": [
@@ -2148,7 +2092,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 25
+        "सच": 24
       }
     },
     "expected": [
@@ -2253,7 +2197,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 27
+        "सच": 26
       }
     },
     "expected": [
@@ -2358,7 +2302,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 29
+        "सच": 28
       }
     },
     "expected": [
@@ -2463,7 +2407,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 31
+        "सच": 30
       }
     },
     "expected": [
@@ -2568,7 +2512,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 33
+        "सच": 32
       }
     },
     "expected": [
@@ -2673,7 +2617,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 35
+        "सच": 34
       }
     },
     "expected": [
@@ -2778,7 +2722,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 37
+        "सच": 36
       }
     },
     "expected": [
@@ -2883,7 +2827,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 39
+        "सच": 38
       }
     },
     "expected": [
@@ -2988,7 +2932,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 41
+        "सच": 40
       }
     },
     "expected": [
@@ -3093,7 +3037,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 43
+        "सच": 42
       }
     },
     "expected": [
@@ -3198,7 +3142,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 45
+        "सच": 44
       }
     },
     "expected": [
@@ -3303,7 +3247,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 47
+        "सच": 46
       }
     },
     "expected": [
@@ -3408,7 +3352,7 @@
     "occurrence": 2,
     "history": {
       "truly": {
-        "सच": 49
+        "सच": 48
       }
     },
     "expected": [
@@ -3643,9 +3587,6 @@
         "अन्द्रियास": 1
       },
       "of andrew": {
-        "अन्द्रियास": 1
-      },
-      "to andrew": {
         "अन्द्रियास": 1
       }
     },
@@ -4146,8 +4087,7 @@
       },
       "authority": {
         "अधिकार": 1,
-        "अधिकार भी है": 1,
-        "अधिकार है": 1
+        "अधिकार भी है": 1
       },
       "authority over": {
         "अधिकार": 1
@@ -4550,9 +4490,6 @@
       "baptizing": {
         "बपतिस्मा दे रहा": 1,
         "कि बपतिस्मा देता हुआ": 1
-      },
-      "to baptize": {
-        "बपतिस्मा देने": 1
       }
     },
     "expected": [
@@ -4771,8 +4708,7 @@
       "baptizing": {
         "बपतिस्मा दे रहा": 1,
         "कि बपतिस्मा देता हुआ": 1,
-        "बपतिस्मा देगा": 1,
-        "इसलिए बपतिस्मा दे रहा": 1
+        "बपतिस्मा देगा": 1
       },
       "to baptize": {
         "बपतिस्मा देने": 1
@@ -6091,9 +6027,6 @@
       },
       "they believed": {
         "विश्वास किया": 1
-      },
-      "you do believe": {
-        "तू विश्वास करता": 1
       }
     },
     "expected": [
@@ -6399,8 +6332,7 @@
       "believing": {
         "अर्थात जिन्होंने विश्वास किया": 1,
         "विश्वास करें": 1,
-        "विश्वास करे": 1,
-        "विश्वास करता है": 1
+        "विश्वास करे": 1
       },
       "do you believe": {
         "क्या तू इसलिए विश्वास करता है": 1
@@ -6477,9 +6409,7 @@
       "believing": {
         "अर्थात जिन्होंने विश्वास किया": 1,
         "विश्वास करें": 1,
-        "विश्वास करे": 1,
-        "विश्वास करता है": 1,
-        "विश्वास करता": 1
+        "विश्वास करे": 1
       },
       "do you believe": {
         "क्या तू इसलिए विश्वास करता है": 1
@@ -7743,9 +7673,6 @@
       },
       "to believe": {
         "विश्वास कर": 1
-      },
-      "you believed": {
-        "तुम ने विश्वास किया": 1
       }
     },
     "expected": [
@@ -7968,8 +7895,7 @@
         "विश्वास किया": 1
       },
       "you do believe": {
-        "तू विश्वास करता": 1,
-        "तुम विश्वास करते": 1
+        "तू विश्वास करता": 1
       },
       "will you believe": {
         "तो तू विश्वास करेगा": 1
@@ -8883,7 +8809,7 @@
       },
       "do believe": {
         "तुम विश्वास करते": 1,
-        "विश्वास करते": 2
+        "विश्वास करते": 1
       },
       "to believe": {
         "विश्वास कर": 1
@@ -11069,8 +10995,7 @@
       "you do believe": {
         "तू विश्वास करता": 1,
         "तुम विश्वास करते": 2,
-        "तुम विश्वास ही": 1,
-        "तुम मेरा विश्वास करो": 1
+        "तुम विश्वास ही": 1
       },
       "will you believe": {
         "तो तू विश्वास करेगा": 1,
@@ -11591,7 +11516,7 @@
         "अर्थात जिन्होंने विश्वास किया": 1,
         "विश्वास करें": 1,
         "विश्वास करे": 2,
-        "विश्वास करता है": 6,
+        "विश्वास करता है": 5,
         "विश्वास करता": 1,
         "उस पर विश्वास करता": 1,
         "विश्वास करते": 1
@@ -13350,7 +13275,7 @@
         "अर्थात जिन्होंने विश्वास किया": 1,
         "विश्वास करें": 1,
         "विश्वास करे": 2,
-        "विश्वास करता है": 7,
+        "विश्वास करता है": 6,
         "विश्वास करता": 1,
         "उस पर विश्वास करता": 1,
         "विश्वास करते": 1
@@ -13855,7 +13780,7 @@
         "विश्वास कर": 1,
         "विश्वास": 1,
         "विश्वास करती": 1,
-        "विश्वास करो": 2
+        "विश्वास करो": 1
       },
       "we believe": {
         "हम विश्वास करते": 1
@@ -14325,7 +14250,7 @@
       },
       "believe": {
         "विश्वास कर": 1,
-        "विश्वास": 2,
+        "विश्वास": 1,
         "विश्वास करती": 1,
         "विश्वास करो": 3
       },
@@ -16384,9 +16309,6 @@
       },
       "i will believe": {
         "मैं विश्वास करूँगा": 1
-      },
-      "unbelieving": {
-        "अविश्वासी": 1
       }
     },
     "expected": [
@@ -16742,9 +16664,6 @@
       },
       "unbelieving": {
         "अविश्वासी": 1
-      },
-      "you have believed": {
-        "इसलिए तूने विश्वास किया": 1
       }
     },
     "expected": [
@@ -17037,7 +16956,7 @@
       "you would believe": {
         "तुम विश्वास करोगे": 1,
         "तो तुम पर भी विश्वास करोगे": 1,
-        "तुम विश्वास करो": 2
+        "तुम विश्वास करो": 1
       },
       "he believed": {
         "विश्वास किया": 1
@@ -20619,7 +20538,7 @@
         "समय": 1
       },
       "hour": {
-        "समय": 3,
+        "समय": 2,
         "घंटे जिसमें": 1,
         "वे समय": 1,
         "उसने समय": 1
@@ -22831,234 +22750,6 @@
     "source": "hi_glt_jhn_book 21:9, tW bread, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-hi-jhn-3-29-bridegroom-mnzn",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "bridegroom",
-    "verse": "दुल्हा वही है जिसके पास दुल्हन है। परन्तु दुल्हे का मित्र, जो खड़ा होकर उसकी सुनता है, दुल्हे की वाणी के कारण अत्यन्त आनन्दित होता है। अतः, मेरा यह आनन्द पूरा हो गया है।",
-    "glPhrase": "of the bridegroom",
-    "history": {
-      "the bridegroom": {
-        "दुल्हा": 1
-      }
-    },
-    "expected": [
-      "दुल्हे का"
-    ],
-    "selections": [
-      {
-        "text": "दुल्हे",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "का",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 3,
-        "verse": 29
-      },
-      "tool": "translationWords",
-      "groupId": "bridegroom",
-      "checkId": "mnzn",
-      "quote": [
-        {
-          "word": "τοῦ",
-          "occurrence": 1
-        },
-        {
-          "word": "νυμφίου",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τοῦ νυμφίου",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τοῦ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,GMS,"
-      },
-      {
-        "word": "νυμφίου",
-        "occurrence": 1,
-        "lemma": "νυμφίος",
-        "strong": "G35660",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "bridegroom"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 3:29, tW bridegroom, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-hi-jhn-3-29-bridegroom-xrsd-2",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "bridegroom",
-    "verse": "दुल्हा वही है जिसके पास दुल्हन है। परन्तु दुल्हे का मित्र, जो खड़ा होकर उसकी सुनता है, दुल्हे की वाणी के कारण अत्यन्त आनन्दित होता है। अतः, मेरा यह आनन्द पूरा हो गया है।",
-    "glPhrase": "of the bridegroom",
-    "occurrence": 2,
-    "history": {
-      "the bridegroom": {
-        "दुल्हा": 1
-      },
-      "of the bridegroom": {
-        "दुल्हे का": 1
-      }
-    },
-    "expected": [
-      "दुल्हे का"
-    ],
-    "selections": [
-      {
-        "text": "दुल्हे",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "का",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 3,
-        "verse": 29
-      },
-      "tool": "translationWords",
-      "groupId": "bridegroom",
-      "checkId": "xrsd",
-      "quote": [
-        {
-          "word": "τοῦ",
-          "occurrence": 1
-        },
-        {
-          "word": "νυμφίου",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τοῦ νυμφίου",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "τοῦ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,GMS,"
-      },
-      {
-        "word": "νυμφίου",
-        "occurrence": 1,
-        "lemma": "νυμφίος",
-        "strong": "G35660",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "bridegroom"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 3:29, tW bridegroom, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-hi-jhn-19-12-caesar-zkgq",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "caesar",
-    "verse": "इस पर, पिलातुस उसे स्वतंत्र करने का प्रयास कर रहा था, परन्तु यहूदी यह कहकर चिल्लाने लगे, “यदि तूने इसे स्वतंत्र कर दिया, तो तू कैसर का मित्र नहीं। हर एक जन जो स्वयं को राजा बनाता है वह कैसर के विरोध में बोलता है।”",
-    "glPhrase": "Caesar",
-    "history": {
-      "of caesar": {
-        "तो तू कैसर का": 1
-      }
-    },
-    "expected": [
-      "वह कैसर:2 के"
-    ],
-    "selections": [
-      {
-        "text": "वह",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "कैसर",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "के",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 19,
-        "verse": 12
-      },
-      "tool": "translationWords",
-      "groupId": "caesar",
-      "checkId": "zkgq",
-      "quote": [
-        {
-          "word": "τῷ",
-          "occurrence": 1
-        },
-        {
-          "word": "Καίσαρι",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τῷ Καίσαρι",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τῷ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,DMS,"
-      },
-      {
-        "word": "Καίσαρι",
-        "occurrence": 1,
-        "lemma": "Καῖσαρ",
-        "strong": "G25410",
-        "morph": "Gr,N,,,,,DMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "caesar"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 19:12, tW caesar, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-hi-jhn-19-15-caesar-x7w5",
     "targetLang": "hi",
     "glLang": "en",
@@ -24145,8 +23836,7 @@
       "called": {
         "नामक": 1,
         "वही जिसे कहते हैं": 1,
-        "जो कहलाता है": 1,
-        "बुलाया": 1
+        "जो कहलाता है": 1
       },
       "call": {
         "बुला ले": 1
@@ -24576,9 +24266,6 @@
       },
       "he called": {
         "बाहर बुलाया": 1
-      },
-      "do i call": {
-        "कहता": 1
       }
     },
     "expected": [
@@ -25847,9 +25534,6 @@
       "christ": {
         "मसीह": 2,
         "ख्रीस्त": 1
-      },
-      "messiah": {
-        "मसीह": 1
       }
     },
     "expected": [
@@ -26129,73 +25813,6 @@
     "source": "hi_glt_jhn_book 17:3, tW christ, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-hi-jhn-7-22-circumcise-a73c",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "circumcise",
-    "verse": "इस कारण से, मूसा ने तुम को खतना दिया (ऐसा नहीं है कि यह मूसा की ओर से है, परन्तु पूर्वजों की ओर से है), और सब्त के दिन तुम किसी मनुष्य का खतना कर देते हो।",
-    "glPhrase": "you circumcise",
-    "history": {
-      "circumcision": {
-        "खतना है": 1
-      }
-    },
-    "expected": [
-      "खतना:2 कर देते हो"
-    ],
-    "selections": [
-      {
-        "text": "खतना",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "कर",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "देते",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "हो",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 7,
-        "verse": 22
-      },
-      "tool": "translationWords",
-      "groupId": "circumcise",
-      "checkId": "a73c",
-      "quote": "περιτέμνετε",
-      "quoteString": "περιτέμνετε",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "περιτέμνετε",
-        "occurrence": 1,
-        "lemma": "περιτέμνω",
-        "strong": "G40590",
-        "morph": "Gr,V,IPA2,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "circumcise"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 7:22, tW circumcise, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-hi-jhn-7-23-circumcise-wjz6",
     "targetLang": "hi",
     "glLang": "en",
@@ -26328,9 +25945,6 @@
     "history": {
       "he might condemn": {
         "वह दंड की आज्ञा दे": 1
-      },
-      "is condemned": {
-        "दंड की आज्ञा होती": 1
       }
     },
     "expected": [
@@ -26371,64 +25985,6 @@
     ],
     "madeUp": false,
     "source": "hi_glt_jhn_book 3:18, tW condemn, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-hi-jhn-1-20-confess-d3bd-2",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "confess",
-    "verse": "और उसने अंगीकार कर लिया—और उसने इन्कार नहीं किया, परन्तु मान लिया कि—“मैं मसीह नहीं हूँ।”",
-    "glPhrase": "confessed",
-    "occurrence": 2,
-    "history": {
-      "he confessed": {
-        "उसने अंगीकार कर लिया": 1
-      }
-    },
-    "expected": [
-      "मान लिया:2"
-    ],
-    "selections": [
-      {
-        "text": "मान",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "लिया",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 1,
-        "verse": 20
-      },
-      "tool": "translationWords",
-      "groupId": "confess",
-      "checkId": "d3bd",
-      "quote": "ὡμολόγησεν",
-      "quoteString": "ὡμολόγησεν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ὡμολόγησεν",
-        "occurrence": 2,
-        "lemma": "ὁμολογέω",
-        "strong": "G36700",
-        "morph": "Gr,V,IAA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "confess"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 1:20, tW confess, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-hi-jhn-9-22-confess-u5hr",
@@ -26691,137 +26247,6 @@
     "source": "hi_glt_jhn_book 18:14, tW counselor, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-hi-jhn-19-6-crucify-ywe6-2",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "crucify",
-    "verse": "अतः, जब प्रधान याजकों और अधिकारियों ने उसे देखा, तो वे यह कहकर चिल्लाने लगे, “उसे क्रूस पर चढ़ा, उसे क्रूस पर चढ़ा!” पिलातुस उनसे कहता है, “उसे तुम ही ले जाकर क्रूस पर चढ़ा दो, क्योंकि मैं उसमें कोई दोष नहीं पाता।”",
-    "glPhrase": "crucify him",
-    "occurrence": 2,
-    "history": {
-      "crucify him": {
-        "उसे क्रूस पर चढ़ा": 1
-      }
-    },
-    "expected": [
-      "क्रूस:2 पर:2 चढ़ा:2"
-    ],
-    "selections": [
-      {
-        "text": "क्रूस",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "पर",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "चढ़ा",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 19,
-        "verse": 6
-      },
-      "tool": "translationWords",
-      "groupId": "crucify",
-      "checkId": "ywe6",
-      "quote": "σταύρωσον",
-      "quoteString": "σταύρωσον",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "σταύρωσον",
-        "occurrence": 2,
-        "lemma": "σταυρόω",
-        "strong": "G47170",
-        "morph": "Gr,V,MAA2,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "crucify"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 19:6, tW crucify, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-hi-jhn-19-6-crucify-tdx4",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "crucify",
-    "verse": "अतः, जब प्रधान याजकों और अधिकारियों ने उसे देखा, तो वे यह कहकर चिल्लाने लगे, “उसे क्रूस पर चढ़ा, उसे क्रूस पर चढ़ा!” पिलातुस उनसे कहता है, “उसे तुम ही ले जाकर क्रूस पर चढ़ा दो, क्योंकि मैं उसमें कोई दोष नहीं पाता।”",
-    "glPhrase": "crucify him",
-    "history": {
-      "crucify him": {
-        "उसे क्रूस पर चढ़ा": 1,
-        "क्रूस पर चढ़ा": 1
-      }
-    },
-    "expected": [
-      "क्रूस:3 पर:3 चढ़ा:3 दो"
-    ],
-    "selections": [
-      {
-        "text": "क्रूस",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "पर",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "चढ़ा",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "दो",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 19,
-        "verse": 6
-      },
-      "tool": "translationWords",
-      "groupId": "crucify",
-      "checkId": "tdx4",
-      "quote": "σταυρώσατε",
-      "quoteString": "σταυρώσατε",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "σταυρώσατε",
-        "occurrence": 1,
-        "lemma": "σταυρόω",
-        "strong": "G47170",
-        "morph": "Gr,V,MAA2,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "crucify"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 19:6, tW crucify, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-hi-jhn-19-10-crucify-jaqf",
     "targetLang": "hi",
     "glLang": "en",
@@ -26983,9 +26408,6 @@
       },
       "to crucify": {
         "क्रूस पर चढ़ा देने": 1
-      },
-      "crucify": {
-        "उसे क्रूस पर चढ़ा दे": 1
       }
     },
     "expected": [
@@ -30014,7 +29436,7 @@
     "glPhrase": "disciples",
     "history": {
       "disciples": {
-        "चेलों": 4,
+        "चेलों": 3,
         "चेलों ने": 3,
         "चेले": 6,
         "चेलों को": 2,
@@ -30743,9 +30165,6 @@
       },
       "to disciples": {
         "चेलों से": 1
-      },
-      "a disciple": {
-        "चेला": 1
       }
     },
     "expected": [
@@ -31826,7 +31245,7 @@
         "चेलों ने": 6,
         "चेले": 16,
         "चेलों को": 2,
-        "चेलों के": 2,
+        "चेलों के": 1,
         "मेरे चेले": 2,
         "चेले तो": 1,
         "चेला": 1,
@@ -34089,7 +33508,7 @@
     "glPhrase": "chose",
     "history": {
       "did choose": {
-        "चुना": 2
+        "चुना": 1
       },
       "i have chosen": {
         "चुना": 1
@@ -36358,9 +35777,6 @@
       },
       "free": {
         "स्वतंत्र": 1
-      },
-      "frees": {
-        "स्वतंत्र करता है": 1
       }
     },
     "expected": [
@@ -36522,7 +35938,7 @@
     "occurrence": 3,
     "history": {
       "fruit": {
-        "फल": 3
+        "फल": 2
       }
     },
     "expected": [
@@ -36782,7 +36198,7 @@
     "glPhrase": "fruit",
     "history": {
       "fruit": {
-        "फल": 8
+        "फल": 7
       }
     },
     "expected": [
@@ -37916,7 +37332,7 @@
     "glPhrase": "Galileans",
     "history": {
       "galilee": {
-        "गलील": 4
+        "गलील": 3
       },
       "of galilee": {
         "गलील के": 2
@@ -38629,8 +38045,7 @@
       "galilee": {
         "गलील": 7,
         "गलील ही": 1,
-        "गलील आएगा": 1,
-        "गलील रहने वाला": 1
+        "गलील आएगा": 1
       },
       "of galilee": {
         "गलील के": 2,
@@ -39147,9 +38562,6 @@
       },
       "put on": {
         "पहने": 1
-      },
-      "you used to gird": {
-        "कमर बाँधता था": 1
       }
     },
     "expected": [
@@ -39195,59 +38607,6 @@
     ],
     "madeUp": false,
     "source": "hi_glt_jhn_book 21:18, tW gird, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-hi-jhn-1-14-glory-u6sj-2",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "glory",
-    "verse": "और वचन ने शरीर धारण किया और हमारे मध्य में वास किया, और हम ने उसकी महिमा का दर्शन किया, उस एकलौते के जैसी महिमा जो अनुग्रह और सच्चाई से परिपूर्ण होकर पिता के पास से आता है।",
-    "glPhrase": "glory",
-    "occurrence": 2,
-    "history": {
-      "glory": {
-        "महिमा का": 1
-      }
-    },
-    "expected": [
-      "महिमा:2"
-    ],
-    "selections": [
-      {
-        "text": "महिमा",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 1,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "glory",
-      "checkId": "u6sj",
-      "quote": "δόξαν",
-      "quoteString": "δόξαν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "δόξαν",
-        "occurrence": 2,
-        "lemma": "δόξα",
-        "strong": "G13910",
-        "morph": "Gr,N,,,,,AFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "glory"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 1:14, tW glory, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-hi-jhn-2-11-glory-zz65",
@@ -39446,7 +38805,7 @@
         "महिमा का": 1,
         "महिमा": 1,
         "अपनी महिमा": 1,
-        "बड़ाई": 2
+        "बड़ाई": 1
       }
     },
     "expected": [
@@ -39590,8 +38949,7 @@
         "महिमा": 1,
         "अपनी महिमा": 1,
         "बड़ाई": 2,
-        "उस बड़ाई की": 1,
-        "वह बड़ाई": 1
+        "उस बड़ाई की": 1
       }
     },
     "expected": [
@@ -39786,9 +39144,6 @@
         "उस बड़ाई की": 1,
         "वह बड़ाई": 1,
         "महिमा की": 1
-      },
-      "glorify": {
-        "महिमामंडन": 1
       }
     },
     "expected": [
@@ -40153,8 +39508,7 @@
         "करूँ तो महिमा": 1
       },
       "glorify": {
-        "महिमामंडन": 1,
-        "महिमा कर": 1
+        "महिमामंडन": 1
       },
       "may be glorified": {
         "महिमामंडन हो सके": 1
@@ -40237,17 +39591,13 @@
         "करूँ तो महिमा": 1
       },
       "glorify": {
-        "महिमामंडन": 1,
-        "महिमा कर": 1
+        "महिमामंडन": 1
       },
       "may be glorified": {
         "महिमामंडन हो सके": 1
       },
       "was glorified": {
         "महिमामंडन हुआ": 1
-      },
-      "i have glorified it": {
-        "मैंने इसका महिमामंडन किया": 1
       }
     },
     "expected": [
@@ -40517,9 +39867,6 @@
       },
       "i will glorify it": {
         "इसका महिमामंडन करूँगा": 1
-      },
-      "has been glorified": {
-        "महिमामंडन हुआ है": 1
       }
     },
     "expected": [
@@ -40694,9 +40041,6 @@
       },
       "has been glorified": {
         "महिमामंडन हुआ है": 2
-      },
-      "will glorify": {
-        "महिमामंडन करेगा": 1
       }
     },
     "expected": [
@@ -41125,7 +40469,7 @@
       },
       "glorify": {
         "महिमामंडन": 1,
-        "महिमा कर": 2
+        "महिमा कर": 1
       },
       "may be glorified": {
         "महिमामंडन हो सके": 1,
@@ -41629,58 +40973,6 @@
     "source": "hi_glt_jhn_book 21:19, tW glory, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-hi-jhn-1-1-god-nccs",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "god",
-    "verse": "आरम्भ में वचन था, और वचन परमेश्वर के साथ था, और वचन ही परमेश्वर था।",
-    "glPhrase": "God",
-    "history": {
-      "god": {
-        "के परमेश्वर": 1
-      }
-    },
-    "expected": [
-      "परमेश्वर"
-    ],
-    "selections": [
-      {
-        "text": "परमेश्वर",
-        "occurrence": 1,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "god",
-      "checkId": "nccs",
-      "quote": "Θεὸς",
-      "quoteString": "Θεὸς",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "Θεὸς",
-        "occurrence": 1,
-        "lemma": "θεός",
-        "strong": "G23160",
-        "morph": "Gr,N,,,,,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "god"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 1:1, tW god, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-hi-jhn-1-2-god-yj3d",
     "targetLang": "hi",
     "glLang": "en",
@@ -41983,8 +41275,7 @@
     "history": {
       "god": {
         "के परमेश्वर": 1,
-        "परमेश्वर": 4,
-        "परमेश्वर को": 1
+        "परमेश्वर": 4
       },
       "of god": {
         "परमेश्वर": 1
@@ -42335,7 +41626,7 @@
     "history": {
       "god": {
         "के परमेश्वर": 1,
-        "परमेश्वर": 6,
+        "परमेश्वर": 5,
         "परमेश्वर को": 1
       },
       "of god": {
@@ -43121,8 +42412,7 @@
         "के परमेश्वर": 1,
         "परमेश्वर": 9,
         "परमेश्वर को": 1,
-        "परमेश्वर ने": 2,
-        "परमेश्वर के": 1
+        "परमेश्वर ने": 2
       },
       "of god": {
         "परमेश्वर": 1,
@@ -44363,7 +43653,7 @@
     "history": {
       "god": {
         "के परमेश्वर": 1,
-        "परमेश्वर": 12,
+        "परमेश्वर": 11,
         "परमेश्वर को": 2,
         "परमेश्वर ने": 2,
         "परमेश्वर के": 1,
@@ -44549,7 +43839,7 @@
     "history": {
       "god": {
         "के परमेश्वर": 1,
-        "परमेश्वर": 13,
+        "परमेश्वर": 12,
         "परमेश्वर को": 2,
         "परमेश्वर ने": 2,
         "परमेश्वर के": 2,
@@ -45608,9 +44898,6 @@
       },
       "by god": {
         "परमेश्वर के द्वारा": 1
-      },
-      "from god": {
-        "परमेश्वर से": 1
       }
     },
     "expected": [
@@ -46088,7 +45375,7 @@
         "परमेश्वर": 16,
         "परमेश्वर को": 2,
         "परमेश्वर ने": 2,
-        "परमेश्वर के": 3,
+        "परमेश्वर के": 2,
         "परमेश्वर उस पर": 1,
         "परमेश्वर की": 2,
         "की परमेश्वर": 1,
@@ -46989,7 +46276,7 @@
     "history": {
       "god": {
         "के परमेश्वर": 1,
-        "परमेश्वर": 18,
+        "परमेश्वर": 17,
         "परमेश्वर को": 3,
         "परमेश्वर ने": 2,
         "परमेश्वर के": 4,
@@ -47429,9 +46716,6 @@
       },
       "of father": {
         "पिता के": 1
-      },
-      "father": {
-        "पिता": 1
       }
     },
     "expected": [
@@ -48619,8 +47903,7 @@
         "पिता ने": 4,
         "कि पिता": 1,
         "पिता की": 1,
-        "पिता साथ": 1,
-        "पिता को": 1
+        "पिता साथ": 1
       }
     },
     "expected": [
@@ -52276,8 +51559,7 @@
     "occurrence": 3,
     "history": {
       "the father": {
-        "पिता": 1,
-        "पिता के": 1
+        "पिता": 1
       },
       "of father": {
         "पिता के": 3,
@@ -52420,9 +51702,6 @@
     "history": {
       "good thing": {
         "अच्छी वस्तु": 1
-      },
-      "good": {
-        "अच्छा": 1
       }
     },
     "expected": [
@@ -52687,7 +51966,7 @@
         "अच्छी वस्तु": 1
       },
       "good": {
-        "अच्छा": 3,
+        "अच्छा": 2,
         "भले काम": 1,
         "वह भला": 1
       }
@@ -53023,9 +52302,6 @@
     "history": {
       "of grace": {
         "जो अनुग्रह": 1
-      },
-      "grace": {
-        "अनुग्रह": 1
       }
     },
     "expected": [
@@ -53453,9 +52729,6 @@
     "history": {
       "harvest": {
         "कटनी": 1
-      },
-      "harvesting": {
-        "कटाई कर रहा है": 1
       }
     },
     "expected": [
@@ -53856,7 +53129,7 @@
     "glPhrase": "heaven",
     "history": {
       "heaven": {
-        "स्वर्ग": 3
+        "स्वर्ग": 2
       },
       "heavenly things": {
         "स्वर्गीय बातों के विषय में": 1
@@ -54220,7 +53493,7 @@
     "occurrence": 2,
     "history": {
       "heaven": {
-        "स्वर्ग": 7,
+        "स्वर्ग": 6,
         "स्वर्ग की": 1
       },
       "heavenly things": {
@@ -55184,9 +54457,6 @@
       },
       "of the high priest": {
         "महायाजक के": 1
-      },
-      "to the high priest": {
-        "महायाजक की": 1
       }
     },
     "expected": [
@@ -55760,7 +55030,7 @@
         "पवित्र आत्मा": 1
       },
       "spirit": {
-        "आत्मा": 5,
+        "आत्मा": 4,
         "आत्मा आत्मा": 1
       }
     },
@@ -56065,9 +55335,6 @@
     "history": {
       "honor": {
         "सम्मान": 1
-      },
-      "will honor": {
-        "सम्मान": 1
       }
     },
     "expected": [
@@ -56135,12 +55402,6 @@
     "history": {
       "honor": {
         "सम्मान": 1
-      },
-      "will honor": {
-        "सम्मान": 1
-      },
-      "they honor": {
-        "वे सम्मान करते हैं": 1
       }
     },
     "expected": [
@@ -56198,15 +55459,6 @@
     "history": {
       "honor": {
         "सम्मान": 1
-      },
-      "will honor": {
-        "सम्मान": 1
-      },
-      "they honor": {
-        "वे सम्मान करते हैं": 1
-      },
-      "honoring": {
-        "सम्मान करता": 1
       }
     },
     "expected": [
@@ -58272,7 +57524,7 @@
       },
       "in me": {
         "मेरे पर": 1,
-        "मुझ पर": 4
+        "मुझ पर": 3
       },
       "in jesus": {
         "से यीशु पर": 1
@@ -60410,8 +59662,7 @@
       "jesus": {
         "यीशु": 2,
         "यीशु को": 2,
-        "यीशु के": 1,
-        "के यीशु ने": 1
+        "यीशु के": 1
       }
     },
     "expected": [
@@ -62836,7 +62087,7 @@
     "occurrence": 2,
     "history": {
       "jesus": {
-        "यीशु": 14,
+        "यीशु": 13,
         "यीशु को": 3,
         "यीशु के": 1,
         "के यीशु ने": 1,
@@ -64407,7 +63658,7 @@
     "glPhrase": "Jesus",
     "history": {
       "jesus": {
-        "यीशु": 24,
+        "यीशु": 23,
         "यीशु को": 6,
         "यीशु के": 1,
         "के यीशु ने": 1,
@@ -71762,7 +71013,7 @@
       "jesus": {
         "यीशु": 46,
         "यीशु को": 8,
-        "यीशु के": 3,
+        "यीशु के": 2,
         "के यीशु ने": 1,
         "यीशु का": 3,
         "यीशु वह": 2,
@@ -74021,7 +73272,7 @@
     "occurrence": 2,
     "history": {
       "jesus": {
-        "यीशु": 53,
+        "यीशु": 52,
         "यीशु को": 9,
         "यीशु के": 3,
         "के यीशु ने": 1,
@@ -76893,7 +76144,7 @@
       },
       "of jesus": {
         "यीशु": 2,
-        "यीशु का": 3,
+        "यीशु का": 2,
         "यीशु की": 2,
         "यीशु के": 1
       },
@@ -77548,7 +76799,7 @@
     "history": {
       "jesus": {
         "यीशु": 57,
-        "यीशु को": 17,
+        "यीशु को": 16,
         "यीशु के": 4,
         "के यीशु ने": 1,
         "यीशु का": 3,
@@ -78809,7 +78060,7 @@
     "occurrence": 2,
     "history": {
       "jesus": {
-        "यीशु": 64,
+        "यीशु": 63,
         "यीशु को": 17,
         "यीशु के": 4,
         "के यीशु ने": 1,
@@ -80730,7 +79981,7 @@
         "यहूदियों का": 2
       },
       "a jew": {
-        "एक यहूदी": 2
+        "एक यहूदी": 1
       }
     },
     "expected": [
@@ -82875,7 +82126,7 @@
         "यहूदियों के": 4,
         "यहूदियों का": 6,
         "के एक यहूदी": 1,
-        "यहूदियों से": 2,
+        "यहूदियों से": 1,
         "यहूदियों में से": 1,
         "यहूदियों की": 1,
         "यहूदियों ने": 1
@@ -82971,7 +82222,7 @@
         "यहूदियों के": 4,
         "यहूदियों का": 6,
         "के एक यहूदी": 1,
-        "यहूदियों से": 3,
+        "यहूदियों से": 1,
         "यहूदियों में से": 1,
         "यहूदियों की": 1,
         "यहूदियों ने": 1
@@ -84686,7 +83937,7 @@
         "यूहन्ना था": 1
       },
       "john": {
-        "यूहन्ना ने": 4,
+        "यूहन्ना ने": 3,
         "यूहन्ना ने तो": 1,
         "यूहन्ना": 4,
         "यूहन्ना को": 1,
@@ -84742,134 +83993,6 @@
     ],
     "madeUp": false,
     "source": "hi_glt_jhn_book 10:41, tW johnthebaptist, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-hi-jhn-3-29-joy-w4t4",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "joy",
-    "verse": "दुल्हा वही है जिसके पास दुल्हन है। परन्तु दुल्हे का मित्र, जो खड़ा होकर उसकी सुनता है, दुल्हे की वाणी के कारण अत्यन्त आनन्दित होता है। अतः, मेरा यह आनन्द पूरा हो गया है।",
-    "glPhrase": "with joy",
-    "history": {
-      "rejoices": {
-        "अत्यन्त": 1
-      }
-    },
-    "expected": [
-      "आनन्दित होता"
-    ],
-    "selections": [
-      {
-        "text": "आनन्दित",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "होता",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 3,
-        "verse": 29
-      },
-      "tool": "translationWords",
-      "groupId": "joy",
-      "checkId": "w4t4",
-      "quote": "χαρᾷ",
-      "quoteString": "χαρᾷ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "χαρᾷ",
-        "occurrence": 1,
-        "lemma": "χαρά",
-        "strong": "G54790",
-        "morph": "Gr,N,,,,,DFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "joy"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 3:29, tW joy, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-hi-jhn-3-29-joy-avxs",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "joy",
-    "verse": "दुल्हा वही है जिसके पास दुल्हन है। परन्तु दुल्हे का मित्र, जो खड़ा होकर उसकी सुनता है, दुल्हे की वाणी के कारण अत्यन्त आनन्दित होता है। अतः, मेरा यह आनन्द पूरा हो गया है।",
-    "glPhrase": "joy",
-    "history": {
-      "rejoices": {
-        "अत्यन्त": 1
-      },
-      "with joy": {
-        "आनन्दित होता": 1
-      }
-    },
-    "expected": [
-      "आनन्द"
-    ],
-    "selections": [
-      {
-        "text": "आनन्द",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 3,
-        "verse": 29
-      },
-      "tool": "translationWords",
-      "groupId": "joy",
-      "checkId": "avxs",
-      "quote": [
-        {
-          "word": "ἡ",
-          "occurrence": 1
-        },
-        {
-          "word": "χαρὰ",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "ἡ χαρὰ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἡ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,NFS,"
-      },
-      {
-        "word": "χαρὰ",
-        "occurrence": 1,
-        "lemma": "χαρά",
-        "strong": "G54790",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "joy"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 3:29, tW joy, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-hi-jhn-4-36-joy-stt3",
@@ -85275,7 +84398,7 @@
         "आनन्दित होता": 1
       },
       "joy": {
-        "आनन्द": 2
+        "आनन्द": 1
       },
       "might rejoice": {
         "आनन्द करें": 1
@@ -85449,9 +84572,6 @@
       },
       "you would be glad": {
         "मैं तो तुम आनन्दित होते": 1
-      },
-      "will be glad": {
-        "प्रसन्न होगा": 1
       }
     },
     "expected": [
@@ -85618,7 +84738,7 @@
         "मैं तो तुम आनन्दित होते": 1
       },
       "will be glad": {
-        "प्रसन्न होगा": 2
+        "प्रसन्न होगा": 1
       }
     },
     "expected": [
@@ -86792,84 +85912,6 @@
     "source": "hi_glt_jhn_book 11:7, tW judea, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-hi-jhn-5-22-judge-a5fn",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "judge",
-    "verse": "क्योंकि पिता तो किसी का भी न्याय नहीं करता, परन्तु उसने पुत्र को ही सारा न्याय का काम सौंपा हुआ है",
-    "glPhrase": "judgment",
-    "history": {
-      "judges": {
-        "न्याय करता": 1
-      }
-    },
-    "expected": [
-      "न्याय:2 का:2 काम"
-    ],
-    "selections": [
-      {
-        "text": "न्याय",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "का",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "काम",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 5,
-        "verse": 22
-      },
-      "tool": "translationWords",
-      "groupId": "judge",
-      "checkId": "a5fn",
-      "quote": [
-        {
-          "word": "τὴν",
-          "occurrence": 1
-        },
-        {
-          "word": "κρίσιν",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τὴν κρίσιν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τὴν",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,AFS,"
-      },
-      {
-        "word": "κρίσιν",
-        "occurrence": 1,
-        "lemma": "κρίσις",
-        "strong": "G29200",
-        "morph": "Gr,N,,,,,AFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "judge"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 5:22, tW judge, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-hi-jhn-5-24-judge-fn4r",
     "targetLang": "hi",
     "glLang": "en",
@@ -87123,9 +86165,6 @@
       },
       "of judgment": {
         "न्याय": 1
-      },
-      "i judge": {
-        "न्याय करता हूँ": 1
       }
     },
     "expected": [
@@ -87267,9 +86306,6 @@
       },
       "i judge": {
         "न्याय करता हूँ": 1
-      },
-      "do judge": {
-        "न्याय": 1
       }
     },
     "expected": [
@@ -87486,8 +86522,7 @@
         "न्याय": 1
       },
       "judge": {
-        "न्याय": 1,
-        "न्याय करते हो": 1
+        "न्याय": 1
       },
       "does judge": {
         "न्याय": 1
@@ -87630,7 +86665,7 @@
         "न्याय": 2
       },
       "judge": {
-        "न्याय": 2,
+        "न्याय": 1,
         "न्याय करते हो": 1
       },
       "does judge": {
@@ -88082,8 +87117,7 @@
         "न्याय करता हूँ": 1
       },
       "do judge": {
-        "न्याय": 2,
-        "दोषी ठहराता": 1
+        "न्याय": 2
       },
       "judge": {
         "न्याय": 2,
@@ -88442,7 +87476,7 @@
         "न्याय का काम": 1,
         "न्याय": 3,
         "तक कि न्याय भी करूँ": 1,
-        "न्याय के": 2
+        "न्याय के": 1
       },
       "of judgment": {
         "न्याय": 1
@@ -88822,9 +87856,6 @@
         "महाराजा": 1,
         "राजा": 1,
         "राजा के": 1
-      },
-      "a king": {
-        "राजा": 1
       }
     },
     "expected": [
@@ -89118,8 +88149,7 @@
         "राजा": 1,
         "राजा के": 1,
         "के राजा": 1,
-        "वह राजा": 1,
-        "राजा को": 1
+        "वह राजा": 1
       },
       "a king": {
         "राजा": 2
@@ -89235,144 +88265,6 @@
     ],
     "madeUp": false,
     "source": "hi_glt_jhn_book 19:21, tW king, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-hi-jhn-18-36-kingdomofgod-zz9b-2",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "kingdomofgod",
-    "verse": "यीशु ने उत्तर दिया, “मेरा राज्य इस संसार का नहीं है। यदि मेरा राज्य इस संसार का होता, तो मेरे सेवक लड़ते जिससे कि मैं यहूदियों को सौंपा नहीं जाता। परन्तु अब मेरा राज्य यहाँ का नहीं है।”",
-    "glPhrase": "kingdom",
-    "occurrence": 2,
-    "history": {
-      "kingdom": {
-        "राज्य": 1
-      }
-    },
-    "expected": [
-      "राज्य"
-    ],
-    "selections": [
-      {
-        "text": "राज्य",
-        "occurrence": 1,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 18,
-        "verse": 36
-      },
-      "tool": "translationWords",
-      "groupId": "kingdomofgod",
-      "checkId": "zz9b",
-      "quote": [
-        {
-          "word": "ἡ",
-          "occurrence": 1
-        },
-        {
-          "word": "βασιλεία",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "ἡ βασιλεία",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἡ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,NFS,"
-      },
-      {
-        "word": "βασιλεία",
-        "occurrence": 1,
-        "lemma": "βασιλεία",
-        "strong": "G09320",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "kingdomofgod"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 18:36, tW kingdomofgod, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-hi-jhn-18-36-kingdomofgod-wdj5-3",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "kingdomofgod",
-    "verse": "यीशु ने उत्तर दिया, “मेरा राज्य इस संसार का नहीं है। यदि मेरा राज्य इस संसार का होता, तो मेरे सेवक लड़ते जिससे कि मैं यहूदियों को सौंपा नहीं जाता। परन्तु अब मेरा राज्य यहाँ का नहीं है।”",
-    "glPhrase": "kingdom",
-    "occurrence": 3,
-    "history": {
-      "kingdom": {
-        "राज्य": 2
-      }
-    },
-    "expected": [
-      "राज्य"
-    ],
-    "selections": [
-      {
-        "text": "राज्य",
-        "occurrence": 1,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 18,
-        "verse": 36
-      },
-      "tool": "translationWords",
-      "groupId": "kingdomofgod",
-      "checkId": "wdj5",
-      "quote": [
-        {
-          "word": "ἡ",
-          "occurrence": 1
-        },
-        {
-          "word": "βασιλεία",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "ἡ βασιλεία",
-      "occurrence": 3
-    },
-    "olWords": [
-      {
-        "word": "ἡ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,NFS,"
-      },
-      {
-        "word": "βασιλεία",
-        "occurrence": 1,
-        "lemma": "βασιλεία",
-        "strong": "G09320",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "kingdomofgod"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 18:36, tW kingdomofgod, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-hi-jhn-19-14-kingofthejews-tv6p",
@@ -89901,9 +88793,6 @@
       },
       "do you know": {
         "जानता है": 1
-      },
-      "he did know": {
-        "जानते थे": 1
       }
     },
     "expected": [
@@ -90547,8 +89436,7 @@
         "हम जानते हैं": 2
       },
       "you do know": {
-        "तू जानता": 1,
-        "तुम जानते": 1
+        "तू जानता": 1
       },
       "you had known": {
         "जानती": 1
@@ -92526,8 +91414,7 @@
       },
       "we know": {
         "हम जानते हैं": 3,
-        "जानते हैं": 1,
-        "हम जानते": 1
+        "जानते हैं": 1
       },
       "you do know": {
         "तू जानता": 1,
@@ -92812,9 +91699,6 @@
       },
       "knows": {
         "जान पाएगा": 1
-      },
-      "you know": {
-        "जानते हो": 1
       }
     },
     "expected": [
@@ -92929,8 +91813,7 @@
         "यह जानकर": 1
       },
       "know": {
-        "हम जानते हैं": 1,
-        "भी जानते हो": 1
+        "हम जानते हैं": 1
       },
       "knowing": {
         "जानकर": 1
@@ -92946,9 +91829,6 @@
       },
       "knows": {
         "जान पाएगा": 1
-      },
-      "you know": {
-        "जानते हो": 1
       }
     },
     "expected": [
@@ -93432,8 +92312,7 @@
       },
       "i know": {
         "मैं जानती हूँ": 1,
-        "मैं जानता हूँ": 2,
-        "जानता हूँ": 1
+        "मैं जानता हूँ": 2
       },
       "realized": {
         "जान लिया": 1
@@ -93723,7 +92602,7 @@
         "वह करती है": 1
       },
       "you know": {
-        "जानते हो": 2
+        "जानते हो": 1
       }
     },
     "expected": [
@@ -93826,8 +92705,7 @@
         "तुम जानते": 1
       },
       "you had known": {
-        "जानती": 1,
-        "तुम ने जाना होता": 1
+        "जानती": 1
       },
       "i know": {
         "मैं जानती हूँ": 1,
@@ -93865,7 +92743,7 @@
         "वह करती है": 1
       },
       "you know": {
-        "जानते हो": 2
+        "जानते हो": 1
       }
     },
     "expected": [
@@ -94709,9 +93587,6 @@
       },
       "you will know": {
         "जानोगे": 1
-      },
-      "you have known": {
-        "जाना": 1
       }
     },
     "expected": [
@@ -94827,7 +93702,7 @@
       "know": {
         "हम जानते हैं": 1,
         "भी जानते हो": 1,
-        "जानता हूँ": 2
+        "जानता हूँ": 1
       },
       "knowing": {
         "जानकर": 1
@@ -94856,9 +93731,6 @@
       },
       "you will know": {
         "जानोगे": 1
-      },
-      "you have known": {
-        "जाना": 1
       }
     },
     "expected": [
@@ -94974,7 +93846,7 @@
       "know": {
         "हम जानते हैं": 1,
         "भी जानते हो": 1,
-        "जानता हूँ": 2
+        "जानता हूँ": 1
       },
       "knowing": {
         "जानकर": 1
@@ -95003,12 +93875,6 @@
       },
       "you will know": {
         "जानोगे": 1
-      },
-      "you have known": {
-        "जाना": 1
-      },
-      "i do know": {
-        "मैं जानता": 1
       }
     },
     "expected": [
@@ -95606,9 +94472,6 @@
       },
       "i do know": {
         "मैं जानता": 2
-      },
-      "we do know": {
-        "जानते": 1
       }
     },
     "expected": [
@@ -96059,7 +94922,7 @@
         "जाना": 1
       },
       "i do know": {
-        "मैं जानता": 3
+        "मैं जानता": 2
       },
       "we do know": {
         "जानते": 1
@@ -96332,7 +95195,7 @@
         "हम जानते हैं": 1,
         "भी जानते हो": 1,
         "जानता हूँ": 2,
-        "जानते हैं": 2
+        "जानते हैं": 1
       },
       "knowing": {
         "जानकर": 1
@@ -97269,8 +96132,7 @@
         "मैं जानती हूँ": 1,
         "मैं जानता हूँ": 2,
         "जानता हूँ": 1,
-        "मैं जानता": 3,
-        "भी जानती हैं": 1
+        "मैं जानता": 3
       },
       "realized": {
         "जान लिया": 1
@@ -97623,8 +96485,7 @@
       },
       "knows": {
         "जान पाएगा": 1,
-        "वह करती है": 1,
-        "जानता है": 1
+        "वह करती है": 1
       },
       "you know": {
         "जानते हो": 2
@@ -101134,8 +99995,7 @@
       },
       "we do know": {
         "जानते": 1,
-        "जानते कि यह मनुष्य": 1,
-        "हम तो जानते": 1
+        "जानते कि यह मनुष्य": 1
       },
       "they know": {
         "को पहचानती हैं": 1
@@ -101495,8 +100355,7 @@
         "जानोगे": 1
       },
       "you have known": {
-        "जाना": 1,
-        "जाना है": 1
+        "जाना": 1
       },
       "i do know": {
         "मैं जानता": 3
@@ -101676,11 +100535,10 @@
         "जानोगे": 1
       },
       "you will know": {
-        "जानोगे": 2
+        "जानोगे": 1
       },
       "you have known": {
-        "जाना": 1,
-        "जाना है": 1
+        "जाना": 1
       },
       "i do know": {
         "मैं जानता": 3
@@ -102277,9 +101135,6 @@
       },
       "to know": {
         "जान": 1
-      },
-      "know him": {
-        "जानता है": 1
       }
     },
     "expected": [
@@ -102992,7 +101847,7 @@
       },
       "does know": {
         "जानता है": 1,
-        "जानता": 2
+        "जानता": 1
       },
       "he will know": {
         "जानता": 1
@@ -104361,7 +103216,7 @@
       },
       "we know": {
         "हम जानते हैं": 5,
-        "जानते हैं": 2,
+        "जानते हैं": 1,
         "हम जानते": 1,
         "जान गए": 1
       },
@@ -105588,8 +104443,7 @@
       "did know": {
         "जाना": 1,
         "जानता था": 1,
-        "वह जानता कि": 1,
-        "जानता": 1
+        "वह जानता कि": 1
       },
       "do know": {
         "जानते हो": 2,
@@ -105808,8 +104662,7 @@
       "did know": {
         "जाना": 1,
         "जानता था": 1,
-        "वह जानता कि": 1,
-        "जानता": 1
+        "वह जानता कि": 1
       },
       "do know": {
         "जानते हो": 2,
@@ -105874,8 +104727,7 @@
         "जानते हैं": 2,
         "मैं जानता हूँ": 1,
         "जानते हो": 1,
-        "जान लो": 1,
-        "तुझे जानता हूँ": 1
+        "जान लो": 1
       },
       "knowing": {
         "जानकर": 1,
@@ -106410,9 +105262,6 @@
       },
       "may know": {
         "जान ले": 1
-      },
-      "i made known": {
-        "प्रकट कर दिया है": 1
       }
     },
     "expected": [
@@ -110241,8 +109090,7 @@
         "जान लो": 1,
         "तुझे जानता हूँ": 1,
         "ये जानते": 1,
-        "तू जानता है": 2,
-        "बातें जानता है": 1
+        "तू जानता है": 2
       },
       "knowing": {
         "जानकर": 2,
@@ -110720,9 +109568,6 @@
     "history": {
       "they have been worked": {
         "उनको किया गया है": 1
-      },
-      "have labored": {
-        "जिसके लिए मेहनत की": 1
       }
     },
     "expected": [
@@ -110780,10 +109625,6 @@
     "history": {
       "they have been worked": {
         "उनको किया गया है": 1
-      },
-      "have labored": {
-        "जिसके लिए मेहनत की": 1,
-        "मेहनत की": 1
       }
     },
     "expected": [
@@ -110928,9 +109769,6 @@
       },
       "labor": {
         "मेहनत": 1
-      },
-      "is working": {
-        "काम कर रहा": 1
       }
     },
     "expected": [
@@ -112003,9 +110841,6 @@
         "क्या यह व्यवस्था": 1,
         "है व्यवस्था": 1,
         "ही व्यवस्था": 1
-      },
-      "a law": {
-        "व्यवस्था": 1
       }
     },
     "expected": [
@@ -115044,7 +113879,7 @@
       },
       "lord": {
         "हे प्रभु": 16,
-        "प्रभु": 5,
+        "प्रभु": 4,
         "प्रभु को": 1
       },
       "master": {
@@ -116161,9 +114996,6 @@
       },
       "they loved": {
         "प्रेम किया": 1
-      },
-      "having loved": {
-        "प्रेम करता था": 1
       }
     },
     "expected": [
@@ -116415,9 +115247,6 @@
       },
       "having loved": {
         "प्रेम करता था": 1
-      },
-      "you would love": {
-        "प्रेम करो": 1
       }
     },
     "expected": [
@@ -116498,12 +115327,6 @@
       },
       "having loved": {
         "प्रेम करता था": 1
-      },
-      "you would love": {
-        "प्रेम करो": 1
-      },
-      "i have loved": {
-        "प्रेम किया": 1
       }
     },
     "expected": [
@@ -116873,9 +115696,6 @@
       },
       "love": {
         "प्रेम": 1
-      },
-      "loving": {
-        "प्रेम कर रहा है": 1
       }
     },
     "expected": [
@@ -116973,12 +115793,6 @@
       },
       "love": {
         "प्रेम": 1
-      },
-      "loving": {
-        "प्रेम कर रहा है": 1
-      },
-      "will be loved": {
-        "प्रेम किया जाएगा": 1
       }
     },
     "expected": [
@@ -117146,7 +115960,7 @@
         "प्रेम करता": 1
       },
       "loves": {
-        "प्रेम करता है": 3,
+        "प्रेम करता है": 2,
         "प्रेम करता": 1
       },
       "you would have loved": {
@@ -117730,9 +116544,6 @@
       },
       "i love": {
         "मैं प्रेम करता हूँ": 1
-      },
-      "has loved": {
-        "वैसे प्रेम": 1
       }
     },
     "expected": [
@@ -117842,12 +116653,6 @@
       },
       "i love": {
         "मैं प्रेम करता हूँ": 1
-      },
-      "has loved": {
-        "वैसे प्रेम": 1
-      },
-      "have loved": {
-        "प्रेम किया": 1
       }
     },
     "expected": [
@@ -118094,8 +116899,7 @@
       },
       "love": {
         "प्रेम": 1,
-        "प्रेम किया है": 1,
-        "तो प्रेम": 1
+        "प्रेम किया है": 1
       },
       "loving": {
         "प्रेम कर रहा है": 1,
@@ -118334,7 +117138,7 @@
         "प्रेम करता था": 1
       },
       "you would love": {
-        "प्रेम करो": 2
+        "प्रेम करो": 1
       },
       "i have loved": {
         "प्रेम किया": 1
@@ -118789,7 +117593,7 @@
         "प्रेम करता": 1
       },
       "loves": {
-        "प्रेम करता है": 4,
+        "प्रेम करता है": 3,
         "प्रेम करता": 1
       },
       "you would have loved": {
@@ -119073,8 +117877,7 @@
         "प्रेम करेगा": 1
       },
       "you loved": {
-        "प्रेम किया होता": 1,
-        "प्रेम किया": 1
+        "प्रेम किया होता": 1
       },
       "i love": {
         "मैं प्रेम करता हूँ": 1
@@ -119412,7 +118215,7 @@
         "प्रेम": 1
       },
       "love": {
-        "प्रेम": 3,
+        "प्रेम": 2,
         "प्रेम किया है": 1,
         "तो प्रेम": 2
       },
@@ -120071,9 +118874,6 @@
       },
       "you have loved": {
         "प्रेम किया": 1
-      },
-      "do you love": {
-        "प्रेम करता": 1
       }
     },
     "expected": [
@@ -120344,8 +119144,7 @@
         "प्रेम किया": 1
       },
       "do you love": {
-        "प्रेम करता": 1,
-        "प्रेम करता है": 1
+        "प्रेम करता": 1
       }
     },
     "expected": [
@@ -120616,7 +119415,7 @@
       },
       "do you love": {
         "प्रेम करता": 1,
-        "प्रेम करता है": 2
+        "प्रेम करता है": 1
       }
     },
     "expected": [
@@ -120751,7 +119550,7 @@
       },
       "do you love": {
         "प्रेम करता": 1,
-        "प्रेम करता है": 3
+        "प्रेम करता है": 1
       }
     },
     "expected": [
@@ -122525,7 +121324,7 @@
     "history": {
       "moses": {
         "मूसा": 1,
-        "मूसा ने": 4,
+        "मूसा ने": 3,
         "वह मूसा है": 1,
         "मूसा पर": 1,
         "क्या मूसा ने": 1
@@ -122847,69 +121646,6 @@
     "source": "hi_glt_jhn_book 19:19, tW nazareth, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-hi-jhn-18-28-palace-qt2h-2",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "palace",
-    "verse": "तब वे यीशु को कैफा के पास से राज्यपाल के किले में ले गए। (अब यह सुबह में भोर का समय था, और उन्होंने राज्यपाल के किले में इसलिए प्रवेश नहीं किया ताकि वे अशुद्ध न हों परन्तु फसह खा सकें।)",
-    "glPhrase": "governor s palace",
-    "occurrence": 2,
-    "history": {
-      "governor s palace": {
-        "राज्यपाल के किले": 1
-      }
-    },
-    "expected": [
-      "राज्यपाल:2 के:3 किले:2"
-    ],
-    "selections": [
-      {
-        "text": "राज्यपाल",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "के",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "किले",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 18,
-        "verse": 28
-      },
-      "tool": "translationWords",
-      "groupId": "palace",
-      "checkId": "qt2h",
-      "quote": "πραιτώριον",
-      "quoteString": "πραιτώριον",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "πραιτώριον",
-        "occurrence": 2,
-        "lemma": "πραιτώριον",
-        "strong": "G42320",
-        "morph": "Gr,N,,,,,ANS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "palace"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 18:28, tW palace, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-hi-jhn-19-9-palace-humq",
     "targetLang": "hi",
     "glLang": "en",
@@ -122970,59 +121706,6 @@
     ],
     "madeUp": false,
     "source": "hi_glt_jhn_book 19:9, tW palace, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-hi-jhn-14-27-peace-rnn2-2",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "peace",
-    "verse": "मैं तुम को शान्ति में छोड़ता हूँ; मैं तुम को अपनी शान्ति प्रदान करता हूँ। मैं तुम को वैसे नहीं देता जैसे संसार देता है। अपने हृदय को परेशान मत होने दो, और न उसे डरने दो।",
-    "glPhrase": "peace",
-    "occurrence": 2,
-    "history": {
-      "peace": {
-        "शान्ति": 1
-      }
-    },
-    "expected": [
-      "शान्ति:2"
-    ],
-    "selections": [
-      {
-        "text": "शान्ति",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 14,
-        "verse": 27
-      },
-      "tool": "translationWords",
-      "groupId": "peace",
-      "checkId": "rnn2",
-      "quote": "εἰρήνην",
-      "quoteString": "εἰρήνην",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "εἰρήνην",
-        "occurrence": 2,
-        "lemma": "εἰρήνη",
-        "strong": "G15150",
-        "morph": "Gr,N,,,,,AFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "peace"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 14:27, tW peace, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-hi-jhn-16-33-peace-u45q",
@@ -123515,9 +122198,6 @@
       },
       "made complete": {
         "पूर्णरूप": 1
-      },
-      "had been completed": {
-        "कुछ हो चुका": 1
       }
     },
     "expected": [
@@ -123866,9 +122546,6 @@
     "history": {
       "began to persecute": {
         "इसलिए सताना आरम्भ कर दिया": 1
-      },
-      "they persecuted": {
-        "पीड़ित किया": 1
       }
     },
     "expected": [
@@ -124035,7 +122712,7 @@
         "शमौन पतरस का": 1
       },
       "simon": {
-        "शमौन": 2
+        "शमौन": 1
       }
     },
     "expected": [
@@ -124090,10 +122767,7 @@
         "शमौन पतरस का": 1
       },
       "simon": {
-        "शमौन": 2
-      },
-      "cephas": {
-        "कैफा": 1
+        "शमौन": 1
       }
     },
     "expected": [
@@ -126454,8 +125128,7 @@
       },
       "to peter": {
         "पतरस को": 1,
-        "पतरस से": 1,
-        "पतरस ने": 1
+        "पतरस से": 1
       },
       "of peter": {
         "से पतरस": 1
@@ -126513,7 +125186,7 @@
         "शमौन पतरस का": 2
       },
       "simon": {
-        "शमौन": 3
+        "शमौन": 2
       },
       "cephas": {
         "कैफा": 1
@@ -126536,8 +125209,7 @@
       },
       "to peter": {
         "पतरस को": 1,
-        "पतरस से": 1,
-        "पतरस ने": 1
+        "पतरस से": 1
       },
       "of peter": {
         "से पतरस": 1
@@ -126863,9 +125535,6 @@
       },
       "of peter": {
         "से पतरस": 1
-      },
-      "to simon peter": {
-        "पतरस से हे शमौन": 1
       }
     },
     "expected": [
@@ -127232,7 +125901,7 @@
       },
       "simon son of john": {
         "शमौन यूहन्ना के": 1,
-        "हे शमौन यूहन्ना के पुत्र": 2
+        "हे शमौन यूहन्ना के पुत्र": 1
       }
     },
     "expected": [
@@ -128079,7 +126748,7 @@
     "occurrence": 2,
     "history": {
       "philip": {
-        "फिलिप्पुस": 5,
+        "फिलिप्पुस": 4,
         "फिलिप्पुस ने": 3
       }
     },
@@ -129536,7 +128205,7 @@
     "glPhrase": "Pilate",
     "history": {
       "pilate": {
-        "पिलातुस": 5,
+        "पिलातुस": 4,
         "पिलातुस ने": 5,
         "पिलातुस वह": 1,
         "पिलातुस मैं": 1,
@@ -131474,8 +130143,7 @@
         "प्राप्त किया है": 1
       },
       "you do receive": {
-        "तू स्वीकार करता": 1,
-        "तुम ग्रहण करते": 1
+        "तू स्वीकार करता": 1
       },
       "to receive": {
         "प्राप्त कर": 1
@@ -132410,8 +131078,7 @@
       },
       "receiving": {
         "जो चाहते हो": 1,
-        "जो बातों ग्रहण करता": 1,
-        "उसे ग्रहण करे": 1
+        "जो बातों ग्रहण करता": 1
       },
       "might receive": {
         "मिल जाए": 1
@@ -132500,7 +131167,7 @@
       "receives": {
         "कोई भी ग्रहण करता": 1,
         "वह पाता है": 1,
-        "ग्रहण करता है": 2
+        "ग्रहण करता है": 1
       },
       "having received": {
         "ग्रहण की": 1
@@ -132519,8 +131186,7 @@
       },
       "receiving": {
         "जो चाहते हो": 1,
-        "जो बातों ग्रहण करता": 1,
-        "उसे ग्रहण करे": 1
+        "जो बातों ग्रहण करता": 1
       },
       "might receive": {
         "मिल जाए": 1
@@ -132604,7 +131270,7 @@
       "receives": {
         "कोई भी ग्रहण करता": 1,
         "वह पाता है": 1,
-        "ग्रहण करता है": 2
+        "ग्रहण करता है": 1
       },
       "having received": {
         "ग्रहण की": 1
@@ -132623,9 +131289,7 @@
       },
       "receiving": {
         "जो चाहते हो": 1,
-        "जो बातों ग्रहण करता": 1,
-        "उसे ग्रहण करे": 1,
-        "ग्रहण करता": 1
+        "जो बातों ग्रहण करता": 1
       },
       "might receive": {
         "मिल जाए": 1
@@ -134538,9 +133202,6 @@
       },
       "of samaria": {
         "सामरिया के": 1
-      },
-      "samaritan": {
-        "सामरी": 1
       }
     },
     "expected": [
@@ -134596,9 +133257,6 @@
       },
       "of samaria": {
         "सामरिया के": 1
-      },
-      "samaritan": {
-        "सामरी": 2
       }
     },
     "expected": [
@@ -135012,9 +133670,6 @@
       },
       "sanctify": {
         "पवित्र कर": 1
-      },
-      "have sanctified": {
-        "पवित्र कर रखा": 1
       }
     },
     "expected": [
@@ -136627,7 +135282,7 @@
       },
       "seeks": {
         "खोज कर रहा है": 1,
-        "खोज करता": 2
+        "खोज करता": 1
       },
       "are you seeking": {
         "तू ढूँढ़ रहा है": 1
@@ -138640,9 +137295,6 @@
     "history": {
       "to seize": {
         "पकड़ने": 1
-      },
-      "to arrest": {
-        "बंदी बनाने": 1
       }
     },
     "expected": [
@@ -138905,8 +137557,7 @@
         "पकड़ने": 1
       },
       "to arrest": {
-        "बंदी बनाने": 1,
-        "बंदी बनाना": 1
+        "बंदी बनाने": 1
       },
       "laid a hand on him": {
         "की उस पर इसलिए हाथ डाला": 1
@@ -140109,9 +138760,6 @@
       },
       "was serving": {
         "परोस रही थी": 1
-      },
-      "servant": {
-        "सेवक भी होगा": 1
       }
     },
     "expected": [
@@ -140325,7 +138973,7 @@
         "सेवकों से": 1
       },
       "servants": {
-        "सेवक": 2,
+        "सेवक": 1,
         "ही दास": 1
       },
       "have been slaves": {
@@ -143112,9 +141760,6 @@
       "sin": {
         "पाप": 1,
         "उसने पापों": 1
-      },
-      "sins": {
-        "इसी पापों": 1
       }
     },
     "expected": [
@@ -143265,8 +141910,7 @@
     "history": {
       "sin": {
         "पाप": 1,
-        "उसने पापों": 1,
-        "पाप का": 1
+        "उसने पापों": 1
       },
       "sins": {
         "इसी पापों": 2
@@ -143995,7 +142639,7 @@
     "glPhrase": "sin",
     "history": {
       "sin": {
-        "पाप": 2,
+        "पाप": 1,
         "उसने पापों": 1,
         "पाप का": 2
       },
@@ -144173,8 +142817,7 @@
       "sin": {
         "पाप": 3,
         "उसने पापों": 1,
-        "पाप का": 2,
-        "तो वे पापी": 1
+        "पाप का": 2
       },
       "sins": {
         "इसी पापों": 2,
@@ -146171,63 +144814,6 @@
     "source": "hi_glt_jhn_book 20:16, tW teacher, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-hi-jhn-1-7-testimony-yck4",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "testimony",
-    "verse": "वह एक साक्षी के रूप में आया ताकि ज्योति के विषय में गवाही दे, जिससे कि सब लोग उसके माध्यम से विश्वास करें।",
-    "glPhrase": "he might testify",
-    "history": {
-      "a witness": {
-        "एक साक्षी के रूप": 1
-      }
-    },
-    "expected": [
-      "गवाही दे"
-    ],
-    "selections": [
-      {
-        "text": "गवाही",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "दे",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 1,
-        "verse": 7
-      },
-      "tool": "translationWords",
-      "groupId": "testimony",
-      "checkId": "yck4",
-      "quote": "μαρτυρήσῃ",
-      "quoteString": "μαρτυρήσῃ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "μαρτυρήσῃ",
-        "occurrence": 1,
-        "lemma": "μαρτυρέω",
-        "strong": "G31400",
-        "morph": "Gr,V,SAA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "testimony"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 1:7, tW testimony, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-hi-jhn-1-8-testimony-vsfa",
     "targetLang": "hi",
     "glLang": "en",
@@ -146748,9 +145334,6 @@
       },
       "would testify": {
         "उसे गवाही दे": 1
-      },
-      "we testify about": {
-        "हम गवाही देते हैं": 1
       }
     },
     "expected": [
@@ -147147,9 +145730,6 @@
       },
       "testify": {
         "गवाही दे सकते": 1
-      },
-      "he testifies about": {
-        "उसके विषय में गवाही देता है": 1
       }
     },
     "expected": [
@@ -147646,8 +146226,7 @@
         "गवाही दी थी": 1
       },
       "testify": {
-        "गवाही दे सकते": 1,
-        "गवाही दूँ": 1
+        "गवाही दे सकते": 1
       },
       "he testifies about": {
         "उसके विषय में गवाही देता है": 1
@@ -147871,8 +146450,7 @@
         "उसके विषय में गवाही देता है": 1
       },
       "testifying": {
-        "गवाही दे रही थी": 1,
-        "गवाही देता है": 1
+        "गवाही दे रही थी": 1
       }
     },
     "expected": [
@@ -147934,7 +146512,7 @@
         "गवाही दी": 1
       },
       "testimony": {
-        "गवाही": 3,
+        "गवाही": 2,
         "उसके विषय में गवाही को": 1,
         "गवाही को": 1,
         "तो गवाही होगी": 1
@@ -147963,8 +146541,7 @@
         "उसके विषय में गवाही देता है": 1
       },
       "testifying": {
-        "गवाही दे रही थी": 1,
-        "गवाही देता है": 1
+        "गवाही दे रही थी": 1
       }
     },
     "expected": [
@@ -148712,8 +147289,7 @@
         "गवाही दे सकते": 1,
         "गवाही दूँ": 1,
         "गवाही वे मेरे गवाही": 1,
-        "गवाही देता हूँ": 1,
-        "देता है गवाही": 1
+        "गवाही देता हूँ": 1
       },
       "he testifies about": {
         "उसके विषय में गवाही देता है": 1
@@ -148956,8 +147532,7 @@
         "गवाही दूँ": 1,
         "गवाही वे मेरे गवाही": 1,
         "गवाही देता हूँ": 1,
-        "देता है गवाही": 1,
-        "गवाही भी दूँ": 1
+        "देता है गवाही": 1
       },
       "he testifies about": {
         "उसके विषय में गवाही देता है": 1
@@ -149316,7 +147891,7 @@
       },
       "testifying": {
         "गवाही दे रही थी": 1,
-        "गवाही देता है": 2,
+        "गवाही देता है": 1,
         "गवाही देते": 1
       },
       "he testifies": {
@@ -150410,8 +148985,7 @@
         "उसने गवाही दी": 1
       },
       "has testified": {
-        "गवाही दी": 1,
-        "गवाही": 1
+        "गवाही दी": 1
       },
       "he testified": {
         "गवाही देकर": 1
@@ -150704,8 +149278,7 @@
       "testifying": {
         "गवाही दे रही थी": 1,
         "गवाही देता है": 2,
-        "गवाही देते": 1,
-        "जो गवाही देता है": 1
+        "गवाही देते": 1
       },
       "he testifies": {
         "देता है": 1
@@ -150905,63 +149478,6 @@
     "source": "hi_glt_jhn_book 20:24, tW thetwelve, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-hi-jhn-10-1-thief-wxyc",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "thief",
-    "verse": "“मैं तुम से सच-सच कहता हूँ, कि जो द्वार से होकर भेड़शाला में प्रवेश नहीं करता, परन्तु किसी अन्य रीति से चढ़ आता है, वह चोर और डाकू है।",
-    "glPhrase": "a robber",
-    "history": {
-      "a thief": {
-        "चोर": 1
-      }
-    },
-    "expected": [
-      "डाकू है:2"
-    ],
-    "selections": [
-      {
-        "text": "डाकू",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "है",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 10,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "thief",
-      "checkId": "wxyc",
-      "quote": "λῃστής",
-      "quoteString": "λῃστής",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "λῃστής",
-        "occurrence": 1,
-        "lemma": "λῃστής",
-        "strong": "G30270",
-        "morph": "Gr,N,,,,,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "thief"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 10:1, tW thief, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-hi-jhn-10-8-thief-nxxx",
     "targetLang": "hi",
     "glLang": "en",
@@ -151026,7 +149542,7 @@
     "glPhrase": "a robber",
     "history": {
       "a thief": {
-        "चोर": 2
+        "चोर": 1
       },
       "a robber": {
         "डाकू है": 1
@@ -152411,9 +150927,6 @@
       "might understand": {
         "समझ लो": 1,
         "समझें": 1
-      },
-      "do understand": {
-        "समझता": 1
       }
     },
     "expected": [
@@ -152622,63 +151135,6 @@
     ],
     "madeUp": false,
     "source": "hi_glt_jhn_book 20:9, tW understand, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-hi-jhn-19-23-warrior-fmw4",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "warrior",
-    "verse": "फिर, जब सैनिकों ने यीशु को क्रूस पर चढ़ा दिया, तो उन्होंने उसके कपड़े लेकर उनको चार भागों में बाँट लिया—अर्थात प्रत्येक सैनिक के लिए एक भाग—और कुर्ता भी। अब वह कुर्ता निर्बाध, अर्थात ऊपर से एक टुकड़े में बुना हुआ था।",
-    "glPhrase": "soldier",
-    "history": {
-      "soldiers": {
-        "सैनिकों ने": 1
-      }
-    },
-    "expected": [
-      "प्रत्येक सैनिक"
-    ],
-    "selections": [
-      {
-        "text": "प्रत्येक",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "सैनिक",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 19,
-        "verse": 23
-      },
-      "tool": "translationWords",
-      "groupId": "warrior",
-      "checkId": "fmw4",
-      "quote": "στρατιώτῃ",
-      "quoteString": "στρατιώτῃ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "στρατιώτῃ",
-        "occurrence": 1,
-        "lemma": "στρατιώτης",
-        "strong": "G47570",
-        "morph": "Gr,N,,,,,DMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "warrior"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 19:23, tW warrior, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-hi-jhn-19-24-warrior-tjrk",
@@ -153239,58 +151695,6 @@
     "source": "hi_glt_jhn_book 9:31, tW willofgod, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-hi-jhn-2-3-wine-ugdd",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "wine",
-    "verse": "और दाखरस समाप्त होने पर, यीशु की माता उससे कहती है, “उनके पास दाखरस नहीं है।”",
-    "glPhrase": "wine",
-    "history": {
-      "of wine": {
-        "दाखरस": 1
-      }
-    },
-    "expected": [
-      "दाखरस:2"
-    ],
-    "selections": [
-      {
-        "text": "दाखरस",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 2,
-        "verse": 3
-      },
-      "tool": "translationWords",
-      "groupId": "wine",
-      "checkId": "ugdd",
-      "quote": "οἶνον",
-      "quoteString": "οἶνον",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "οἶνον",
-        "occurrence": 1,
-        "lemma": "οἶνος",
-        "strong": "G36310",
-        "morph": "Gr,N,,,,,AMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "wine"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 2:3, tW wine, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-hi-jhn-2-9-wine-rxyb",
     "targetLang": "hi",
     "glLang": "en",
@@ -153420,7 +151824,7 @@
         "दाखरस": 1
       },
       "wine": {
-        "दाखरस": 2,
+        "दाखरस": 1,
         "जो दाखरस": 1
       }
     },
@@ -155279,7 +153683,7 @@
     "glPhrase": "world",
     "history": {
       "world": {
-        "संसार": 2
+        "संसार": 1
       }
     },
     "expected": [
@@ -155884,8 +154288,7 @@
     "occurrence": 2,
     "history": {
       "world": {
-        "संसार": 3,
-        "का संसार के": 1
+        "संसार": 3
       },
       "of the world": {
         "संसार का": 2,
@@ -156409,8 +154812,7 @@
         "तो संसार पर": 1
       },
       "of world": {
-        "संसार की": 1,
-        "संसार का": 1
+        "संसार की": 1
       }
     },
     "expected": [
@@ -157814,8 +156216,7 @@
         "का संसार के": 2,
         "से संसार": 1,
         "संसार के": 1,
-        "हे संसार": 1,
-        "संसार का": 1
+        "हे संसार": 1
       },
       "of the world": {
         "संसार का": 2,
@@ -157988,63 +156389,6 @@
     "source": "hi_glt_jhn_book 21:25, tW world, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-hi-jhn-4-20-worship-u79d",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "worship",
-    "verse": "हमारे पूर्वजों ने इस पहाड़ पर आराधना की, परन्तु तू कहता है कि जहाँ आराधना करना आवश्यक है वह स्थान यरूशलेम में है।”",
-    "glPhrase": "to worship",
-    "history": {
-      "worshiped": {
-        "आराधना की": 1
-      }
-    },
-    "expected": [
-      "आराधना:2 करना"
-    ],
-    "selections": [
-      {
-        "text": "आराधना",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "करना",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jhn",
-        "chapter": 4,
-        "verse": 20
-      },
-      "tool": "translationWords",
-      "groupId": "worship",
-      "checkId": "u79d",
-      "quote": "προσκυνεῖν",
-      "quoteString": "προσκυνεῖν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "προσκυνεῖν",
-        "occurrence": 1,
-        "lemma": "προσκυνέω",
-        "strong": "G43520",
-        "morph": "Gr,V,NPA,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "worship"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_jhn_book 4:20, tW worship, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-hi-jhn-4-21-worship-at4g",
     "targetLang": "hi",
     "glLang": "en",
@@ -158199,9 +156543,6 @@
       },
       "you will worship": {
         "तुम आराधना करोगे": 1
-      },
-      "worship": {
-        "उसकी आराधना करते हो": 1
       }
     },
     "expected": [
@@ -158341,9 +156682,6 @@
       "worship": {
         "उसकी आराधना करते हो": 1,
         "उसकी आराधना करते हैं": 1
-      },
-      "worshipers": {
-        "आराधक": 1
       }
     },
     "expected": [
@@ -158500,9 +156838,6 @@
       },
       "will worship": {
         "आराधना करेंगे": 1
-      },
-      "worshiping": {
-        "आराधना कर रहे हैं": 1
       }
     },
     "expected": [

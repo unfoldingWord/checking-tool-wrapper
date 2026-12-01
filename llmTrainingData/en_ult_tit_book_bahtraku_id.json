@@ -1474,7 +1474,7 @@
         "good": 1
       },
       "yang baik": {
-        "good": 4
+        "good": 3
       }
     },
     "expected": [
@@ -2355,9 +2355,6 @@
     "history": {
       "murni": {
         "are pure": 1
-      },
-      "orang orang yang murni": {
-        "pure": 1
       }
     },
     "expected": [

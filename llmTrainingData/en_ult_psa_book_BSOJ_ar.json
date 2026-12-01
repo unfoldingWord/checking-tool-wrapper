@@ -6836,9 +6836,6 @@
       },
       "عَدُوٌّ": {
         "my enemy": 1
-      },
-      "أَضْدَادِكَ": {
-        "your adversaries": 1
       }
     },
     "expected": [
@@ -7223,8 +7220,7 @@
         "his enemies": 1
       },
       "عَدُوِّي": {
-        "will my enemy": 1,
-        "my enemies": 1
+        "will my enemy": 1
       }
     },
     "expected": [
@@ -12336,9 +12332,6 @@
       },
       "مُقَاوِمُوكَ": {
         "your adversaries": 1
-      },
-      "ٱلْمُقَاوِمُ": {
-        "the adversary": 1
       }
     },
     "expected": [
@@ -13522,9 +13515,6 @@
       },
       "أَعْدَاءَهُ": {
         "his adversaries": 1
-      },
-      "أَعْدَاءَهُمْ": {
-        "their enemies": 1
       }
     },
     "expected": [
@@ -14490,9 +14480,6 @@
       },
       "أَعْدَاءَكَ": {
         "your enemies": 1
-      },
-      "مُضَايِقِيهِ": {
-        "of his enemies": 1
       }
     },
     "expected": [
@@ -14953,7 +14940,7 @@
         "our enemies": 1
       },
       "أَعْدَاؤُكَ": {
-        "your enemies": 4
+        "your enemies": 3
       },
       "أَعْدَاؤُهُ": {
         "let his enemies": 1
@@ -18403,7 +18390,7 @@
         "those who are hostile to me": 1
       },
       "أَعْدَائِي": {
-        "my enemies": 13,
+        "my enemies": 12,
         "my let enemies": 1,
         "allowed my enemies": 1,
         "being my enemies": 1,
@@ -20813,9 +20800,6 @@
       },
       "تَثْبُتُ": {
         "stand": 1
-      },
-      "يَقِفُونَ": {
-        "my because of condition": 1
       }
     },
     "expected": [
@@ -24464,9 +24448,6 @@
       },
       "فِي جَمَاعَةٍ": {
         "assembly": 1
-      },
-      "ٱجْمَعُوا": {
-        "gather": 1
       }
     },
     "expected": [
@@ -25155,7 +25136,7 @@
     "glPhrase": "بَاشَانَ",
     "history": {
       "بَاشَانَ": {
-        "of bashan": 2
+        "of bashan": 1
       }
     },
     "expected": [
@@ -30130,7 +30111,7 @@
       },
       "بَارِكُوا": {
         "give blessing": 1,
-        "bless": 5,
+        "bless": 4,
         "and bless": 1
       },
       "وَلْيُبَارِكْنَا": {
@@ -31454,9 +31435,6 @@
       },
       "مُبَارَكًا": {
         "blessed": 1
-      },
-      "فَيُبَارِكُ": {
-        "will bless us": 1
       }
     },
     "expected": [
@@ -31554,8 +31532,7 @@
       },
       "يُبَارِكُ": {
         "blesses": 1,
-        "blessed": 1,
-        "he will bless": 1
+        "blessed": 1
       },
       "ٱلْمُبَارَكِينَ مِنْهُ": {
         "are blessed by god": 1
@@ -31611,9 +31588,6 @@
       },
       "مُبَارَكًا": {
         "blessed": 1
-      },
-      "فَيُبَارِكُ": {
-        "will bless us": 1
       }
     },
     "expected": [
@@ -32326,8 +32300,7 @@
       "مُبَارَكٌ": {
         "blessed be": 5,
         "may": 3,
-        "blessed be god": 1,
-        "blessed is": 1
+        "blessed be god": 1
       },
       "وَبَارِكْ": {
         "bless": 1
@@ -33393,9 +33366,6 @@
       },
       "يُبَارِكُكَ": {
         "bless you": 1
-      },
-      "بَرَكَةُ": {
-        "may the blessing": 1
       }
     },
     "expected": [
@@ -33641,8 +33611,7 @@
         "grant him blessings": 1
       },
       "بَرَكَةً": {
-        "a blessing": 1,
-        "abundantly": 1
+        "a blessing": 1
       },
       "مُبَارَكٌ": {
         "blessed be": 6,
@@ -34551,7 +34520,7 @@
       },
       "بَارِكُوا": {
         "give blessing": 1,
-        "bless": 6,
+        "bless": 5,
         "and bless": 1,
         "bless you you": 1
       },
@@ -34893,7 +34862,7 @@
       },
       "بَارِكُوا": {
         "give blessing": 1,
-        "bless": 8,
+        "bless": 7,
         "and bless": 1,
         "bless you you": 1
       },
@@ -36892,9 +36861,6 @@
       },
       "تَصْرَعُ": {
         "you put": 1
-      },
-      "جَثَوْا": {
-        "will be brought down": 1
       }
     },
     "expected": [
@@ -43749,9 +43715,6 @@
       },
       "إِلَيْكَ صَرَخْتُ": {
         "i called out to you": 1
-      },
-      "ٱلَّذِينَ يَدْعُونَهُ": {
-        "call to him": 1
       }
     },
     "expected": [
@@ -44592,58 +44555,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_psa_book 137:3, tW captive, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-en-psa-29-5-cedar-zcdb",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "cedar",
-    "verse": "The voice of Yahweh breaks the cedars;\n\\q Yahweh breaks in pieces the cedars of Lebanon.\n\n\\ts\\*\n\\q",
-    "glPhrase": "أَرْزَ",
-    "history": {
-      "ٱلْأَرْزِ": {
-        "cedars": 1
-      }
-    },
-    "expected": [
-      "cedars:2"
-    ],
-    "selections": [
-      {
-        "text": "cedars",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "psa",
-        "chapter": 29,
-        "verse": 5
-      },
-      "tool": "translationWords",
-      "groupId": "cedar",
-      "checkId": "zcdb",
-      "quote": "אַרְזֵ֥י",
-      "quoteString": "אַרְזֵ֥י",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "אַרְזֵ֥י",
-        "occurrence": 1,
-        "lemma": "אֶרֶז",
-        "strong": "H0730",
-        "morph": "He,Ncmpc"
-      }
-    ],
-    "tags": [
-      "training",
-      "cedar"
-    ],
-    "madeUp": false,
-    "source": "en_ult_psa_book 29:5, tW cedar, GL ar avd/v6.9_BSOJ"
   },
   {
     "id": "train-en-psa-80-10-cedar-nsmn",
@@ -47076,9 +46987,6 @@
       },
       "قَدْ فَنِيَتْ": {
         "fails": 1
-      },
-      "فَنُوا": {
-        "they will be consumed": 1
       }
     },
     "expected": [
@@ -47272,9 +47180,6 @@
       },
       "قَدْ فَنِيتُ": {
         "overwhelmed": 1
-      },
-      "أَفْنِ": {
-        "consume them": 1
       }
     },
     "expected": [
@@ -65994,9 +65899,6 @@
     "history": {
       "أُولَئِكَ صَرَخُوا": {
         "the righteous cry out": 1
-      },
-      "يَشْتَاقُ": {
-        "longs": 1
       }
     },
     "expected": [
@@ -69077,7 +68979,7 @@
     "glPhrase": "وَنَجِّنِي",
     "history": {
       "خَلِّصْنِي": {
-        "save me": 3
+        "save me": 2
       }
     },
     "expected": [
@@ -76493,73 +76395,6 @@
     "source": "en_ult_psa_book 143:12, tW destroyer, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-en-psa-14-4-devour-ferz",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "devour",
-    "verse": "Do they not know anything, those who commit iniquity,\n\\q those who eat up my people as they eat bread,\n\\q but who do not call on Yahweh?\n\n\\ts\\*\n\\q",
-    "glPhrase": "كَمَا يَأْكُلُونَ",
-    "history": {
-      "ٱلَّذِينَ يَأْكُلُونَ": {
-        "those who commit": 1
-      }
-    },
-    "expected": [
-      "those:2 who:2 eat up"
-    ],
-    "selections": [
-      {
-        "text": "those",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "who",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "eat",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "up",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "psa",
-        "chapter": 14,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "devour",
-      "checkId": "ferz",
-      "quote": "אָ֣כְלוּ",
-      "quoteString": "אָ֣כְלוּ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "אָ֣כְלוּ",
-        "occurrence": 1,
-        "lemma": "אָכַל",
-        "strong": "H0398",
-        "morph": "He,Vqp3cp"
-      }
-    ],
-    "tags": [
-      "training",
-      "devour"
-    ],
-    "madeUp": false,
-    "source": "en_ult_psa_book 14:4, tW devour, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-en-psa-18-8-devour-uehr",
     "targetLang": "en",
     "glLang": "ar",
@@ -77057,7 +76892,7 @@
     "glPhrase": "كَمَا يَأْكُلُونَ",
     "history": {
       "ٱلَّذِينَ يَأْكُلُونَ": {
-        "those who commit": 2
+        "those who commit": 1
       },
       "كَمَا يَأْكُلُونَ": {
         "those who eat up": 1
@@ -78137,9 +77972,6 @@
       },
       "قَدْ أَكَلْتُ": {
         "i eat": 1
-      },
-      "فَأَكَلَ": {
-        "the locusts ate up": 1
       }
     },
     "expected": [
@@ -91581,7 +91413,7 @@
     "glPhrase": "ٱلْأَرْضِ",
     "history": {
       "ٱلْأَرْضِ": {
-        "the earth": 37,
+        "the earth": 36,
         "of the nations": 1,
         "of the earth": 15,
         "earth": 4,
@@ -101638,9 +101470,6 @@
       },
       "حَقُّكَ": {
         "and your trustworthiness": 1
-      },
-      "أَمَانَةٌ": {
-        "are trustworthy": 1
       }
     },
     "expected": [
@@ -104843,8 +104672,7 @@
         "in fear": 1
       },
       "خَوْفًا": {
-        "with dread": 1,
-        "fear reason to": 1
+        "with dread": 1
       },
       "خَوْفُ": {
         "the fear": 1,
@@ -107375,8 +107203,7 @@
         "may they honor": 1
       },
       "مَهُوبٌ": {
-        "to be feared": 1,
-        "honored": 1
+        "to be feared": 1
       },
       "فَزِعَتْ": {
         "was afraid": 1
@@ -115544,63 +115371,6 @@
     "source": "en_ult_psa_book 147:13, tW gate, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-en-psa-10-6-generation-japr",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "generation",
-    "verse": "He says in his heart, “I will not be shaken;\n\\q2 to generation and generation {it is I} who {will} not {be} in distress.”\n\\q1",
-    "glPhrase": "إِلَى دَوْرٍ",
-    "history": {
-      "مِنْ دَوْرٍ": {
-        "to generation": 1
-      }
-    },
-    "expected": [
-      "and generation:2"
-    ],
-    "selections": [
-      {
-        "text": "and",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "generation",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "psa",
-        "chapter": 10,
-        "verse": 6
-      },
-      "tool": "translationWords",
-      "groupId": "generation",
-      "checkId": "japr",
-      "quote": "וָ֝⁠דֹ֗ר",
-      "quoteString": "וָ֝⁠דֹ֗ר",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "וָ֝⁠דֹ֗ר",
-        "occurrence": 1,
-        "lemma": "דּוֹר",
-        "strong": "c:H1755",
-        "morph": "He,C:Ncmsa"
-      }
-    ],
-    "tags": [
-      "training",
-      "generation"
-    ],
-    "madeUp": false,
-    "source": "en_ult_psa_book 10:6, tW generation, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-en-psa-22-30-generation-trgk",
     "targetLang": "en",
     "glLang": "ar",
@@ -115812,8 +115582,7 @@
         "to generation": 1
       },
       "إِلَى دَوْرٍ": {
-        "and generation": 1,
-        "for all": 1
+        "and generation": 1
       },
       "ٱلْجِيلُ ٱلْآتِي": {
         "the next generation": 1
@@ -115950,9 +115719,6 @@
       },
       "فَدَوْرٍ": {
         "generations": 1
-      },
-      "دَوْرٍ": {
-        "make": 1
       }
     },
     "expected": [
@@ -116177,8 +115943,7 @@
       },
       "إِلَى دَوْرٍ": {
         "and generation": 1,
-        "for all": 1,
-        "the places where they live to all": 1
+        "for all": 1
       },
       "ٱلْجِيلُ ٱلْآتِي": {
         "the next generation": 1
@@ -116421,9 +116186,6 @@
       },
       "جِيلِ": {
         "the generation": 1
-      },
-      "كَدَوْرٍ": {
-        "many": 1
       }
     },
     "expected": [
@@ -116649,8 +116411,7 @@
       "إِلَى دَوْرٍ": {
         "and generation": 1,
         "for all": 1,
-        "the places where they live to all": 1,
-        "throughout all": 1
+        "the places where they live to all": 1
       },
       "ٱلْجِيلُ ٱلْآتِي": {
         "the next generation": 1
@@ -117132,8 +116893,7 @@
         "make": 1
       },
       "جِيلًا": {
-        "generation": 1,
-        "generation whose hearts were": 1
+        "generation": 1
       },
       "جِيلِ": {
         "the generation": 1
@@ -117307,8 +117067,7 @@
         "and generation": 1,
         "for all": 1,
         "the places where they live to all": 1,
-        "throughout all": 1,
-        "to all": 1
+        "throughout all": 1
       },
       "ٱلْجِيلُ ٱلْآتِي": {
         "the next generation": 1
@@ -117497,8 +117256,7 @@
         "for all": 1,
         "the places where they live to all": 1,
         "throughout all": 1,
-        "to all": 1,
-        "throughout future": 1
+        "to all": 1
       },
       "ٱلْجِيلُ ٱلْآتِي": {
         "the next generation": 1
@@ -117723,9 +117481,6 @@
       },
       "إِلَى ٱلْجِيلِ": {
         "generation": 1
-      },
-      "لِدَوْرٍ": {
-        "to future": 1
       }
     },
     "expected": [
@@ -117886,8 +117641,7 @@
         "the places where they live to all": 1,
         "throughout all": 1,
         "to all": 1,
-        "throughout future": 1,
-        "through all": 1
+        "throughout future": 1
       },
       "ٱلْجِيلُ ٱلْآتِي": {
         "the next generation": 1
@@ -118196,8 +117950,7 @@
         "generations": 10
       },
       "دَوْرٍ": {
-        "make": 1,
-        "through all": 1
+        "make": 1
       },
       "جِيلًا": {
         "generation": 1,
@@ -118389,8 +118142,7 @@
         "throughout all": 1,
         "to all": 1,
         "throughout future": 1,
-        "through all": 1,
-        "is for all": 1
+        "through all": 1
       },
       "ٱلْجِيلُ ٱلْآتِي": {
         "the next generation": 1
@@ -119030,8 +118782,7 @@
         "to all": 1,
         "throughout future": 1,
         "through all": 1,
-        "is for all": 1,
-        "lasts from generation": 1
+        "is for all": 1
       },
       "ٱلْجِيلُ ٱلْآتِي": {
         "the next generation": 1
@@ -119267,8 +119018,7 @@
         "throughout future": 1,
         "through all": 1,
         "is for all": 1,
-        "lasts from generation": 1,
-        "endures from generation": 1
+        "lasts from generation": 1
       },
       "ٱلْجِيلُ ٱلْآتِي": {
         "the next generation": 1
@@ -119546,9 +119296,6 @@
       },
       "جِيلُ": {
         "the descendants": 1
-      },
-      "دَوْرٌ": {
-        "generation": 1
       }
     },
     "expected": [
@@ -119739,8 +119486,7 @@
         "is for all": 1,
         "lasts from generation": 1,
         "endures from generation": 1,
-        "generation to": 1,
-        "from generation": 1
+        "generation to": 1
       },
       "ٱلْجِيلُ ٱلْآتِي": {
         "the next generation": 1
@@ -121002,7 +120748,7 @@
         "my glory": 2
       },
       "بِمَجْدِ": {
-        "the glory": 2
+        "the glory": 1
       },
       "مَجْدُهُ": {
         "his glory is": 1,
@@ -121192,9 +120938,6 @@
       },
       "مُمَجَّدًا": {
         "glorious": 1
-      },
-      "مَجْدِهِ": {
-        "may his glorious": 1
       }
     },
     "expected": [
@@ -124895,8 +124638,7 @@
         "god": 1
       },
       "إِلَهٌ": {
-        "god": 1,
-        "is god": 1
+        "god": 1
       }
     },
     "expected": [
@@ -128421,9 +128163,6 @@
       },
       "لِإِلَهِنَا": {
         "our god": 1
-      },
-      "إِلَى ٱللهِ": {
-        "for god god": 1
       }
     },
     "expected": [
@@ -129277,7 +129016,7 @@
       },
       "ٱللهَ": {
         "god": 3,
-        "in god": 2
+        "in god": 1
       },
       "إِلَهَ": {
         "god": 1
@@ -129807,7 +129546,7 @@
       "ٱللهِ": {
         "god": 3,
         "after him": 1,
-        "of god": 2
+        "of god": 1
       },
       "عَنِ ٱلْمَلَائِكَةِ": {
         "from the heavenly beings": 1
@@ -129927,7 +129666,7 @@
       },
       "يَا ٱللهُ": {
         "god": 4,
-        "o god": 2
+        "o god": 1
       },
       "إِلَهِي": {
         "my god": 13
@@ -129939,7 +129678,7 @@
       "ٱللهِ": {
         "god": 3,
         "after him": 1,
-        "of god": 2
+        "of god": 1
       },
       "عَنِ ٱلْمَلَائِكَةِ": {
         "from the heavenly beings": 1
@@ -130210,7 +129949,7 @@
       },
       "ٱللهَ": {
         "god": 3,
-        "in god": 3
+        "in god": 2
       },
       "إِلَهَ": {
         "god": 1
@@ -131428,7 +131167,7 @@
         "my god": 14
       },
       "ٱللهُ": {
-        "god": 4,
+        "god": 3,
         "as for": 1,
         "we know that god": 1
       },
@@ -131987,7 +131726,7 @@
         "god": 4,
         "as for": 1,
         "we know that god": 1,
-        "god is": 2
+        "god is": 1
       },
       "ٱللهِ": {
         "god": 3,
@@ -133243,7 +132982,7 @@
         "my god": 14
       },
       "ٱللهُ": {
-        "god": 8,
+        "god": 7,
         "as for": 1,
         "we know that god": 1,
         "god is": 2
@@ -133575,8 +133314,7 @@
         "the god": 2
       },
       "إِلَهِ": {
-        "of the god": 1,
-        "the of god": 1
+        "of the god": 1
       },
       "مِنْ إِلَهِ": {
         "from the god of": 1
@@ -134175,7 +133913,7 @@
       },
       "إِلَهِنَا": {
         "our god": 2,
-        "of our god": 4
+        "of our god": 3
       },
       "ٱلْإِلَهُ": {
         "it is god": 1,
@@ -134807,9 +134545,6 @@
       "لِلهِ": {
         "god": 2,
         "belong to god": 1
-      },
-      "هُوَ إِلَهُنَا": {
-        "god is": 1
       }
     },
     "expected": [
@@ -135975,7 +135710,7 @@
         "my god": 14
       },
       "ٱللهُ": {
-        "god": 13,
+        "god": 12,
         "as for": 1,
         "we know that god": 1,
         "god is": 2,
@@ -137228,7 +136963,7 @@
         "is my god": 2
       },
       "يَا ٱللهُ": {
-        "god": 9,
+        "god": 8,
         "o god": 3,
         "is god": 1
       },
@@ -137565,7 +137300,7 @@
       "ٱللهِ": {
         "god": 3,
         "after him": 1,
-        "of god": 4,
+        "of god": 3,
         "god s": 1
       },
       "عَنِ ٱلْمَلَائِكَةِ": {
@@ -138053,8 +137788,7 @@
         "god": 3,
         "after him": 1,
         "of god": 4,
-        "god s": 1,
-        "in god": 1
+        "god s": 1
       },
       "عَنِ ٱلْمَلَائِكَةِ": {
         "from the heavenly beings": 1
@@ -138528,7 +138262,7 @@
         "my god": 14
       },
       "ٱللهُ": {
-        "god": 15,
+        "god": 14,
         "as for": 1,
         "we know that god": 1,
         "god is": 2,
@@ -139033,7 +138767,7 @@
         "from the heavenly beings": 1
       },
       "ٱللهَ": {
-        "god": 7,
+        "god": 6,
         "in god": 3,
         "god is": 1,
         "our god": 1,
@@ -141178,8 +140912,7 @@
         "as for": 1,
         "we know that god": 1,
         "god is": 2,
-        "god has made": 1,
-        "in god": 1
+        "god has made": 1
       },
       "ٱللهِ": {
         "god": 5,
@@ -143120,7 +142853,7 @@
         "god god": 1
       },
       "إِلَهَ": {
-        "god": 2,
+        "god": 1,
         "of": 1
       },
       "إِلَهٌ": {
@@ -143623,7 +143356,7 @@
         "you god": 1
       },
       "إِلَهِي": {
-        "my god": 15
+        "my god": 14
       },
       "ٱللهُ": {
         "god": 16,
@@ -144164,7 +143897,7 @@
         "from the heavenly beings": 1
       },
       "ٱللهَ": {
-        "god": 13,
+        "god": 12,
         "in god": 3,
         "god is": 1,
         "our god": 1,
@@ -144838,7 +144571,7 @@
         "is my god": 2
       },
       "يَا ٱللهُ": {
-        "god": 16,
+        "god": 15,
         "o god": 3,
         "is god": 1,
         "you god": 1
@@ -146285,7 +146018,7 @@
         "in god": 2
       },
       "ٱللهِ": {
-        "god": 8,
+        "god": 7,
         "after him": 2,
         "of god": 5,
         "god s": 1,
@@ -146925,9 +146658,6 @@
       },
       "فِي ٱللهِ": {
         "are in god": 1
-      },
-      "ٱلرَّبُّ": {
-        "god": 1
       }
     },
     "expected": [
@@ -150734,7 +150464,7 @@
         "my god": 15
       },
       "ٱللهُ": {
-        "god": 23,
+        "god": 22,
         "as for": 1,
         "we know that god": 1,
         "god is": 2,
@@ -152648,7 +152378,7 @@
         "god": 10,
         "after him": 2,
         "of god": 7,
-        "god s": 3,
+        "god s": 2,
         "in god": 1,
         "when god": 1
       },
@@ -152841,8 +152571,8 @@
       "ٱللهِ": {
         "god": 10,
         "after him": 2,
-        "of god": 8,
-        "god s": 3,
+        "of god": 7,
+        "god s": 2,
         "in god": 1,
         "when god": 1
       },
@@ -155465,8 +155195,7 @@
       },
       "إِلَهُكَ": {
         "your god": 3,
-        "god": 1,
-        "your god israel": 1
+        "god": 1
       },
       "اَللَّهُمَّ": {
         "o god": 1,
@@ -156495,9 +156224,6 @@
       },
       "إِلَهَنَا": {
         "to god": 1
-      },
-      "أَنْتَ يَا ٱللهُ": {
-        "god": 1
       }
     },
     "expected": [
@@ -159440,7 +159166,7 @@
         "is my god": 2
       },
       "يَا ٱللهُ": {
-        "god": 30,
+        "god": 29,
         "o god": 3,
         "is god": 1,
         "you god": 3,
@@ -160273,7 +159999,7 @@
         "is my god": 2
       },
       "يَا ٱللهُ": {
-        "god": 32,
+        "god": 31,
         "o god": 3,
         "is god": 1,
         "you god": 3,
@@ -161117,7 +160843,7 @@
         "for my god": 1
       },
       "ٱللهُ": {
-        "god": 27,
+        "god": 26,
         "as for": 1,
         "we know that god": 1,
         "god is": 2,
@@ -164575,7 +164301,7 @@
         "but god is": 1
       },
       "ٱللهِ": {
-        "god": 11,
+        "god": 10,
         "after him": 2,
         "of god": 10,
         "god s": 3,
@@ -169646,7 +169372,7 @@
         "god": 8,
         "belong to god": 1,
         "for god alone": 1,
-        "to god": 3
+        "to god": 2
       },
       "هُوَ إِلَهُنَا": {
         "god is": 1
@@ -170475,7 +170201,7 @@
         "for my god": 1
       },
       "ٱللهُ": {
-        "god": 29,
+        "god": 28,
         "as for": 1,
         "we know that god": 1,
         "god is": 3,
@@ -172640,7 +172366,7 @@
         "of god": 1
       },
       "إِلَهَ": {
-        "god": 5,
+        "god": 4,
         "of": 1,
         "the god of": 1
       },
@@ -180043,7 +179769,7 @@
       },
       "إِلَهَنَا": {
         "to god": 1,
-        "our god": 2
+        "our god": 1
       },
       "أَنْتَ يَا ٱللهُ": {
         "god": 1
@@ -182693,7 +182419,7 @@
         "is my god": 2
       },
       "يَا ٱللهُ": {
-        "god": 42,
+        "god": 41,
         "o god": 3,
         "is god": 1,
         "you god": 4,
@@ -187013,8 +186739,7 @@
         "god": 5,
         "of": 1,
         "the god of": 1,
-        "god of": 2,
-        "to the god": 1
+        "god of": 2
       },
       "إِلَهٌ": {
         "god": 2,
@@ -192317,7 +192042,7 @@
         "what is right": 1
       },
       "ٱلْخَيْرِ": {
-        "for good": 2
+        "for good": 1
       },
       "صَالِحٍ": {
         "to": 1
@@ -200512,9 +200237,6 @@
       },
       "ٱلسَّمَاوَاتُ": {
         "the heavens": 3
-      },
-      "عَلَى سَمَاءِ": {
-        "of heavens": 1
       }
     },
     "expected": [
@@ -203951,7 +203673,7 @@
         "heaven": 1
       },
       "ٱلسَّمَاوَاتُ": {
-        "the heavens": 5,
+        "the heavens": 4,
         "let heaven": 1,
         "the heavens belong": 1,
         "let the heavens": 1,
@@ -205764,9 +205486,6 @@
       },
       "سَمَاوَاتٌ": {
         "the even heavens belong to": 1
-      },
-      "يَا سَمَاءَ": {
-        "highest": 1
       }
     },
     "expected": [
@@ -205828,8 +205547,7 @@
         "the skies above": 1,
         "the skies": 1,
         "reaches above the skies": 1,
-        "heaven": 6,
-        "heavens": 1
+        "heaven": 6
       },
       "سَمَاوَاتِكَ": {
         "at your heavens": 1,
@@ -205884,9 +205602,6 @@
       },
       "سَمَاوَاتٌ": {
         "the even heavens belong to": 1
-      },
-      "يَا سَمَاءَ": {
-        "highest": 1
       }
     },
     "expected": [
@@ -208840,8 +208555,7 @@
         "his holy": 2,
         "on his holy": 1,
         "of his holy land": 1,
-        "and his holy": 1,
-        "at his holy": 1
+        "and his holy": 1
       },
       "قُدْسِكَ": {
         "holiness": 1,
@@ -212766,8 +212480,7 @@
         "of your house": 3
       },
       "بَيْتَ": {
-        "of": 1,
-        "of us": 1
+        "of": 1
       },
       "بَيْتِ": {
         "the house of": 1
@@ -214356,8 +214069,7 @@
         "the house": 1
       },
       "يَا بَيْتَ": {
-        "house": 1,
-        "house of": 1
+        "house": 1
       },
       "بَيْتُ": {
         "the house of": 1
@@ -216432,9 +216144,6 @@
       },
       "مِيرَاثٌ": {
         "are a heritage": 1
-      },
-      "مِيرَاثًا": {
-        "as an inheritance": 1
       }
     },
     "expected": [
@@ -216725,9 +216434,6 @@
       },
       "خَطِيَّةً": {
         "guilt": 1
-      },
-      "إِثْمِي": {
-        "my sin to you": 1
       }
     },
     "expected": [
@@ -217646,9 +217352,6 @@
       },
       "آثَامٌ": {
         "iniquities": 1
-      },
-      "إِثْمًا": {
-        "iniquity": 1
       }
     },
     "expected": [
@@ -218839,63 +218542,6 @@
     "source": "en_ult_psa_book 106:38, tW innocent, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-en-psa-14-7-israel-jcu8",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "israel",
-    "verse": "Oh, that the salvation of Israel would come from Zion!\n\\q When Yahweh brings back his people from the captivity,\n\\q then Jacob will rejoice and Israel will be glad!\n\n\n\\ts\\*",
-    "glPhrase": "إِسْرَائِيلُ",
-    "history": {
-      "إِسْرَائِيلَ": {
-        "of israel": 1
-      }
-    },
-    "expected": [
-      "and Israel:2"
-    ],
-    "selections": [
-      {
-        "text": "and",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "Israel",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "psa",
-        "chapter": 14,
-        "verse": 7
-      },
-      "tool": "translationWords",
-      "groupId": "israel",
-      "checkId": "jcu8",
-      "quote": "יִשְׂרָֽאֵל",
-      "quoteString": "יִשְׂרָֽאֵל",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "יִשְׂרָֽאֵל",
-        "occurrence": 1,
-        "lemma": "יִשְׂרָאֵל",
-        "strong": "H3478",
-        "morph": "He,Np"
-      }
-    ],
-    "tags": [
-      "training",
-      "israel"
-    ],
-    "madeUp": false,
-    "source": "en_ult_psa_book 14:7, tW israel, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-en-psa-22-3-israel-up4t",
     "targetLang": "en",
     "glLang": "ar",
@@ -219256,7 +218902,7 @@
     "glPhrase": "إِسْرَائِيلُ",
     "history": {
       "إِسْرَائِيلَ": {
-        "of israel": 4,
+        "of israel": 3,
         "israel": 2
       },
       "إِسْرَائِيلُ": {
@@ -229423,7 +229069,7 @@
         "and rejoice": 1
       },
       "سُرُورًا": {
-        "joy": 2
+        "joy": 1
       },
       "وَيَفْرَحُ": {
         "but may rejoice": 1,
@@ -230801,9 +230447,6 @@
       },
       "فَرِحْنَا": {
         "we rejoiced": 1
-      },
-      "يَفْرَحُونَ": {
-        "be glad": 1
       }
     },
     "expected": [
@@ -238752,7 +238395,7 @@
         "your judgments are": 1
       },
       "ٱلْحَقَّ": {
-        "justice": 2
+        "justice": 1
       },
       "أَحْكَامِكَ": {
         "your righteous decrees": 2
@@ -243066,7 +242709,7 @@
       },
       "مَلِكُ": {
         "the king of": 2,
-        "king of": 2
+        "king of": 1
       }
     },
     "expected": [
@@ -245383,7 +245026,7 @@
         "sits as king": 1
       },
       "لِلْمَلِكِ": {
-        "the king": 2
+        "the king": 1
       },
       "ٱلْمَلِكِ": {
         "of the king s": 1,
@@ -247659,9 +247302,6 @@
       },
       "مُلُوكِهِمْ": {
         "their of rulers": 1
-      },
-      "مَلِكَ": {
-        "king of": 1
       }
     },
     "expected": [
@@ -249649,9 +249289,6 @@
       },
       "مَمَالِكِ": {
         "the kingdoms of": 1
-      },
-      "مُلْكُكَ": {
-        "your kingdom": 1
       }
     },
     "expected": [
@@ -251499,8 +251136,7 @@
         "i know that": 1
       },
       "عَرِّفْنِي": {
-        "make known to me": 1,
-        "make me know": 1
+        "make known to me": 1
       },
       "يُخْرِجُ": {
         "will free": 1
@@ -257491,9 +257127,6 @@
       },
       "وَيَعْلَمُوا": {
         "they will know": 1
-      },
-      "مَعَارِفِي": {
-        "my acquaintances": 1
       }
     },
     "expected": [
@@ -266059,9 +265692,6 @@
       },
       "تَعْرِفُ ذَلِكَ": {
         "knows this": 1
-      },
-      "وَٱعْرِفْ": {
-        "and know": 1
       }
     },
     "expected": [
@@ -281495,9 +281125,6 @@
       },
       "عَجَائِبِهِ": {
         "his marvelous deeds": 1
-      },
-      "عَجَائِبَهُ": {
-        "marvelous things": 1
       }
     },
     "expected": [
@@ -288043,9 +287670,6 @@
       },
       "أَمْجَدُ": {
         "and reveal your glory": 1
-      },
-      "مِنْ غِمَارِ": {
-        "the mighty": 1
       }
     },
     "expected": [
@@ -291560,9 +291184,6 @@
       },
       "ٱلشَّعْبَ": {
         "people": 1
-      },
-      "ٱلشَّعْبِ": {
-        "of people": 1
       }
     },
     "expected": [
@@ -292091,9 +291712,6 @@
       },
       "شَعْبَكَ": {
         "your people": 1
-      },
-      "لِشَعْبِهِ": {
-        "to his people": 1
       }
     },
     "expected": [
@@ -293325,8 +292943,7 @@
       "ٱلشُّعُوبِ": {
         "people": 1,
         "of the peoples": 1,
-        "the among people": 1,
-        "the of peoples": 1
+        "the among people": 1
       },
       "شَعْبِكَ": {
         "your people": 1
@@ -294800,7 +294417,7 @@
     "history": {
       "ٱلشُّعُوبُ": {
         "and peoples": 1,
-        "the peoples": 2
+        "the peoples": 1
       },
       "ٱلشُّعُوبِ": {
         "people": 1,
@@ -295188,7 +294805,7 @@
     "history": {
       "ٱلشُّعُوبُ": {
         "and peoples": 1,
-        "the peoples": 4
+        "the peoples": 3
       },
       "ٱلشُّعُوبِ": {
         "people": 1,
@@ -295587,8 +295204,7 @@
         "of the peoples": 1,
         "the among people": 1,
         "the of peoples": 1,
-        "you peoples": 1,
-        "against the peoples": 1
+        "you peoples": 1
       },
       "شَعْبِكَ": {
         "your people": 2
@@ -307582,7 +307198,7 @@
         "his people": 1,
         "for people": 1,
         "to those living": 1,
-        "the people": 2
+        "the people": 1
       },
       "شَعْبُهُ": {
         "his people": 2
@@ -307948,8 +307564,7 @@
       "لِشَعْبِهِ": {
         "to his people": 2,
         "his people": 1,
-        "with his people": 1,
-        "of his people": 1
+        "with his people": 1
       },
       "شَعْبَهُ": {
         "his people": 6,
@@ -314975,9 +314590,6 @@
     "history": {
       "صَلَاتِي": {
         "my prayer": 2
-      },
-      "صَلَاةٌ": {
-        "my plea": 1
       }
     },
     "expected": [
@@ -315097,7 +314709,7 @@
     "glPhrase": "أَنَا",
     "history": {
       "صَلَاتِي": {
-        "my prayer": 3
+        "my prayer": 2
       },
       "صَلَاةٌ": {
         "my plea": 1
@@ -316799,9 +316411,6 @@
       },
       "صَلَوَاتُ": {
         "the prayers of": 1
-      },
-      "صَلَاةِ": {
-        "prayer": 1
       }
     },
     "expected": [
@@ -317536,8 +317145,7 @@
       },
       "آهِ": {
         "please yahweh": 1,
-        "i am": 1,
-        "give us": 1
+        "i am": 1
       }
     },
     "expected": [
@@ -318437,127 +318045,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_psa_book 132:9, tW priest, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-en-psa-68-27-prince-af9w",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "prince",
-    "verse": "There is first Benjamin, the smallest tribe,\n\\q then the leaders of Judah and their multitudes,\n\\q the leaders of Zebulun and the leaders of Naphtali.\n\n\\ts\\*\n\\q",
-    "glPhrase": "رُؤَسَاءُ",
-    "history": {
-      "رُؤَسَاءُ": {
-        "then the leaders": 1
-      }
-    },
-    "expected": [
-      "the:2 leaders"
-    ],
-    "selections": [
-      {
-        "text": "the",
-        "occurrence": 2,
-        "occurrences": 4
-      },
-      {
-        "text": "leaders",
-        "occurrence": 1,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "psa",
-        "chapter": 68,
-        "verse": 27
-      },
-      "tool": "translationWords",
-      "groupId": "prince",
-      "checkId": "af9w",
-      "quote": "שָׂרֵ֥י",
-      "quoteString": "שָׂרֵ֥י",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "שָׂרֵ֥י",
-        "occurrence": 1,
-        "lemma": "שַׂר",
-        "strong": "H8269",
-        "morph": "He,Ncmpc"
-      }
-    ],
-    "tags": [
-      "training",
-      "prince"
-    ],
-    "madeUp": false,
-    "source": "en_ult_psa_book 68:27, tW prince, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-en-psa-68-27-prince-mkss-2",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "prince",
-    "verse": "There is first Benjamin, the smallest tribe,\n\\q then the leaders of Judah and their multitudes,\n\\q the leaders of Zebulun and the leaders of Naphtali.\n\n\\ts\\*\n\\q",
-    "glPhrase": "رُؤَسَاءُ",
-    "occurrence": 2,
-    "history": {
-      "رُؤَسَاءُ": {
-        "then the leaders": 1,
-        "the leaders": 1
-      }
-    },
-    "expected": [
-      "the:3 leaders:2 and:2"
-    ],
-    "selections": [
-      {
-        "text": "the",
-        "occurrence": 3,
-        "occurrences": 4
-      },
-      {
-        "text": "leaders",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "and",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "psa",
-        "chapter": 68,
-        "verse": 27
-      },
-      "tool": "translationWords",
-      "groupId": "prince",
-      "checkId": "mkss",
-      "quote": "שָׂרֵ֥י",
-      "quoteString": "שָׂרֵ֥י",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "שָׂרֵ֥י",
-        "occurrence": 2,
-        "lemma": "שַׂר",
-        "strong": "H8269",
-        "morph": "He,Ncmpc"
-      }
-    ],
-    "tags": [
-      "training",
-      "prince"
-    ],
-    "madeUp": false,
-    "source": "en_ult_psa_book 68:27, tW prince, GL ar avd/v6.9_BSOJ"
   },
   {
     "id": "train-en-psa-105-22-prince-t6y7",
@@ -321787,9 +321274,6 @@
       },
       "فَادِي": {
         "rescues": 1
-      },
-      "يَفْدِيَ": {
-        "can redeem": 1
       }
     },
     "expected": [
@@ -322110,9 +321594,6 @@
       },
       "فَدَى": {
         "rescue": 1
-      },
-      "فُكَّهَا": {
-        "ransom me": 1
       }
     },
     "expected": [
@@ -322474,9 +321955,6 @@
       },
       "فَدَيْتَهَا": {
         "you have redeemed": 1
-      },
-      "ٱلَّتِي ٱقْتَنَيْتَهَا": {
-        "you aquired": 1
       }
     },
     "expected": [
@@ -323348,9 +322826,6 @@
       },
       "وَفَدَاهُمْ": {
         "he and rescued them": 1
-      },
-      "مَفْدِيُّو": {
-        "redeemed": 1
       }
     },
     "expected": [
@@ -325745,9 +325220,6 @@
       },
       "أَرْجِعْنَا": {
         "restore": 1
-      },
-      "أُرْجِعُ": {
-        "i will bring my enemies back": 1
       }
     },
     "expected": [
@@ -326199,9 +325671,6 @@
       },
       "لِيَرْجِعْ": {
         "let them be turned back": 1
-      },
-      "تَعُودُ": {
-        "and will bring us": 1
       }
     },
     "expected": [
@@ -328480,9 +327949,6 @@
       },
       "رَدَدْتَ": {
         "turn back": 1
-      },
-      "تُرْجِعُ": {
-        "you return": 1
       }
     },
     "expected": [
@@ -330895,8 +330361,7 @@
         "the righteous ones": 2
       },
       "ٱلصِّدِّيقَ": {
-        "the righteous": 1,
-        "righteous ones": 1
+        "the righteous": 1
       }
     },
     "expected": [
@@ -334690,63 +334155,6 @@
     "source": "en_ult_psa_book 69:11, tW sackcloth, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-en-psa-4-5-sacrifice-aa8a",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "sacrifice",
-    "verse": "Sacrifice sacrifices of righteousness \n\\q2 and trust in Yahweh. \n\\b\n\\ts\\*\n\\q1",
-    "glPhrase": "ذَبَائِحَ",
-    "history": {
-      "اِذْبَحُوا": {
-        "sacrifice": 1
-      }
-    },
-    "expected": [
-      "sacrifices of"
-    ],
-    "selections": [
-      {
-        "text": "sacrifices",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "of",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "psa",
-        "chapter": 4,
-        "verse": 5
-      },
-      "tool": "translationWords",
-      "groupId": "sacrifice",
-      "checkId": "aa8a",
-      "quote": "זִבְחֵי",
-      "quoteString": "זִבְחֵי",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "זִבְחֵי",
-        "occurrence": 1,
-        "lemma": "זֶבַח",
-        "strong": "H2077",
-        "morph": "He,Ncmpc"
-      }
-    ],
-    "tags": [
-      "training",
-      "sacrifice"
-    ],
-    "madeUp": false,
-    "source": "en_ult_psa_book 4:5, tW sacrifice, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-en-psa-27-6-sacrifice-nbgg",
     "targetLang": "en",
     "glLang": "ar",
@@ -335862,8 +335270,7 @@
         "in the sacrifices": 1
       },
       "أَذْبَحُ": {
-        "i will sacrifice": 1,
-        "i will offer": 1
+        "i will sacrifice": 1
       },
       "ذَبَحُوهُمْ": {
         "they sacrificed": 1
@@ -336440,9 +335847,6 @@
       },
       "نَجِّ": {
         "rescue": 1
-      },
-      "ٱنْفَلَتَتْ": {
-        "have escaped": 1
       }
     },
     "expected": [
@@ -336488,63 +335892,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_psa_book 124:7, tW save, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-en-psa-22-23-seed-xryc",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "seed",
-    "verse": "You who fear Yahweh, praise him!\n\\q All you descendants of Jacob, honor him!\n\\q Stand in awe of him, all you descendants of Israel!\n\n\\ts\\*\n\\q",
-    "glPhrase": "يَا زَرْعَ",
-    "history": {
-      "ذُرِّيَّةِ": {
-        "you descendants": 1
-      }
-    },
-    "expected": [
-      "you descendants:2"
-    ],
-    "selections": [
-      {
-        "text": "you",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "descendants",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "psa",
-        "chapter": 22,
-        "verse": 23
-      },
-      "tool": "translationWords",
-      "groupId": "seed",
-      "checkId": "xryc",
-      "quote": "זֶ֥רַע",
-      "quoteString": "זֶ֥רַע",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "זֶ֥רַע",
-        "occurrence": 1,
-        "lemma": "זֶרַע",
-        "strong": "H2233",
-        "morph": "He,Ncmsc"
-      }
-    ],
-    "tags": [
-      "training",
-      "seed"
-    ],
-    "madeUp": false,
-    "source": "en_ult_psa_book 22:23, tW seed, GL ar avd/v6.9_BSOJ"
   },
   {
     "id": "train-en-psa-22-30-seed-cr6u",
@@ -337812,9 +337159,6 @@
       },
       "أَلْتَمِسُ": {
         "i will seek that": 1
-      },
-      "قُلْتَ ٱطْلُبُوا": {
-        "seek": 1
       }
     },
     "expected": [
@@ -340741,9 +340085,6 @@
       },
       "ٱلَّذِينَ يَلْتَمِسُونَ": {
         "of those who seek": 1
-      },
-      "اُطْلُبُوا": {
-        "seek": 1
       }
     },
     "expected": [
@@ -343540,7 +342881,7 @@
         "your servant": 1
       },
       "عَبْدَكَ": {
-        "your servant": 4
+        "your servant": 3
       },
       "تَتَعَبَّدُ لَهُ": {
         "will serve him": 1,
@@ -345968,7 +345309,7 @@
         "serve me": 1
       },
       "عَبْدُكَ": {
-        "your servant": 2
+        "your servant": 1
       },
       "عَبْدَكَ": {
         "your servant": 4
@@ -346107,8 +345448,7 @@
         "serve me": 1
       },
       "عَبْدُكَ": {
-        "your servant": 2,
-        "your servant your servant": 1
+        "your servant": 1
       },
       "عَبْدَكَ": {
         "your servant": 4
@@ -348446,9 +347786,6 @@
       },
       "وَعَبْدُكَ": {
         "your and servant": 1
-      },
-      "ٱلْعَبِيدِ": {
-        "of servants": 1
       }
     },
     "expected": [
@@ -350068,73 +349405,6 @@
     "source": "en_ult_psa_book 148:12, tW servant, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-en-psa-6-10-shame-mewn",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "shame",
-    "verse": "Let all my enemies be shamed and greatly disturbed.\n\\q2 Let them turn back. Let them be shamed {in} an instant.\n\\ts\\*",
-    "glPhrase": "وَيُخْزَوْنَ",
-    "history": {
-      "يُخْزَوْنَ": {
-        "let be shamed": 1
-      }
-    },
-    "expected": [
-      "Let:3 them:2 be:2 shamed:2"
-    ],
-    "selections": [
-      {
-        "text": "Let",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "them",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "be",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "shamed",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "psa",
-        "chapter": 6,
-        "verse": 10
-      },
-      "tool": "translationWords",
-      "groupId": "shame",
-      "checkId": "mewn",
-      "quote": "יֵבֹ֥שׁוּ",
-      "quoteString": "יֵבֹ֥שׁוּ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "יֵבֹ֥שׁוּ",
-        "occurrence": 1,
-        "lemma": "בּוּשׁ",
-        "strong": "H0954",
-        "morph": "He,Vqi3mp"
-      }
-    ],
-    "tags": [
-      "training",
-      "shame"
-    ],
-    "madeUp": false,
-    "source": "en_ult_psa_book 6:10, tW shame, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-en-psa-14-6-shame-mwhx",
     "targetLang": "en",
     "glLang": "ar",
@@ -350498,8 +349768,7 @@
         "want to humiliate": 1
       },
       "يَخْزَوْا": {
-        "and were disappointed": 1,
-        "be disgraced": 1
+        "and were disappointed": 1
       },
       "عَارٌ": {
         "a disgrace to": 1
@@ -350919,8 +350188,7 @@
         "a disgrace to": 1
       },
       "تَدَعْنِي أَخْزَى": {
-        "be humiliated": 2,
-        "let me be humiliated": 1
+        "be humiliated": 2
       },
       "لِيَخْزَ": {
         "be ashamed": 1
@@ -351091,8 +350359,7 @@
       },
       "لِيَخْزَ": {
         "be ashamed": 1,
-        "be humiliated": 1,
-        "be shamed": 1
+        "be humiliated": 1
       },
       "أُخْزَى": {
         "let me be humiliated": 1
@@ -351549,7 +350816,7 @@
         "let me be humiliated": 1
       },
       "لِيَخْزَ": {
-        "be ashamed": 2,
+        "be ashamed": 1,
         "be humiliated": 1,
         "be shamed": 1,
         "be put to shame": 1
@@ -352539,9 +351806,6 @@
       },
       "يُعَيِّرُنِي": {
         "who rebuked me": 1
-      },
-      "يَخْزَ": {
-        "be put to shame": 1
       }
     },
     "expected": [
@@ -353688,8 +352952,7 @@
         "be ashamed": 2,
         "be humiliated": 1,
         "be shamed": 1,
-        "be put to shame": 1,
-        "let them be put to shame": 1
+        "be put to shame": 1
       },
       "أُخْزَى": {
         "let me be humiliated": 1
@@ -355086,8 +354349,7 @@
       },
       "ٱلْعَارَ": {
         "shame": 1,
-        "with rebuke": 1,
-        "insulted": 1
+        "with rebuke": 1
       },
       "مُعَيِّرِيكَ": {
         "of those who rebuke you": 1
@@ -356158,9 +355420,6 @@
       },
       "عَارَ": {
         "the mocking directed against": 1
-      },
-      "عَيَّرَ": {
-        "hurl insults": 1
       }
     },
     "expected": [
@@ -359143,63 +358402,6 @@
     "source": "en_ult_psa_book 114:6, tW sheep, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-en-psa-74-4-sign-ed7y",
-    "targetLang": "en",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "sign",
-    "verse": "Your adversaries have roared in the middle of your meeting place;\n\\q they have set up their signs as signs.\n\\q",
-    "glPhrase": "آيَاتٍ",
-    "history": {
-      "آيَاتِهِمْ": {
-        "their signs": 1
-      }
-    },
-    "expected": [
-      "as signs:2"
-    ],
-    "selections": [
-      {
-        "text": "as",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "signs",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "psa",
-        "chapter": 74,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "sign",
-      "checkId": "ed7y",
-      "quote": "אֹתֽוֹת",
-      "quoteString": "אֹתֽוֹת",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "אֹתֽוֹת",
-        "occurrence": 1,
-        "lemma": "אוֹת",
-        "strong": "H0226",
-        "morph": "He,Ncbpa"
-      }
-    ],
-    "tags": [
-      "training",
-      "sign"
-    ],
-    "madeUp": false,
-    "source": "en_ult_psa_book 74:4, tW sign, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-en-psa-74-9-sign-sr48",
     "targetLang": "en",
     "glLang": "ar",
@@ -360178,9 +359380,6 @@
       },
       "خَطَايَايَ": {
         "my sins": 1
-      },
-      "بِخَطِيَّتِي": {
-        "of": 1
       }
     },
     "expected": [
@@ -367427,9 +366626,6 @@
       },
       "وَأَحْكَامُكَ": {
         "and your judgments": 1
-      },
-      "بِفَرَائِضِهِ": {
-        "his statutes": 1
       }
     },
     "expected": [
@@ -373928,9 +373124,6 @@
       },
       "كُرْسِيِّهِ": {
         "of his throne": 1
-      },
-      "ٱلْكَرَاسِيُّ": {
-        "thrones": 1
       }
     },
     "expected": [
@@ -375067,9 +374260,6 @@
     "history": {
       "عَصَاكَ": {
         "your rod": 1
-      },
-      "قَضِيبُ": {
-        "a scepter": 1
       }
     },
     "expected": [
@@ -375397,9 +374587,6 @@
         "tribe": 1
       },
       "أَسْبَاطَ": {
-        "the tribes": 1
-      },
-      "ٱلْأَسْبَاطُ": {
         "the tribes": 1
       }
     },
@@ -376725,9 +375912,6 @@
       },
       "بِٱلْبُوقِ": {
         "the trumpet": 1
-      },
-      "بِٱلْأَبْوَاقِ": {
-        "with trumpets": 1
       }
     },
     "expected": [
@@ -379711,9 +378895,6 @@
       },
       "لَاحِظِ": {
         "observe": 1
-      },
-      "أَتَحَفَّظُ": {
-        "i decided": 1
       }
     },
     "expected": [
@@ -382731,9 +381912,6 @@
       "حَافِظُكَ": {
         "the one who protects you": 1,
         "is the one who guards you": 1
-      },
-      "يَحْفَظُكَ": {
-        "will protect you": 1
       }
     },
     "expected": [
@@ -383155,9 +382333,6 @@
       },
       "يَحْفَظُكَ": {
         "will protect you": 1
-      },
-      "يَحْفَظِ": {
-        "who guards": 1
       }
     },
     "expected": [
@@ -383297,12 +382472,6 @@
       },
       "يَحْفَظُكَ": {
         "will protect you": 1
-      },
-      "يَحْفَظِ": {
-        "who guards": 1
-      },
-      "يَسْهَرُ": {
-        "stands guard": 1
       }
     },
     "expected": [
@@ -383753,9 +382922,6 @@
       },
       "كُنْتَ تُرَاقِبُ": {
         "would mark": 1
-      },
-      "أَكْثَرَ مِنَ ٱلْمُرَاقِبِينَ": {
-        "waits for": 1
       }
     },
     "expected": [
@@ -386855,9 +386021,6 @@
     "history": {
       "بِغَيْظِكَ": {
         "in your rage": 1
-      },
-      "حُمَةٌ": {
-        "their poison": 1
       }
     },
     "expected": [
@@ -387058,9 +386221,6 @@
       },
       "بِحَنَقٍ": {
         "in wrath": 1
-      },
-      "غَضَبَ": {
-        "surely your angry judgment": 1
       }
     },
     "expected": [
@@ -388357,7 +387517,7 @@
         "yahweh": 4
       },
       "ٱلرَّبَّ": {
-        "yahweh": 3
+        "yahweh": 2
       },
       "يَا رَبُّ": {
         "yahweh": 3
@@ -389061,7 +388221,7 @@
         "yahweh": 3
       },
       "يَا رَبُّ": {
-        "yahweh": 11
+        "yahweh": 10
       },
       "لِلرَّبِّ": {
         "is of yahweh": 1
@@ -389387,7 +388547,7 @@
         "is of yahweh": 1
       },
       "ٱلرَّبُّ": {
-        "yahweh": 3
+        "yahweh": 2
       }
     },
     "expected": [
@@ -389707,7 +388867,7 @@
         "is of yahweh": 1
       },
       "ٱلرَّبُّ": {
-        "yahweh": 5
+        "yahweh": 4
       }
     },
     "expected": [
@@ -389826,7 +388986,7 @@
         "yahweh": 5
       },
       "ٱلرَّبَّ": {
-        "yahweh": 5
+        "yahweh": 4
       },
       "يَا رَبُّ": {
         "yahweh": 18
@@ -391184,9 +390344,6 @@
       },
       "عَلَى ٱلرَّبِّ": {
         "in yahweh": 1
-      },
-      "اَلرَّبُّ": {
-        "yahweh": 1
       }
     },
     "expected": [
@@ -394486,7 +393643,7 @@
     "history": {
       "ٱلرَّبِّ": {
         "yahweh": 11,
-        "of yahweh": 3
+        "of yahweh": 2
       },
       "ٱلرَّبَّ": {
         "yahweh": 11,
@@ -394668,7 +393825,7 @@
     "history": {
       "ٱلرَّبِّ": {
         "yahweh": 11,
-        "of yahweh": 5
+        "of yahweh": 4
       },
       "ٱلرَّبَّ": {
         "yahweh": 11,
@@ -394850,7 +394007,7 @@
     "history": {
       "ٱلرَّبِّ": {
         "yahweh": 11,
-        "of yahweh": 7
+        "of yahweh": 6
       },
       "ٱلرَّبَّ": {
         "yahweh": 11,
@@ -396846,7 +396003,7 @@
         "is yahweh s": 1
       },
       "ٱلرَّبُّ": {
-        "yahweh": 20,
+        "yahweh": 19,
         "the": 3,
         "therefore yahweh": 1,
         "may yahweh": 1
@@ -398582,8 +397739,7 @@
         "yahweh": 1
       },
       "اَلرَّبُّ": {
-        "yahweh": 3,
-        "is my": 1
+        "yahweh": 3
       },
       "وَٱلرَّبَّ": {
         "yahweh": 1
@@ -398749,7 +397905,7 @@
     "history": {
       "ٱلرَّبِّ": {
         "yahweh": 18,
-        "of yahweh": 11,
+        "of yahweh": 10,
         "yahweh let yahweh": 1
       },
       "ٱلرَّبَّ": {
@@ -398851,7 +398007,7 @@
     "history": {
       "ٱلرَّبِّ": {
         "yahweh": 18,
-        "of yahweh": 12,
+        "of yahweh": 10,
         "yahweh let yahweh": 1
       },
       "ٱلرَّبَّ": {
@@ -399656,7 +398812,7 @@
         "the": 1
       },
       "ٱلرَّبَّ": {
-        "yahweh": 15,
+        "yahweh": 14,
         "yahweh who is worthy to be praised": 1,
         "yahweh lord": 1
       },
@@ -400392,7 +399548,7 @@
       },
       "لِلرَّبِّ": {
         "is of yahweh": 1,
-        "to yahweh": 3,
+        "to yahweh": 2,
         "yahweh": 1,
         "yahweh s": 1,
         "is yahweh s": 1,
@@ -400599,7 +399755,7 @@
       "لِلرَّبِّ": {
         "is of yahweh": 1,
         "to yahweh": 3,
-        "yahweh": 3,
+        "yahweh": 2,
         "yahweh s": 1,
         "is yahweh s": 1,
         "i": 1
@@ -400787,7 +399943,7 @@
     "glPhrase": "ٱلرَّبُّ",
     "history": {
       "ٱلرَّبِّ": {
-        "yahweh": 20,
+        "yahweh": 19,
         "of yahweh": 12,
         "yahweh let yahweh": 1,
         "my": 1,
@@ -400993,7 +400149,7 @@
     "glPhrase": "ٱلرَّبِّ",
     "history": {
       "ٱلرَّبِّ": {
-        "yahweh": 21,
+        "yahweh": 20,
         "of yahweh": 12,
         "yahweh let yahweh": 1,
         "my": 1,
@@ -401203,7 +400359,7 @@
         "of yahweh": 12,
         "yahweh let yahweh": 1,
         "my": 1,
-        "the": 2
+        "the": 1
       },
       "ٱلرَّبَّ": {
         "yahweh": 16,
@@ -401513,7 +400669,7 @@
     "glPhrase": "ٱلرَّبُّ",
     "history": {
       "ٱلرَّبِّ": {
-        "yahweh": 24,
+        "yahweh": 23,
         "of yahweh": 12,
         "yahweh let yahweh": 1,
         "my": 1,
@@ -401853,7 +401009,7 @@
         "i": 1
       },
       "ٱلرَّبُّ": {
-        "yahweh": 27,
+        "yahweh": 26,
         "the": 3,
         "therefore yahweh": 1,
         "may yahweh": 1,
@@ -402061,7 +401217,7 @@
         "i": 1
       },
       "ٱلرَّبُّ": {
-        "yahweh": 29,
+        "yahweh": 28,
         "the": 3,
         "therefore yahweh": 1,
         "may yahweh": 1,
@@ -402881,7 +402037,7 @@
         "yahweh lord": 1
       },
       "يَا رَبُّ": {
-        "yahweh": 58,
+        "yahweh": 57,
         "the": 1
       },
       "لِلرَّبِّ": {
@@ -403927,7 +403083,7 @@
         "the yahweh": 1
       },
       "ٱلرَّبَّ": {
-        "yahweh": 17,
+        "yahweh": 16,
         "yahweh who is worthy to be praised": 1,
         "yahweh lord": 1
       },
@@ -411719,7 +410875,7 @@
         "yahweh is": 1
       },
       "يَا رَبُّ": {
-        "yahweh": 78,
+        "yahweh": 77,
         "the": 2,
         "yahweh god": 1
       },
@@ -418289,8 +417445,7 @@
         "yahweh lord": 1,
         "to yahweh": 1,
         "yahweh is": 1,
-        "praise yahweh": 1,
-        "yahweh yahweh": 1
+        "praise yahweh": 1
       },
       "يَا رَبُّ": {
         "yahweh": 95,
@@ -420898,8 +420053,7 @@
         "to yahweh": 1,
         "yahweh is": 1,
         "praise yahweh": 1,
-        "yahweh yahweh": 1,
-        "the": 1
+        "yahweh yahweh": 1
       },
       "يَا رَبُّ": {
         "yahweh": 106,
@@ -423469,7 +422623,7 @@
         "yahweh s": 1
       },
       "اَلرَّبُّ": {
-        "yahweh": 4,
+        "yahweh": 3,
         "is my": 1
       },
       "وَٱلرَّبَّ": {
@@ -425833,7 +424987,7 @@
       "لِلرَّبِّ": {
         "is of yahweh": 1,
         "to yahweh": 3,
-        "yahweh": 12,
+        "yahweh": 11,
         "yahweh s": 1,
         "is yahweh s": 1,
         "i": 1
@@ -426554,7 +425708,7 @@
       "لِلرَّبِّ": {
         "is of yahweh": 1,
         "to yahweh": 3,
-        "yahweh": 15,
+        "yahweh": 14,
         "yahweh s": 1,
         "is yahweh s": 1,
         "i": 1
@@ -429819,7 +428973,7 @@
         "yahweh s": 3
       },
       "ٱلرَّبَّ": {
-        "yahweh": 37,
+        "yahweh": 36,
         "yahweh who is worthy to be praised": 1,
         "yahweh lord": 1,
         "to yahweh": 1,
@@ -433134,7 +432288,7 @@
         "yahweh s": 3
       },
       "ٱلرَّبَّ": {
-        "yahweh": 45,
+        "yahweh": 44,
         "yahweh who is worthy to be praised": 1,
         "yahweh lord": 1,
         "to yahweh": 1,
@@ -433707,7 +432861,7 @@
     "occurrence": 2,
     "history": {
       "ٱلرَّبِّ": {
-        "yahweh": 45,
+        "yahweh": 44,
         "of yahweh": 22,
         "yahweh let yahweh": 1,
         "my": 1,
@@ -440591,7 +439745,7 @@
     "history": {
       "ٱلرَّبِّ": {
         "yahweh": 56,
-        "of yahweh": 28,
+        "of yahweh": 27,
         "yahweh let yahweh": 1,
         "my": 1,
         "the": 2,
@@ -441797,7 +440951,7 @@
     "glPhrase": "عَلَى ٱلرَّبِّ",
     "history": {
       "ٱلرَّبِّ": {
-        "yahweh": 57,
+        "yahweh": 56,
         "of yahweh": 30,
         "yahweh let yahweh": 1,
         "my": 1,
@@ -443039,8 +442193,7 @@
         "yahweh s": 4,
         "so yahweh": 1,
         "on yahweh s": 1,
-        "him": 1,
-        "then i": 1
+        "him": 1
       },
       "ٱلرَّبَّ": {
         "yahweh": 57,
@@ -447285,7 +446438,7 @@
     "history": {
       "ٱلرَّبِّ": {
         "yahweh": 60,
-        "of yahweh": 36,
+        "of yahweh": 35,
         "yahweh let yahweh": 1,
         "my": 1,
         "the": 2,
@@ -448102,7 +447255,7 @@
         "yahweh god": 1
       },
       "يَا رَبُّ": {
-        "yahweh": 135,
+        "yahweh": 134,
         "the": 2,
         "yahweh god": 1,
         "you yahweh": 1,
@@ -448389,7 +447542,7 @@
     "glPhrase": "ٱلرَّبِّ",
     "history": {
       "ٱلرَّبِّ": {
-        "yahweh": 61,
+        "yahweh": 60,
         "of yahweh": 37,
         "yahweh let yahweh": 1,
         "my": 1,
@@ -453355,7 +452508,7 @@
         "for yahweh": 1
       },
       "ٱلرَّبُّ": {
-        "yahweh": 76,
+        "yahweh": 75,
         "the": 4,
         "therefore yahweh": 1,
         "may yahweh": 4,
@@ -456735,7 +455888,7 @@
         "for yahweh": 1
       },
       "ٱلرَّبُّ": {
-        "yahweh": 85,
+        "yahweh": 84,
         "the": 4,
         "therefore yahweh": 1,
         "may yahweh": 4,
@@ -457863,7 +457016,7 @@
     "history": {
       "ٱلرَّبِّ": {
         "yahweh": 67,
-        "of yahweh": 41,
+        "of yahweh": 40,
         "yahweh let yahweh": 1,
         "my": 1,
         "the": 2,
@@ -458544,7 +457697,7 @@
         "then i": 1
       },
       "ٱلرَّبَّ": {
-        "yahweh": 64,
+        "yahweh": 63,
         "yahweh who is worthy to be praised": 1,
         "yahweh lord": 1,
         "to yahweh": 2,
@@ -460367,7 +459520,7 @@
     "glPhrase": "ٱلرَّبِّ",
     "history": {
       "ٱلرَّبِّ": {
-        "yahweh": 69,
+        "yahweh": 68,
         "of yahweh": 42,
         "yahweh let yahweh": 1,
         "my": 1,
@@ -460865,7 +460018,7 @@
     "glPhrase": "ٱلرَّبِّ",
     "history": {
       "ٱلرَّبِّ": {
-        "yahweh": 71,
+        "yahweh": 70,
         "of yahweh": 42,
         "yahweh let yahweh": 1,
         "my": 1,
@@ -461886,7 +461039,7 @@
         "yahweh god": 1
       },
       "يَا رَبُّ": {
-        "yahweh": 166,
+        "yahweh": 165,
         "the": 2,
         "yahweh god": 1,
         "you yahweh": 1,
@@ -463360,7 +462513,7 @@
     "glPhrase": "ٱلرَّبِّ",
     "history": {
       "ٱلرَّبِّ": {
-        "yahweh": 76,
+        "yahweh": 75,
         "of yahweh": 42,
         "yahweh let yahweh": 1,
         "my": 1,
@@ -463902,7 +463055,7 @@
         "for yahweh": 2
       },
       "ٱلرَّبُّ": {
-        "yahweh": 93,
+        "yahweh": 92,
         "the": 4,
         "therefore yahweh": 1,
         "may yahweh": 5,
@@ -465059,7 +464212,7 @@
       },
       "لِلرَّبِّ": {
         "is of yahweh": 1,
-        "to yahweh": 7,
+        "to yahweh": 6,
         "yahweh": 25,
         "yahweh s": 1,
         "is yahweh s": 1,
@@ -466021,7 +465174,7 @@
     "glPhrase": "ٱلرَّبِّ",
     "history": {
       "ٱلرَّبِّ": {
-        "yahweh": 78,
+        "yahweh": 77,
         "of yahweh": 42,
         "yahweh let yahweh": 1,
         "my": 1,
@@ -469717,7 +468870,7 @@
         "for yahweh": 2
       },
       "ٱلرَّبُّ": {
-        "yahweh": 101,
+        "yahweh": 100,
         "the": 4,
         "therefore yahweh": 1,
         "may yahweh": 5,
@@ -469883,7 +469036,7 @@
         "for yahweh": 2
       },
       "ٱلرَّبُّ": {
-        "yahweh": 102,
+        "yahweh": 100,
         "the": 4,
         "therefore yahweh": 1,
         "may yahweh": 5,

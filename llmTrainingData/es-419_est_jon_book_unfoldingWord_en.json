@@ -296,9 +296,6 @@
     "history": {
       "days": {
         "días": 2
-      },
-      "day": {
-        "de día": 1
       }
     },
     "expected": [
@@ -694,8 +691,7 @@
       },
       "evil": {
         "desgracia": 2,
-        "mal": 1,
-        "malos": 1
+        "mal": 1
       }
     },
     "expected": [
@@ -1619,7 +1615,7 @@
         "ante dios": 1
       },
       "god": {
-        "dios": 2
+        "dios": 1
       },
       "this god": {
         "este dios": 1
@@ -2175,8 +2171,7 @@
         "es mejor": 2
       },
       "is it right that": {
-        "es correcto que": 1,
-        "acaso es correcto": 1
+        "es correcto que": 1
       }
     },
     "expected": [
@@ -2785,7 +2780,7 @@
     "glPhrase": "Jonah",
     "history": {
       "jonah": {
-        "jonás": 10
+        "jonás": 9
       },
       "but jonah": {
         "pero jonás": 1
@@ -3173,7 +3168,7 @@
     "glPhrase": "the lot",
     "history": {
       "lots": {
-        "suerte": 2
+        "suerte": 1
       }
     },
     "expected": [
@@ -3282,7 +3277,7 @@
     "glPhrase": "Now Nineveh",
     "history": {
       "nineveh": {
-        "nínive": 2
+        "nínive": 1
       }
     },
     "expected": [
@@ -3979,7 +3974,7 @@
     "glPhrase": "Yahweh",
     "history": {
       "yahweh": {
-        "jehová": 4
+        "jehová": 3
       },
       "but yahweh": {
         "pero jehová": 1
@@ -4034,7 +4029,7 @@
     "glPhrase": "Yahweh",
     "history": {
       "yahweh": {
-        "jehová": 5
+        "jehová": 3
       },
       "but yahweh": {
         "pero jehová": 1
@@ -4455,7 +4450,7 @@
     "glPhrase": "Yahweh",
     "history": {
       "yahweh": {
-        "jehová": 10
+        "jehová": 9
       },
       "but yahweh": {
         "pero jehová": 1

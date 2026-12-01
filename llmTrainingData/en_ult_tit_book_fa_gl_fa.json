@@ -599,64 +599,6 @@
     "source": "en_ult_tit_book 3:8, tW faithful, GL fa glt/v11_fa_gl"
   },
   {
-    "id": "train-en-tit-1-1-god-f44k-2",
-    "targetLang": "en",
-    "glLang": "fa",
-    "glOwner": "fa_gl",
-    "groupId": "god",
-    "verse": "Paul, a servant of God and an apostle of Jesus Christ, for the faith of the chosen people of God and knowledge of the truth that agrees with godliness,",
-    "glPhrase": "خدا",
-    "occurrence": 2,
-    "history": {
-      "خدا": {
-        "of god": 1
-      }
-    },
-    "expected": [
-      "of:4 God:2"
-    ],
-    "selections": [
-      {
-        "text": "of",
-        "occurrence": 4,
-        "occurrences": 5
-      },
-      {
-        "text": "God",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "god",
-      "checkId": "f44k",
-      "quote": "Θεοῦ",
-      "quoteString": "Θεοῦ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Θεοῦ",
-        "occurrence": 2,
-        "lemma": "θεός",
-        "strong": "G23160",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "god"
-    ],
-    "madeUp": false,
-    "source": "en_ult_tit_book 1:1, tW god, GL fa glt/v11_fa_gl"
-  },
-  {
     "id": "train-en-tit-1-2-god-hmks",
     "targetLang": "en",
     "glLang": "fa",
@@ -1473,7 +1415,7 @@
         "a friend of what is good": 1
       },
       "نیکو": {
-        "good": 5
+        "good": 4
       },
       "و نیکو": {
         "good": 1
@@ -2103,78 +2045,6 @@
     "source": "en_ult_tit_book 2:6, tW like, GL fa glt/v11_fa_gl"
   },
   {
-    "id": "train-en-tit-2-4-love-m7kb",
-    "targetLang": "en",
-    "glLang": "fa",
-    "glOwner": "fa_gl",
-    "groupId": "love",
-    "verse": "In this way they may train the younger women to be lovers of their husbands {and} lovers of their children,",
-    "glPhrase": "و فرزنددوست",
-    "history": {
-      "شوهردوست": {
-        "lovers of their husbands": 1
-      }
-    },
-    "expected": [
-      "and lovers:2 of:2 their:2 children"
-    ],
-    "selections": [
-      {
-        "text": "and",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "lovers",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "of",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "their",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "children",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 2,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "love",
-      "checkId": "m7kb",
-      "quote": "φιλοτέκνους",
-      "quoteString": "φιλοτέκνους",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "φιλοτέκνους",
-        "occurrence": 1,
-        "lemma": "φιλότεκνος",
-        "strong": "G53880",
-        "morph": "Gr,NS,,,,AFP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "love"
-    ],
-    "madeUp": false,
-    "source": "en_ult_tit_book 2:4, tW love, GL fa glt/v11_fa_gl"
-  },
-  {
     "id": "train-en-tit-3-4-love-nwn9",
     "targetLang": "en",
     "glLang": "fa",
@@ -2296,118 +2166,6 @@
     ],
     "madeUp": false,
     "source": "en_ult_tit_book 3:15, tW love, GL fa glt/v11_fa_gl"
-  },
-  {
-    "id": "train-en-tit-1-15-purify-hr5s",
-    "targetLang": "en",
-    "glLang": "fa",
-    "glOwner": "fa_gl",
-    "groupId": "purify",
-    "verse": "All things {are} pure to the ones {who are} pure. But to the ones having been corrupted and unbelieving, nothing {is} pure, but both their minds and consciences have been corrupted.",
-    "glPhrase": "برای پاکان",
-    "history": {
-      "پاک است": {
-        "are pure": 1
-      }
-    },
-    "expected": [
-      "pure:2"
-    ],
-    "selections": [
-      {
-        "text": "pure",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "purify",
-      "checkId": "hr5s",
-      "quote": "καθαροῖς",
-      "quoteString": "καθαροῖς",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καθαροῖς",
-        "occurrence": 1,
-        "lemma": "καθαρός",
-        "strong": "G25130",
-        "morph": "Gr,NS,,,,DMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "purify"
-    ],
-    "madeUp": false,
-    "source": "en_ult_tit_book 1:15, tW purify, GL fa glt/v11_fa_gl"
-  },
-  {
-    "id": "train-en-tit-1-15-purify-vg9y",
-    "targetLang": "en",
-    "glLang": "fa",
-    "glOwner": "fa_gl",
-    "groupId": "purify",
-    "verse": "All things {are} pure to the ones {who are} pure. But to the ones having been corrupted and unbelieving, nothing {is} pure, but both their minds and consciences have been corrupted.",
-    "glPhrase": "پاک",
-    "history": {
-      "پاک است": {
-        "are pure": 1
-      },
-      "برای پاکان": {
-        "pure": 1
-      }
-    },
-    "expected": [
-      "is pure:3"
-    ],
-    "selections": [
-      {
-        "text": "is",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "pure",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "purify",
-      "checkId": "vg9y",
-      "quote": "καθαρόν",
-      "quoteString": "καθαρόν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καθαρόν",
-        "occurrence": 1,
-        "lemma": "καθαρός",
-        "strong": "G25130",
-        "morph": "Gr,NP,,,,NNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "purify"
-    ],
-    "madeUp": false,
-    "source": "en_ult_tit_book 1:15, tW purify, GL fa glt/v11_fa_gl"
   },
   {
     "id": "train-en-tit-2-5-purify-j8nj",

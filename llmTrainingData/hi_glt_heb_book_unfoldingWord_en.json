@@ -4701,9 +4701,6 @@
       },
       "a covenant": {
         "एक वाचा को": 1
-      },
-      "of the covenant": {
-        "वाचा का": 1
       }
     },
     "expected": [
@@ -4839,7 +4836,7 @@
     "glPhrase": "covenant",
     "history": {
       "of a covenant": {
-        "वाचा का": 3
+        "वाचा का": 2
       },
       "a covenant": {
         "एक वाचा को": 1
@@ -6088,9 +6085,6 @@
     "history": {
       "i encourage you": {
         "मैं तुम्हें प्रोत्साहित करता हूँ": 1
-      },
-      "i encourage": {
-        "मैं प्रोत्साहित करता हूँ कि": 1
       }
     },
     "expected": [
@@ -8715,9 +8709,6 @@
       },
       "having feared": {
         "क्रोध से": 1
-      },
-      "fearful": {
-        "भयानक": 1
       }
     },
     "expected": [
@@ -9348,7 +9339,7 @@
     "occurrence": 2,
     "history": {
       "god": {
-        "परमेश्वर ने": 2,
+        "परमेश्वर ने": 1,
         "हे परमेश्वर": 1
       },
       "of god": {
@@ -11099,8 +11090,7 @@
         "परमेश्वर का": 1
       },
       "to god": {
-        "परमेश्वर के": 1,
-        "परमेश्वर के सामने": 1
+        "परमेश्वर के": 1
       }
     },
     "expected": [
@@ -12010,8 +12000,7 @@
         "परमेश्‍वर ने": 1,
         "परमेश्वर": 3,
         "परमेश्वर को वह": 1,
-        "परमेश्वर के": 1,
-        "परमेश्वर को": 1
+        "परमेश्वर के": 1
       },
       "of god": {
         "परमेश्वर के": 7,
@@ -12205,7 +12194,7 @@
     "glPhrase": "to God",
     "history": {
       "god": {
-        "परमेश्वर ने": 10,
+        "परमेश्वर ने": 9,
         "हे परमेश्वर": 1,
         "परमेश्‍वर": 1,
         "परमेश्वर से": 2,
@@ -12628,7 +12617,7 @@
         "परमेश्‍वर": 1,
         "परमेश्वर से": 2,
         "परमेश्‍वर ने": 1,
-        "परमेश्वर": 4,
+        "परमेश्वर": 3,
         "परमेश्वर को वह": 1,
         "परमेश्वर के": 1,
         "परमेश्वर को": 1
@@ -14057,123 +14046,6 @@
     "source": "hi_glt_heb_book 13:16, tW god, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-hi-heb-9-4-gold-f347",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "gold",
-    "verse": "जिसमें सोने की धूप की वेदी और वाचा का सन्दूक था, जो चारों ओर से पूरी तरह सोने से मढ़ा हुआ था, जिसमें मन्ना से भरा हुआ सोने का मर्तबान, और हारून की छड़ी जिसमें फूल-फल लगे हुए थे, और वाचा की पटियाएँ {थीं},",
-    "glPhrase": "with gold",
-    "history": {
-      "golden": {
-        "जिसमें सोने की": 1
-      }
-    },
-    "expected": [
-      "सोने:2 से:2"
-    ],
-    "selections": [
-      {
-        "text": "सोने",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "से",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "heb",
-        "chapter": 9,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "gold",
-      "checkId": "f347",
-      "quote": "χρυσίῳ",
-      "quoteString": "χρυσίῳ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "χρυσίῳ",
-        "occurrence": 1,
-        "lemma": "χρυσίον",
-        "strong": "G55530",
-        "morph": "Gr,N,,,,,DNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "gold"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_heb_book 9:4, tW gold, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-hi-heb-9-4-gold-fv8v",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "gold",
-    "verse": "जिसमें सोने की धूप की वेदी और वाचा का सन्दूक था, जो चारों ओर से पूरी तरह सोने से मढ़ा हुआ था, जिसमें मन्ना से भरा हुआ सोने का मर्तबान, और हारून की छड़ी जिसमें फूल-फल लगे हुए थे, और वाचा की पटियाएँ {थीं},",
-    "glPhrase": "golden",
-    "history": {
-      "golden": {
-        "जिसमें सोने की": 1
-      },
-      "with gold": {
-        "सोने से": 1
-      }
-    },
-    "expected": [
-      "सोने:3 का:2"
-    ],
-    "selections": [
-      {
-        "text": "सोने",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "का",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "heb",
-        "chapter": 9,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "gold",
-      "checkId": "fv8v",
-      "quote": "χρυσῆ",
-      "quoteString": "χρυσῆ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "χρυσῆ",
-        "occurrence": 1,
-        "lemma": "χρυσοῦς",
-        "strong": "G55520",
-        "morph": "Gr,AA,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "gold"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_heb_book 9:4, tW gold, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-hi-heb-6-5-good-zvm8",
     "targetLang": "hi",
     "glLang": "en",
@@ -14556,9 +14428,6 @@
     "history": {
       "by the grace": {
         "अनुग्रह से": 1
-      },
-      "of grace": {
-        "अनुग्रह के": 1
       }
     },
     "expected": [
@@ -18676,79 +18545,6 @@
     "source": "hi_glt_heb_book 13:4, tW judge, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-hi-heb-7-1-king-zv86",
-    "targetLang": "hi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "king",
-    "verse": "क्योंकि इस मलिकिसिदक ने, जो शालेम का राजा और परमप्रधान परमेश्वर का याजक था, राजाओं को मारकर लौट रहे अब्राहम से मिलकर उसे आशीष थी,",
-    "glPhrase": "of the kings",
-    "history": {
-      "king": {
-        "राजा": 1
-      }
-    },
-    "expected": [
-      "राजाओं को"
-    ],
-    "selections": [
-      {
-        "text": "राजाओं",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "को",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "heb",
-        "chapter": 7,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "king",
-      "checkId": "zv86",
-      "quote": [
-        {
-          "word": "τῶν",
-          "occurrence": 1
-        },
-        {
-          "word": "βασιλέων",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τῶν βασιλέων",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τῶν",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,GMP,"
-      },
-      {
-        "word": "βασιλέων",
-        "occurrence": 1,
-        "lemma": "βασιλεύς",
-        "strong": "G09350",
-        "morph": "Gr,N,,,,,GMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "king"
-    ],
-    "madeUp": false,
-    "source": "hi_glt_heb_book 7:1, tW king, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-hi-heb-7-2-king-cxzu",
     "targetLang": "hi",
     "glLang": "en",
@@ -18819,8 +18615,7 @@
     "occurrence": 2,
     "history": {
       "king": {
-        "राजा": 1,
-        "राजा के": 1
+        "राजा": 1
       },
       "of the kings": {
         "राजाओं को": 1
@@ -18876,8 +18671,7 @@
     "occurrence": 3,
     "history": {
       "king": {
-        "राजा": 2,
-        "राजा के": 1
+        "राजा": 1
       },
       "of the kings": {
         "राजाओं को": 1
@@ -19142,9 +18936,6 @@
     "history": {
       "being ignorant": {
         "अज्ञानी": 1
-      },
-      "know": {
-        "जानो": 1
       }
     },
     "expected": [
@@ -21552,9 +21343,6 @@
       },
       "service": {
         "सेवा करने": 1
-      },
-      "having served": {
-        "लोगों की सेवा की": 1
       }
     },
     "expected": [
@@ -22559,9 +22347,6 @@
       },
       "did he swear that": {
         "उसने शपथ खाई थी कि": 1
-      },
-      "to swear": {
-        "शपथ खा सके उसने": 1
       }
     },
     "expected": [
@@ -25229,7 +25014,7 @@
         "प्रतिज्ञा की है": 1
       },
       "of the promise": {
-        "प्रतिज्ञा के": 2
+        "प्रतिज्ञा के": 1
       }
     },
     "expected": [
@@ -27044,9 +26829,6 @@
       },
       "he was rejected": {
         "तब उसे इसलिये अस्वीकार कर दिया गया": 1
-      },
-      "you do refuse": {
-        "तुम अस्वीकार कर दो": 1
       }
     },
     "expected": [
@@ -27827,9 +27609,6 @@
       },
       "with sacrifices": {
         "शुद्ध किए जाएँ बलिदानों के द्वारा": 1
-      },
-      "sacrifice": {
-        "बलिदान": 1
       }
     },
     "expected": [
@@ -27947,8 +27726,7 @@
     "glPhrase": "offerings",
     "history": {
       "sacrifices": {
-        "बलिदान": 4,
-        "बलिदानों": 1
+        "बलिदान": 4
       },
       "with sacrifices": {
         "शुद्ध किए जाएँ बलिदानों के द्वारा": 1
@@ -29985,9 +29763,6 @@
       },
       "sins": {
         "पापों को": 1
-      },
-      "the sins": {
-        "पापों को": 1
       }
     },
     "expected": [
@@ -31826,9 +31601,6 @@
     "history": {
       "that god subjected": {
         "जिनके अधीन परमेश्वर ने उस": 1
-      },
-      "you subjected": {
-        "तूने कर दिया": 1
       }
     },
     "expected": [
@@ -32879,7 +32651,7 @@
         "दसवाँ अंश प्राप्त किया": 1
       },
       "tithes": {
-        "दसवाँ अंश": 2
+        "दसवाँ अंश": 1
       }
     },
     "expected": [
@@ -33526,9 +33298,6 @@
       },
       "witnesses": {
         "गवाही": 1
-      },
-      "he was testified": {
-        "गवाही दी गई": 1
       }
     },
     "expected": [

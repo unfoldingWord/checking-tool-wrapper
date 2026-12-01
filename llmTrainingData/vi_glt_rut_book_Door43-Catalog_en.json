@@ -469,9 +469,6 @@
     "history": {
       "from bethlehem of": {
         "từ bết lê hem": 2
-      },
-      "bethlehem": {
-        "bết lê hem": 1
       }
     },
     "expected": [
@@ -1812,9 +1809,6 @@
       },
       "belonging to boaz": {
         "của bô ô": 1
-      },
-      "now boaz": {
-        "khi ấy bô ô": 1
       }
     },
     "expected": [
@@ -3056,8 +3050,7 @@
       },
       "to glean": {
         "mót lúa": 1,
-        "mót": 1,
-        "để mót lúa": 1
+        "mót": 1
       },
       "let me glean": {
         "tôi mót": 1
@@ -3296,9 +3289,6 @@
       },
       "for her to glean": {
         "để nàng mót": 1
-      },
-      "so she gleaned": {
-        "vậy là nàng mót": 1
       }
     },
     "expected": [
@@ -3605,78 +3595,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_rut_book 2:23, tW glean, GL en ult/v90_Door43-Catalog"
-  },
-  {
-    "id": "train-vi-rut-1-16-god-c6pj",
-    "targetLang": "vi",
-    "glLang": "en",
-    "glOwner": "Door43-Catalog",
-    "groupId": "god",
-    "verse": "Nhưng Ru-tơ thưa: “Xin đừng ép con rời bỏ mẹ hoặc quay về mà không theo mẹ. Vì con sẽ đi đến nơi nào mẹ đi, và con sẽ ở nơi nào mẹ ở. Dân tộc của mẹ là dân tộc của con, và Thiên Chúa của mẹ là Thiên Chúa của con.",
-    "glPhrase": "is my God",
-    "history": {
-      "and your god": {
-        "và thiên chúa của mẹ": 1
-      }
-    },
-    "expected": [
-      "là:2 Thiên:2 Chúa:2 của:4 con:5"
-    ],
-    "selections": [
-      {
-        "text": "là",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "Thiên",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "Chúa",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "của",
-        "occurrence": 4,
-        "occurrences": 4
-      },
-      {
-        "text": "con",
-        "occurrence": 5,
-        "occurrences": 5
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "rut",
-        "chapter": 1,
-        "verse": 16
-      },
-      "tool": "translationWords",
-      "groupId": "god",
-      "checkId": "c6pj",
-      "quote": "אֱלֹהָֽ⁠י",
-      "quoteString": "אֱלֹהָֽ⁠י",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "אֱלֹהָֽ⁠י",
-        "occurrence": 1,
-        "lemma": "אֱלֹהִים",
-        "strong": "H0430",
-        "morph": "He,Ncmpc:Sp1cs"
-      }
-    ],
-    "tags": [
-      "training",
-      "god"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_rut_book 1:16, tW god, GL en ult/v90_Door43-Catalog"
   },
   {
     "id": "train-vi-rut-2-12-god-vg5e",
@@ -4480,8 +4398,7 @@
     "glPhrase": "and the harvest of",
     "history": {
       "the harvest of": {
-        "vụ gặt": 1,
-        "mùa gặt": 1
+        "vụ gặt": 1
       },
       "the reapers": {
         "các thợ gặt": 5
@@ -4810,7 +4727,7 @@
         "dưới chòi": 1
       },
       "your house": {
-        "nhà ông": 2
+        "nhà ông": 1
       }
     },
     "expected": [
@@ -4950,9 +4867,6 @@
     "history": {
       "israel": {
         "y sơ ra ên": 1
-      },
-      "in israel": {
-        "tại y sơ ra ên": 1
       }
     },
     "expected": [
@@ -5546,7 +5460,7 @@
     "glPhrase": "Moab",
     "history": {
       "moab": {
-        "mô áp": 3
+        "mô áp": 2
       },
       "from the women of moab": {
         "nơi những phụ nữ mô áp": 1
@@ -5685,9 +5599,6 @@
       },
       "from the women of moab": {
         "nơi những phụ nữ mô áp": 1
-      },
-      "the moabite woman": {
-        "người phụ nữ mô áp": 1
       }
     },
     "expected": [
@@ -5897,9 +5808,6 @@
       },
       "the moabite woman": {
         "người phụ nữ mô áp": 2
-      },
-      "moabite": {
-        "người mô áp": 1
       }
     },
     "expected": [
@@ -6408,9 +6316,6 @@
       },
       "her people": {
         "dân tộc mình": 1
-      },
-      "your people": {
-        "dân tộc của mẹ": 1
       }
     },
     "expected": [
@@ -6792,8 +6697,7 @@
         "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1
       },
       "a kinsman redeemer": {
-        "con người bà có quyền chuộc sản nghiệp": 1,
-        "người có quyền chuộc sản nghiệp": 1
+        "con người bà có quyền chuộc sản nghiệp": 1
       }
     },
     "expected": [
@@ -6953,9 +6857,6 @@
         "con người bà có quyền chuộc sản nghiệp": 1,
         "người có quyền chuộc sản nghiệp": 1,
         "một người khác được chuộc sản nghiệp": 1
-      },
-      "he will redeem you": {
-        "người đó chuộc con": 1
       }
     },
     "expected": [
@@ -7038,12 +6939,6 @@
         "con người bà có quyền chuộc sản nghiệp": 1,
         "người có quyền chuộc sản nghiệp": 1,
         "một người khác được chuộc sản nghiệp": 1
-      },
-      "he will redeem you": {
-        "người đó chuộc con": 1
-      },
-      "let him redeem": {
-        "cứ để ông ta chuộc lại": 1
       }
     },
     "expected": [
@@ -7106,15 +7001,6 @@
         "con người bà có quyền chuộc sản nghiệp": 1,
         "người có quyền chuộc sản nghiệp": 1,
         "một người khác được chuộc sản nghiệp": 1
-      },
-      "he will redeem you": {
-        "người đó chuộc con": 1
-      },
-      "let him redeem": {
-        "cứ để ông ta chuộc lại": 1
-      },
-      "to redeem you": {
-        "chuộc lại": 1
       }
     },
     "expected": [
@@ -7506,9 +7392,6 @@
       },
       "to the kinsman redeemer": {
         "với người có quyền chuộc sản nghiệp đó": 1
-      },
-      "you will redeem it": {
-        "anh muốn chuộc nó": 1
       }
     },
     "expected": [
@@ -7599,12 +7482,6 @@
       },
       "to the kinsman redeemer": {
         "với người có quyền chuộc sản nghiệp đó": 1
-      },
-      "you will redeem it": {
-        "anh muốn chuộc nó": 1
-      },
-      "redeem it": {
-        "hãy thì chuộc đi": 1
       }
     },
     "expected": [
@@ -7685,13 +7562,6 @@
       },
       "to the kinsman redeemer": {
         "với người có quyền chuộc sản nghiệp đó": 1
-      },
-      "you will redeem it": {
-        "anh muốn chuộc nó": 1,
-        "anh chuộc": 1
-      },
-      "redeem it": {
-        "hãy thì chuộc đi": 1
       }
     },
     "expected": [
@@ -7782,16 +7652,6 @@
       },
       "to the kinsman redeemer": {
         "với người có quyền chuộc sản nghiệp đó": 1
-      },
-      "you will redeem it": {
-        "anh muốn chuộc nó": 1,
-        "anh chuộc": 1
-      },
-      "redeem it": {
-        "hãy thì chuộc đi": 1
-      },
-      "to redeem it": {
-        "có quyền chuộc nó": 1
       }
     },
     "expected": [
@@ -7996,7 +7856,7 @@
         "thì ta sẽ chuộc con": 1
       },
       "the kinsman redeemer": {
-        "người có quyền chuộc sản nghiệp kia": 2
+        "người có quyền chuộc sản nghiệp kia": 1
       },
       "to the kinsman redeemer": {
         "với người có quyền chuộc sản nghiệp đó": 1
@@ -8089,7 +7949,7 @@
         "thì ta sẽ chuộc con": 1
       },
       "the kinsman redeemer": {
-        "người có quyền chuộc sản nghiệp kia": 2
+        "người có quyền chuộc sản nghiệp kia": 1
       },
       "to the kinsman redeemer": {
         "với người có quyền chuộc sản nghiệp đó": 1
@@ -8102,8 +7962,7 @@
         "hãy thì chuộc đi": 1
       },
       "to redeem it": {
-        "có quyền chuộc nó": 1,
-        "chuộc nó": 1
+        "có quyền chuộc nó": 1
       },
       "i will redeem it": {
         "chuộc tôi sẽ nó": 1
@@ -8188,7 +8047,7 @@
         "thì ta sẽ chuộc con": 1
       },
       "the kinsman redeemer": {
-        "người có quyền chuộc sản nghiệp kia": 2
+        "người có quyền chuộc sản nghiệp kia": 1
       },
       "to the kinsman redeemer": {
         "với người có quyền chuộc sản nghiệp đó": 1
@@ -8201,14 +8060,10 @@
         "hãy thì chuộc đi": 1
       },
       "to redeem it": {
-        "có quyền chuộc nó": 1,
-        "chuộc nó": 1
+        "có quyền chuộc nó": 1
       },
       "i will redeem it": {
         "chuộc tôi sẽ nó": 1
-      },
-      "redeem": {
-        "hãy nhận lấy": 1
       }
     },
     "expected": [
@@ -9483,9 +9338,6 @@
       },
       "the young men": {
         "mấy thanh niên": 1
-      },
-      "your female servant": {
-        "đầy tớ gái của ông": 1
       }
     },
     "expected": [
@@ -10034,8 +9886,7 @@
         "mấy thanh niên": 1
       },
       "your female servant": {
-        "đầy tớ gái của ông": 1,
-        "ông đầy tớ gái của": 1
+        "đầy tớ gái của ông": 1
       },
       "your female servants": {
         "các đầy tớ gái của ông": 1
@@ -10755,7 +10606,7 @@
     "glPhrase": "But as for Yahweh",
     "history": {
       "yahweh": {
-        "chúa hằng hữu": 6
+        "chúa hằng hữu": 5
       }
     },
     "expected": [
@@ -10892,7 +10743,7 @@
     "glPhrase": "Yahweh",
     "history": {
       "yahweh": {
-        "chúa hằng hữu": 7
+        "chúa hằng hữu": 6
       },
       "but as for yahweh": {
         "về còn chúa hằng hữu": 1
@@ -11022,7 +10873,7 @@
     "glPhrase": "Yahweh",
     "history": {
       "yahweh": {
-        "chúa hằng hữu": 9
+        "chúa hằng hữu": 8
       },
       "but as for yahweh": {
         "về còn chúa hằng hữu": 1

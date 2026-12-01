@@ -3928,58 +3928,6 @@
     "source": "or_glt_mrk_book 11:33, tW authority, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-or-mrk-1-4-baptize-sadz",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "baptize",
-    "verse": "ଯୋହନ ପ୍ରାନ୍ତରରେ ଉପସ୍ଥିତ ହୋଇ ଲୋକମାନଙ୍କୁ ବାପ୍ତିସ୍ମ ଦେବାକୁ ଓ ପାପ କ୍ଷମା ନିମନ୍ତେ ମନପରିବର୍ତ୍ତନର ବାପ୍ତିସ୍ମ ଘୋଷଣା କରିବାକୁ ଲାଗିଲେ ।",
-    "glPhrase": "омовение",
-    "history": {
-      "омывающий": {
-        "ବାପ୍ତିସ୍ମ ଦେବାକୁ": 1
-      }
-    },
-    "expected": [
-      "ବାପ୍ତିସ୍ମ:2"
-    ],
-    "selections": [
-      {
-        "text": "ବାପ୍ତିସ୍ମ",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 1,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "baptize",
-      "checkId": "sadz",
-      "quote": "βάπτισμα",
-      "quoteString": "βάπτισμα",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "βάπτισμα",
-        "occurrence": 1,
-        "lemma": "βάπτισμα",
-        "strong": "G09080",
-        "morph": "Gr,N,,,,,ANS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "baptize"
-    ],
-    "madeUp": false,
-    "source": "or_glt_mrk_book 1:4, tW baptize, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-or-mrk-1-5-baptize-c42p",
     "targetLang": "or",
     "glLang": "ru",
@@ -4119,9 +4067,6 @@
       },
       "были омываемы": {
         "ବାପ୍ତିଜିତ ହେଲେ": 1
-      },
-      "омывал": {
-        "ବାପ୍ତିସ୍ମ ଦେଲି": 1
       }
     },
     "expected": [
@@ -4340,9 +4285,6 @@
       },
       "был омыт": {
         "ସେ ବାପ୍ତିଜିତ ହେଲେ": 1
-      },
-      "омываюсь": {
-        "ବାପ୍ତିଜିତ ହେଉଅଛି": 1
       }
     },
     "expected": [
@@ -4500,7 +4442,7 @@
         "ସେ ବାପ୍ତିଜିତ ହେଲେ": 1
       },
       "омываюсь": {
-        "ବାପ୍ତିଜିତ ହେଉଅଛି": 2
+        "ବାପ୍ତିଜିତ ହେଉଅଛି": 1
       },
       "омываться": {
         "କି ବାପ୍ତିଜିତ ହୋଇପାର": 1
@@ -7177,9 +7119,6 @@
       },
       "дня": {
         "ଦିନ": 4
-      },
-      "те дни": {
-        "ସମୟକୁ": 1
       }
     },
     "expected": [
@@ -9184,7 +9123,7 @@
         "ଆହାର": 1
       },
       "хлебов": {
-        "ରୁଟି": 4
+        "ରୁଟି": 3
       }
     },
     "expected": [
@@ -9920,8 +9859,7 @@
         "କାଇସରଙ୍କୁ": 1
       },
       "кесаря": {
-        "କାଇସରଙ୍କର": 1,
-        "କାଇସରଙ୍କ": 1
+        "କାଇସରଙ୍କର": 1
       }
     },
     "expected": [
@@ -10842,9 +10780,6 @@
       },
       "ты говоришь": {
         "ତୁମ୍ଭେ ବୋଲି କହୁଅଛ": 1
-      },
-      "позовите": {
-        "ଡ଼ାକ": 1
       }
     },
     "expected": [
@@ -10924,12 +10859,6 @@
       },
       "ты говоришь": {
         "ତୁମ୍ଭେ ବୋଲି କହୁଅଛ": 1
-      },
-      "позовите": {
-        "ଡ଼ାକ": 1
-      },
-      "позвали": {
-        "ସେମାନେ ଡାକି": 1
       }
     },
     "expected": [
@@ -12960,8 +12889,7 @@
       },
       "детей": {
         "ଛୋଟ ପିଲାମାନଙ୍କୁ": 1,
-        "ସନ୍ତାନସନ୍ତତି": 2,
-        "ସନ୍ତାନ": 1
+        "ସନ୍ତାନସନ୍ତତି": 2
       },
       "дети": {
         "ପିଲାମାନେ": 1
@@ -13324,8 +13252,7 @@
         "ଏକ ଛୋଟପିଲା": 1
       },
       "ребёнка": {
-        "ଗୋଟିଏ ସାନ ପିଲାକୁ": 1,
-        "ଆପଣା ପୁତ୍ରକୁ": 1
+        "ଗୋଟିଏ ସାନ ପିଲାକୁ": 1
       },
       "детей": {
         "ଛୋଟ ପିଲାମାନଙ୍କୁ": 1,
@@ -15318,8 +15245,7 @@
     "glPhrase": "сотворено",
     "history": {
       "творения": {
-        "ସୃଷ୍ଟିର": 1,
-        "ସୃଷ୍ଟି": 1
+        "ସୃଷ୍ଟିର": 1
       }
     },
     "expected": [
@@ -17470,9 +17396,6 @@
       },
       "мертвах": {
         "ମୃତମାନଙ୍କ": 1
-      },
-      "к смерти": {
-        "ପ୍ରାଣଦଣ୍ଡ": 1
       }
     },
     "expected": [
@@ -17829,9 +17752,6 @@
       },
       "мёртвых": {
         "ମୃତମାନଙ୍କ": 2
-      },
-      "мертвый": {
-        "ମୃତ ଲୋକ": 1
       }
     },
     "expected": [
@@ -18706,9 +18626,6 @@
       },
       "умерев": {
         "ମଲା": 1
-      },
-      "смерть": {
-        "ମୃତ୍ୟୁଭୋଗ କରିବାକୁ": 1
       }
     },
     "expected": [
@@ -19069,63 +18986,6 @@
     ],
     "madeUp": false,
     "source": "or_glt_mrk_book 14:64, tW death, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-or-mrk-7-15-defile-evmx",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "defile",
-    "verse": "ମନୁଷ୍ୟର ବାହାରେ ଏପରି କୌଣସି ବିଷୟ ନାହିଁ, ଯାହାକି ତାହାର ଭିତରେ ପ୍ରବେଶ କରି ତାହାକୁ ଅଶୁଚି କରିପାରେ; ମାତ୍ର {ଯେଉଁ} {ବିଷୟସବୁ} ମନୁଷ୍ୟଠାରୁ ବାହାରେ ମନୁଷ୍ୟକୁ ଅଶୁଚି କରେ ।\"",
-    "glPhrase": "делает ритуально нечистым",
-    "history": {
-      "сделать ритуально нечистым": {
-        "ଅଶୁଚି": 1
-      }
-    },
-    "expected": [
-      "ଅଶୁଚି:2 କରେ"
-    ],
-    "selections": [
-      {
-        "text": "ଅଶୁଚି",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "କରେ",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 7,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "defile",
-      "checkId": "evmx",
-      "quote": "κοινοῦντα",
-      "quoteString": "κοινοῦντα",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "κοινοῦντα",
-        "occurrence": 1,
-        "lemma": "κοινόω",
-        "strong": "G28400",
-        "morph": "Gr,V,PPA,NNP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "defile"
-    ],
-    "madeUp": false,
-    "source": "or_glt_mrk_book 7:15, tW defile, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-or-mrk-7-18-defile-hfys",
@@ -20245,68 +20105,6 @@
     "source": "or_glt_mrk_book 6:35, tW desert, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-or-mrk-10-4-divorce-ggnt",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "divorce",
-    "verse": "ପୁଣି ସେମାନେ କହିଲେ, ତ୍ୟାଗପତ୍ରର ନିଦର୍ଶନ ପତ୍ର ଲେଖିବାକୁ ଓ ତାକୁ ପରିତ୍ୟାଗ କରିବା ନିମନ୍ତେ ମୋଶା ଅନୁମତି ଦେଇଅଛନ୍ତି।",
-    "glPhrase": "разводиться",
-    "history": {
-      "о разводе": {
-        "ତ୍ୟାଗପତ୍ରର": 1
-      }
-    },
-    "expected": [
-      "ପରିତ୍ୟାଗ କରିବା ନିମନ୍ତେ"
-    ],
-    "selections": [
-      {
-        "text": "ପରିତ୍ୟାଗ",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "କରିବା",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "ନିମନ୍ତେ",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 10,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "divorce",
-      "checkId": "ggnt",
-      "quote": "ἀπολῦσαι",
-      "quoteString": "ἀπολῦσαι",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἀπολῦσαι",
-        "occurrence": 1,
-        "lemma": "ἀπολύω",
-        "strong": "G06300",
-        "morph": "Gr,V,NAA,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "divorce"
-    ],
-    "madeUp": false,
-    "source": "or_glt_mrk_book 10:4, tW divorce, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-or-mrk-10-11-divorce-b3qd",
     "targetLang": "or",
     "glLang": "ru",
@@ -21063,9 +20861,6 @@
     "history": {
       "тот кто оскорбляет": {
         "ମନ୍ଦ କଥା କହେ": 1
-      },
-      "подлость": {
-        "ଦୁଷ୍ଟତା": 1
       }
     },
     "expected": [
@@ -21306,124 +21101,6 @@
     ],
     "madeUp": false,
     "source": "or_glt_mrk_book 14:57, tW falsewitness, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-or-mrk-2-18-fast-h83f",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "fast",
-    "verse": "ପୁଣି ଯୋହନଙ୍କର ଶିଷ୍ୟମାନେ ଓ ଫାରୂଶୀମାନେ ଉପବାସ କରୁଥିଲେ, ଆଉ ସେମାନେ ଆସିଲେ ଓ ତାହାଙ୍କୁ କହିଲେ, \"ଯୋହନଙ୍କର ଶିଷ୍ୟମାନେ ଓ ଫାରୂଶୀମାନଙ୍କର ଶିଷ୍ୟମାନେ ଉପବାସ କରନ୍ତି, କିନ୍ତୁ ଆପଣଙ୍କ ଶିଷ୍ୟମାନେ ଉପବାସ  ନ କରିବା ଉଦ୍ଦେଶ୍ୟ କ'ଣ?\"",
-    "glPhrase": "постятся",
-    "history": {
-      "постящимися": {
-        "ଉପବାସ": 1
-      }
-    },
-    "expected": [
-      "ଉପବାସ:2 କରନ୍ତି"
-    ],
-    "selections": [
-      {
-        "text": "ଉପବାସ",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "କରନ୍ତି",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 2,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "fast",
-      "checkId": "h83f",
-      "quote": "νηστεύουσιν",
-      "quoteString": "νηστεύουσιν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "νηστεύουσιν",
-        "occurrence": 1,
-        "lemma": "νηστεύω",
-        "strong": "G35220",
-        "morph": "Gr,V,IPA3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "fast"
-    ],
-    "madeUp": false,
-    "source": "or_glt_mrk_book 2:18, tW fast, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-or-mrk-2-18-fast-v3qp-2",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "fast",
-    "verse": "ପୁଣି ଯୋହନଙ୍କର ଶିଷ୍ୟମାନେ ଓ ଫାରୂଶୀମାନେ ଉପବାସ କରୁଥିଲେ, ଆଉ ସେମାନେ ଆସିଲେ ଓ ତାହାଙ୍କୁ କହିଲେ, \"ଯୋହନଙ୍କର ଶିଷ୍ୟମାନେ ଓ ଫାରୂଶୀମାନଙ୍କର ଶିଷ୍ୟମାନେ ଉପବାସ କରନ୍ତି, କିନ୍ତୁ ଆପଣଙ୍କ ଶିଷ୍ୟମାନେ ଉପବାସ  ନ କରିବା ଉଦ୍ଦେଶ୍ୟ କ'ଣ?\"",
-    "glPhrase": "постятся",
-    "occurrence": 2,
-    "history": {
-      "постящимися": {
-        "ଉପବାସ": 1
-      },
-      "постятся": {
-        "ଉପବାସ କରନ୍ତି": 1
-      }
-    },
-    "expected": [
-      "ଉପବାସ:3 କରିବା"
-    ],
-    "selections": [
-      {
-        "text": "ଉପବାସ",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "କରିବା",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 2,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "fast",
-      "checkId": "v3qp",
-      "quote": "νηστεύουσιν",
-      "quoteString": "νηστεύουσιν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "νηστεύουσιν",
-        "occurrence": 2,
-        "lemma": "νηστεύω",
-        "strong": "G35220",
-        "morph": "Gr,V,IPA3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "fast"
-    ],
-    "madeUp": false,
-    "source": "or_glt_mrk_book 2:18, tW fast, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-or-mrk-2-19-fast-mzxn-2",
@@ -23136,9 +22813,6 @@
       },
       "прощены": {
         "ଏହା କ୍ଷମା କରେ": 1
-      },
-      "прощайте": {
-        "କ୍ଷମା କର": 1
       }
     },
     "expected": [
@@ -24120,7 +23794,7 @@
         "ଉତ୍ତମ": 1
       },
       "добрый": {
-        "ଉତ୍ତମ": 2
+        "ଉତ୍ତମ": 1
       }
     },
     "expected": [
@@ -25556,63 +25230,6 @@
     "source": "or_glt_mrk_book 10:19, tW honor, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-or-mrk-6-35-hour-utq8",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "hour",
-    "verse": "ଆଉ ସମୟ ପୂର୍ବରୁ ବହୁତ ହେଇଥିବାରୁ ତାହାଙ୍କ ଶିଷ୍ୟମାନେ ତାହାଙ୍କ ନିକଟକୁ ଆସି କହିଲେ, ଏ ସ୍ଥାନ ତ ନିର୍ଜନ ଅଟେ, ପୁଣି, ସମୟ ପୂର୍ବରୁ ବହୁତ ବିଳମ୍ବ ହେଲାଣି;",
-    "glPhrase": "времени",
-    "history": {
-      "времени": {
-        "ସମୟ": 1
-      }
-    },
-    "expected": [
-      "ତ ସମୟ:2"
-    ],
-    "selections": [
-      {
-        "text": "ତ",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "ସମୟ",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 6,
-        "verse": 35
-      },
-      "tool": "translationWords",
-      "groupId": "hour",
-      "checkId": "utq8",
-      "quote": "ὥρα",
-      "quoteString": "ὥρα",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ὥρα",
-        "occurrence": 1,
-        "lemma": "ὥρα",
-        "strong": "G56100",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "hour"
-    ],
-    "madeUp": false,
-    "source": "or_glt_mrk_book 6:35, tW hour, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-or-mrk-14-37-hour-a8kq",
     "targetLang": "or",
     "glLang": "ru",
@@ -26107,7 +25724,7 @@
     "glPhrase": "Иакова",
     "history": {
       "иакова": {
-        "ଯାକୁବ": 2
+        "ଯାକୁବ": 1
       },
       "иаковом": {
         "ଯାକୁବ": 1
@@ -26691,7 +26308,7 @@
         "ଯୀଶୁ": 1
       },
       "иисус": {
-        "ଯୀଶୁ": 4
+        "ଯୀଶୁ": 3
       },
       "с иисусом": {
         "ଯୀଶୁ": 1
@@ -27316,9 +26933,6 @@
       },
       "иоанном": {
         "ଯୋହନଙ୍କ": 1
-      },
-      "иоанна": {
-        "ଯୋହନଙ୍କର": 1
       }
     },
     "expected": [
@@ -28040,7 +27654,7 @@
     "history": {
       "царство": {
         "କୌଣସି ରାଜ୍ୟ": 1,
-        "ରାଜ୍ୟ": 2
+        "ରାଜ୍ୟ": 1
       }
     },
     "expected": [
@@ -31970,7 +31584,7 @@
     "history": {
       "как": {
         "ଯେପରି": 1,
-        "ପରି": 2
+        "ପରି": 1
       }
     },
     "expected": [
@@ -33990,9 +33604,6 @@
       },
       "господа": {
         "ପ୍ରଭୁଙ୍କ": 1
-      },
-      "господь": {
-        "ପ୍ରଭୁ": 1
       }
     },
     "expected": [
@@ -34870,9 +34481,6 @@
       },
       "слугой": {
         "ସେବକ": 2
-      },
-      "чтобы ему служили": {
-        "ସେବା ପାଇବାକୁ": 1
       }
     },
     "expected": [
@@ -35814,8 +35422,7 @@
         "ସେ ନାମ ଦେଲେ": 1
       },
       "имя": {
-        "ଉପନାମ": 2,
-        "ନାଁ": 1
+        "ଉପନାମ": 2
       }
     },
     "expected": [
@@ -35976,9 +35583,6 @@
     "occurrence": 2,
     "history": {
       "народов": {
-        "ଜାତି": 1
-      },
-      "народ": {
         "ଜାତି": 1
       }
     },
@@ -36690,9 +36294,6 @@
       },
       "мы погибаем": {
         "ଆମ୍ଭେମାନେ ମଲୁ": 1
-      },
-      "погубит": {
-        "ସେ ହରାଇବ": 1
       }
     },
     "expected": [
@@ -36874,58 +36475,6 @@
     ],
     "madeUp": false,
     "source": "or_glt_mrk_book 9:41, tW perish, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-or-mrk-1-16-peter-yjw4",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "peter",
-    "verse": "ଆଉ ଗାଲିଲୀ ସମୁଦ୍ର କୂଳ ଦେଇ ଯାଉଥିବା ସମୟରେ, ସେ ଶିମୋନ ଓ ଶିମୋନଙ୍କ ଭାଇ ଆନ୍ଦ୍ରିୟଙ୍କୁ ସମୁଦ୍ରରେ ଜାଲ ପକାଉଥିବାର ଦେଖିଲେ, କାରଣ ସେମାନେ ମତ୍ସ୍ୟଜୀବୀ ଥିଲେ।",
-    "glPhrase": "Симона",
-    "history": {
-      "симона": {
-        "ଶିମୋନ": 1
-      }
-    },
-    "expected": [
-      "ଶିମୋନଙ୍କ"
-    ],
-    "selections": [
-      {
-        "text": "ଶିମୋନଙ୍କ",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 1,
-        "verse": 16
-      },
-      "tool": "translationWords",
-      "groupId": "peter",
-      "checkId": "yjw4",
-      "quote": "Σίμωνος",
-      "quoteString": "Σίμωνος",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "Σίμωνος",
-        "occurrence": 1,
-        "lemma": "Σίμων",
-        "strong": "G46130",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "peter"
-    ],
-    "madeUp": false,
-    "source": "or_glt_mrk_book 1:16, tW peter, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-or-mrk-1-29-peter-ktq5",
@@ -41640,9 +41189,6 @@
       },
       "принято": {
         "ସେମାନେ ଆଦେଶ ପ୍ରାପ୍ତ ହେଲେ": 1
-      },
-      "принимает": {
-        "ଗ୍ରହଣ କରେ": 1
       }
     },
     "expected": [
@@ -41709,9 +41255,6 @@
       },
       "принято": {
         "ସେମାନେ ଆଦେଶ ପ୍ରାପ୍ତ ହେଲେ": 1
-      },
-      "принимает": {
-        "ଗ୍ରହଣ କରେ": 2
       }
     },
     "expected": [
@@ -41779,9 +41322,6 @@
       },
       "принято": {
         "ସେମାନେ ଆଦେଶ ପ୍ରାପ୍ତ ହେଲେ": 1
-      },
-      "принимает": {
-        "ଗ୍ରହଣ କରେ": 3
       }
     },
     "expected": [
@@ -42554,9 +42094,6 @@
     "history": {
       "известным": {
         "ପ୍ରକାଶ": 1
-      },
-      "быть открытым": {
-        "ଏହା ପ୍ରକାଶିତ ହେବା": 1
       }
     },
     "expected": [
@@ -42602,58 +42139,6 @@
     ],
     "madeUp": false,
     "source": "or_glt_mrk_book 4:22, tW reveal, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-or-mrk-3-23-satan-nfwm",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "satan",
-    "verse": "କିନ୍ତୁ ସେମାନଙ୍କୁ ଆପଣା ପାଖକୁ ଡାକି ଦୃଷ୍ଟାନ୍ତ ମାଧ୍ୟମରେ ସେ ସେମାନଙ୍କୁ କହୁଥିଲେ, “ଶୟତାନ କିପ୍ରକାରେ ଶୟତାନକୁ ଛଡ଼ାଇ ପାରେ?",
-    "glPhrase": "сатану",
-    "history": {
-      "сатана": {
-        "ଶୟତାନ": 1
-      }
-    },
-    "expected": [
-      "ଶୟତାନକୁ"
-    ],
-    "selections": [
-      {
-        "text": "ଶୟତାନକୁ",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 3,
-        "verse": 23
-      },
-      "tool": "translationWords",
-      "groupId": "satan",
-      "checkId": "nfwm",
-      "quote": "Σατανᾶν",
-      "quoteString": "Σατανᾶν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "Σατανᾶν",
-        "occurrence": 1,
-        "lemma": "Σατανᾶς",
-        "strong": "G45660",
-        "morph": "Gr,N,,,,,AMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "satan"
-    ],
-    "madeUp": false,
-    "source": "or_glt_mrk_book 3:23, tW satan, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-or-mrk-8-33-satan-ruzr",
@@ -42905,8 +42390,7 @@
     "glPhrase": "спасет",
     "history": {
       "спасти": {
-        "ରକ୍ଷା କରିବା": 1,
-        "ରକ୍ଷା କରିବାକୁ": 1
+        "ରକ୍ଷା କରିବା": 1
       },
       "буду спасена": {
         "ମୁଁ ସୁସ୍ଥ ହେବି": 1
@@ -43350,9 +42834,6 @@
       },
       "спаси": {
         "ରକ୍ଷା କର": 1
-      },
-      "спасал": {
-        "ସେ ରକ୍ଷା କଲା": 1
       }
     },
     "expected": [
@@ -46733,63 +46214,6 @@
     "source": "or_glt_mrk_book 14:69, tW servant, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-or-mrk-8-38-shame-uwnt",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "shame",
-    "verse": "ଯେଣୁ କେହି ଯଦି ଏହି କାଳର ବ୍ୟଭିଚାରୀ ଓ ପାପିଷ୍ଠ ଲୋକମାନଙ୍କ ମଧ୍ୟରେ ମୋହର ଓ ମୋହର ବାକ୍ୟ ବିଷୟରେ ଲଜ୍ଜାବୋଧ କରେ, ମନୁଷ୍ୟ ପୁତ୍ର ଯେତେବେଳେ ପବିତ୍ର ଦୂତମାନଙ୍କ ସହିତ ଆପଣା ପିତାଙ୍କ ମହିମାରେ ଆଗମନ କରିବେ, ସେତେବେଳେ ସେ ମଧ୍ୟ ତାହା ବିଷୟରେ ଲଜ୍ଜାବୋଧ କରିବେ।”",
-    "glPhrase": "постыдится",
-    "history": {
-      "постыдится": {
-        "ଲଜ୍ଜାବୋଧ କରେ": 1
-      }
-    },
-    "expected": [
-      "ଲଜ୍ଜାବୋଧ:2 କରିବେ:2"
-    ],
-    "selections": [
-      {
-        "text": "ଲଜ୍ଜାବୋଧ",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "କରିବେ",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 8,
-        "verse": 38
-      },
-      "tool": "translationWords",
-      "groupId": "shame",
-      "checkId": "uwnt",
-      "quote": "ἐπαισχυνθήσεται",
-      "quoteString": "ἐπαισχυνθήσεται",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐπαισχυνθήσεται",
-        "occurrence": 1,
-        "lemma": "ἐπαισχύνομαι",
-        "strong": "G18700",
-        "morph": "Gr,V,IFP3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "shame"
-    ],
-    "madeUp": false,
-    "source": "or_glt_mrk_book 8:38, tW shame, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-or-mrk-12-4-shame-yvvh",
     "targetLang": "or",
     "glLang": "ru",
@@ -47015,8 +46439,7 @@
     "occurrence": 2,
     "history": {
       "знака": {
-        "ଗୋଟିଏ ଚିହ୍ନ": 1,
-        "ଚିହ୍ନ": 1
+        "ଗୋଟିଏ ଚିହ୍ନ": 1
       }
     },
     "expected": [
@@ -47937,7 +47360,7 @@
         "ଶୋଇଛି": 1
       },
       "спящими": {
-        "ନିଦ୍ରିତ": 2
+        "ନିଦ୍ରିତ": 1
       }
     },
     "expected": [
@@ -51870,58 +51293,6 @@
     "source": "or_glt_mrk_book 14:6, tW trouble, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-or-mrk-12-14-true-mysr",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "true",
-    "verse": "ଆଉ ସେମାନେ ଆସି ତାହାଙ୍କୁ କହିଲେ, \"ଗୁରୁ, ଆମ୍ଭେମାନେ ଜାଣୁ ଯେ ଆପଣ ସତ୍ୟ ଆଉ ଏହା ଆପଣ କାହା ବିଷୟରେ ଚିନ୍ତିତ ନୁହନ୍ତି, କାରଣ ଆପଣ ମନୁଷ୍ୟର ମୂଖ ଦେଖନ୍ତି ନାହିଁ, କିନ୍ତୁ ଆପଣ ସତ୍ୟ ଅନୁସାରେ ଈଶ୍ଵରଙ୍କ ମାର୍ଗ ଶିକ୍ଷା ଦିଅନ୍ତି। ଏହା କାଇସରଙ୍କୁ କର ଦେବା ବିଧିସଙ୍ଗତ ଅଟେ କି ନୁହେଁ? ଆମ୍ଭେମାନେ କି ଦେବା ଉଚିତ ଅବା ଆମ୍ଭେମାନେ ଦେବା ଉଚିତ ନୁହିଁ?\"",
-    "glPhrase": "истине",
-    "history": {
-      "истинный": {
-        "ସତ୍ୟ": 1
-      }
-    },
-    "expected": [
-      "ସତ୍ୟ:2"
-    ],
-    "selections": [
-      {
-        "text": "ସତ୍ୟ",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 12,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "true",
-      "checkId": "mysr",
-      "quote": "ἀληθείας",
-      "quoteString": "ἀληθείας",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἀληθείας",
-        "occurrence": 1,
-        "lemma": "ἀλήθεια",
-        "strong": "G02250",
-        "morph": "Gr,N,,,,,GFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "true"
-    ],
-    "madeUp": false,
-    "source": "or_glt_mrk_book 12:14, tW true, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-or-mrk-12-32-true-qrjx",
     "targetLang": "or",
     "glLang": "ru",
@@ -52380,9 +51751,6 @@
     "history": {
       "слышали": {
         "ବୁଝନ୍ତି": 1
-      },
-      "знаете": {
-        "ତୁମ୍ଭେମାନେ କି ବୁଝୁ": 1
       }
     },
     "expected": [
@@ -52726,9 +52094,6 @@
       },
       "поймите": {
         "ବୁଝ": 1
-      },
-      "понимаете": {
-        "ତୁମ୍ଭେମାନେ କଅଣ ଜାଣୁ": 1
       }
     },
     "expected": [
@@ -54340,59 +53705,6 @@
     ],
     "madeUp": false,
     "source": "or_glt_mrk_book 14:13, tW water, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-or-mrk-2-22-wine-c2yp-2",
-    "targetLang": "or",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "wine",
-    "verse": "ଆଉ କେହି ନୂଆ ଦ୍ରାକ୍ଷାରସ ପୁରୁଣା କୁମ୍ପାରେ ରଖେ ନାହିଁ। କିନ୍ତୁ ଯଦି ତାହା ନହୁଏ, ଦ୍ରାକ୍ଷାରସ ସେହି ପୁରୁଣା କୁମ୍ପାକୁ ଫଟାଇ ଦେବ ଆଉ ଉଭୟ ଦ୍ରାକ୍ଷାରସ ଓ କୁମ୍ପା ନଷ୍ଟ ହେବ। କିନ୍ତୁ ନୂତନ ଦ୍ରାକ୍ଷାରସ ନୂଆ କୁମ୍ପାରେ ରଖିବା ଆବଶ୍ୟକ।\"\n\\p",
-    "glPhrase": "вино",
-    "occurrence": 2,
-    "history": {
-      "вино": {
-        "ଦ୍ରାକ୍ଷାରସ": 1
-      }
-    },
-    "expected": [
-      "ଦ୍ରାକ୍ଷାରସ:3"
-    ],
-    "selections": [
-      {
-        "text": "ଦ୍ରାକ୍ଷାରସ",
-        "occurrence": 3,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 2,
-        "verse": 22
-      },
-      "tool": "translationWords",
-      "groupId": "wine",
-      "checkId": "c2yp",
-      "quote": "οἶνον",
-      "quoteString": "οἶνον",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "οἶνον",
-        "occurrence": 2,
-        "lemma": "οἶνος",
-        "strong": "G36310",
-        "morph": "Gr,N,,,,,AMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "wine"
-    ],
-    "madeUp": false,
-    "source": "or_glt_mrk_book 2:22, tW wine, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-or-mrk-15-23-wine-arrn",

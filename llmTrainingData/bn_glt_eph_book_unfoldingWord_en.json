@@ -3816,59 +3816,6 @@
     "source": "bn_glt_eph_book 6:21, tW inchrist, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-bn-eph-1-1-jesus-wh9t-2",
-    "targetLang": "bn",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "jesus",
-    "verse": "পৌল, (ইফিষীয়ের) পবিত্রজনের ও খ্রীষ্ট যীশুতে বিশ্বস্ত জনগনের কাছে ঈশ্বরের ইচ্ছা মাধ্যমে খ্রীষ্ট যীশুর একজন প্রেরিত।",
-    "glPhrase": "Jesus",
-    "occurrence": 2,
-    "history": {
-      "jesus": {
-        "যীশুতে": 1
-      }
-    },
-    "expected": [
-      "যীশুর"
-    ],
-    "selections": [
-      {
-        "text": "যীশুর",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "eph",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "jesus",
-      "checkId": "wh9t",
-      "quote": "Ἰησοῦ",
-      "quoteString": "Ἰησοῦ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Ἰησοῦ",
-        "occurrence": 2,
-        "lemma": "Ἰησοῦς",
-        "strong": "G24240",
-        "morph": "Gr,N,,,,,DMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "jesus"
-    ],
-    "madeUp": false,
-    "source": "bn_glt_eph_book 1:1, tW jesus, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-bn-eph-1-2-jesus-x6jq",
     "targetLang": "bn",
     "glLang": "en",
@@ -4707,9 +4654,6 @@
       },
       "to make known": {
         "জানাতে": 1
-      },
-      "may know": {
-        "জানতে পার": 1
       }
     },
     "expected": [
@@ -5241,8 +5185,7 @@
         "তিনি ভালবাসলেন": 1
       },
       "love": {
-        "ভালবাসা": 1,
-        "ভালবাসো": 1
+        "ভালবাসা": 1
       },
       "loved": {
         "প্রেম করলেন": 1
@@ -5366,9 +5309,6 @@
       "loved": {
         "প্রেম করলেন": 1,
         "ভালবাসলেন": 1
-      },
-      "to love": {
-        "ভালবাসতে": 1
       }
     },
     "expected": [
@@ -5429,12 +5369,6 @@
       "loved": {
         "প্রেম করলেন": 1,
         "ভালবাসলেন": 1
-      },
-      "to love": {
-        "ভালবাসতে": 1
-      },
-      "loving": {
-        "ভালবাসে": 1
       }
     },
     "expected": [
@@ -5608,7 +5542,7 @@
     "occurrence": 2,
     "history": {
       "peace": {
-        "শান্তি": 2
+        "শান্তি": 1
       }
     },
     "expected": [
@@ -5706,118 +5640,6 @@
     ],
     "madeUp": false,
     "source": "bn_glt_eph_book 6:23, tW peace, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-bn-eph-6-18-pray-nd2m",
-    "targetLang": "bn",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "pray",
-    "verse": "প্রত্যেক প্রার্থনা ও অনুরোধের সাথে, সব সময় আত্মায় প্রার্থনা কর। আর এর শেষে, সম্পূর্ণ অভিনিবেশ ও অনুরোধসহ জেগে থাক সকল পবিত্রজনের জন্য, \\ts*",
-    "glPhrase": "request",
-    "history": {
-      "prayer": {
-        "প্রার্থনা": 1
-      }
-    },
-    "expected": [
-      "অনুরোধের"
-    ],
-    "selections": [
-      {
-        "text": "অনুরোধের",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "eph",
-        "chapter": 6,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "pray",
-      "checkId": "nd2m",
-      "quote": "δεήσεως",
-      "quoteString": "δεήσεως",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "δεήσεως",
-        "occurrence": 1,
-        "lemma": "δέησις",
-        "strong": "G11620",
-        "morph": "Gr,N,,,,,GFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "pray"
-    ],
-    "madeUp": false,
-    "source": "bn_glt_eph_book 6:18, tW pray, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-bn-eph-6-18-pray-vqcn",
-    "targetLang": "bn",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "pray",
-    "verse": "প্রত্যেক প্রার্থনা ও অনুরোধের সাথে, সব সময় আত্মায় প্রার্থনা কর। আর এর শেষে, সম্পূর্ণ অভিনিবেশ ও অনুরোধসহ জেগে থাক সকল পবিত্রজনের জন্য, \\ts*",
-    "glPhrase": "pray",
-    "history": {
-      "prayer": {
-        "প্রার্থনা": 1
-      },
-      "request": {
-        "অনুরোধের": 1
-      }
-    },
-    "expected": [
-      "প্রার্থনা:2 কর"
-    ],
-    "selections": [
-      {
-        "text": "প্রার্থনা",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "কর",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "eph",
-        "chapter": 6,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "pray",
-      "checkId": "vqcn",
-      "quote": "προσευχόμενοι",
-      "quoteString": "προσευχόμενοι",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "προσευχόμενοι",
-        "occurrence": 1,
-        "lemma": "προσεύχομαι",
-        "strong": "G43360",
-        "morph": "Gr,V,PPM,NMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "pray"
-    ],
-    "madeUp": false,
-    "source": "bn_glt_eph_book 6:18, tW pray, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-bn-eph-6-7-servant-nqnb",

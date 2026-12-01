@@ -1018,64 +1018,6 @@
     "source": "vi_glt_tit_book 3:8, tW faithful, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-vi-tit-1-1-god-f44k-2",
-    "targetLang": "vi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "god",
-    "verse": "Phao-lô, tôi tớ của Thiên Chúa và sứ đồ của Chúa Cứu Thế Giê-xu, vì đức tin của những người được Thiên Chúa lựa chọn và sự am hiểu chân lý phù hợp với lòng tin kính Chúa,",
-    "glPhrase": "of God",
-    "occurrence": 2,
-    "history": {
-      "of god": {
-        "của thiên chúa": 1
-      }
-    },
-    "expected": [
-      "Thiên:2 Chúa:3"
-    ],
-    "selections": [
-      {
-        "text": "Thiên",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "Chúa",
-        "occurrence": 3,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "god",
-      "checkId": "f44k",
-      "quote": "Θεοῦ",
-      "quoteString": "Θεοῦ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Θεοῦ",
-        "occurrence": 2,
-        "lemma": "θεός",
-        "strong": "G23160",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "god"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_tit_book 1:1, tW god, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-vi-tit-1-2-god-hmks",
     "targetLang": "vi",
     "glLang": "en",
@@ -1691,9 +1633,6 @@
     "history": {
       "godliness": {
         "lòng tin kính chúa": 1
-      },
-      "godlessness": {
-        "sự bất kính": 1
       }
     },
     "expected": [
@@ -2155,8 +2094,7 @@
         "thiện": 1,
         "giỏi": 1,
         "lành": 3,
-        "đáng": 1,
-        "thiện lành": 1
+        "đáng": 1
       }
     },
     "expected": [
@@ -2902,9 +2840,6 @@
     "history": {
       "in love": {
         "trong tình yêu thương": 1
-      },
-      "lovers of their husbands": {
-        "những người yêu chồng": 1
       }
     },
     "expected": [
@@ -3084,123 +3019,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_tit_book 3:15, tW love, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-vi-tit-1-15-purify-hr5s",
-    "targetLang": "vi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "purify",
-    "verse": "Mọi vật đều tinh sạch cho những ai tinh sạch. Nhưng đối với kẻ bại hoại và vô tín, thì chẳng có gì tinh sạch, mà cả tâm trí lẫn lương tâm họ đều đã bị làm cho hư hoại.",
-    "glPhrase": "pure",
-    "history": {
-      "are pure": {
-        "đều tinh sạch": 1
-      }
-    },
-    "expected": [
-      "tinh:2 sạch:2"
-    ],
-    "selections": [
-      {
-        "text": "tinh",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "sạch",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "purify",
-      "checkId": "hr5s",
-      "quote": "καθαροῖς",
-      "quoteString": "καθαροῖς",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καθαροῖς",
-        "occurrence": 1,
-        "lemma": "καθαρός",
-        "strong": "G25130",
-        "morph": "Gr,NS,,,,DMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "purify"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_tit_book 1:15, tW purify, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-vi-tit-1-15-purify-vg9y",
-    "targetLang": "vi",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "purify",
-    "verse": "Mọi vật đều tinh sạch cho những ai tinh sạch. Nhưng đối với kẻ bại hoại và vô tín, thì chẳng có gì tinh sạch, mà cả tâm trí lẫn lương tâm họ đều đã bị làm cho hư hoại.",
-    "glPhrase": "is pure",
-    "history": {
-      "are pure": {
-        "đều tinh sạch": 1
-      },
-      "pure": {
-        "tinh sạch": 1
-      }
-    },
-    "expected": [
-      "tinh:3 sạch:3"
-    ],
-    "selections": [
-      {
-        "text": "tinh",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "sạch",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "purify",
-      "checkId": "vg9y",
-      "quote": "καθαρόν",
-      "quoteString": "καθαρόν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καθαρόν",
-        "occurrence": 1,
-        "lemma": "καθαρός",
-        "strong": "G25130",
-        "morph": "Gr,NP,,,,NNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "purify"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_tit_book 1:15, tW purify, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-vi-tit-2-5-purify-j8nj",

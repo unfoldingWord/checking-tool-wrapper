@@ -1521,9 +1521,6 @@
     "history": {
       "благочестию": {
         "godliness": 1
-      },
-      "нечестие": {
-        "godlessness": 1
       }
     },
     "expected": [
@@ -2007,7 +2004,7 @@
         "good": 1
       },
       "добрых": {
-        "good": 3
+        "good": 2
       },
       "добрую": {
         "good": 1
@@ -2699,9 +2696,6 @@
     "history": {
       "в любви": {
         "in love": 1
-      },
-      "любящими мужей": {
-        "lovers of their husbands": 1
       }
     },
     "expected": [
@@ -2955,9 +2949,6 @@
     "history": {
       "чисто": {
         "are pure": 1
-      },
-      "для чистых": {
-        "pure": 1
       }
     },
     "expected": [

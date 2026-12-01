@@ -165,59 +165,6 @@
     "source": "te_glt_tit_book 3:6, tW christ, GL es-419 glt/v42_es-419_gl"
   },
   {
-    "id": "train-te-tit-1-1-god-f44k-2",
-    "targetLang": "te",
-    "glLang": "es-419",
-    "glOwner": "es-419_gl",
-    "groupId": "god",
-    "verse": "దేవునియొక్క బానిస మరియు యేసు క్రీస్తు యొక్క అపొస్తలుడు అయిన పౌలు, దేవుని ఎన్నుకొన్న ప్రజల విశ్వాసం మరియు ఆ దైవభక్తికి అనుగుణమైన సత్యం గురించిన జ్ఞానం కోసం,",
-    "glPhrase": "de Dios",
-    "occurrence": 2,
-    "history": {
-      "de dios": {
-        "దేవునియొక్క": 1
-      }
-    },
-    "expected": [
-      "దేవుని"
-    ],
-    "selections": [
-      {
-        "text": "దేవుని",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "god",
-      "checkId": "f44k",
-      "quote": "Θεοῦ",
-      "quoteString": "Θεοῦ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Θεοῦ",
-        "occurrence": 2,
-        "lemma": "θεός",
-        "strong": "G23160",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "god"
-    ],
-    "madeUp": false,
-    "source": "te_glt_tit_book 1:1, tW god, GL es-419 glt/v42_es-419_gl"
-  },
-  {
     "id": "train-te-tit-1-2-god-hmks",
     "targetLang": "te",
     "glLang": "es-419",
@@ -1240,73 +1187,6 @@
     "source": "te_glt_tit_book 3:11, tW know, GL es-419 glt/v42_es-419_gl"
   },
   {
-    "id": "train-te-tit-2-4-love-m7kb",
-    "targetLang": "te",
-    "glLang": "es-419",
-    "glOwner": "es-419_gl",
-    "groupId": "love",
-    "verse": "ఇదే విధానంలో యౌవనస్త్రీలు తమ భర్తలను ప్రేమించువారుగా, మరియు తమ బిడ్డలను ప్రేమించు వారుగా ఉండాలని వారు తర్ఫీదుచేయాలి,",
-    "glPhrase": "y amadoras de sus hijos",
-    "history": {
-      "amadoras de sus esposos": {
-        "తమ భర్తలను ప్రేమించు వారుగా": 1
-      }
-    },
-    "expected": [
-      "ప్రేమించువారుగా మరియు తమ:2 బిడ్డలను"
-    ],
-    "selections": [
-      {
-        "text": "ప్రేమించువారుగా",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "మరియు",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "తమ",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "బిడ్డలను",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 2,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "love",
-      "checkId": "m7kb",
-      "quote": "φιλοτέκνους",
-      "quoteString": "φιλοτέκνους",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "φιλοτέκνους",
-        "occurrence": 1,
-        "lemma": "φιλότεκνος",
-        "strong": "G53880",
-        "morph": "Gr,NS,,,,AFP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "love"
-    ],
-    "madeUp": false,
-    "source": "te_glt_tit_book 2:4, tW love, GL es-419 glt/v42_es-419_gl"
-  },
-  {
     "id": "train-te-tit-3-15-love-xuej",
     "targetLang": "te",
     "glLang": "es-419",
@@ -1360,58 +1240,6 @@
     ],
     "madeUp": false,
     "source": "te_glt_tit_book 3:15, tW love, GL es-419 glt/v42_es-419_gl"
-  },
-  {
-    "id": "train-te-tit-1-15-purify-vg9y",
-    "targetLang": "te",
-    "glLang": "es-419",
-    "glOwner": "es-419_gl",
-    "groupId": "purify",
-    "verse": "పవిత్రులకు అన్నీ పవిత్రం అయితే అపవిత్రులు అయిన వారికి, మరియు అవిశ్వాసులకు ఏదీ పవిత్రం కాదు. అయితే ఇద్దరి మనసులు మరియు వారి మనస్సాక్షి అపవిత్రం అయ్యాయి.",
-    "glPhrase": "es puro",
-    "history": {
-      "son puras": {
-        "పవిత్రం": 1
-      }
-    },
-    "expected": [
-      "పవిత్రం:2"
-    ],
-    "selections": [
-      {
-        "text": "పవిత్రం",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "purify",
-      "checkId": "vg9y",
-      "quote": "καθαρόν",
-      "quoteString": "καθαρόν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καθαρόν",
-        "occurrence": 1,
-        "lemma": "καθαρός",
-        "strong": "G25130",
-        "morph": "Gr,NP,,,,NNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "purify"
-    ],
-    "madeUp": false,
-    "source": "te_glt_tit_book 1:15, tW purify, GL es-419 glt/v42_es-419_gl"
   },
   {
     "id": "train-te-tit-2-5-purify-j8nj",

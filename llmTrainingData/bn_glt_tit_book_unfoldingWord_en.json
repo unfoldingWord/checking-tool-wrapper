@@ -298,59 +298,6 @@
     "source": "bn_glt_tit_book 2:10, tW faith, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-bn-tit-1-1-god-f44k-2",
-    "targetLang": "bn",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "god",
-    "verse": "পৌল, ঈশ্বরের একজন দাস ও যীশু খ্রীষ্টের একজন প্রেরিত, ঈশ্বরের মনোনীত ব্যক্তিদের বিশ্বাস অনুসারে এবং ভক্তির সহমতে সত্যের জ্ঞান অনুসারে,",
-    "glPhrase": "of God",
-    "occurrence": 2,
-    "history": {
-      "of god": {
-        "ঈশ্বরের": 1
-      }
-    },
-    "expected": [
-      "ঈশ্বরের:2"
-    ],
-    "selections": [
-      {
-        "text": "ঈশ্বরের",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "god",
-      "checkId": "f44k",
-      "quote": "Θεοῦ",
-      "quoteString": "Θεοῦ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Θεοῦ",
-        "occurrence": 2,
-        "lemma": "θεός",
-        "strong": "G23160",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "god"
-    ],
-    "madeUp": false,
-    "source": "bn_glt_tit_book 1:1, tW god, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-bn-tit-1-3-god-uj2x",
     "targetLang": "bn",
     "glLang": "en",
@@ -834,9 +781,6 @@
     "history": {
       "godliness": {
         "ভক্তির সহমতে": 1
-      },
-      "godlessness": {
-        "ঈশ্বরহীনতা": 1
       }
     },
     "expected": [
@@ -1003,8 +947,7 @@
         "এমন এক বন্ধু যে সভ্য": 1
       },
       "good": {
-        "ভাল": 1,
-        "ভালো": 1
+        "ভাল": 1
       }
     },
     "expected": [

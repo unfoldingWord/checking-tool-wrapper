@@ -141,9 +141,6 @@
       },
       "لِإِبْرَاهِيمَ": {
         "áp ra ham": 1
-      },
-      "إِبْرَاهِيمُ": {
-        "áp ra ham": 1
       }
     },
     "expected": [
@@ -1032,84 +1029,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_luk_book 20:37, tW abraham, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-vi-luk-16-18-adultery-ckqp-2",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "adultery",
-    "verse": "Hết thảy kẻ nào ly hôn vợ mình và cưới người khác thì phạm tội ngoại tình, kẻ cưới người phụ nữ đã bị ly hôn với chồng thì cũng phạm tội ngoại tình.\n\\p",
-    "glPhrase": "يَزْنِي",
-    "occurrence": 2,
-    "history": {
-      "يَزْنِي": {
-        "thì phạm tội ngoại tình": 1
-      }
-    },
-    "expected": [
-      "thì:2 cũng phạm:2 tội:2 ngoại:2 tình:2"
-    ],
-    "selections": [
-      {
-        "text": "thì",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "cũng",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "phạm",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "tội",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "ngoại",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "tình",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 16,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "adultery",
-      "checkId": "ckqp",
-      "quote": "μοιχεύει",
-      "quoteString": "μοιχεύει",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "μοιχεύει",
-        "occurrence": 2,
-        "lemma": "μοιχεύω",
-        "strong": "G34310",
-        "morph": "Gr,V,IPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "adultery"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 16:18, tW adultery, GL ar avd/v6.9_BSOJ"
   },
   {
     "id": "train-vi-luk-18-11-adultery-dteb",
@@ -3996,9 +3915,6 @@
       },
       "وَتَدْهَنُهُمَا": {
         "xức cho": 1
-      },
-      "تَدْهُنْ": {
-        "ông xức": 1
       }
     },
     "expected": [
@@ -5586,7 +5502,7 @@
         "thẩm quyền": 1
       },
       "سُلْطَانٍ": {
-        "thẩm quyền": 2
+        "thẩm quyền": 1
       },
       "وَسُلْطَانًا": {
         "thẩm quyền": 1
@@ -6529,9 +6445,6 @@
       "لِيَعْتَمِدُوا": {
         "để chịu làm báp têm": 1,
         "để chịu báp têm": 1
-      },
-      "أُعَمِّدُكُمْ": {
-        "làm báp têm": 1
       }
     },
     "expected": [
@@ -6681,9 +6594,6 @@
       },
       "سَيُعَمِّدُكُمْ": {
         "sẽ làm báp têm": 1
-      },
-      "وَلَمَّا ٱعْتَمَدَ": {
-        "chịu báp têm": 1
       }
     },
     "expected": [
@@ -6845,9 +6755,6 @@
       },
       "ٱعْتَمَدَ": {
         "chịu báp têm": 1
-      },
-      "مُعْتَمِدِينَ": {
-        "lúc chịu báp têm": 1
       }
     },
     "expected": [
@@ -7116,9 +7023,6 @@
       "مُعْتَمِدِينَ": {
         "lúc chịu báp têm": 1,
         "khi chịu làm báp têm": 1
-      },
-      "صِبْغَةٌ": {
-        "một phép báp têm": 1
       }
     },
     "expected": [
@@ -12298,9 +12202,6 @@
       },
       "يَوْمٍ": {
         "một ngày": 1
-      },
-      "يَوْمًا": {
-        "trong ngày": 1
       }
     },
     "expected": [
@@ -12877,9 +12778,6 @@
       },
       "ٱلنَّهَارُ": {
         "ngày mới": 1
-      },
-      "أَيَّامٌ": {
-        "ngày": 1
       }
     },
     "expected": [
@@ -14550,7 +14448,7 @@
         "ngày": 1
       },
       "أَيَّامٍ": {
-        "ngày": 4,
+        "ngày": 3,
         "tuổi": 1
       },
       "وَنَهَارًا": {
@@ -15385,8 +15283,7 @@
         "ngày": 1
       },
       "أَيَّامٌ": {
-        "ngày": 1,
-        "những ngày": 1
+        "ngày": 1
       },
       "كُلَّ يَوْمٍ": {
         "ngày": 3
@@ -15581,7 +15478,7 @@
     "occurrence": 2,
     "history": {
       "أَيَّامِ": {
-        "thời": 3,
+        "thời": 2,
         "các ngày": 1
       },
       "أَيَّامِهِمَا": {
@@ -19784,9 +19681,6 @@
     "history": {
       "سَاعَةٍ": {
         "giờ": 1
-      },
-      "ٱلسَّاعَةِ": {
-        "giờ": 1
       }
     },
     "expected": [
@@ -21223,63 +21117,6 @@
     "source": "vi_glt_luk_book 23:39, tW blasphemy, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-vi-luk-1-42-bless-m2tf",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "bless",
-    "verse": "Bà kêu lớn tiếng mà nói: “Cô được phước thay giữa vòng phụ nữ, thai nhi trong dạ cô cũng được phước.",
-    "glPhrase": "وَمُبَارَكَةٌ هِيَ",
-    "history": {
-      "مُبَارَكَةٌ": {
-        "được phước thay": 1
-      }
-    },
-    "expected": [
-      "được:2 phước:2"
-    ],
-    "selections": [
-      {
-        "text": "được",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "phước",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 1,
-        "verse": 42
-      },
-      "tool": "translationWords",
-      "groupId": "bless",
-      "checkId": "m2tf",
-      "quote": "εὐλογημένος",
-      "quoteString": "εὐλογημένος",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "εὐλογημένος",
-        "occurrence": 1,
-        "lemma": "εὐλογέω",
-        "strong": "G21270",
-        "morph": "Gr,V,PEP,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "bless"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 1:42, tW bless, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-vi-luk-1-45-bless-jnpt",
     "targetLang": "vi",
     "glLang": "ar",
@@ -21905,8 +21742,7 @@
         "chúc phước": 1
       },
       "طُوبَاكُمْ": {
-        "phước cho anh chị em": 1,
-        "phước cho": 1
+        "phước cho anh chị em": 1
       }
     },
     "expected": [
@@ -23757,58 +23593,6 @@
     "source": "vi_glt_luk_book 24:53, tW bless, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-vi-luk-8-29-bond-j7ck",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "bond",
-    "verse": "Vì Ngài đã truyền lệnh cho uế linh đi ra khỏi người đàn ông ấy. Bởi nhiều phen nó chiếm hữu anh, còn anh vốn đã bị xiềng lại bằng xích và cùm, dù cho bị canh giữ, thì bởi ma quỷ, mỗi khi bứt phá xiềng, anh bị đưa đẩy vào hoang mạc.",
-    "glPhrase": "ٱلرُّبُطَ",
-    "history": {
-      "وَقَدْ رُبِطَ": {
-        "anh vốn đã bị xiềng lại": 1
-      }
-    },
-    "expected": [
-      "xiềng:2"
-    ],
-    "selections": [
-      {
-        "text": "xiềng",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 8,
-        "verse": 29
-      },
-      "tool": "translationWords",
-      "groupId": "bond",
-      "checkId": "j7ck",
-      "quote": "δεσμὰ",
-      "quoteString": "δεσμὰ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "δεσμὰ",
-        "occurrence": 1,
-        "lemma": "δεσμός",
-        "strong": "G11990",
-        "morph": "Gr,N,,,,,ANP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "bond"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 8:29, tW bond, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-vi-luk-10-34-bond-hgfy",
     "targetLang": "vi",
     "glLang": "ar",
@@ -23958,9 +23742,6 @@
       },
       "وَضَمَدَ": {
         "anh băng bó": 1
-      },
-      "قَدْ رَبَطَهَا": {
-        "đã trói buộc": 1
       }
     },
     "expected": [
@@ -25713,7 +25494,7 @@
       },
       "لِقَيْصَرَ": {
         "cho sê sa": 1,
-        "của sê sa": 2
+        "của sê sa": 1
       }
     },
     "expected": [
@@ -26625,9 +26406,6 @@
       },
       "تُدْعَى": {
         "con sẽ được gọi là": 1,
-        "được gọi là": 1
-      },
-      "سُمِّيَ": {
         "được gọi là": 1
       }
     },
@@ -31162,9 +30940,6 @@
       },
       "وَأَخْرَجُوا": {
         "loại bỏ": 1
-      },
-      "أُخْرِجِ": {
-        "tôi lấy ra": 1
       }
     },
     "expected": [
@@ -31230,12 +31005,6 @@
       },
       "وَأَخْرَجُوا": {
         "loại bỏ": 1
-      },
-      "أُخْرِجِ": {
-        "tôi lấy ra": 1
-      },
-      "أَخْرِجْ": {
-        "hãy lấy ra": 1
       }
     },
     "expected": [
@@ -31759,9 +31528,6 @@
         "ông ta trừ": 1
       },
       "إِنِّي أُخْرِجُ": {
-        "đuổi": 1
-      },
-      "أُخْرِجُ": {
         "đuổi": 1
       }
     },
@@ -35160,84 +34926,6 @@
     "source": "vi_glt_luk_book 23:26, tW cross, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-vi-luk-23-21-crucify-f6zs-2",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "crucify",
-    "verse": "Nhưng họ kêu lên rằng: “Hãy đóng đinh! Đóng đinh hắn trên cây thập tự!”",
-    "glPhrase": "ٱصْلِبْهُ",
-    "occurrence": 2,
-    "history": {
-      "ٱصْلِبْهُ": {
-        "hãy đóng đinh": 1
-      }
-    },
-    "expected": [
-      "đóng đinh:2 trên cây thập tự"
-    ],
-    "selections": [
-      {
-        "text": "đóng",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "đinh",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "trên",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "cây",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "thập",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "tự",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 23,
-        "verse": 21
-      },
-      "tool": "translationWords",
-      "groupId": "crucify",
-      "checkId": "f6zs",
-      "quote": "σταύρου",
-      "quoteString": "σταύρου",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "σταύρου",
-        "occurrence": 2,
-        "lemma": "σταυρόω",
-        "strong": "G47170",
-        "morph": "Gr,V,MPA2,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "crucify"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 23:21, tW crucify, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-vi-luk-23-23-crucify-tapw",
     "targetLang": "vi",
     "glLang": "ar",
@@ -37077,7 +36765,7 @@
     "glPhrase": "دَاوُدَ",
     "history": {
       "دَاوُدَ": {
-        "đa vít": 4
+        "đa vít": 3
       }
     },
     "expected": [
@@ -38422,9 +38110,6 @@
       },
       "شَيْطَانٌ": {
         "quỷ ám": 1
-      },
-      "أَرْوَاحٍ شِرِّيرَةٍ": {
-        "tà linh": 1
       }
     },
     "expected": [
@@ -38692,9 +38377,6 @@
       },
       "شَيَاطِينَ": {
         "quỷ dữ": 1
-      },
-      "ٱلرُّوحَ ٱلنَّجِسَ": {
-        "uế linh": 1
       }
     },
     "expected": [
@@ -39390,7 +39072,7 @@
         "linh của quỷ ô uế": 1
       },
       "ٱلشَّيْطَانُ": {
-        "quỷ": 2
+        "quỷ": 1
       },
       "ٱلْأَرْوَاحَ ٱلنَّجِسَةَ": {
         "cho uế linh": 1
@@ -39967,9 +39649,6 @@
       },
       "ٱلْأَرْوَاحَ": {
         "các linh": 1
-      },
-      "شَيْطَانًا": {
-        "một con quỷ": 1
       }
     },
     "expected": [
@@ -40163,8 +39842,7 @@
         "các quỷ": 1
       },
       "ٱلشَّيَاطِينِ": {
-        "các quỷ": 1,
-        "quỷ": 1
+        "các quỷ": 1
       },
       "رُوحٌ": {
         "một linh": 1
@@ -41711,69 +41389,6 @@
     "source": "vi_glt_luk_book 20:47, tW devour, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-vi-luk-12-56-discernment-d6cp-2",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "discernment",
-    "verse": "Hạng đạo đức giả! Anh chị em biết giải thích các hiện tượng của trời và của đất, nhưng sao anh chị em không hiểu biết để giải thích thời kỳ hiện nay?",
-    "glPhrase": "تُمَيِّزُونَهُ",
-    "occurrence": 2,
-    "history": {
-      "أَنْ تُمَيِّزُوا": {
-        "giải thích": 1
-      }
-    },
-    "expected": [
-      "để giải:2 thích:2"
-    ],
-    "selections": [
-      {
-        "text": "để",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "giải",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "thích",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 12,
-        "verse": 56
-      },
-      "tool": "translationWords",
-      "groupId": "discernment",
-      "checkId": "d6cp",
-      "quote": "δοκιμάζειν",
-      "quoteString": "δοκιμάζειν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "δοκιμάζειν",
-        "occurrence": 2,
-        "lemma": "δοκιμάζω",
-        "strong": "G13810",
-        "morph": "Gr,V,NPA,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "discernment"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 12:56, tW discernment, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-vi-luk-23-14-discernment-achh",
     "targetLang": "vi",
     "glLang": "ar",
@@ -42430,8 +42045,7 @@
         "các môn đồ": 1
       },
       "تَلَامِيذُهُ": {
-        "môn đồ": 1,
-        "các môn đồ": 1
+        "môn đồ": 1
       },
       "تَلَامِيذَهُ": {
         "các môn đồ": 1
@@ -43435,8 +43049,7 @@
       },
       "مِنْ تَلَامِيذِهِ": {
         "các môn đồ": 1,
-        "môn đồ": 1,
-        "trong các môn đồ": 1
+        "môn đồ": 1
       },
       "ٱلتِّلْمِيذُ": {
         "môn đồ": 1
@@ -47559,7 +47172,7 @@
     "history": {
       "أَلِيصَابَاتُ": {
         "là ê li sa bét": 1,
-        "ê li sa bét": 5
+        "ê li sa bét": 4
       },
       "عَلَى أَلِيصَابَاتَ": {
         "ê li sa bét": 1
@@ -48074,9 +47687,6 @@
       },
       "وَٱلْأَشْرَارِ": {
         "tà ác": 1
-      },
-      "وَٱلْإِنْسَانُ ٱلشِّرِّيرُ": {
-        "kẻ ác": 1
       }
     },
     "expected": [
@@ -48140,12 +47750,6 @@
       },
       "وَٱلْأَشْرَارِ": {
         "tà ác": 1
-      },
-      "وَٱلْإِنْسَانُ ٱلشِّرِّيرُ": {
-        "kẻ ác": 1
-      },
-      "كَنْزِ قَلْبِهِ ٱلشِّرِّيرِ": {
-        "điều ác": 1
       }
     },
     "expected": [
@@ -49053,9 +48657,6 @@
       },
       "ٱلْمُرْتَفِعَةُ": {
         "ngươi sẽ được nhấc lên": 1
-      },
-      "مَنْ يَرْفَعُ": {
-        "tôn lên": 1
       }
     },
     "expected": [
@@ -49263,7 +48864,7 @@
         "ngươi sẽ được nhấc lên": 1
       },
       "مَنْ يَرْفَعُ": {
-        "tôn lên": 2
+        "tôn lên": 1
       },
       "يَرْتَفِعُ": {
         "sẽ được tôn lên": 1
@@ -49393,9 +48994,6 @@
     "glPhrase": "أَمِينٌ",
     "history": {
       "ٱلْأَمِينُ": {
-        "trung tín": 1
-      },
-      "اَلْأَمِينُ": {
         "trung tín": 1
       }
     },
@@ -51663,9 +51261,6 @@
       },
       "وَخَافُوا": {
         "họ e sợ": 1
-      },
-      "تَخَافُونَ": {
-        "phải sợ": 1
       }
     },
     "expected": [
@@ -51754,12 +51349,6 @@
       },
       "وَخَافُوا": {
         "họ e sợ": 1
-      },
-      "تَخَافُونَ": {
-        "phải sợ": 1
-      },
-      "خَافُوا": {
-        "hãy sợ": 1
       }
     },
     "expected": [
@@ -54198,9 +53787,6 @@
       },
       "سَامَحَهُ": {
         "chủ nợ đã tha": 1
-      },
-      "قَدْ غُفِرَتْ": {
-        "đã được tha thứ": 1
       }
     },
     "expected": [
@@ -54543,9 +54129,6 @@
       },
       "يَغْفِرُ": {
         "tha": 1
-      },
-      "وَٱغْفِرْ": {
-        "xin tha thứ": 1
       }
     },
     "expected": [
@@ -54719,8 +54302,7 @@
         "đã được tha thứ": 1
       },
       "يُغْفَرُ": {
-        "được tha thứ": 1,
-        "sẽ được tha": 1
+        "được tha thứ": 1
       },
       "مَغْفُورَةٌ لَكِ": {
         "đã được tha thứ": 1
@@ -55445,7 +55027,7 @@
         "quả": 1
       },
       "ثَمَرًا": {
-        "trái": 2
+        "trái": 1
       }
     },
     "expected": [
@@ -57543,7 +57125,7 @@
         "vùng ga li lê": 1
       },
       "ٱلْجَلِيلِيِّينَ": {
-        "những người ga li lê": 2
+        "những người ga li lê": 1
       }
     },
     "expected": [
@@ -58242,9 +57824,6 @@
     "history": {
       "ٱلْأَجْيَالِ": {
         "thế hệ": 1
-      },
-      "جِيلِ": {
-        "thế hệ này": 1
       }
     },
     "expected": [
@@ -58519,8 +58098,7 @@
         "thế thuộc hệ": 1
       },
       "ٱلْجِيلُ": {
-        "cái thế hệ": 1,
-        "thế hệ": 1
+        "cái thế hệ": 1
       }
     },
     "expected": [
@@ -59325,9 +58903,6 @@
         "đến với các dân ngoại quốc": 1
       },
       "إِلَى ٱلْأُمَمِ": {
-        "các dân ngoại quốc": 1
-      },
-      "ٱلْأُمَمِ": {
         "các dân ngoại quốc": 1
       }
     },
@@ -63656,7 +63231,7 @@
         "thiên chúa": 1
       },
       "ٱللهَ": {
-        "thiên chúa": 7,
+        "thiên chúa": 6,
         "cho thiên chúa": 1
       },
       "إِلَهُ": {
@@ -65643,7 +65218,7 @@
         "thiên chúa": 1
       },
       "ٱللهَ": {
-        "thiên chúa": 11,
+        "thiên chúa": 10,
         "cho thiên chúa": 1
       },
       "إِلَهُ": {
@@ -66755,7 +66330,7 @@
       },
       "ٱللهَ": {
         "thiên chúa": 14,
-        "cho thiên chúa": 2
+        "cho thiên chúa": 1
       },
       "إِلَهُ": {
         "thiên chúa": 1
@@ -67226,9 +66801,6 @@
       },
       "وَهُوَ ٱللهُ": {
         "thiên chúa": 1
-      },
-      "للهِ": {
-        "của thiên chúa": 1
       }
     },
     "expected": [
@@ -67416,7 +66988,7 @@
         "cho thiên chúa": 2
       },
       "إِلَهُ": {
-        "thiên chúa": 2
+        "thiên chúa": 1
       },
       "إِلَهِنَا": {
         "của thiên chúa": 1
@@ -67526,7 +67098,7 @@
         "cho thiên chúa": 2
       },
       "إِلَهُ": {
-        "thiên chúa": 2
+        "thiên chúa": 1
       },
       "إِلَهِنَا": {
         "của thiên chúa": 1
@@ -67563,9 +67135,6 @@
       },
       "للهِ": {
         "của thiên chúa": 1
-      },
-      "وَإِلَهُ": {
-        "thiên chúa": 1
       }
     },
     "expected": [
@@ -68680,9 +68249,6 @@
       },
       "ٱلْآبِ": {
         "của cha": 1
-      },
-      "أَيُّهَا ٱلْآبُ": {
-        "lạy cha": 1
       }
     },
     "expected": [
@@ -68816,9 +68382,6 @@
       },
       "أَيُّهَا ٱلْآبُ": {
         "lạy cha": 2
-      },
-      "أَبِي": {
-        "cha": 1
       }
     },
     "expected": [
@@ -68883,12 +68446,6 @@
       },
       "أَيُّهَا ٱلْآبُ": {
         "lạy cha": 2
-      },
-      "أَبِي": {
-        "cha": 1
-      },
-      "ٱلْآبُ": {
-        "cha": 1
       }
     },
     "expected": [
@@ -69821,9 +69378,6 @@
       },
       "أَحْسِنُوا": {
         "cách tốt lành": 1
-      },
-      "أَحْسَنْتُمْ": {
-        "anh chị em đối xử tốt": 1
       }
     },
     "expected": [
@@ -70150,9 +69704,6 @@
       },
       "وَأَحْسِنُوا": {
         "đối xử tốt với họ": 1
-      },
-      "جَيِّدَةٍ": {
-        "tốt": 1
       }
     },
     "expected": [
@@ -70307,9 +69858,6 @@
       },
       "جَيِّدَةٍ": {
         "tốt": 1
-      },
-      "ٱلصَّالِحُ": {
-        "thiện": 1
       }
     },
     "expected": [
@@ -70392,12 +69940,6 @@
       },
       "جَيِّدَةٍ": {
         "tốt": 1
-      },
-      "ٱلصَّالِحُ": {
-        "thiện": 1
-      },
-      "ٱلصَّالِحِ": {
-        "thiện lành": 1
       }
     },
     "expected": [
@@ -70771,9 +70313,6 @@
         "cách đúng đắn": 1
       },
       "ٱلصَّالِحَةِ": {
-        "tốt": 1
-      },
-      "ٱلْجَيِّدَةِ": {
         "tốt": 1
       }
     },
@@ -71915,9 +71454,6 @@
       },
       "خَيْرَاتِكَ": {
         "phần tốt": 1
-      },
-      "صَالِحًا": {
-        "nhân lành": 1
       }
     },
     "expected": [
@@ -72177,9 +71713,6 @@
       "صَالِحًا": {
         "nhân lành": 1,
         "là nhân lành": 1
-      },
-      "نِعِمَّا": {
-        "được lắm": 1
       }
     },
     "expected": [
@@ -72751,133 +72284,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_luk_book 17:6, tW grain, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-vi-luk-10-2-harvest-jqda",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "harvest",
-    "verse": "Ngài nói với họ: “Dù mùa gặt thì thật trúng, nhưng thợ gặt thì ít quá. Vậy hãy cầu xin Chúa của mùa gặt để Ngài sai phái thợ gặt vào vụ thu hoạch của Ngài.",
-    "glPhrase": "ٱلْحَصَادِ",
-    "history": {
-      "ٱلْحَصَادَ": {
-        "mùa gặt": 1
-      }
-    },
-    "expected": [
-      "của mùa:2 gặt:3"
-    ],
-    "selections": [
-      {
-        "text": "của",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "mùa",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "gặt",
-        "occurrence": 3,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 10,
-        "verse": 2
-      },
-      "tool": "translationWords",
-      "groupId": "harvest",
-      "checkId": "jqda",
-      "quote": "θερισμοῦ",
-      "quoteString": "θερισμοῦ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "θερισμοῦ",
-        "occurrence": 1,
-        "lemma": "θερισμός",
-        "strong": "G23260",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "harvest"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 10:2, tW harvest, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-vi-luk-10-2-harvest-rwd8",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "harvest",
-    "verse": "Ngài nói với họ: “Dù mùa gặt thì thật trúng, nhưng thợ gặt thì ít quá. Vậy hãy cầu xin Chúa của mùa gặt để Ngài sai phái thợ gặt vào vụ thu hoạch của Ngài.",
-    "glPhrase": "حَصَادِهِ",
-    "history": {
-      "ٱلْحَصَادَ": {
-        "mùa gặt": 1
-      },
-      "ٱلْحَصَادِ": {
-        "của mùa gặt": 1
-      }
-    },
-    "expected": [
-      "vụ thu hoạch"
-    ],
-    "selections": [
-      {
-        "text": "vụ",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "thu",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "hoạch",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 10,
-        "verse": 2
-      },
-      "tool": "translationWords",
-      "groupId": "harvest",
-      "checkId": "rwd8",
-      "quote": "θερισμὸν",
-      "quoteString": "θερισμὸν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "θερισμὸν",
-        "occurrence": 1,
-        "lemma": "θερισμός",
-        "strong": "G23260",
-        "morph": "Gr,N,,,,,AMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "harvest"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 10:2, tW harvest, GL ar avd/v6.9_BSOJ"
   },
   {
     "id": "train-vi-luk-12-24-harvest-pmvh",
@@ -74513,7 +73919,7 @@
         "thiên": 1
       },
       "ٱلسَّمَاءِ": {
-        "trời": 17,
+        "trời": 16,
         "của trời": 1
       },
       "ٱلسَّمَاءُ": {
@@ -75331,9 +74737,6 @@
     "history": {
       "وَهِيرُودُسُ": {
         "hê rốt": 1
-      },
-      "هِيرُودُسُ": {
-        "hê rốt": 1
       }
     },
     "expected": [
@@ -75719,7 +75122,7 @@
         "hê rốt": 4
       },
       "هِيرُودُسَ": {
-        "của hê rốt": 2,
+        "của hê rốt": 1,
         "hê rốt": 1
       }
     },
@@ -78402,7 +77805,7 @@
     "glPhrase": "بِٱلرُّوحِ",
     "history": {
       "مِنَ ٱلرُّوحِ ٱلْقُدُسِ": {
-        "chúa thánh linh": 4
+        "chúa thánh linh": 3
       },
       "اَلرُّوحُ ٱلْقُدُسُ": {
         "chúa thánh linh": 1
@@ -80819,9 +80222,6 @@
       },
       "بَيْتِكَ": {
         "nhà": 1
-      },
-      "بَيْتًا": {
-        "nhà": 1
       }
     },
     "expected": [
@@ -80965,9 +80365,6 @@
         "nhà": 1
       },
       "ٱلْبَيْتَ": {
-        "nhà": 1
-      },
-      "بَيْتَهُ": {
         "nhà": 1
       }
     },
@@ -82068,7 +81465,7 @@
         "nhà": 1
       },
       "بَيْتٍ": {
-        "nhà": 3
+        "nhà": 2
       },
       "بَيْتِي": {
         "nhà": 1
@@ -82244,7 +81641,7 @@
       },
       "ٱلْبَيْتِ": {
         "của ngôi nhà": 1,
-        "ngôi nhà": 2,
+        "ngôi nhà": 1,
         "nhà": 3
       },
       "بَيْتَكَ": {
@@ -82338,15 +81735,14 @@
       },
       "ٱلْبَيْتِ": {
         "của ngôi nhà": 1,
-        "ngôi nhà": 2,
+        "ngôi nhà": 1,
         "nhà": 3
       },
       "بَيْتَكَ": {
         "nhà": 1
       },
       "بَيْتٍ": {
-        "nhà": 3,
-        "nhà này": 1
+        "nhà": 3
       },
       "بَيْتِي": {
         "nhà": 1
@@ -82536,9 +81932,6 @@
         "nhà khác": 1
       },
       "بَيْتِي": {
-        "nhà": 1
-      },
-      "وَبَيْتٍ": {
         "nhà": 1
       }
     },
@@ -84336,9 +83729,6 @@
       },
       "بُيُوتِهِمْ": {
         "nhà": 1
-      },
-      "إِنَّ بَيْتِي": {
-        "nhà": 1
       }
     },
     "expected": [
@@ -84843,63 +84233,6 @@
     "source": "vi_glt_luk_book 22:54, tW house, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-vi-luk-14-11-humble-ehbm",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "humble",
-    "verse": "Vì ai tôn mình lên sẽ bị hạ xuống, và ai hạ mình xuống sẽ được tôn lên.”\n\\p",
-    "glPhrase": "وَمَنْ يَضَعُ",
-    "history": {
-      "يَتَّضِعُ": {
-        "sẽ bị hạ xuống": 1
-      }
-    },
-    "expected": [
-      "hạ:2 xuống:2"
-    ],
-    "selections": [
-      {
-        "text": "hạ",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "xuống",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 14,
-        "verse": 11
-      },
-      "tool": "translationWords",
-      "groupId": "humble",
-      "checkId": "ehbm",
-      "quote": "ταπεινῶν",
-      "quoteString": "ταπεινῶν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ταπεινῶν",
-        "occurrence": 1,
-        "lemma": "ταπεινόω",
-        "strong": "G50130",
-        "morph": "Gr,V,PPA,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "humble"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 14:11, tW humble, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-vi-luk-18-14-humble-xcc4",
     "targetLang": "vi",
     "glLang": "ar",
@@ -84979,7 +84312,7 @@
     "glPhrase": "يَضَعُ",
     "history": {
       "يَتَّضِعُ": {
-        "sẽ bị hạ xuống": 2
+        "sẽ bị hạ xuống": 1
       },
       "وَمَنْ يَضَعُ": {
         "hạ xuống": 1
@@ -88260,9 +87593,6 @@
       },
       "عَنْ أُورُشَلِيمَ": {
         "thành giê ru sa lem": 1
-      },
-      "يَا أُورُشَلِيمُ": {
-        "ôi giê ru sa lem": 1
       }
     },
     "expected": [
@@ -91406,7 +90736,7 @@
       "يَسُوعَ": {
         "là giê xu": 1,
         "giê xu": 2,
-        "chúa giê xu": 6
+        "chúa giê xu": 5
       },
       "يَسُوعُ": {
         "giê xu": 1,
@@ -91630,7 +90960,7 @@
       "يَسُوعَ": {
         "là giê xu": 1,
         "giê xu": 2,
-        "chúa giê xu": 7
+        "chúa giê xu": 6
       },
       "يَسُوعُ": {
         "giê xu": 1,
@@ -94405,7 +93735,7 @@
       "يَسُوعَ": {
         "là giê xu": 1,
         "giê xu": 3,
-        "chúa giê xu": 13
+        "chúa giê xu": 12
       },
       "يَسُوعُ": {
         "giê xu": 1,
@@ -96864,8 +96194,7 @@
       "يُوحَنَّا": {
         "là giăng": 1,
         "giăng": 6,
-        "của giăng": 1,
-        "cho ông": 1
+        "của giăng": 1
       }
     },
     "expected": [
@@ -97139,7 +96468,7 @@
       "يُوحَنَّا": {
         "là giăng": 1,
         "giăng": 7,
-        "của giăng": 2,
+        "của giăng": 1,
         "cho ông": 1,
         "cho giăng": 1
       },
@@ -97970,9 +97299,6 @@
       },
       "يُونَانُ": {
         "giô na": 1
-      },
-      "يُونَانَ": {
-        "của giô na": 1
       }
     },
     "expected": [
@@ -98268,68 +97594,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_luk_book 4:22, tW josephnt, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-vi-luk-1-14-joy-uf3c",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "joy",
-    "verse": "Đó sẽ là niềm vui mừng, sung sướng cho ông, và nhiều người sẽ hoan hỉ nhờ sự ra đời của cậu bé.",
-    "glPhrase": "سَيَفْرَحُونَ",
-    "history": {
-      "فَرَحٌ": {
-        "niềm vui mừng": 1
-      }
-    },
-    "expected": [
-      "sẽ:2 hoan hỉ"
-    ],
-    "selections": [
-      {
-        "text": "sẽ",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "hoan",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "hỉ",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 1,
-        "verse": 14
-      },
-      "tool": "translationWords",
-      "groupId": "joy",
-      "checkId": "uf3c",
-      "quote": "χαρήσονται",
-      "quoteString": "χαρήσονται",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "χαρήσονται",
-        "occurrence": 1,
-        "lemma": "χαίρω",
-        "strong": "G54630",
-        "morph": "Gr,V,IFP3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "joy"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 1:14, tW joy, GL ar avd/v6.9_BSOJ"
   },
   {
     "id": "train-vi-luk-1-47-joy-bggp",
@@ -98865,9 +98129,6 @@
       },
       "اِفْرَحُوا": {
         "hãy hân hoan": 1
-      },
-      "تَفْرَحُوا": {
-        "vui mừng": 1
       }
     },
     "expected": [
@@ -100791,226 +100052,6 @@
     "source": "vi_glt_luk_book 23:5, tW judea, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-vi-luk-6-37-judge-u964",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "judge",
-    "verse": "Đừng đoán xét, thì anh chị em chắc chắn không bị đoán xét. Đừng lên án thì anh chị em chắc chắn không bị lên án. Hãy tha thứ, thì anh chị em sẽ được tha thứ.",
-    "glPhrase": "تُدَانُوا",
-    "history": {
-      "تَدِينُوا": {
-        "đoán xét": 1
-      }
-    },
-    "expected": [
-      "anh chị em bị đoán:2 xét:2"
-    ],
-    "selections": [
-      {
-        "text": "anh",
-        "occurrence": 1,
-        "occurrences": 3
-      },
-      {
-        "text": "chị",
-        "occurrence": 1,
-        "occurrences": 3
-      },
-      {
-        "text": "em",
-        "occurrence": 1,
-        "occurrences": 3
-      },
-      {
-        "text": "bị",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "đoán",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "xét",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 6,
-        "verse": 37
-      },
-      "tool": "translationWords",
-      "groupId": "judge",
-      "checkId": "u964",
-      "quote": "κριθῆτε",
-      "quoteString": "κριθῆτε",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "κριθῆτε",
-        "occurrence": 1,
-        "lemma": "κρίνω",
-        "strong": "G29190",
-        "morph": "Gr,V,SAP2,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "judge"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 6:37, tW judge, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-vi-luk-6-37-judge-cg5z",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "judge",
-    "verse": "Đừng đoán xét, thì anh chị em chắc chắn không bị đoán xét. Đừng lên án thì anh chị em chắc chắn không bị lên án. Hãy tha thứ, thì anh chị em sẽ được tha thứ.",
-    "glPhrase": "تَقْضُوا عَلَى أَحَدٍ",
-    "history": {
-      "تَدِينُوا": {
-        "đoán xét": 1
-      },
-      "تُدَانُوا": {
-        "anh chị em bị đoán xét": 1
-      }
-    },
-    "expected": [
-      "lên án"
-    ],
-    "selections": [
-      {
-        "text": "lên",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "án",
-        "occurrence": 1,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 6,
-        "verse": 37
-      },
-      "tool": "translationWords",
-      "groupId": "judge",
-      "checkId": "cg5z",
-      "quote": "καταδικάζετε",
-      "quoteString": "καταδικάζετε",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καταδικάζετε",
-        "occurrence": 1,
-        "lemma": "καταδικάζω",
-        "strong": "G26130",
-        "morph": "Gr,V,MPA2,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "judge"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 6:37, tW judge, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-vi-luk-6-37-judge-tq3r",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "judge",
-    "verse": "Đừng đoán xét, thì anh chị em chắc chắn không bị đoán xét. Đừng lên án thì anh chị em chắc chắn không bị lên án. Hãy tha thứ, thì anh chị em sẽ được tha thứ.",
-    "glPhrase": "يُقْضَى عَلَيْكُمْ",
-    "history": {
-      "تَدِينُوا": {
-        "đoán xét": 1
-      },
-      "تُدَانُوا": {
-        "anh chị em bị đoán xét": 1
-      },
-      "تَقْضُوا عَلَى أَحَدٍ": {
-        "lên án": 1
-      }
-    },
-    "expected": [
-      "anh:2 chị:2 em:2 bị:2 lên:2 án:2"
-    ],
-    "selections": [
-      {
-        "text": "anh",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "chị",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "em",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "bị",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "lên",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "án",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 6,
-        "verse": 37
-      },
-      "tool": "translationWords",
-      "groupId": "judge",
-      "checkId": "tq3r",
-      "quote": "καταδικασθῆτε",
-      "quoteString": "καταδικασθῆτε",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καταδικασθῆτε",
-        "occurrence": 1,
-        "lemma": "καταδικάζω",
-        "strong": "G26130",
-        "morph": "Gr,V,SAP2,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "judge"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 6:37, tW judge, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-vi-luk-7-43-judge-y6n6",
     "targetLang": "vi",
     "glLang": "ar",
@@ -101257,8 +100298,7 @@
         "ông nhận xét": 1
       },
       "ٱلدِّينِ": {
-        "sự phán xét": 1,
-        "ngày phán xét": 1
+        "sự phán xét": 1
       }
     },
     "expected": [
@@ -101412,7 +100452,7 @@
       },
       "ٱلدِّينِ": {
         "sự phán xét": 1,
-        "ngày phán xét": 2
+        "ngày phán xét": 1
       },
       "وَتَدِينُهُمْ": {
         "lên án": 1
@@ -102141,9 +101181,6 @@
         "những người xét xử": 1
       },
       "قَاضِيًا": {
-        "quan tòa": 1
-      },
-      "ٱلْقَاضِي": {
         "quan tòa": 1
       }
     },
@@ -103121,9 +102158,6 @@
       },
       "وَمُلُوكًا": {
         "vua chúa": 1
-      },
-      "مَلِكٍ": {
-        "vị vua": 1
       }
     },
     "expected": [
@@ -104009,9 +103043,6 @@
       },
       "ٱلْمُلْكَ": {
         "vương quyền": 1
-      },
-      "وَمَمْلَكَةٌ": {
-        "nước này": 1
       }
     },
     "expected": [
@@ -106662,7 +105693,7 @@
       },
       "مَلَكُوتُ ٱللهِ": {
         "vương quốc thiên chúa": 1,
-        "vương quốc của thiên chúa": 4
+        "vương quốc của thiên chúa": 3
       },
       "مَلَكُوتُكَ": {
         "vương quốc cha": 1
@@ -108747,9 +107778,6 @@
     "history": {
       "وَتُقَبِّلُ": {
         "hôn": 1
-      },
-      "قُبْلَةً": {
-        "cái hôn nào": 1
       }
     },
     "expected": [
@@ -112136,8 +111164,7 @@
         "biết": 1
       },
       "ٱعْلَمُوا": {
-        "hãy biết": 1,
-        "phải hiểu": 1
+        "hãy biết": 1
       },
       "يَعْرِفُ": {
         "biết": 1
@@ -112900,9 +111927,6 @@
       },
       "ٱلَّذِي يَعْلَمُ": {
         "biết": 1
-      },
-      "تَعْرِفُونَ": {
-        "anh chị em biết": 1
       }
     },
     "expected": [
@@ -117292,9 +116316,6 @@
     "history": {
       "قَدْ تَعِبْنَا": {
         "dù làm việc": 1
-      },
-      "ٱلْفَعَلَةَ": {
-        "thợ gặt": 1
       }
     },
     "expected": [
@@ -120996,9 +120017,6 @@
       },
       "آبَاؤُهُمْ": {
         "của họ": 1
-      },
-      "وَكَمَا": {
-        "thể nào": 1
       }
     },
     "expected": [
@@ -121758,9 +120776,6 @@
       },
       "فَيُشْبِهُ": {
         "giống như": 1
-      },
-      "أُشَبِّهُ": {
-        "tôi sẽ so sánh": 1
       }
     },
     "expected": [
@@ -124002,7 +123017,7 @@
         "như": 3
       },
       "يُشْبِهُ": {
-        "giống": 2,
+        "giống": 1,
         "giống như": 1
       },
       "فَيُشْبِهُ": {
@@ -125670,9 +124685,6 @@
       },
       "كَمَا أَنَّ": {
         "như": 1
-      },
-      "كَذَلِكَ أَيْضًا": {
-        "tương tự": 1
       }
     },
     "expected": [
@@ -126094,7 +125106,7 @@
         "giống như": 1
       },
       "مِثْلَ": {
-        "giống như": 2,
+        "giống như": 1,
         "như": 3
       },
       "يُشْبِهُ": {
@@ -127443,9 +126455,6 @@
         "cứ thế": 1
       },
       "كَٱلْفَخِّ": {
-        "như": 1
-      },
-      "كَٱلْأَصْغَرِ": {
         "như": 1
       }
     },
@@ -130585,7 +129594,7 @@
       "ٱلرَّبِّ": {
         "chúa": 5,
         "của thiên chúa": 1,
-        "của chúa": 3,
+        "của chúa": 2,
         "thiên chúa": 1
       },
       "لِلرَّبِّ": {
@@ -130945,7 +129954,7 @@
       "ٱلرَّبِّ": {
         "chúa": 6,
         "của thiên chúa": 1,
-        "của chúa": 4,
+        "của chúa": 3,
         "thiên chúa": 1
       },
       "لِلرَّبِّ": {
@@ -132227,8 +131236,7 @@
         "thưa thầy": 1
       },
       "يَا رَبُّ": {
-        "lạy chúa": 1,
-        "chúa": 1
+        "lạy chúa": 1
       },
       "رَبُّ": {
         "chúa": 1
@@ -132658,8 +131666,7 @@
         "lạy chúa": 3
       },
       "يَا مُعَلِّمُ": {
-        "thưa thầy": 1,
-        "thầy ơi": 1
+        "thưa thầy": 1
       },
       "يَا رَبُّ": {
         "lạy chúa": 1,
@@ -134651,7 +133658,7 @@
         "chúa": 1
       },
       "ٱلرَّبُّ": {
-        "chúa": 9
+        "chúa": 8
       },
       "اَلرَّبُّ": {
         "chúa": 1
@@ -135717,7 +134724,7 @@
         "chủ": 1
       },
       "رَبُّ ٱلْبَيْتِ": {
-        "chủ nhà": 2
+        "chủ nhà": 1
       },
       "سَيِّدُهُ": {
         "chủ": 2
@@ -136095,9 +135102,6 @@
       },
       "يَا رَبُّ يَا رَبُّ": {
         "chủ ơi": 1
-      },
-      "سَيِّدَهُ": {
-        "chủ": 1
       }
     },
     "expected": [
@@ -136751,8 +135755,7 @@
         "chủ": 1
       },
       "سَيِّدِهِ": {
-        "chủ": 1,
-        "của ông chủ": 1
+        "chủ": 1
       },
       "يَا رَبُّ يَا رَبُّ": {
         "chủ ơi": 1
@@ -138071,7 +137074,7 @@
       },
       "لِلرَّبِّ": {
         "cho chúa": 3,
-        "chúa": 2,
+        "chúa": 1,
         "với chúa": 1
       },
       "ٱلرَّبُّ": {
@@ -139931,7 +138934,7 @@
         "với chúa": 1
       },
       "ٱلرَّبُّ": {
-        "chúa": 14
+        "chúa": 13
       },
       "اَلرَّبُّ": {
         "chúa": 2
@@ -141004,7 +140007,7 @@
         "với chúa": 1
       },
       "ٱلرَّبُّ": {
-        "chúa": 15
+        "chúa": 14
       },
       "اَلرَّبُّ": {
         "chúa": 2
@@ -141637,9 +140640,6 @@
     "history": {
       "أَحِبُّوا": {
         "hãy yêu": 1
-      },
-      "أَحْبَبْتُمُ": {
-        "anh chị em yêu": 1
       }
     },
     "expected": [
@@ -141693,12 +140693,6 @@
     "history": {
       "أَحِبُّوا": {
         "hãy yêu": 1
-      },
-      "أَحْبَبْتُمُ": {
-        "anh chị em yêu": 1
-      },
-      "ٱلَّذِينَ يُحِبُّونَكُمْ": {
-        "yêu": 1
       }
     },
     "expected": [
@@ -141751,15 +140745,6 @@
     "history": {
       "أَحِبُّوا": {
         "hãy yêu": 1
-      },
-      "أَحْبَبْتُمُ": {
-        "anh chị em yêu": 1
-      },
-      "ٱلَّذِينَ يُحِبُّونَكُمْ": {
-        "yêu": 1
-      },
-      "ٱلَّذِينَ يُحِبُّونَهُمْ": {
-        "yêu": 1
       }
     },
     "expected": [
@@ -142135,9 +141120,6 @@
       },
       "يَكُونُ حُبًّا": {
         "sẽ yêu mến": 1
-      },
-      "أَحَبَّتْ": {
-        "chị yêu mến": 1
       }
     },
     "expected": [
@@ -142846,9 +141828,6 @@
       },
       "وَكِيلٌ": {
         "một viên quản lý": 1
-      },
-      "وَكَالَتِكَ": {
-        "về việc quản lý": 1
       }
     },
     "expected": [
@@ -142987,8 +141966,7 @@
         "quản gia": 1
       },
       "ٱلْوَكِيلُ": {
-        "người quản gia": 1,
-        "viên quản lý": 1
+        "người quản gia": 1
       },
       "وَكِيلٌ": {
         "một viên quản lý": 1
@@ -143338,8 +142316,7 @@
     "occurrence": 2,
     "history": {
       "مَرْثَا": {
-        "ma thê": 2,
-        "ma thê ơi": 1
+        "ma thê": 2
       }
     },
     "expected": [
@@ -144560,9 +143537,6 @@
         "ơn thương xót": 1
       },
       "رَحْمَةِ": {
-        "lòng thương xót": 1
-      },
-      "رُحَمَاءَ": {
         "lòng thương xót": 1
       }
     },
@@ -145902,9 +144876,6 @@
         "phục vụ": 1
       },
       "كَٱلْخَادِمِ": {
-        "phục vụ": 1
-      },
-      "ٱلَّذِي يَخْدُمُ": {
         "phục vụ": 1
       }
     },
@@ -147339,9 +146310,6 @@
       },
       "أُمَمُ": {
         "dân tộc": 1
-      },
-      "أُمَّةٌ": {
-        "dân này": 1
       }
     },
     "expected": [
@@ -148748,9 +147716,6 @@
       },
       "بِٱلطِّيبِ": {
         "dầu thơm": 1
-      },
-      "بِزَيْتٍ": {
-        "dầu": 1
       }
     },
     "expected": [
@@ -151226,8 +150191,7 @@
     "glPhrase": "سَلَامُكُمْ",
     "history": {
       "ٱلسَّلَامِ": {
-        "bình an": 1,
-        "của sự bình an": 1
+        "bình an": 1
       },
       "ٱلسَّلَامُ": {
         "bình an": 1
@@ -155728,69 +154692,6 @@
     "source": "vi_glt_luk_book 21:18, tW perish, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-vi-luk-4-38-peter-e6xu-2",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "peter",
-    "verse": "Sau đó, khi đã đứng dậy rời nhà hội, Ngài vào trong nhà của Si-môn. Tuy nhiên, mẹ vợ của Si-môn đang chịu đau đớn với cơn sốt cao, và họ cầu hỏi Ngài về bà.",
-    "glPhrase": "سِمْعَانَ",
-    "occurrence": 2,
-    "history": {
-      "سِمْعَانَ": {
-        "của si môn": 1
-      }
-    },
-    "expected": [
-      "của:2 Si:2 môn:2"
-    ],
-    "selections": [
-      {
-        "text": "của",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "Si",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "môn",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 4,
-        "verse": 38
-      },
-      "tool": "translationWords",
-      "groupId": "peter",
-      "checkId": "e6xu",
-      "quote": "Σίμωνος",
-      "quoteString": "Σίμωνος",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Σίμωνος",
-        "occurrence": 2,
-        "lemma": "Σίμων",
-        "strong": "G46130",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "peter"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 4:38, tW peter, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-vi-luk-5-3-peter-cm7j",
     "targetLang": "vi",
     "glLang": "ar",
@@ -156150,7 +155051,7 @@
     "glPhrase": "لِسِمْعَانَ",
     "history": {
       "سِمْعَانَ": {
-        "của si môn": 3
+        "của si môn": 2
       },
       "لِسِمْعَانَ": {
         "của si môn": 1,
@@ -156284,8 +155185,7 @@
     "glPhrase": "بُطْرُسَ",
     "history": {
       "سِمْعَانَ": {
-        "của si môn": 3,
-        "si môn": 1
+        "của si môn": 3
       },
       "لِسِمْعَانَ": {
         "của si môn": 1,
@@ -157153,8 +156053,7 @@
         "si môn": 2
       },
       "سِمْعَانُ": {
-        "si môn": 1,
-        "si môn ơi": 1
+        "si môn": 1
       },
       "سِمْعَانُ بُطْرُسُ": {
         "si môn phi e rơ": 1
@@ -157742,9 +156641,6 @@
       },
       "يَا بُطْرُسُ": {
         "phi e rơ ơi": 1
-      },
-      "إِلَى بُطْرُسَ": {
-        "phi e rơ": 1
       }
     },
     "expected": [
@@ -158529,8 +157425,7 @@
         "của người pha ri si": 1
       },
       "مِنَ ٱلْفَرِّيسِيِّينَ": {
-        "người pha ri si": 1,
-        "trong số những người pha ri si": 1
+        "người pha ri si": 1
       },
       "ٱلْفَرِّيسِيُّونَ": {
         "những người pha ri si": 1
@@ -162505,9 +161400,6 @@
       },
       "طَلَبَاتٍ": {
         "các lời cầu nguyện": 1
-      },
-      "لِيُصَلِّيَ": {
-        "để cầu nguyện": 1
       }
     },
     "expected": [
@@ -163028,7 +161920,7 @@
         "hãy và cầu nguyện": 1
       },
       "يُصَلِّي": {
-        "cầu nguyện": 2,
+        "cầu nguyện": 1,
         "đang cầu nguyện": 1
       }
     },
@@ -165223,63 +164115,6 @@
     "source": "vi_glt_luk_book 17:14, tW priest, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-vi-luk-9-25-profit-rsr3",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "profit",
-    "verse": "Vì một người được ích lợi gì, khi có cả thế giới, nhưng lại tự hủy hoại hoặc đánh mất chính mình?",
-    "glPhrase": "لَوْ رَبِحَ",
-    "history": {
-      "يَنْتَفِعُ": {
-        "được ích lợi": 1
-      }
-    },
-    "expected": [
-      "khi có"
-    ],
-    "selections": [
-      {
-        "text": "khi",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "có",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 9,
-        "verse": 25
-      },
-      "tool": "translationWords",
-      "groupId": "profit",
-      "checkId": "rsr3",
-      "quote": "κερδήσας",
-      "quoteString": "κερδήσας",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "κερδήσας",
-        "occurrence": 1,
-        "lemma": "κερδαίνω",
-        "strong": "G27700",
-        "morph": "Gr,V,PAA,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "profit"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 9:25, tW profit, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-vi-luk-19-15-profit-refz",
     "targetLang": "vi",
     "glLang": "ar",
@@ -166165,9 +165000,6 @@
       },
       "بِٱلْأَنْبِيَاءِ": {
         "với các đấng tiên tri": 1
-      },
-      "أَنَبِيًّا": {
-        "một nhà tiên tri": 1
       }
     },
     "expected": [
@@ -169280,9 +168112,6 @@
     "history": {
       "أَخَذَهُ": {
         "bế": 1
-      },
-      "أَنْ تَسْتَرِدُّوا": {
-        "nhận lại": 1
       }
     },
     "expected": [
@@ -169630,9 +168459,6 @@
       },
       "فَقَبِلَهُمْ": {
         "ngài tiếp đón": 1
-      },
-      "قَبِلَ": {
-        "tiếp": 1
       }
     },
     "expected": [
@@ -169711,12 +168537,6 @@
       },
       "فَقَبِلَهُمْ": {
         "ngài tiếp đón": 1
-      },
-      "قَبِلَ": {
-        "tiếp": 1
-      },
-      "يَقْبَلُنِي": {
-        "người đó tiếp": 1
       }
     },
     "expected": [
@@ -169785,15 +168605,6 @@
       },
       "فَقَبِلَهُمْ": {
         "ngài tiếp đón": 1
-      },
-      "قَبِلَ": {
-        "tiếp": 1
-      },
-      "يَقْبَلُنِي": {
-        "người đó tiếp": 1
-      },
-      "قَبِلَنِي": {
-        "tiếp": 1
       }
     },
     "expected": [
@@ -172237,9 +171048,6 @@
       },
       "وَيُرْفَضُ": {
         "bị khước từ": 1
-      },
-      "وَٱلَّذِي يُرْذِلُكُمْ": {
-        "khước từ": 1
       }
     },
     "expected": [
@@ -172306,12 +171114,6 @@
       },
       "وَيُرْفَضُ": {
         "bị khước từ": 1
-      },
-      "وَٱلَّذِي يُرْذِلُكُمْ": {
-        "khước từ": 1
-      },
-      "يُرْذِلُنِي": {
-        "là khước từ": 1
       }
     },
     "expected": [
@@ -172373,15 +171175,6 @@
       },
       "وَيُرْفَضُ": {
         "bị khước từ": 1
-      },
-      "وَٱلَّذِي يُرْذِلُكُمْ": {
-        "khước từ": 1
-      },
-      "يُرْذِلُنِي": {
-        "là khước từ": 1
-      },
-      "وَٱلَّذِي يُرْذِلُنِي": {
-        "khước từ": 1
       }
     },
     "expected": [
@@ -173113,9 +171906,6 @@
       },
       "تَتُوبُوا": {
         "các ông ăn năn": 2
-      },
-      "يَتُوبُ": {
-        "ăn năn": 1
       }
     },
     "expected": [
@@ -175783,9 +174573,6 @@
       },
       "بَارًّا": {
         "người công chính": 1
-      },
-      "وَٱلظَّالِمُ": {
-        "bất chính": 1
       }
     },
     "expected": [
@@ -178054,7 +176841,7 @@
         "một ngày sa bát": 1
       },
       "فِي ٱلسَّبْتِ": {
-        "trong ngày sa bát": 2
+        "trong ngày sa bát": 1
       }
     },
     "expected": [
@@ -180225,9 +179012,6 @@
       },
       "فَيَخْلُصُوا": {
         "để được cứu": 1
-      },
-      "أَنْ يُخَلِّصَ": {
-        "cứu": 1
       }
     },
     "expected": [
@@ -180772,9 +179556,6 @@
       },
       "وَيُخَلِّصَ": {
         "cứu": 1
-      },
-      "خَلَّصَ": {
-        "hắn đã cứu": 1
       }
     },
     "expected": [
@@ -182016,64 +180797,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_luk_book 23:10, tW scribe, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-vi-luk-4-17-scroll-pej6-2",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "scroll",
-    "verse": "Cuộn sách của tiên tri Ê-sai được trao cho Ngài, và khi mở cuộn sách ra, Ngài tìm thấy chỗ mà nội dung được chép như sau:\n\\q1",
-    "glPhrase": "ٱلسِّفْرَ",
-    "occurrence": 2,
-    "history": {
-      "سِفْرُ": {
-        "cuộn sách": 1
-      }
-    },
-    "expected": [
-      "Cuộn sách:2"
-    ],
-    "selections": [
-      {
-        "text": "Cuộn",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "sách",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 4,
-        "verse": 17
-      },
-      "tool": "translationWords",
-      "groupId": "scroll",
-      "checkId": "pej6",
-      "quote": "βιβλίον",
-      "quoteString": "βιβλίον",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "βιβλίον",
-        "occurrence": 2,
-        "lemma": "βιβλίον",
-        "strong": "G09750",
-        "morph": "Gr,N,,,,,ANS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "scroll"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 4:17, tW scroll, GL ar avd/v6.9_BSOJ"
   },
   {
     "id": "train-vi-luk-4-20-scroll-d5f5",
@@ -186314,9 +185037,6 @@
       },
       "ٱلْعَبْدَ ٱلْمَرِيضَ": {
         "người đầy tớ": 1
-      },
-      "خِدْمَةٍ": {
-        "công tác chuẩn bị": 1
       }
     },
     "expected": [
@@ -186514,9 +185234,6 @@
       },
       "أَخْدُمُ": {
         "phục vụ": 1
-      },
-      "ٱلْعَبِيدِ": {
-        "những đầy tớ": 1
       }
     },
     "expected": [
@@ -186834,9 +185551,6 @@
       },
       "ٱلْعَبْدِ": {
         "đầy tớ": 1
-      },
-      "ٱلْعَبْدُ": {
-        "đầy tớ": 1
       }
     },
     "expected": [
@@ -186947,12 +185661,6 @@
       },
       "ٱلْعَبْدِ": {
         "đầy tớ": 1
-      },
-      "ٱلْعَبْدُ": {
-        "đầy tớ": 1
-      },
-      "ٱلْغِلْمَانَ": {
-        "các tôi trai": 1
       }
     },
     "expected": [
@@ -187537,9 +186245,6 @@
       },
       "وَٱلْجَوَارِيَ": {
         "tớ gái": 1
-      },
-      "ذَلِكَ ٱلْعَبْدُ": {
-        "người đầy tớ": 1
       }
     },
     "expected": [
@@ -188740,9 +187445,6 @@
       },
       "أَنَا أَخْدِمُكَ": {
         "con phục dịch": 1
-      },
-      "خَادِمٌ": {
-        "một đầy tớ": 1
       }
     },
     "expected": [
@@ -188883,12 +187585,6 @@
       },
       "أَنَا أَخْدِمُكَ": {
         "con phục dịch": 1
-      },
-      "خَادِمٌ": {
-        "một đầy tớ": 1
-      },
-      "أَنْ يَخْدِمَ": {
-        "phục vụ": 1
       }
     },
     "expected": [
@@ -189819,9 +188515,6 @@
       },
       "عَبِيدٌ": {
         "những đầy tớ": 1
-      },
-      "عَبِيدٍ": {
-        "đầy tớ": 1
       }
     },
     "expected": [
@@ -191117,73 +189810,6 @@
     "source": "vi_glt_luk_book 22:56, tW servant, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-vi-luk-9-26-shame-u4w9",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "shame",
-    "verse": "Vì hễ ai xấu hổ về thầy và lời của thầy, thì Con Người sẽ xấu hổ về người đó khi Ngài đến trong vinh quang của mình, cùng của Cha và của các thiên sứ thánh.",
-    "glPhrase": "يَسْتَحِي",
-    "history": {
-      "ٱسْتَحَى": {
-        "xấu hổ về": 1
-      }
-    },
-    "expected": [
-      "sẽ xấu:2 hổ:2 về:2"
-    ],
-    "selections": [
-      {
-        "text": "sẽ",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "xấu",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "hổ",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "về",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 9,
-        "verse": 26
-      },
-      "tool": "translationWords",
-      "groupId": "shame",
-      "checkId": "u4w9",
-      "quote": "ἐπαισχυνθήσεται",
-      "quoteString": "ἐπαισχυνθήσεται",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐπαισχυνθήσεται",
-        "occurrence": 1,
-        "lemma": "ἐπαισχύνομαι",
-        "strong": "G18700",
-        "morph": "Gr,V,IFP3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "shame"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 9:26, tW shame, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-vi-luk-13-17-shame-vdd9",
     "targetLang": "vi",
     "glLang": "ar",
@@ -192052,8 +190678,7 @@
         "một dấu hiệu": 1
       },
       "آيَةً": {
-        "một dấu lạ": 1,
-        "một dấu hiệu": 1
+        "một dấu lạ": 1
       }
     },
     "expected": [
@@ -192122,11 +190747,7 @@
         "một dấu hiệu": 1
       },
       "آيَةً": {
-        "một dấu lạ": 1,
-        "một dấu hiệu": 1
-      },
-      "آيَةٌ": {
-        "dấu hiệu nào": 1
+        "một dấu lạ": 1
       }
     },
     "expected": [
@@ -193503,7 +192124,7 @@
         "kẻ có tội": 1
       },
       "ٱلْخُطَاةَ": {
-        "kẻ có tội": 3
+        "kẻ có tội": 2
       }
     },
     "expected": [
@@ -195611,69 +194232,6 @@
     "source": "vi_glt_luk_book 24:47, tW sin, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-vi-luk-11-31-solomon-as49-2",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "solomon",
-    "verse": "Trong ngày phán xét, Nữ Hoàng Nam Phương sẽ đứng dậy cùng với người của thế hệ này, và lên án họ, vì bà đã đến từ nơi tận cùng của đất để nghe lời khôn ngoan của vua Sa-lô-môn, và xem kìa, một Đấng cao trọng hơn Sa-lô-môn ở đây.",
-    "glPhrase": "مِنْ سُلَيْمَانَ",
-    "occurrence": 2,
-    "history": {
-      "سُلَيْمَانَ": {
-        "của vua sa lô môn": 1
-      }
-    },
-    "expected": [
-      "Sa:2 lô:2 môn:2"
-    ],
-    "selections": [
-      {
-        "text": "Sa",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "lô",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "môn",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 11,
-        "verse": 31
-      },
-      "tool": "translationWords",
-      "groupId": "solomon",
-      "checkId": "as49",
-      "quote": "Σολομῶνος",
-      "quoteString": "Σολομῶνος",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Σολομῶνος",
-        "occurrence": 2,
-        "lemma": "Σολομών",
-        "strong": "G46720",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "solomon"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 11:31, tW solomon, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-vi-luk-12-27-solomon-kzyd",
     "targetLang": "vi",
     "glLang": "ar",
@@ -196514,9 +195072,6 @@
       },
       "ٱلْمَسِيحُ ٱبْنُ ٱللهِ": {
         "con thiên chúa": 1
-      },
-      "ٱلِٱبْنُ": {
-        "con": 1
       }
     },
     "expected": [
@@ -196584,9 +195139,6 @@
       },
       "ٱلْمَسِيحُ ٱبْنُ ٱللهِ": {
         "con thiên chúa": 1
-      },
-      "ٱلِٱبْنُ": {
-        "con": 2
       }
     },
     "expected": [
@@ -199242,9 +197794,6 @@
       },
       "نَفْسِكَ": {
         "linh hồn": 1
-      },
-      "لِنَفْسِي": {
-        "linh hồn": 1
       }
     },
     "expected": [
@@ -199436,118 +197985,6 @@
     ],
     "madeUp": false,
     "source": "vi_glt_luk_book 21:19, tW soul, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-vi-luk-8-5-sow-vxmu",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "sow",
-    "verse": "“Một người gieo hạt đi ra để gieo hạt giống của mình, và trong lúc anh ta gieo, một số hạt giống rơi bên đường, bị giẫm dưới chân và chim trời ăn hết số hạt đó.",
-    "glPhrase": "لِيَزْرَعَ",
-    "history": {
-      "ٱلزَّارِعُ": {
-        "một người gieo hạt": 1
-      }
-    },
-    "expected": [
-      "để gieo:2"
-    ],
-    "selections": [
-      {
-        "text": "để",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "gieo",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 8,
-        "verse": 5
-      },
-      "tool": "translationWords",
-      "groupId": "sow",
-      "checkId": "vxmu",
-      "quote": "σπεῖραι",
-      "quoteString": "σπεῖραι",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "σπεῖραι",
-        "occurrence": 1,
-        "lemma": "σπείρω",
-        "strong": "G46870",
-        "morph": "Gr,V,NAA,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "sow"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 8:5, tW sow, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-vi-luk-8-5-sow-r8j9",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "sow",
-    "verse": "“Một người gieo hạt đi ra để gieo hạt giống của mình, và trong lúc anh ta gieo, một số hạt giống rơi bên đường, bị giẫm dưới chân và chim trời ăn hết số hạt đó.",
-    "glPhrase": "يَزْرَعُ",
-    "history": {
-      "ٱلزَّارِعُ": {
-        "một người gieo hạt": 1
-      },
-      "لِيَزْرَعَ": {
-        "để gieo": 1
-      }
-    },
-    "expected": [
-      "gieo:3"
-    ],
-    "selections": [
-      {
-        "text": "gieo",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 8,
-        "verse": 5
-      },
-      "tool": "translationWords",
-      "groupId": "sow",
-      "checkId": "r8j9",
-      "quote": "σπείρειν",
-      "quoteString": "σπείρειν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "σπείρειν",
-        "occurrence": 1,
-        "lemma": "σπείρω",
-        "strong": "G46870",
-        "morph": "Gr,V,NPA,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "sow"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 8:5, tW sow, GL ar avd/v6.9_BSOJ"
   },
   {
     "id": "train-vi-luk-12-24-sow-rzd9",
@@ -201767,9 +200204,6 @@
     "history": {
       "عَشَّارُونَ": {
         "giới thu thuế": 1
-      },
-      "عَشَّارًا": {
-        "một người thu thuế": 1
       }
     },
     "expected": [
@@ -202936,9 +201370,6 @@
       },
       "وَمُعَلِّمُونَ لِلنَّامُوسِ": {
         "thầy dạy luật": 1
-      },
-      "مِنْ مُعَلِّمِهِ": {
-        "thầy": 1
       }
     },
     "expected": [
@@ -206021,142 +204452,6 @@
     "source": "vi_glt_luk_book 24:48, tW testimony, GL ar avd/v6.9_BSOJ"
   },
   {
-    "id": "train-vi-luk-3-1-tetrarch-wmp8-2",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "tetrarch",
-    "verse": "Vào năm thứ mười lăm dưới triều Sê-sa Ti-be-rơ — đang khi Bôn-xơ Phi-lát làm quan tổng trấn vùng Giu-đê, Hê-rốt làm vua chư hầu vùng Ga-li-lê, còn Phi-líp, em trai ông ta làm vua chư hầu vùng Y-tu-rê cùng với vùng Tra-cô-nít, và Ly-sa-ni-a làm vua chư hầu vùng A-bi-len,",
-    "glPhrase": "رَئِيسَ رُبْعٍ",
-    "occurrence": 2,
-    "history": {
-      "رَئِيسَ رُبْعٍ": {
-        "làm vua chư hầu": 1
-      }
-    },
-    "expected": [
-      "làm:3 vua:2 chư:2 hầu:2"
-    ],
-    "selections": [
-      {
-        "text": "làm",
-        "occurrence": 3,
-        "occurrences": 4
-      },
-      {
-        "text": "vua",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "chư",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "hầu",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 3,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "tetrarch",
-      "checkId": "wmp8",
-      "quote": "τετραρχοῦντος",
-      "quoteString": "τετραρχοῦντος",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "τετραρχοῦντος",
-        "occurrence": 2,
-        "lemma": "τετραρχέω",
-        "strong": "G50750",
-        "morph": "Gr,V,PPA,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "tetrarch"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 3:1, tW tetrarch, GL ar avd/v6.9_BSOJ"
-  },
-  {
-    "id": "train-vi-luk-3-1-tetrarch-zbf4-3",
-    "targetLang": "vi",
-    "glLang": "ar",
-    "glOwner": "BSOJ",
-    "groupId": "tetrarch",
-    "verse": "Vào năm thứ mười lăm dưới triều Sê-sa Ti-be-rơ — đang khi Bôn-xơ Phi-lát làm quan tổng trấn vùng Giu-đê, Hê-rốt làm vua chư hầu vùng Ga-li-lê, còn Phi-líp, em trai ông ta làm vua chư hầu vùng Y-tu-rê cùng với vùng Tra-cô-nít, và Ly-sa-ni-a làm vua chư hầu vùng A-bi-len,",
-    "glPhrase": "رَئِيسَ رُبْعٍ",
-    "occurrence": 3,
-    "history": {
-      "رَئِيسَ رُبْعٍ": {
-        "làm vua chư hầu": 2
-      }
-    },
-    "expected": [
-      "làm:4 vua:3 chư:3 hầu:3"
-    ],
-    "selections": [
-      {
-        "text": "làm",
-        "occurrence": 4,
-        "occurrences": 4
-      },
-      {
-        "text": "vua",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "chư",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "hầu",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "luk",
-        "chapter": 3,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "tetrarch",
-      "checkId": "zbf4",
-      "quote": "τετραρχοῦντος",
-      "quoteString": "τετραρχοῦντος",
-      "occurrence": 3
-    },
-    "olWords": [
-      {
-        "word": "τετραρχοῦντος",
-        "occurrence": 3,
-        "lemma": "τετραρχέω",
-        "strong": "G50750",
-        "morph": "Gr,V,PPA,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "tetrarch"
-    ],
-    "madeUp": false,
-    "source": "vi_glt_luk_book 3:1, tW tetrarch, GL ar avd/v6.9_BSOJ"
-  },
-  {
     "id": "train-vi-luk-3-19-tetrarch-w6as",
     "targetLang": "vi",
     "glLang": "ar",
@@ -207272,7 +205567,7 @@
     "glPhrase": "ٱلشَّوْكُ",
     "history": {
       "ٱلشَّوْكِ": {
-        "bụi gai": 2
+        "bụi gai": 1
       }
     },
     "expected": [
@@ -207751,8 +206046,7 @@
         "lát": 1
       },
       "حِينٍ": {
-        "dịp khác": 1,
-        "nhất thời": 1
+        "dịp khác": 1
       }
     },
     "expected": [
@@ -210912,9 +209206,6 @@
       },
       "يَفْهَمَا": {
         "hiểu": 1
-      },
-      "أَنْ تَعْرِفُوا": {
-        "để hiểu biết": 1
       }
     },
     "expected": [
@@ -211053,9 +209344,6 @@
       },
       "يَفْهَمُونَ": {
         "họ hiểu": 1
-      },
-      "فَلَمْ يَفْهَمُوا": {
-        "không hiểu": 1
       }
     },
     "expected": [
@@ -211297,9 +209585,6 @@
       },
       "وَٱلْفُهَمَاءِ": {
         "các kẻ thông hiểu": 1
-      },
-      "يَفْهَمُوا": {
-        "hiểu": 1
       }
     },
     "expected": [
@@ -211884,7 +210169,7 @@
       },
       "ٱلْكَرْمِ": {
         "của vườn nho": 1,
-        "vườn nho": 2
+        "vườn nho": 1
       }
     },
     "expected": [
@@ -212909,9 +211194,6 @@
     "history": {
       "وَخَمْرًا": {
         "rượu": 1
-      },
-      "خَمْرًا": {
-        "rượu": 1
       }
     },
     "expected": [
@@ -212969,12 +211251,6 @@
     "history": {
       "وَخَمْرًا": {
         "rượu": 1
-      },
-      "خَمْرًا": {
-        "rượu": 1
-      },
-      "زِقَاقٍ": {
-        "bầu da": 1
       }
     },
     "expected": [
@@ -213026,15 +211302,6 @@
     "glPhrase": "ٱلزِّقَاقَ",
     "history": {
       "وَخَمْرًا": {
-        "rượu": 1
-      },
-      "خَمْرًا": {
-        "rượu": 1
-      },
-      "زِقَاقٍ": {
-        "bầu da": 1
-      },
-      "ٱلْخَمْرُ": {
         "rượu": 1
       }
     },
@@ -213093,18 +211360,6 @@
     "history": {
       "وَخَمْرًا": {
         "rượu": 1
-      },
-      "خَمْرًا": {
-        "rượu": 1
-      },
-      "زِقَاقٍ": {
-        "bầu da": 1
-      },
-      "ٱلْخَمْرُ": {
-        "rượu": 1
-      },
-      "ٱلزِّقَاقَ": {
-        "bầu da": 1
       }
     },
     "expected": [
@@ -213226,7 +211481,7 @@
         "rượu": 1
       },
       "خَمْرًا": {
-        "rượu": 2
+        "rượu": 1
       },
       "زِقَاقٍ": {
         "bầu da": 1
@@ -214066,7 +212321,7 @@
     "glPhrase": "وَيْلٌ لَكُمْ",
     "history": {
       "وَيْلٌ": {
-        "khốn": 2
+        "khốn": 1
       }
     },
     "expected": [
@@ -214250,7 +212505,7 @@
     "occurrence": 2,
     "history": {
       "وَيْلٌ": {
-        "khốn": 3
+        "khốn": 2
       },
       "وَيْلٌ لَكُمْ": {
         "khốn": 1,
@@ -217061,9 +215316,6 @@
     "glPhrase": "ٱخْتَمَرَ",
     "history": {
       "خَمِيرِ": {
-        "men": 1
-      },
-      "خَمِيرَةً": {
         "men": 1
       }
     },

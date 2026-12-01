@@ -66,6 +66,81 @@ export function toAppSelectionHistory(history, glLangCode, targetLangCode) {
 }
 
 /**
+ * Removes from each case's `history` the answers of the earlier cases of its group in the same verse
+ * (same book, chapter and verse), as `buildLlmTrainingData.test.js` leaves them out since
+ * 2026-12-01: there they would give the case's words away. For case files built before then, edited
+ * in place. Each earlier same-verse case's answer (its `selections`, as `getSelectionsForBook` counts
+ * it) is taken off once under its GL phrase's key. A case whose history becomes empty is dropped, as the
+ * builder drops it. A group's first check has no case of its own, so its answer cannot be taken off
+ * here; a rebuild does that.
+ * @param {Array<object>} entries - one case file's cases, in file order
+ * @returns {{entries: Array<object>, changed: number, dropped: Array<string>, unmatched: number}} - the
+ *   kept cases (new objects only where changed), how many histories changed, the ids dropped, and how
+ *   many earlier answers were not found in a history to take off
+ */
+export function withoutSameVerseHistory(entries) {
+  const earlierByGroup = new Map();
+  const kept = [];
+  const dropped = [];
+  let changed = 0;
+  let unmatched = 0;
+
+  for (const entry of entries) {
+    if (!entry?.contextId || !entry.history) {
+      kept.push(entry);
+      continue;
+    }
+
+    const {
+      bookId, chapter, verse,
+    } = entry.contextId.reference || {};
+    const verseKey = `${bookId} ${chapter}:${verse}`;
+    const groupId = entry.groupId || entry.contextId.groupId;
+    const earlier = earlierByGroup.get(groupId) || [];
+    const sameVerse = earlier.filter(other => other.verseKey === verseKey);
+    let history = entry.history;
+
+    if (sameVerse.length) {
+      history = JSON.parse(JSON.stringify(entry.history));
+
+      for (const { glKey, rendering } of sameVerse) {
+        if (history[glKey]?.[rendering]) {
+          history[glKey][rendering]--;
+
+          if (!history[glKey][rendering]) {
+            delete history[glKey][rendering];
+          }
+
+          if (!Object.keys(history[glKey]).length) {
+            delete history[glKey];
+          }
+        } else {
+          unmatched++;
+        }
+      }
+    }
+
+    if (!Object.keys(history).length) {
+      dropped.push(entry.id);
+    } else if (history !== entry.history) {
+      changed++;
+      kept.push({ ...entry, history });
+    } else {
+      kept.push(entry);
+    }
+    earlier.push({
+      verseKey,
+      glKey: getSelectionHistoryKey(entry.glPhrase || '', entry.glLang),
+      rendering: getSelectionHistoryKey((entry.selections || []).map(({ text }) => text).join(' '), entry.targetLang),
+    });
+    earlierByGroup.set(groupId, earlier);
+  }
+  return {
+    entries: kept, changed, dropped, unmatched,
+  };
+}
+
+/**
  * Builds the options (one job) that `getBestSelections` takes for a case, as `Container.js` builds
  * them for a check. Works for training data cases (`llmTrainingData/*.json`) and the `llmEval`
  * cases, which share these fields: `verse`, `targetLang`, `glPhrase`, `glLang`, `history`, and

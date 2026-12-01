@@ -1833,7 +1833,7 @@
     "glPhrase": "authority",
     "history": {
       "authority": {
-        "قدرت": 3,
+        "قدرت": 2,
         "استطاعت": 1
       },
       "exercise authority over": {
@@ -2228,9 +2228,6 @@
       },
       "were being baptized": {
         "تعمید می یافتند": 1
-      },
-      "baptized": {
-        "تعمید دادم": 1
       }
     },
     "expected": [
@@ -2384,9 +2381,6 @@
       },
       "will baptize": {
         "تعمید خواهد داد": 1
-      },
-      "with the baptism": {
-        "تعمیدی را": 1
       }
     },
     "expected": [
@@ -2453,12 +2447,6 @@
       },
       "will baptize": {
         "تعمید خواهد داد": 1
-      },
-      "with the baptism": {
-        "تعمیدی را": 1
-      },
-      "am being baptized": {
-        "می پذیرم": 1
       }
     },
     "expected": [
@@ -2613,7 +2601,7 @@
         "تعمید خواهد داد": 1
       },
       "with the baptism": {
-        "تعمیدی را": 2
+        "تعمیدی را": 1
       },
       "am being baptized": {
         "می پذیرم": 1
@@ -2688,10 +2676,10 @@
         "تعمید خواهد داد": 1
       },
       "with the baptism": {
-        "تعمیدی را": 2
+        "تعمیدی را": 1
       },
       "am being baptized": {
-        "می پذیرم": 2
+        "می پذیرم": 1
       },
       "to be baptized": {
         "بپذیرید": 1
@@ -3572,9 +3560,6 @@
       },
       "believing": {
         "ایمان آری": 1
-      },
-      "i believe": {
-        "ایمان می آورم ای خداوند": 1
       }
     },
     "expected": [
@@ -4686,8 +4671,7 @@
     "history": {
       "days": {
         "ایّام که": 1,
-        "روز": 1,
-        "ایّامی": 1
+        "روز": 1
       },
       "some days": {
         "چندی": 1
@@ -5805,58 +5789,6 @@
     ],
     "madeUp": false,
     "source": "fa_glt_mrk_book 14:25, tW biblicaltimeday, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-fa-mrk-6-35-biblicaltimehour-utq8",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "biblicaltimehour",
-    "verse": "و چون بیشتری از روز سپری گشت، شاگردانش نزد وی آمده، گفتند، این مکان ویرانه است و وقت منقضی شده.",
-    "glPhrase": "the hour",
-    "history": {
-      "the hour": {
-        "از روز": 1
-      }
-    },
-    "expected": [
-      "وقت"
-    ],
-    "selections": [
-      {
-        "text": "وقت",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 6,
-        "verse": 35
-      },
-      "tool": "translationWords",
-      "groupId": "biblicaltimehour",
-      "checkId": "utq8",
-      "quote": "ὥρα",
-      "quoteString": "ὥρα",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ὥρα",
-        "occurrence": 1,
-        "lemma": "ὥρα",
-        "strong": "G56100",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "biblicaltimehour"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_mrk_book 6:35, tW biblicaltimehour, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-fa-mrk-13-11-biblicaltimehour-ckez",
@@ -7749,8 +7681,7 @@
       },
       "loaves": {
         "نان": 5,
-        "نان را": 1,
-        "که نان": 1
+        "نان را": 1
       },
       "with loaves": {
         "از نان": 1
@@ -8778,9 +8709,6 @@
       },
       "are you calling": {
         "گفتی": 1
-      },
-      "call": {
-        "بخوانند": 1
       }
     },
     "expected": [
@@ -8856,12 +8784,6 @@
       },
       "are you calling": {
         "گفتی": 1
-      },
-      "call": {
-        "بخوانند": 1
-      },
-      "they call": {
-        "خوانده": 1
       }
     },
     "expected": [
@@ -10635,8 +10557,7 @@
     "glPhrase": "created",
     "history": {
       "of creation": {
-        "خلقت": 1,
-        "خلقتی": 1
+        "خلقت": 1
       }
     },
     "expected": [
@@ -11856,68 +11777,6 @@
     "source": "fa_glt_mrk_book 12:35, tW david, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-fa-mrk-7-15-defile-evmx",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "defile",
-    "verse": "هیچ چیز نیست که از بیرون آدم داخل او گشته، بتواند او را نجس سازد بلکه آنچه از درونش صادر شود آن است که آدم را ناپاک می‌سازد.",
-    "glPhrase": "defiling",
-    "history": {
-      "to defile": {
-        "نجس سازد": 1
-      }
-    },
-    "expected": [
-      "ناپاک می سازد:2"
-    ],
-    "selections": [
-      {
-        "text": "ناپاک",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "می",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "سازد",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 7,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "defile",
-      "checkId": "evmx",
-      "quote": "κοινοῦντα",
-      "quoteString": "κοινοῦντα",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "κοινοῦντα",
-        "occurrence": 1,
-        "lemma": "κοινόω",
-        "strong": "G28400",
-        "morph": "Gr,V,PPA,NNP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "defile"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_mrk_book 7:15, tW defile, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-fa-mrk-7-18-defile-hfys",
     "targetLang": "fa",
     "glLang": "en",
@@ -12176,9 +12035,6 @@
     "history": {
       "an unclean spirit": {
         "روح پلید داشت": 1
-      },
-      "demons": {
-        "دیوهای": 1
       }
     },
     "expected": [
@@ -12426,9 +12282,6 @@
         "دیوهای": 1,
         "دیوها": 2,
         "و دیوها": 1
-      },
-      "of the demons": {
-        "دیوها": 1
       }
     },
     "expected": [
@@ -15568,9 +15421,6 @@
       },
       "evil": {
         "بد": 1
-      },
-      "wickedness": {
-        "و خباثت": 1
       }
     },
     "expected": [
@@ -15862,124 +15712,6 @@
     "source": "fa_glt_mrk_book 11:22, tW faith, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-fa-mrk-2-18-fast-h83f",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "fast",
-    "verse": "و شاگردان یحیی و فریسیان روزه می‌داشتند. پس آمده، بدو گفتند، چون است که شاگردان یحیی و فریسیان روزه می‌دارند و شاگردان تو روزه نمی‌دارند؟",
-    "glPhrase": "do fast",
-    "history": {
-      "fasting": {
-        "روزه": 1
-      }
-    },
-    "expected": [
-      "روزه:2 می:2 دارند"
-    ],
-    "selections": [
-      {
-        "text": "روزه",
-        "occurrence": 2,
-        "occurrences": 3
-      },
-      {
-        "text": "می",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "دارند",
-        "occurrence": 1,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 2,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "fast",
-      "checkId": "h83f",
-      "quote": "νηστεύουσιν",
-      "quoteString": "νηστεύουσιν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "νηστεύουσιν",
-        "occurrence": 1,
-        "lemma": "νηστεύω",
-        "strong": "G35220",
-        "morph": "Gr,V,IPA3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "fast"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_mrk_book 2:18, tW fast, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-fa-mrk-2-18-fast-v3qp-2",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "fast",
-    "verse": "و شاگردان یحیی و فریسیان روزه می‌داشتند. پس آمده، بدو گفتند، چون است که شاگردان یحیی و فریسیان روزه می‌دارند و شاگردان تو روزه نمی‌دارند؟",
-    "glPhrase": "do fast",
-    "occurrence": 2,
-    "history": {
-      "fasting": {
-        "روزه": 1
-      },
-      "do fast": {
-        "روزه می دارند": 1
-      }
-    },
-    "expected": [
-      "روزه:3"
-    ],
-    "selections": [
-      {
-        "text": "روزه",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 2,
-        "verse": 18
-      },
-      "tool": "translationWords",
-      "groupId": "fast",
-      "checkId": "v3qp",
-      "quote": "νηστεύουσιν",
-      "quoteString": "νηστεύουσιν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "νηστεύουσιν",
-        "occurrence": 2,
-        "lemma": "νηστεύω",
-        "strong": "G35220",
-        "morph": "Gr,V,IPA3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "fast"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_mrk_book 2:18, tW fast, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-fa-mrk-2-19-fast-t4qp",
     "targetLang": "fa",
     "glLang": "en",
@@ -16056,9 +15788,6 @@
       "do fast": {
         "روزه می دارند": 1,
         "روزه": 1
-      },
-      "to fast": {
-        "روزه بدارند": 1
       }
     },
     "expected": [
@@ -17299,9 +17028,6 @@
       },
       "it might be forgiven": {
         "آمرزیده شود": 1
-      },
-      "forgive": {
-        "ببخشید": 1
       }
     },
     "expected": [
@@ -18319,74 +18045,6 @@
     ],
     "madeUp": false,
     "source": "fa_glt_mrk_book 16:7, tW galilee, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-fa-mrk-8-12-generation-k773",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "generation",
-    "verse": "او از دل آهی کشیده، گفت، از برای چه این فرقه آیتی می‌خواهند؟ هرآینه به شما می‌گویم آیتی بدین فرقه عطا نخواهد شد.",
-    "glPhrase": "to generation",
-    "history": {
-      "generation": {
-        "از فرقه": 1
-      }
-    },
-    "expected": [
-      "فرقه:2"
-    ],
-    "selections": [
-      {
-        "text": "فرقه",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 8,
-        "verse": 12
-      },
-      "tool": "translationWords",
-      "groupId": "generation",
-      "checkId": "k773",
-      "quote": [
-        {
-          "word": "τῇ",
-          "occurrence": 1
-        },
-        {
-          "word": "γενεᾷ",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τῇ γενεᾷ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τῇ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,DFS,"
-      },
-      {
-        "word": "γενεᾷ",
-        "occurrence": 1,
-        "lemma": "γενεά",
-        "strong": "G10740",
-        "morph": "Gr,N,,,,,DFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "generation"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_mrk_book 8:12, tW generation, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-fa-mrk-8-38-generation-fmzj",
@@ -19796,7 +19454,7 @@
       },
       "god": {
         "خدای را": 1,
-        "خدا": 4
+        "خدا": 3
       },
       "by god": {
         "به خدا": 1
@@ -21023,7 +20681,7 @@
         "نیکویی کردن": 1
       },
       "good": {
-        "نیکو": 6
+        "نیکو": 5
       },
       "well": {
         "نیکو": 1
@@ -23413,8 +23071,7 @@
     "glPhrase": "house",
     "history": {
       "a house": {
-        "خانه": 2,
-        "خانه ای": 1
+        "خانه": 2
       },
       "house": {
         "خانهٔ": 2
@@ -24260,7 +23917,7 @@
         "خانه ای شوید": 1
       },
       "house": {
-        "خانهٔ": 4,
+        "خانهٔ": 3,
         "خانه": 2
       },
       "the house": {
@@ -24643,9 +24300,6 @@
     "history": {
       "james": {
         "یعقوب": 2
-      },
-      "james the son of zebedee": {
-        "یعقوب پسر زِبِدی": 1
       }
     },
     "expected": [
@@ -24771,7 +24425,7 @@
     "glPhrase": "of James",
     "history": {
       "james": {
-        "یعقوب": 3
+        "یعقوب": 2
       },
       "james the son of zebedee": {
         "یعقوب پسر زِبِدی": 1
@@ -27929,7 +27583,7 @@
         "عیسی": 1
       },
       "jesus": {
-        "عیسی": 23,
+        "عیسی": 22,
         "عیسی را": 2,
         "ای عیسی": 2,
         "عیسی این را": 1,
@@ -30104,9 +29758,6 @@
       "john": {
         "یحیی": 3,
         "یحیی را": 1
-      },
-      "of john": {
-        "یحیی": 1
       }
     },
     "expected": [
@@ -31414,74 +31065,6 @@
     "source": "fa_glt_mrk_book 15:18, tW king, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-fa-mrk-3-24-kingdom-g72r",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "kingdom",
-    "verse": "و اگر مملکتی بر خلاف خود منقسم شود، آن مملکت نتواند پایدار بماند.",
-    "glPhrase": "kingdom",
-    "history": {
-      "a kingdom": {
-        "مملکتی": 1
-      }
-    },
-    "expected": [
-      "مملکت"
-    ],
-    "selections": [
-      {
-        "text": "مملکت",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 3,
-        "verse": 24
-      },
-      "tool": "translationWords",
-      "groupId": "kingdom",
-      "checkId": "g72r",
-      "quote": [
-        {
-          "word": "ἡ",
-          "occurrence": 1
-        },
-        {
-          "word": "βασιλεία",
-          "occurrence": 2
-        }
-      ],
-      "quoteString": "ἡ βασιλεία",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἡ",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,NFS,"
-      },
-      {
-        "word": "βασιλεία",
-        "occurrence": 2,
-        "lemma": "βασιλεία",
-        "strong": "G09320",
-        "morph": "Gr,N,,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "kingdom"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_mrk_book 3:24, tW kingdom, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-fa-mrk-6-23-kingdom-rkn3",
     "targetLang": "fa",
     "glLang": "en",
@@ -31683,8 +31266,7 @@
       },
       "kingdom": {
         "مملکت": 1,
-        "ملکوت": 1,
-        "مملکتی": 1
+        "ملکوت": 1
       },
       "of kingdom": {
         "مُلک": 1
@@ -34450,9 +34032,6 @@
       },
       "you will love": {
         "محبّت نما": 1
-      },
-      "to love": {
-        "محبّت نمودن": 1
       }
     },
     "expected": [
@@ -36052,9 +35631,6 @@
         "مَثَلها": 1,
         "مَثَل": 1,
         "مثلها": 1
-      },
-      "parable": {
-        "آیا مثل را": 1
       }
     },
     "expected": [
@@ -36838,9 +36414,6 @@
       },
       "of simon": {
         "شمعون": 2
-      },
-      "to simon": {
-        "شمعون را": 1
       }
     },
     "expected": [
@@ -37734,9 +37307,6 @@
       },
       "peter": {
         "پطرس": 10,
-        "پطرس را": 1
-      },
-      "to peter": {
         "پطرس را": 1
       }
     },
@@ -39809,8 +39379,7 @@
     "glPhrase": "of the prophets",
     "history": {
       "a prophet": {
-        "نبی": 1,
-        "نبییی است": 1
+        "نبی": 1
       }
     },
     "expected": [
@@ -40824,9 +40393,6 @@
       },
       "they received": {
         "رسوم": 1
-      },
-      "receives": {
-        "قبول کند": 1
       }
     },
     "expected": [
@@ -40895,10 +40461,6 @@
       },
       "they received": {
         "رسوم": 1
-      },
-      "receives": {
-        "قبول کند": 1,
-        "قبول کرده است": 1
       }
     },
     "expected": [
@@ -40958,11 +40520,6 @@
       },
       "they received": {
         "رسوم": 1
-      },
-      "receives": {
-        "قبول کند": 1,
-        "قبول کرده است": 1,
-        "پذیرفت": 1
       }
     },
     "expected": [
@@ -41958,7 +41515,7 @@
     "glPhrase": "Satan",
     "history": {
       "satan": {
-        "شیطان": 2
+        "شیطان": 1
       }
     },
     "expected": [
@@ -42401,8 +41958,7 @@
     "glPhrase": "will save",
     "history": {
       "to save": {
-        "نجات دادن": 1,
-        "نجات دهد": 1
+        "نجات دادن": 1
       },
       "i will be saved": {
         "هرآینه شفا یابم": 1
@@ -43206,9 +42762,6 @@
     "history": {
       "seed": {
         "تخم": 1
-      },
-      "a seed": {
-        "دانه": 1
       }
     },
     "expected": [
@@ -44114,68 +43667,6 @@
     "source": "fa_glt_mrk_book 14:66, tW servant, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-fa-mrk-8-38-shame-uwnt",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "shame",
-    "verse": "زیرا هر که در این فرقه زناکار و خطاکار از من و سخنان من شرمنده شود، پسر انسان نیز وقتی که با فرشتگان مقدّس در جلال پدر خویش آید، از او شرمنده خواهد گردید.\n\\s5",
-    "glPhrase": "will be ashamed",
-    "history": {
-      "is ashamed": {
-        "شرمنده شود": 1
-      }
-    },
-    "expected": [
-      "شرمنده:2 خواهد گردید"
-    ],
-    "selections": [
-      {
-        "text": "شرمنده",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "خواهد",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "گردید",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 8,
-        "verse": 38
-      },
-      "tool": "translationWords",
-      "groupId": "shame",
-      "checkId": "uwnt",
-      "quote": "ἐπαισχυνθήσεται",
-      "quoteString": "ἐπαισχυνθήσεται",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐπαισχυνθήσεται",
-        "occurrence": 1,
-        "lemma": "ἐπαισχύνομαι",
-        "strong": "G18700",
-        "morph": "Gr,V,IFP3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "shame"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_mrk_book 8:38, tW shame, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-fa-mrk-12-4-shame-yvvh",
     "targetLang": "fa",
     "glLang": "en",
@@ -44412,7 +43903,7 @@
     "occurrence": 2,
     "history": {
       "a sign": {
-        "آیتی": 2
+        "آیتی": 1
       }
     },
     "expected": [
@@ -45498,75 +44989,6 @@
     "source": "fa_glt_mrk_book 15:39, tW sonofgod, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-fa-mrk-8-35-soul-uyy4-2",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "soul",
-    "verse": "زیرا هر که خواهد جان خود را نجات دهد، آن را هلاک سازد؛ و هر که جان خود را بجهت من و انجیل بر باد دهد آن را برهاند.",
-    "glPhrase": "life",
-    "occurrence": 2,
-    "history": {
-      "life": {
-        "جان": 1
-      }
-    },
-    "expected": [
-      "جان"
-    ],
-    "selections": [
-      {
-        "text": "جان",
-        "occurrence": 1,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 8,
-        "verse": 35
-      },
-      "tool": "translationWords",
-      "groupId": "soul",
-      "checkId": "uyy4",
-      "quote": [
-        {
-          "word": "τὴν",
-          "occurrence": 1
-        },
-        {
-          "word": "ψυχὴν",
-          "occurrence": 1
-        }
-      ],
-      "quoteString": "τὴν ψυχὴν",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "τὴν",
-        "occurrence": 1,
-        "lemma": "ὁ",
-        "strong": "G35880",
-        "morph": "Gr,EA,,,,AFS,"
-      },
-      {
-        "word": "ψυχὴν",
-        "occurrence": 1,
-        "lemma": "ψυχή",
-        "strong": "G55900",
-        "morph": "Gr,N,,,,,AFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "soul"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_mrk_book 8:35, tW soul, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-fa-mrk-8-36-soul-mj9c",
     "targetLang": "fa",
     "glLang": "en",
@@ -45843,63 +45265,6 @@
     "source": "fa_glt_mrk_book 14:34, tW soul, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-fa-mrk-4-3-sow-nzs7",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "sow",
-    "verse": "گوش گیرید! اینک، برزگری بجهت تخم پاشی بیرون رفت.",
-    "glPhrase": "to sow",
-    "history": {
-      "sower": {
-        "برزگری": 1
-      }
-    },
-    "expected": [
-      "تخم پاشی"
-    ],
-    "selections": [
-      {
-        "text": "تخم",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "پاشی",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 4,
-        "verse": 3
-      },
-      "tool": "translationWords",
-      "groupId": "sow",
-      "checkId": "nzs7",
-      "quote": "σπεῖραι",
-      "quoteString": "σπεῖραι",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "σπεῖραι",
-        "occurrence": 1,
-        "lemma": "σπείρω",
-        "strong": "G46870",
-        "morph": "Gr,V,NAA,,,,,"
-      }
-    ],
-    "tags": [
-      "training",
-      "sow"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_mrk_book 4:3, tW sow, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-fa-mrk-4-14-sow-xwv2",
     "targetLang": "fa",
     "glLang": "en",
@@ -46044,9 +45409,6 @@
       },
       "sows": {
         "می کارد": 1
-      },
-      "is being sown": {
-        "کاشته می شود": 1
       }
     },
     "expected": [
@@ -48506,227 +47868,6 @@
     ],
     "madeUp": false,
     "source": "fa_glt_mrk_book 12:9, tW vineyard, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-fa-mrk-2-22-wine-zhhe",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "wine",
-    "verse": "و کسی شراب نو را در مشکهای کهنه نمی‌ریزد وگرنه آن شراب نو مشکها را بِدَرَد و شراب ریخته، مشکها تلف می‌گردد. بلکه شراب نو را در مشکهای نو باید ریخت.",
-    "glPhrase": "wineskins",
-    "history": {
-      "wine": {
-        "شراب": 1
-      }
-    },
-    "expected": [
-      "مشکهای"
-    ],
-    "selections": [
-      {
-        "text": "مشکهای",
-        "occurrence": 1,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 2,
-        "verse": 22
-      },
-      "tool": "translationWords",
-      "groupId": "wine",
-      "checkId": "zhhe",
-      "quote": "ἀσκοὺς",
-      "quoteString": "ἀσκοὺς",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἀσκοὺς",
-        "occurrence": 1,
-        "lemma": "ἀσκός",
-        "strong": "G07790",
-        "morph": "Gr,N,,,,,AMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "wine"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_mrk_book 2:22, tW wine, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-fa-mrk-2-22-wine-vjbw",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "wine",
-    "verse": "و کسی شراب نو را در مشکهای کهنه نمی‌ریزد وگرنه آن شراب نو مشکها را بِدَرَد و شراب ریخته، مشکها تلف می‌گردد. بلکه شراب نو را در مشکهای نو باید ریخت.",
-    "glPhrase": "wineskins",
-    "history": {
-      "wine": {
-        "شراب": 1
-      },
-      "wineskins": {
-        "مشکهای": 1
-      }
-    },
-    "expected": [
-      "مشکها"
-    ],
-    "selections": [
-      {
-        "text": "مشکها",
-        "occurrence": 1,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 2,
-        "verse": 22
-      },
-      "tool": "translationWords",
-      "groupId": "wine",
-      "checkId": "vjbw",
-      "quote": "ἀσκούς",
-      "quoteString": "ἀσκούς",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἀσκούς",
-        "occurrence": 1,
-        "lemma": "ἀσκός",
-        "strong": "G07790",
-        "morph": "Gr,N,,,,,AMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "wine"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_mrk_book 2:22, tW wine, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-fa-mrk-2-22-wine-c2yp-2",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "wine",
-    "verse": "و کسی شراب نو را در مشکهای کهنه نمی‌ریزد وگرنه آن شراب نو مشکها را بِدَرَد و شراب ریخته، مشکها تلف می‌گردد. بلکه شراب نو را در مشکهای نو باید ریخت.",
-    "glPhrase": "wine",
-    "occurrence": 2,
-    "history": {
-      "wine": {
-        "شراب": 1
-      },
-      "wineskins": {
-        "مشکهای": 1,
-        "مشکها": 1
-      }
-    },
-    "expected": [
-      "شراب:4"
-    ],
-    "selections": [
-      {
-        "text": "شراب",
-        "occurrence": 4,
-        "occurrences": 4
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 2,
-        "verse": 22
-      },
-      "tool": "translationWords",
-      "groupId": "wine",
-      "checkId": "c2yp",
-      "quote": "οἶνον",
-      "quoteString": "οἶνον",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "οἶνον",
-        "occurrence": 2,
-        "lemma": "οἶνος",
-        "strong": "G36310",
-        "morph": "Gr,N,,,,,AMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "wine"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_mrk_book 2:22, tW wine, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-fa-mrk-2-22-wine-hqh2-2",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "wine",
-    "verse": "و کسی شراب نو را در مشکهای کهنه نمی‌ریزد وگرنه آن شراب نو مشکها را بِدَرَد و شراب ریخته، مشکها تلف می‌گردد. بلکه شراب نو را در مشکهای نو باید ریخت.",
-    "glPhrase": "wineskins",
-    "occurrence": 2,
-    "history": {
-      "wine": {
-        "شراب": 2
-      },
-      "wineskins": {
-        "مشکهای": 1,
-        "مشکها": 1
-      }
-    },
-    "expected": [
-      "مشکهای:2"
-    ],
-    "selections": [
-      {
-        "text": "مشکهای",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "mrk",
-        "chapter": 2,
-        "verse": 22
-      },
-      "tool": "translationWords",
-      "groupId": "wine",
-      "checkId": "hqh2",
-      "quote": "ἀσκοὺς",
-      "quoteString": "ἀσκοὺς",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἀσκοὺς",
-        "occurrence": 2,
-        "lemma": "ἀσκός",
-        "strong": "G07790",
-        "morph": "Gr,N,,,,,AMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "wine"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_mrk_book 2:22, tW wine, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-fa-mrk-1-20-zebedee-mkqm",

@@ -3169,8 +3169,7 @@
     "glPhrase": "covenant",
     "history": {
       "of a covenant": {
-        "لِعَهْدٍ": 2,
-        "عَهْدٍ": 1
+        "لِعَهْدٍ": 2
       },
       "a covenant": {
         "عَهْدًا": 1
@@ -4665,7 +4664,7 @@
         "إِيمَانٍ": 1
       },
       "by faith": {
-        "بِٱلْإِيمَانِ": 4
+        "بِٱلْإِيمَانِ": 3
       }
     },
     "expected": [
@@ -6128,9 +6127,6 @@
       },
       "having feared": {
         "خَائِفٍ": 1
-      },
-      "fearful": {
-        "مُخِيفًا": 1
       }
     },
     "expected": [
@@ -7149,118 +7145,6 @@
     ],
     "madeUp": false,
     "source": "ar_avd_heb_book 12:23, tW god, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-ar-heb-9-4-gold-f347",
-    "targetLang": "ar",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "gold",
-    "verse": "فِيهِ مِبْخَرَةٌ مِنْ ذَهَبٍ، وَتَابُوتُ ٱلْعَهْدِ مُغَشًّى مِنْ كُلِّ جِهَةٍ بِٱلذَّهَبِ، ٱلَّذِي فِيهِ قِسْطٌ مِنْ ذَهَبٍ فِيهِ ٱلْمَنُّ، وَعَصَا هَارُونَ ٱلَّتِي أَفْرَخَتْ، وَلَوْحَا ٱلْعَهْدِ.",
-    "glPhrase": "with gold",
-    "history": {
-      "golden": {
-        "مِنْ ذَهَبٍ": 1
-      }
-    },
-    "expected": [
-      "بِٱلذَّهَبِ"
-    ],
-    "selections": [
-      {
-        "text": "بِٱلذَّهَبِ",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "heb",
-        "chapter": 9,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "gold",
-      "checkId": "f347",
-      "quote": "χρυσίῳ",
-      "quoteString": "χρυσίῳ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "χρυσίῳ",
-        "occurrence": 1,
-        "lemma": "χρυσίον",
-        "strong": "G55530",
-        "morph": "Gr,N,,,,,DNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "gold"
-    ],
-    "madeUp": false,
-    "source": "ar_avd_heb_book 9:4, tW gold, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-ar-heb-9-4-gold-fv8v",
-    "targetLang": "ar",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "gold",
-    "verse": "فِيهِ مِبْخَرَةٌ مِنْ ذَهَبٍ، وَتَابُوتُ ٱلْعَهْدِ مُغَشًّى مِنْ كُلِّ جِهَةٍ بِٱلذَّهَبِ، ٱلَّذِي فِيهِ قِسْطٌ مِنْ ذَهَبٍ فِيهِ ٱلْمَنُّ، وَعَصَا هَارُونَ ٱلَّتِي أَفْرَخَتْ، وَلَوْحَا ٱلْعَهْدِ.",
-    "glPhrase": "golden",
-    "history": {
-      "golden": {
-        "مِنْ ذَهَبٍ": 1
-      },
-      "with gold": {
-        "بِٱلذَّهَبِ": 1
-      }
-    },
-    "expected": [
-      "مِنْ:3 ذَهَبٍ:2"
-    ],
-    "selections": [
-      {
-        "text": "مِنْ",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "ذَهَبٍ",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "heb",
-        "chapter": 9,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "gold",
-      "checkId": "fv8v",
-      "quote": "χρυσῆ",
-      "quoteString": "χρυσῆ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "χρυσῆ",
-        "occurrence": 1,
-        "lemma": "χρυσοῦς",
-        "strong": "G55520",
-        "morph": "Gr,AA,,,,NFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "gold"
-    ],
-    "madeUp": false,
-    "source": "ar_avd_heb_book 9:4, tW gold, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-ar-heb-10-1-good-jr8e",
@@ -8894,9 +8778,6 @@
         "ٱلْقِدِّيسُونَ": 1,
         "قُدُّوسٌ": 1,
         "ٱلْقُدْسُ": 1
-      },
-      "the holy": {
-        "قُدْسُ": 1
       }
     },
     "expected": [
@@ -10189,7 +10070,7 @@
     "occurrence": 2,
     "history": {
       "king": {
-        "مَلِكَ": 2
+        "مَلِكَ": 1
       }
     },
     "expected": [
@@ -10242,7 +10123,7 @@
     "occurrence": 3,
     "history": {
       "king": {
-        "مَلِكَ": 3
+        "مَلِكَ": 1
       }
     },
     "expected": [
@@ -12791,9 +12672,6 @@
       },
       "did he swear that": {
         "أَقْسَمَ": 1
-      },
-      "to swear": {
-        "يُقْسِمُ": 1
       }
     },
     "expected": [
@@ -13054,9 +12932,6 @@
       },
       "with an oath": {
         "بِقَسَمٍ": 1
-      },
-      "swearing an oath": {
-        "قَسَمٍ": 1
       }
     },
     "expected": [
@@ -15845,9 +15720,6 @@
     "history": {
       "he was rejected": {
         "رُفِضَ": 1
-      },
-      "you do refuse": {
-        "أَنْ تَسْتَعْفُوا": 1
       }
     },
     "expected": [
@@ -18034,9 +17906,6 @@
       },
       "of sin": {
         "ٱلْخَطِيَّةَ": 1
-      },
-      "the sins": {
-        "خَطَايَا": 1
       }
     },
     "expected": [
@@ -18947,9 +18816,6 @@
     "history": {
       "that god subjected": {
         "يُخْضِعِ": 1
-      },
-      "you subjected": {
-        "أَخْضَعْتَ": 1
       }
     },
     "expected": [
@@ -19930,8 +19796,7 @@
         "قَدْ عَشَّرَ": 1
       },
       "tithes": {
-        "عُشْرًا": 1,
-        "ٱلْأَعْشَارَ": 1
+        "عُشْرًا": 1
       }
     },
     "expected": [
@@ -20306,9 +20171,6 @@
       },
       "witnesses": {
         "شُهُودٍ": 1
-      },
-      "he was testified": {
-        "شُهِدَ لَهُ": 1
       }
     },
     "expected": [

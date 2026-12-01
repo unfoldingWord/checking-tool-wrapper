@@ -504,59 +504,6 @@
     "source": "id_glt_tit_book 3:8, tW faithful, GL es-419 glt/v42_es-419_gl"
   },
   {
-    "id": "train-id-tit-1-1-god-f44k-2",
-    "targetLang": "id",
-    "glLang": "es-419",
-    "glOwner": "es-419_gl",
-    "groupId": "god",
-    "verse": "Paulus, pelayan Allah dan rasul Yesus Kristus, untuk iman orang pilihan Allah dan untuk pengetahuan akan kebenaran yang sesuai dengan kesalehan, \n\\p",
-    "glPhrase": "de Dios",
-    "occurrence": 2,
-    "history": {
-      "de dios": {
-        "allah": 1
-      }
-    },
-    "expected": [
-      "Allah:2"
-    ],
-    "selections": [
-      {
-        "text": "Allah",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "god",
-      "checkId": "f44k",
-      "quote": "Θεοῦ",
-      "quoteString": "Θεοῦ",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "Θεοῦ",
-        "occurrence": 2,
-        "lemma": "θεός",
-        "strong": "G23160",
-        "morph": "Gr,N,,,,,GMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "god"
-    ],
-    "madeUp": false,
-    "source": "id_glt_tit_book 1:1, tW god, GL es-419 glt/v42_es-419_gl"
-  },
-  {
     "id": "train-id-tit-1-2-god-hmks",
     "targetLang": "id",
     "glLang": "es-419",
@@ -1416,8 +1363,7 @@
         "yang baik": 2
       },
       "buenas": {
-        "baik dan": 1,
-        "yang baik": 1
+        "baik dan": 1
       },
       "de buenas": {
         "dari baik": 1,
@@ -1926,133 +1872,6 @@
     ],
     "madeUp": false,
     "source": "id_glt_tit_book 3:11, tW know, GL es-419 glt/v42_es-419_gl"
-  },
-  {
-    "id": "train-id-tit-1-15-purify-hr5s",
-    "targetLang": "id",
-    "glLang": "es-419",
-    "glOwner": "es-419_gl",
-    "groupId": "purify",
-    "verse": "Semua hal murni bagi orang-orang yang murni. Tetapi bagi orang-orang yang telah dicemarkan dan tidak percaya, tidak ada yang murni, tetapi baik pikiran dan kesadaran mereka telah dicemarkan. \n\\p",
-    "glPhrase": "que son puros",
-    "history": {
-      "son puras": {
-        "murni": 1
-      }
-    },
-    "expected": [
-      "orang orang:2 yang murni:2"
-    ],
-    "selections": [
-      {
-        "text": "orang",
-        "occurrence": 1,
-        "occurrences": 4
-      },
-      {
-        "text": "orang",
-        "occurrence": 2,
-        "occurrences": 4
-      },
-      {
-        "text": "yang",
-        "occurrence": 1,
-        "occurrences": 3
-      },
-      {
-        "text": "murni",
-        "occurrence": 2,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "purify",
-      "checkId": "hr5s",
-      "quote": "καθαροῖς",
-      "quoteString": "καθαροῖς",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καθαροῖς",
-        "occurrence": 1,
-        "lemma": "καθαρός",
-        "strong": "G25130",
-        "morph": "Gr,NS,,,,DMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "purify"
-    ],
-    "madeUp": false,
-    "source": "id_glt_tit_book 1:15, tW purify, GL es-419 glt/v42_es-419_gl"
-  },
-  {
-    "id": "train-id-tit-1-15-purify-vg9y",
-    "targetLang": "id",
-    "glLang": "es-419",
-    "glOwner": "es-419_gl",
-    "groupId": "purify",
-    "verse": "Semua hal murni bagi orang-orang yang murni. Tetapi bagi orang-orang yang telah dicemarkan dan tidak percaya, tidak ada yang murni, tetapi baik pikiran dan kesadaran mereka telah dicemarkan. \n\\p",
-    "glPhrase": "es puro",
-    "history": {
-      "son puras": {
-        "murni": 1
-      },
-      "que son puros": {
-        "orang orang yang murni": 1
-      }
-    },
-    "expected": [
-      "yang:3 murni:3"
-    ],
-    "selections": [
-      {
-        "text": "yang",
-        "occurrence": 3,
-        "occurrences": 3
-      },
-      {
-        "text": "murni",
-        "occurrence": 3,
-        "occurrences": 3
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "tit",
-        "chapter": 1,
-        "verse": 15
-      },
-      "tool": "translationWords",
-      "groupId": "purify",
-      "checkId": "vg9y",
-      "quote": "καθαρόν",
-      "quoteString": "καθαρόν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "καθαρόν",
-        "occurrence": 1,
-        "lemma": "καθαρός",
-        "strong": "G25130",
-        "morph": "Gr,NP,,,,NNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "purify"
-    ],
-    "madeUp": false,
-    "source": "id_glt_tit_book 1:15, tW purify, GL es-419 glt/v42_es-419_gl"
   },
   {
     "id": "train-id-tit-2-5-purify-j8nj",

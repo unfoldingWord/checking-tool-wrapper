@@ -1576,9 +1576,6 @@
     "history": {
       "заповеди": {
         "आज्ञा पालन": 1
-      },
-      "заповедь": {
-        "आज्ञा": 1
       }
     },
     "expected": [
@@ -1750,7 +1747,7 @@
         "आज्ञा पालन": 1
       },
       "заповедь": {
-        "आज्ञा": 3,
+        "आज्ञा": 2,
         "तिमीहरूसँग आज्ञा": 1
       }
     },
@@ -1970,113 +1967,6 @@
     ],
     "madeUp": false,
     "source": "ne_glt_1jn_book 4:15, tW confess, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-ne-1jn-5-16-death-m55w-2",
-    "targetLang": "ne",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "death",
-    "verse": "यदि कसैले त्यसको भाइले मृत्युमा नपुर्‍याउने पाप गरिरहेको देख्छ भने, त्यसले माग्‍नेछ, र उहाँले त्यसलाई जीवन दिनुहुनेछ, मृत्युतर्फ पाप नगर्नेहरूका लागि। मृत्युमा पुर्याउने पाप छ; तर म यो भनिरहेको छैन् कि त्यसले त्यसको निम्ति प्रार्थना गर्नुपर्छ।",
-    "glPhrase": "смерти",
-    "occurrence": 2,
-    "history": {
-      "смерти": {
-        "मृत्युमा": 1
-      }
-    },
-    "expected": [
-      "मृत्युतर्फ"
-    ],
-    "selections": [
-      {
-        "text": "मृत्युतर्फ",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1jn",
-        "chapter": 5,
-        "verse": 16
-      },
-      "tool": "translationWords",
-      "groupId": "death",
-      "checkId": "m55w",
-      "quote": "θάνατον",
-      "quoteString": "θάνατον",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "θάνατον",
-        "occurrence": 2,
-        "lemma": "θάνατος",
-        "strong": "G22880",
-        "morph": "Gr,N,,,,,AMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "death"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_1jn_book 5:16, tW death, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-ne-1jn-5-16-death-scgd-3",
-    "targetLang": "ne",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "death",
-    "verse": "यदि कसैले त्यसको भाइले मृत्युमा नपुर्‍याउने पाप गरिरहेको देख्छ भने, त्यसले माग्‍नेछ, र उहाँले त्यसलाई जीवन दिनुहुनेछ, मृत्युतर्फ पाप नगर्नेहरूका लागि। मृत्युमा पुर्याउने पाप छ; तर म यो भनिरहेको छैन् कि त्यसले त्यसको निम्ति प्रार्थना गर्नुपर्छ।",
-    "glPhrase": "смерти",
-    "occurrence": 3,
-    "history": {
-      "смерти": {
-        "मृत्युमा": 1,
-        "मृत्युतर्फ": 1
-      }
-    },
-    "expected": [
-      "मृत्युमा:2"
-    ],
-    "selections": [
-      {
-        "text": "मृत्युमा",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1jn",
-        "chapter": 5,
-        "verse": 16
-      },
-      "tool": "translationWords",
-      "groupId": "death",
-      "checkId": "scgd",
-      "quote": "θάνατον",
-      "quoteString": "θάνατον",
-      "occurrence": 3
-    },
-    "olWords": [
-      {
-        "word": "θάνατον",
-        "occurrence": 3,
-        "lemma": "θάνατος",
-        "strong": "G22880",
-        "morph": "Gr,N,,,,,AMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "death"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_1jn_book 5:16, tW death, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-ne-1jn-5-17-death-zfby",
@@ -3357,58 +3247,6 @@
     "source": "ne_glt_1jn_book 5:20, tW jesus, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-ne-1jn-2-3-know-vnrh",
-    "targetLang": "ne",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "know",
-    "verse": "यदि हामी उहाँको आज्ञा पालन गर्छौं भने यसैद्वारा हामी जान्दछौँ कि हामीले उहाँलाई चिनेका छौँ।",
-    "glPhrase": "узнали",
-    "history": {
-      "знаем мы": {
-        "यसैद्वारा": 1
-      }
-    },
-    "expected": [
-      "जान्दछौँ"
-    ],
-    "selections": [
-      {
-        "text": "जान्दछौँ",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1jn",
-        "chapter": 2,
-        "verse": 3
-      },
-      "tool": "translationWords",
-      "groupId": "know",
-      "checkId": "vnrh",
-      "quote": "ἐγνώκαμεν",
-      "quoteString": "ἐγνώκαμεν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐγνώκαμεν",
-        "occurrence": 1,
-        "lemma": "γινώσκω",
-        "strong": "G10970",
-        "morph": "Gr,V,IEA1,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "know"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_1jn_book 2:3, tW know, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-ne-1jn-2-4-know-trn3",
     "targetLang": "ne",
     "glLang": "ru",
@@ -3812,8 +3650,7 @@
         "जान्दछौँ": 1
       },
       "вы знаете": {
-        "हुनुहुनेबाटको": 1,
-        "जानेका": 1
+        "हुनुहुनेबाटको": 1
       }
     },
     "expected": [
@@ -3951,8 +3788,7 @@
       },
       "вы знаете": {
         "हुनुहुनेबाटको": 1,
-        "जानेका": 2,
-        "जान्दछौ": 1
+        "जानेका": 2
       }
     },
     "expected": [
@@ -4092,8 +3928,7 @@
       },
       "знает": {
         "गर्दैन": 1,
-        "हिँड्छ त्यो": 1,
-        "चिन्दैन चिनेन": 1
+        "हिँड्छ त्यो": 1
       },
       "вы узнали": {
         "चिन्छौ मैले": 1
@@ -5490,8 +5325,7 @@
       },
       "мы знаем": {
         "जान्दछौँ": 2,
-        "जान्दछौ": 1,
-        "जान्दछौँ भने हामीले": 1
+        "जान्दछौ": 1
       },
       "вы знаете": {
         "हुनुहुनेबाटको": 1,
@@ -5886,7 +5720,7 @@
         "चिन्छौ मैले": 1
       },
       "мы знаем": {
-        "जान्दछौँ": 3,
+        "जान्दछौँ": 2,
         "जान्दछौ": 1,
         "जान्दछौँ भने हामीले": 1,
         "जान्दछौँ कि": 2
@@ -6518,9 +6352,6 @@
       "как": {
         "अहिले पनि धेरै": 1,
         "जसरी यसले": 1
-      },
-      "подобны": {
-        "गरिएको छैन हामी": 1
       }
     },
     "expected": [
@@ -7073,9 +6904,6 @@
       },
       "мы любили": {
         "प्रेम": 1
-      },
-      "любим": {
-        "प्रेम गर्छौं": 1
       }
     },
     "expected": [
@@ -7433,9 +7261,6 @@
       },
       "будем любить": {
         "प्रेम": 1
-      },
-      "полюбили": {
-        "पठाउनुभयो हाम्रा": 1
       }
     },
     "expected": [
@@ -7593,7 +7418,7 @@
         "पठाउनुभयो हाम्रा": 1
       },
       "полюбил": {
-        "प्रेम": 2
+        "प्रेम": 1
       }
     },
     "expected": [
@@ -8016,8 +7841,7 @@
         "प्रेम": 1
       },
       "любим": {
-        "प्रेम गर्छौं": 1,
-        "हामी प्रेम गर्दछौँ": 1
+        "प्रेम गर्छौं": 1
       },
       "любит": {
         "प्रेम": 1
@@ -8223,9 +8047,6 @@
       },
       "мы любим": {
         "प्रेम गर्छौं": 1
-      },
-      "я люблю": {
-        "प्रेम गर्छु": 1
       }
     },
     "expected": [
@@ -8314,12 +8135,6 @@
       },
       "мы любим": {
         "प्रेम गर्छौं": 1
-      },
-      "я люблю": {
-        "प्रेम गर्छु": 1
-      },
-      "любящий": {
-        "प्रेम": 1
       }
     },
     "expected": [
@@ -8690,7 +8505,7 @@
         "प्रेम": 1
       },
       "любим": {
-        "प्रेम गर्छौं": 2,
+        "प्रेम गर्छौं": 1,
         "हामी प्रेम गर्दछौँ": 1
       },
       "любит": {
@@ -9251,58 +9066,6 @@
     "source": "ne_glt_1jn_book 4:18, tW perfect, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-ne-1jn-1-9-righteous-seu6",
-    "targetLang": "ne",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "righteous",
-    "verse": "तर यदि हामी आफ्ना पापहरू स्वीकार‍ गर्छौं भने उहाँ हामीलाई हाम्रा पापहरू क्षमा गर्न र सबै अधर्मबाट हामीलाई शुद्ध पार्न विश्‍वासयोग्य र धर्मी हुनुहुन्छ।",
-    "glPhrase": "неправедности",
-    "history": {
-      "праведный": {
-        "धर्मी हुनुहुन्छ": 1
-      }
-    },
-    "expected": [
-      "अधर्मबाट"
-    ],
-    "selections": [
-      {
-        "text": "अधर्मबाट",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1jn",
-        "chapter": 1,
-        "verse": 9
-      },
-      "tool": "translationWords",
-      "groupId": "righteous",
-      "checkId": "seu6",
-      "quote": "ἀδικίας",
-      "quoteString": "ἀδικίας",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἀδικίας",
-        "occurrence": 1,
-        "lemma": "ἀδικία",
-        "strong": "G00930",
-        "morph": "Gr,N,,,,,GFS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "righteous"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_1jn_book 1:9, tW righteous, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-ne-1jn-2-1-righteous-h6dd",
     "targetLang": "ne",
     "glLang": "ru",
@@ -9506,8 +9269,7 @@
         "अर्थात् धर्मी": 1
       },
       "праведен": {
-        "धर्मी": 1,
-        "त्यो धर्मी": 1
+        "धर्मी": 1
       }
     },
     "expected": [
@@ -10321,9 +10083,6 @@
       },
       "согрешил": {
         "पाप गरेको": 1
-      },
-      "грех": {
-        "पाप": 1
       }
     },
     "expected": [
@@ -10541,9 +10300,6 @@
       },
       "грешить": {
         "पाप": 1
-      },
-      "грехом": {
-        "पाप": 1
       }
     },
     "expected": [
@@ -10661,63 +10417,6 @@
     "source": "ne_glt_1jn_book 5:18, tW sin, GL ru rlob/v13.0_ru_gl"
   },
   {
-    "id": "train-ne-1jn-4-1-spirit-qn23",
-    "targetLang": "ne",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "spirit",
-    "verse": "प्रिय हो, हरेक आत्मालाई विश्‍वास नगर, तर ती आत्माहरूको जाँच गर, चाहे ती परमेश्‍वरबाट आएका हुन् वा होइनन्, किनभने धेरै झुटा अगमवक्‍ताहरू संसारमा गइसकेका छन्।",
-    "glPhrase": "духов",
-    "history": {
-      "духу": {
-        "आत्मालाई": 1
-      }
-    },
-    "expected": [
-      "ती आत्माहरूको"
-    ],
-    "selections": [
-      {
-        "text": "ती",
-        "occurrence": 1,
-        "occurrences": 2
-      },
-      {
-        "text": "आत्माहरूको",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1jn",
-        "chapter": 4,
-        "verse": 1
-      },
-      "tool": "translationWords",
-      "groupId": "spirit",
-      "checkId": "qn23",
-      "quote": "πνεύματα",
-      "quoteString": "πνεύματα",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "πνεύματα",
-        "occurrence": 1,
-        "lemma": "πνεῦμα",
-        "strong": "G41510",
-        "morph": "Gr,N,,,,,ANP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "spirit"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_1jn_book 4:1, tW spirit, GL ru rlob/v13.0_ru_gl"
-  },
-  {
     "id": "train-ne-1jn-4-3-spirit-cmhc",
     "targetLang": "ne",
     "glLang": "ru",
@@ -10771,118 +10470,6 @@
     ],
     "madeUp": false,
     "source": "ne_glt_1jn_book 4:3, tW spirit, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-ne-1jn-2-27-teach-t72f",
-    "targetLang": "ne",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "teach",
-    "verse": "र तिमीहरूका निम्ति, तिमीहरूले उहाँबाट पाएका अभिषेक तिमीहरूमा रहन्‍छ र तिमीहरूलाई सिकाउन कसैको आवश्‍यक पर्दैन। तर उहाँको अभिषेकले नै तिमीहरूलाई सबै थोकहरूबारे सिकाउनुहुन्छ, अनि त्‍यो सत्‍य हो, झुटो होइन। जसरी यसले तिमीहरूलाई सिकाएबमोजिम उहाँमा रहिरहो।",
-    "glPhrase": "учит",
-    "history": {
-      "учил": {
-        "सिकाउनुहुन्छ": 1
-      }
-    },
-    "expected": [
-      "सिकाउन कसैको"
-    ],
-    "selections": [
-      {
-        "text": "सिकाउन",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "कसैको",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1jn",
-        "chapter": 2,
-        "verse": 27
-      },
-      "tool": "translationWords",
-      "groupId": "teach",
-      "checkId": "t72f",
-      "quote": "διδάσκει",
-      "quoteString": "διδάσκει",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "διδάσκει",
-        "occurrence": 1,
-        "lemma": "διδάσκω",
-        "strong": "G13210",
-        "morph": "Gr,V,IPA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "teach"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_1jn_book 2:27, tW teach, GL ru rlob/v13.0_ru_gl"
-  },
-  {
-    "id": "train-ne-1jn-2-27-teach-hyjt",
-    "targetLang": "ne",
-    "glLang": "ru",
-    "glOwner": "ru_gl",
-    "groupId": "teach",
-    "verse": "र तिमीहरूका निम्ति, तिमीहरूले उहाँबाट पाएका अभिषेक तिमीहरूमा रहन्‍छ र तिमीहरूलाई सिकाउन कसैको आवश्‍यक पर्दैन। तर उहाँको अभिषेकले नै तिमीहरूलाई सबै थोकहरूबारे सिकाउनुहुन्छ, अनि त्‍यो सत्‍य हो, झुटो होइन। जसरी यसले तिमीहरूलाई सिकाएबमोजिम उहाँमा रहिरहो।",
-    "glPhrase": "оно научило",
-    "history": {
-      "учил": {
-        "सिकाउनुहुन्छ": 1
-      },
-      "учит": {
-        "सिकाउन कसैको": 1
-      }
-    },
-    "expected": [
-      "सिकाएबमोजिम"
-    ],
-    "selections": [
-      {
-        "text": "सिकाएबमोजिम",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "1jn",
-        "chapter": 2,
-        "verse": 27
-      },
-      "tool": "translationWords",
-      "groupId": "teach",
-      "checkId": "hyjt",
-      "quote": "ἐδίδαξεν",
-      "quoteString": "ἐδίδαξεν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "ἐδίδαξεν",
-        "occurrence": 1,
-        "lemma": "διδάσκω",
-        "strong": "G13210",
-        "morph": "Gr,V,IAA3,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "teach"
-    ],
-    "madeUp": false,
-    "source": "ne_glt_1jn_book 2:27, tW teach, GL ru rlob/v13.0_ru_gl"
   },
   {
     "id": "train-ne-1jn-4-14-testimony-muj3",

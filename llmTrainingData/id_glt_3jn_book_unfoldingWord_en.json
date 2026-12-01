@@ -398,7 +398,7 @@
     "glPhrase": "one doing evil",
     "history": {
       "evil": {
-        "yang jahat": 2
+        "yang jahat": 1
       }
     },
     "expected": [
@@ -528,7 +528,7 @@
     "glPhrase": "God",
     "history": {
       "god": {
-        "allah": 2
+        "allah": 1
       }
     },
     "expected": [
@@ -654,9 +654,6 @@
     "history": {
       "well": {
         "baik": 1
-      },
-      "good": {
-        "yang baik": 1
       }
     },
     "expected": [
@@ -849,9 +846,6 @@
       },
       "have attested": {
         "mereka telah bersaksi": 1
-      },
-      "has been attested to": {
-        "telah diberi kesaksian": 1
       }
     },
     "expected": [
@@ -912,12 +906,6 @@
       },
       "have attested": {
         "mereka telah bersaksi": 1
-      },
-      "has been attested to": {
-        "telah diberi kesaksian": 1
-      },
-      "we attest": {
-        "memberi kesaksian": 1
       }
     },
     "expected": [

@@ -317,9 +317,6 @@
         "враги наши": 2,
         "врагов наших": 1,
         "врагам нашим": 1
-      },
-      "their adversaries": {
-        "противников их": 1
       }
     },
     "expected": [
@@ -493,7 +490,7 @@
     "glPhrase": "Amen",
     "history": {
       "amen": {
-        "аминь": 2
+        "аминь": 1
       }
     },
     "expected": [
@@ -2171,9 +2168,6 @@
       },
       "from the day": {
         "со дня": 1
-      },
-      "for day": {
-        "на день": 1
       }
     },
     "expected": [
@@ -2548,7 +2542,7 @@
       },
       "day": {
         "днём": 1,
-        "дня": 3
+        "дня": 2
       },
       "days": {
         "дня": 1,
@@ -2723,8 +2717,7 @@
       },
       "day": {
         "днём": 1,
-        "дня": 3,
-        "изо дня": 1
+        "дня": 3
       },
       "days": {
         "дня": 1,
@@ -2808,8 +2801,7 @@
       },
       "day": {
         "днём": 1,
-        "дня": 3,
-        "изо дня": 1
+        "дня": 3
       },
       "days": {
         "дня": 1,
@@ -2831,7 +2823,7 @@
         "на день": 1
       },
       "the day": {
-        "дня": 2
+        "дня": 1
       },
       "and on the day": {
         "а в день": 1
@@ -2893,8 +2885,7 @@
       },
       "day": {
         "днём": 1,
-        "дня": 3,
-        "изо дня": 1
+        "дня": 3
       },
       "days": {
         "дня": 1,
@@ -2916,7 +2907,7 @@
         "на день": 1
       },
       "the day": {
-        "дня": 3
+        "дня": 1
       },
       "and on the day": {
         "а в день": 1
@@ -2978,12 +2969,11 @@
       },
       "day": {
         "днём": 1,
-        "дня": 3,
-        "изо дня": 1
+        "дня": 3
       },
       "days": {
         "дня": 1,
-        "дней": 2
+        "дней": 1
       },
       "in a day": {
         "сегодня": 1
@@ -3001,7 +2991,7 @@
         "на день": 1
       },
       "the day": {
-        "дня": 3
+        "дня": 1
       },
       "and on the day": {
         "а в день": 1
@@ -3279,7 +3269,7 @@
         "на день": 1
       },
       "the day": {
-        "дня": 4
+        "дня": 3
       },
       "and on the day": {
         "а в день": 2
@@ -3565,7 +3555,7 @@
         "а в день": 2
       },
       "from the days of": {
-        "от дней": 2
+        "от дней": 1
       },
       "and on day": {
         "а в день": 1
@@ -5212,9 +5202,6 @@
     "history": {
       "is by the court of": {
         "у двора": 1
-      },
-      "and in their courtyards": {
-        "и во дворах своих": 1
       }
     },
     "expected": [
@@ -5737,9 +5724,6 @@
       },
       "his land": {
         "земли его": 1
-      },
-      "the land of": {
-        "землёй": 1
       }
     },
     "expected": [
@@ -5925,8 +5909,7 @@
         "землёй": 2
       },
       "the land": {
-        "землю": 1,
-        "этой земли": 1
+        "землю": 1
       }
     },
     "expected": [
@@ -6690,9 +6673,6 @@
     "history": {
       "to eternity": {
         "вечно": 1
-      },
-      "eternity": {
-        "вечности": 1
       }
     },
     "expected": [
@@ -9205,8 +9185,7 @@
     "glPhrase": "the God",
     "history": {
       "the god of": {
-        "бога": 1,
-        "бог": 1
+        "бога": 1
       }
     },
     "expected": [
@@ -10619,9 +10598,6 @@
       },
       "your god": {
         "бога вашего": 1
-      },
-      "their god": {
-        "бога своего": 1
       }
     },
     "expected": [
@@ -11189,7 +11165,7 @@
         "бог мой": 4
       },
       "our god": {
-        "бог наш": 3,
+        "бог наш": 2,
         "бога нашего": 2
       },
       "god": {
@@ -11537,7 +11513,7 @@
       },
       "our god": {
         "бог наш": 3,
-        "бога нашего": 5
+        "бога нашего": 4
       },
       "god": {
         "бог": 3,
@@ -11713,7 +11689,7 @@
       },
       "our god": {
         "бог наш": 3,
-        "бога нашего": 7
+        "бога нашего": 6
       },
       "god": {
         "бог": 3,
@@ -12670,7 +12646,7 @@
       },
       "my god": {
         "бога моего": 2,
-        "бог мой": 5
+        "бог мой": 4
       },
       "our god": {
         "бог наш": 4,
@@ -13055,9 +13031,6 @@
       },
       "are a god": {
         "бог": 1
-      },
-      "by his god": {
-        "богом своим": 1
       }
     },
     "expected": [
@@ -13391,58 +13364,6 @@
     "source": "ru_rlob_neh_book 7:72, tW gold, GL en ult/v92_unfoldingWord"
   },
   {
-    "id": "train-ru-neh-2-5-good-wcgc",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "good",
-    "verse": "и сказал царю: “Если царю угодно, и если приятен раб твой перед лицом твоим, чтобы ты послал меня в Иудею, в город могил отцов моих, и я отстрою его”.",
-    "glPhrase": "is good",
-    "history": {
-      "it is good": {
-        "угодно": 1
-      }
-    },
-    "expected": [
-      "приятен"
-    ],
-    "selections": [
-      {
-        "text": "приятен",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "neh",
-        "chapter": 2,
-        "verse": 5
-      },
-      "tool": "translationWords",
-      "groupId": "good",
-      "checkId": "wcgc",
-      "quote": "יִיטַ֥ב",
-      "quoteString": "יִיטַ֥ב",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "יִיטַ֥ב",
-        "occurrence": 1,
-        "lemma": "יָטַב",
-        "strong": "H3190",
-        "morph": "He,Vqi3ms"
-      }
-    ],
-    "tags": [
-      "training",
-      "good"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_neh_book 2:5, tW good, GL en ult/v92_unfoldingWord"
-  },
-  {
     "id": "train-ru-neh-2-7-good-vdzn",
     "targetLang": "ru",
     "glLang": "en",
@@ -13687,9 +13608,6 @@
       "good": {
         "добрая": 1,
         "добра": 1
-      },
-      "was good": {
-        "доброй": 1
       }
     },
     "expected": [
@@ -16016,58 +15934,6 @@
     "source": "ru_rlob_neh_book 12:35, tW jonathan, GL en ult/v92_unfoldingWord"
   },
   {
-    "id": "train-ru-neh-11-4-judah-e9vd",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "judah",
-    "verse": "И в Иерусалиме жили {некоторые} из сыновей Иуды и из сыновей Вениамина. Из сыновей Иуды: Афаия, сын Уззии, сын Захарии, сын Амарии, сын Сафатии, сын Малелеила, из сыновей Фареса,",
-    "glPhrase": "Judah",
-    "history": {
-      "judah": {
-        "иуды": 1
-      }
-    },
-    "expected": [
-      "Иуды:2"
-    ],
-    "selections": [
-      {
-        "text": "Иуды",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "neh",
-        "chapter": 11,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "judah",
-      "checkId": "e9vd",
-      "quote": "יְ֠הוּדָה",
-      "quoteString": "יְ֠הוּדָה",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "יְ֠הוּדָה",
-        "occurrence": 1,
-        "lemma": "יְהוּדָה",
-        "strong": "H3063",
-        "morph": "He,Np"
-      }
-    ],
-    "tags": [
-      "training",
-      "judah"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_neh_book 11:4, tW judah, GL en ult/v92_unfoldingWord"
-  },
-  {
     "id": "train-ru-neh-11-9-judah-hjem",
     "targetLang": "ru",
     "glLang": "en",
@@ -17493,8 +17359,7 @@
         "царь": 1
       },
       "the king of": {
-        "царь": 1,
-        "царя": 1
+        "царь": 1
       }
     },
     "expected": [
@@ -17682,9 +17547,6 @@
       },
       "their kings": {
         "царей их": 1
-      },
-      "our kings": {
-        "царей наших": 1
       }
     },
     "expected": [
@@ -17945,7 +17807,7 @@
         "царь": 1
       },
       "the king of": {
-        "царь": 2,
+        "царь": 1,
         "царя": 3
       },
       "their kings": {
@@ -18012,7 +17874,7 @@
         "царь": 1
       },
       "the king of": {
-        "царь": 2,
+        "царь": 1,
         "царя": 3
       },
       "their kings": {
@@ -18024,9 +17886,6 @@
       },
       "the kings of": {
         "царей": 1
-      },
-      "king": {
-        "царя": 1
       }
     },
     "expected": [
@@ -20051,9 +19910,6 @@
       },
       "and according to your mercies": {
         "и по милостям твоим": 1
-      },
-      "but in your mercies": {
-        "и по милостям твоим": 1
       }
     },
     "expected": [
@@ -20099,63 +19955,6 @@
     ],
     "madeUp": false,
     "source": "ru_rlob_neh_book 9:31, tW mercy, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-neh-9-10-miracle-dm4c",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "miracle",
-    "verse": "и показал знамения и чудеса над фараоном, и над всеми рабами его, и над всем народом земли его, так как знал Ты, что надменно поступали с ними, и Ты сделал Себе имя, как в день этот.",
-    "glPhrase": "and wonders",
-    "history": {
-      "signs": {
-        "знамения": 1
-      }
-    },
-    "expected": [
-      "и:2 чудеса"
-    ],
-    "selections": [
-      {
-        "text": "и",
-        "occurrence": 2,
-        "occurrences": 5
-      },
-      {
-        "text": "чудеса",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "neh",
-        "chapter": 9,
-        "verse": 10
-      },
-      "tool": "translationWords",
-      "groupId": "miracle",
-      "checkId": "dm4c",
-      "quote": "וּ⁠מֹֽפְתִ֜ים",
-      "quoteString": "וּ⁠מֹֽפְתִ֜ים",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "וּ⁠מֹֽפְתִ֜ים",
-        "occurrence": 1,
-        "lemma": "מוֹפֵת",
-        "strong": "c:H4159",
-        "morph": "He,C:Ncmpa"
-      }
-    ],
-    "tags": [
-      "training",
-      "miracle"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_neh_book 9:10, tW miracle, GL en ult/v92_unfoldingWord"
   },
   {
     "id": "train-ru-neh-9-17-miracle-kw5r",
@@ -21046,68 +20845,6 @@
     ],
     "madeUp": false,
     "source": "ru_rlob_neh_book 11:22, tW overseer, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-neh-9-12-pillar-g35o",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "pillar",
-    "verse": "И в столпе облака вёл Ты их днём, и в столпе огня ночью, чтобы освещать им дорогу, по которой они шли.",
-    "glPhrase": "and with a pillar of",
-    "history": {
-      "and with a pillar of": {
-        "и в столпе": 1
-      }
-    },
-    "expected": [
-      "И в:2 столпе:2"
-    ],
-    "selections": [
-      {
-        "text": "И",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "в",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "столпе",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "neh",
-        "chapter": 9,
-        "verse": 12
-      },
-      "tool": "translationWords",
-      "groupId": "pillar",
-      "checkId": "g35o",
-      "quote": "וּ⁠בְ⁠עַמּ֥וּד",
-      "quoteString": "וּ⁠בְ⁠עַמּ֥וּד",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "וּ⁠בְ⁠עַמּ֥וּד",
-        "occurrence": 1,
-        "lemma": "עַמּוּד",
-        "strong": "c:b:H5982",
-        "morph": "He,C:R:Ncmsc"
-      }
-    ],
-    "tags": [
-      "training",
-      "pillar"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_neh_book 9:12, tW pillar, GL en ult/v92_unfoldingWord"
   },
   {
     "id": "train-ru-neh-9-19-pillar-wxbu",
@@ -23211,9 +22948,6 @@
       },
       "the servants of": {
         "рабов": 2
-      },
-      "their male servants": {
-        "рабов их": 1
       }
     },
     "expected": [
@@ -23579,9 +23313,6 @@
       },
       "they did serve you": {
         "служили тебе": 1
-      },
-      "are servants": {
-        "рабы": 1
       }
     },
     "expected": [
@@ -23926,63 +23657,6 @@
     "source": "ru_rlob_neh_book 7:72, tW silver, GL en ult/v92_unfoldingWord"
   },
   {
-    "id": "train-ru-neh-1-6-sin-zfhk",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "sin",
-    "verse": "Прошу Тебя, пусть будет ухо Твоё внимательным и глаза Твои открытыми, чтобы слышать молитву раба Твоего, которой я молюсь перед лицом Твоим сегодня, днём и ночью, за сыновей Израиля, рабов Твоих, и исповедуюсь в грехах сыновей Израиля, которыми согрешили мы против Тебя. И я, и дом отца моего — мы согрешили.",
-    "glPhrase": "we have sinned",
-    "history": {
-      "we have sinned": {
-        "согрешили мы": 1
-      }
-    },
-    "expected": [
-      "мы:2 согрешили:2"
-    ],
-    "selections": [
-      {
-        "text": "мы",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "согрешили",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "neh",
-        "chapter": 1,
-        "verse": 6
-      },
-      "tool": "translationWords",
-      "groupId": "sin",
-      "checkId": "zfhk",
-      "quote": "חָטָֽאנוּ",
-      "quoteString": "חָטָֽאנוּ",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "חָטָֽאנוּ",
-        "occurrence": 1,
-        "lemma": "חָטָא",
-        "strong": "H2398",
-        "morph": "He,Vqp1cp"
-      }
-    ],
-    "tags": [
-      "training",
-      "sin"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_neh_book 1:6, tW sin, GL en ult/v92_unfoldingWord"
-  },
-  {
     "id": "train-ru-neh-6-13-sin-j4tz",
     "targetLang": "ru",
     "glLang": "en",
@@ -24178,9 +23852,6 @@
       },
       "they sinned": {
         "грешили они": 1
-      },
-      "sin": {
-        "грешил": 1
       }
     },
     "expected": [
@@ -24300,9 +23971,6 @@
     "history": {
       "and kill them": {
         "и убьём их": 1
-      },
-      "to kill you": {
-        "убить тебя": 1
       }
     },
     "expected": [
@@ -24460,58 +24128,6 @@
     ],
     "madeUp": false,
     "source": "ru_rlob_neh_book 4:16, tW spear, GL en ult/v92_unfoldingWord"
-  },
-  {
-    "id": "train-ru-neh-6-10-temple-c6ku",
-    "targetLang": "ru",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "temple",
-    "verse": "И я пришёл в дом Шемаии, сына Делаия, сына Мегетавела, а он {был} закрыт. И он сказал: “Встретимся в Доме Бога, внутри Храма, и закроем двери Храма, потому что придут убить тебя. Да, ночью придут убить тебя”.",
-    "glPhrase": "the temple",
-    "history": {
-      "the temple": {
-        "храма": 1
-      }
-    },
-    "expected": [
-      "Храма:2"
-    ],
-    "selections": [
-      {
-        "text": "Храма",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "neh",
-        "chapter": 6,
-        "verse": 10
-      },
-      "tool": "translationWords",
-      "groupId": "temple",
-      "checkId": "c6ku",
-      "quote": "הַ⁠הֵיכָ֔ל",
-      "quoteString": "הַ⁠הֵיכָ֔ל",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "הַ⁠הֵיכָ֔ל",
-        "occurrence": 1,
-        "lemma": "הֵיכָל",
-        "strong": "d:H1964",
-        "morph": "He,Td:Ncmsa"
-      }
-    ],
-    "tags": [
-      "training",
-      "temple"
-    ],
-    "madeUp": false,
-    "source": "ru_rlob_neh_book 6:10, tW temple, GL en ult/v92_unfoldingWord"
   },
   {
     "id": "train-ru-neh-6-11-temple-rqsq",
@@ -24823,9 +24439,6 @@
     "history": {
       "testified": {
         "свидетельствовали": 1
-      },
-      "or to your testimonies": {
-        "и к свидетельствам твоим": 1
       }
     },
     "expected": [

@@ -1,62 +1,5 @@
 [
   {
-    "id": "train-fa-jas-2-19-believe-aezr",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "believe",
-    "verse": "تو ایمان داری که خدا واحد است؟ نیکو می‌کنی! شیاطین نیز ایمان دارند و می‌لرزند!",
-    "glPhrase": "believe",
-    "history": {
-      "believe": {
-        "ایمان داری": 1
-      }
-    },
-    "expected": [
-      "ایمان:2 دارند"
-    ],
-    "selections": [
-      {
-        "text": "ایمان",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "دارند",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jas",
-        "chapter": 2,
-        "verse": 19
-      },
-      "tool": "translationWords",
-      "groupId": "believe",
-      "checkId": "aezr",
-      "quote": "πιστεύουσιν",
-      "quoteString": "πιστεύουσιν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "πιστεύουσιν",
-        "occurrence": 1,
-        "lemma": "πιστεύω",
-        "strong": "G41000",
-        "morph": "Gr,V,IPA3,,P,"
-      }
-    ],
-    "tags": [
-      "training",
-      "believe"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_jas_book 2:19, tW believe, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-fa-jas-2-23-believe-pndd",
     "targetLang": "fa",
     "glLang": "en",
@@ -1700,9 +1643,6 @@
       "judgment": {
         "بر داوری": 1,
         "داوری": 1
-      },
-      "judging": {
-        "حکم کند": 1
       }
     },
     "expected": [
@@ -1766,12 +1706,6 @@
       "judgment": {
         "بر داوری": 1,
         "داوری": 1
-      },
-      "judging": {
-        "حکم کند": 1
-      },
-      "judges": {
-        "حکم کرده باشد": 1
       }
     },
     "expected": [
@@ -2418,9 +2352,6 @@
     "history": {
       "of the law": {
         "از شریعت": 1
-      },
-      "the law": {
-        "شریعت را": 1
       }
     },
     "expected": [
@@ -2479,10 +2410,6 @@
     "history": {
       "of the law": {
         "از شریعت": 1
-      },
-      "the law": {
-        "شریعت را": 1,
-        "بر شریعت": 1
       }
     },
     "expected": [
@@ -2541,10 +2468,6 @@
     "history": {
       "of the law": {
         "از شریعت": 1
-      },
-      "the law": {
-        "شریعت را": 1,
-        "بر شریعت": 2
       }
     },
     "expected": [
@@ -2755,64 +2678,6 @@
     "source": "fa_glt_jas_book 5:11, tW lord, GL en ult/v91_unfoldingWord"
   },
   {
-    "id": "train-fa-jas-2-13-mercy-hnwn-2",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "mercy",
-    "verse": "زیرا آن داوری بیرحم خواهد بود برکسی که رحم نکرده است و رحم بر داوری مفتخر می‌شود.",
-    "glPhrase": "Mercy",
-    "occurrence": 2,
-    "history": {
-      "mercy": {
-        "رحم": 1
-      }
-    },
-    "expected": [
-      "و رحم:2"
-    ],
-    "selections": [
-      {
-        "text": "و",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "رحم",
-        "occurrence": 2,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jas",
-        "chapter": 2,
-        "verse": 13
-      },
-      "tool": "translationWords",
-      "groupId": "mercy",
-      "checkId": "hnwn",
-      "quote": "ἔλεος",
-      "quoteString": "ἔλεος",
-      "occurrence": 2
-    },
-    "olWords": [
-      {
-        "word": "ἔλεος",
-        "occurrence": 2,
-        "lemma": "ἔλεος",
-        "strong": "G16560",
-        "morph": "Gr,N,,,,,NNS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "mercy"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_jas_book 2:13, tW mercy, GL en ult/v91_unfoldingWord"
-  },
-  {
     "id": "train-fa-jas-3-17-mercy-pbh5",
     "targetLang": "fa",
     "glLang": "en",
@@ -2925,68 +2790,6 @@
     ],
     "madeUp": false,
     "source": "fa_glt_jas_book 5:11, tW mercy, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-fa-jas-5-7-patient-ctwh",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "patient",
-    "verse": "پس ای برادران، تا هنگام آمدن خداوند صبر کنید. اینک، دهقان انتظار می‌کشد برای محصول گرانبهای زمین و برایش صبر می‌کند، تا باران اوّلّین و آخرین را بیابد.",
-    "glPhrase": "waiting patiently",
-    "history": {
-      "wait patiently": {
-        "صبر کنید": 1
-      }
-    },
-    "expected": [
-      "صبر:2 می:2 کند"
-    ],
-    "selections": [
-      {
-        "text": "صبر",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "می",
-        "occurrence": 2,
-        "occurrences": 2
-      },
-      {
-        "text": "کند",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jas",
-        "chapter": 5,
-        "verse": 7
-      },
-      "tool": "translationWords",
-      "groupId": "patient",
-      "checkId": "ctwh",
-      "quote": "μακροθυμῶν",
-      "quoteString": "μακροθυμῶν",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "μακροθυμῶν",
-        "occurrence": 1,
-        "lemma": "μακροθυμέω",
-        "strong": "G31140",
-        "morph": "Gr,V,PPA,NMS,"
-      }
-    ],
-    "tags": [
-      "training",
-      "patient"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_jas_book 5:7, tW patient, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-fa-jas-5-8-patient-f64y",
@@ -3170,7 +2973,7 @@
     "glPhrase": "peace",
     "history": {
       "peace": {
-        "سلامتی": 2
+        "سلامتی": 1
       },
       "peaceable": {
         "صلح آمیز": 1
@@ -3219,58 +3022,6 @@
     ],
     "madeUp": false,
     "source": "fa_glt_jas_book 3:18, tW peace, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-fa-jas-1-4-perfect-xqja",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "perfect",
-    "verse": "لکن صبر را عمل تاّم خود باشد، تا کامل و تمام شوید و محتاج هیچ چیز نباشید.",
-    "glPhrase": "perfect",
-    "history": {
-      "perfect": {
-        "تاّم": 1
-      }
-    },
-    "expected": [
-      "کامل"
-    ],
-    "selections": [
-      {
-        "text": "کامل",
-        "occurrence": 1,
-        "occurrences": 1
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jas",
-        "chapter": 1,
-        "verse": 4
-      },
-      "tool": "translationWords",
-      "groupId": "perfect",
-      "checkId": "xqja",
-      "quote": "τέλειοι",
-      "quoteString": "τέλειοι",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "τέλειοι",
-        "occurrence": 1,
-        "lemma": "τέλειος",
-        "strong": "G50460",
-        "morph": "Gr,NS,,,,NMP,"
-      }
-    ],
-    "tags": [
-      "training",
-      "perfect"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_jas_book 1:4, tW perfect, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-fa-jas-1-17-perfect-gpkn",
@@ -3575,9 +3326,6 @@
       },
       "let them pray": {
         "دعا نمایند": 1
-      },
-      "pray": {
-        "دعا کنید": 1
       }
     },
     "expected": [
@@ -4756,9 +4504,6 @@
       },
       "sins": {
         "گناه": 1
-      },
-      "a sinner": {
-        "گناهکار را": 1
       }
     },
     "expected": [
@@ -4799,73 +4544,6 @@
     ],
     "madeUp": false,
     "source": "fa_glt_jas_book 5:20, tW sin, GL en ult/v91_unfoldingWord"
-  },
-  {
-    "id": "train-fa-jas-1-13-tempt-yyc3",
-    "targetLang": "fa",
-    "glLang": "en",
-    "glOwner": "unfoldingWord",
-    "groupId": "tempt",
-    "verse": "هیچ‌کس چون در تجربه افتد، نگوید، خدا مرا تجربه می‌کند، زیرا خدا هرگز از بدیها تجربه نمی‌شود و او هیچ‌کس را تجربه نمی‌کند.",
-    "glPhrase": "I am tempted",
-    "history": {
-      "being tempted": {
-        "چون در تجربه افتد": 1
-      }
-    },
-    "expected": [
-      "مرا تجربه:2 می کند"
-    ],
-    "selections": [
-      {
-        "text": "مرا",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "تجربه",
-        "occurrence": 2,
-        "occurrences": 4
-      },
-      {
-        "text": "می",
-        "occurrence": 1,
-        "occurrences": 1
-      },
-      {
-        "text": "کند",
-        "occurrence": 1,
-        "occurrences": 2
-      }
-    ],
-    "contextId": {
-      "reference": {
-        "bookId": "jas",
-        "chapter": 1,
-        "verse": 13
-      },
-      "tool": "translationWords",
-      "groupId": "tempt",
-      "checkId": "yyc3",
-      "quote": "πειράζομαι",
-      "quoteString": "πειράζομαι",
-      "occurrence": 1
-    },
-    "olWords": [
-      {
-        "word": "πειράζομαι",
-        "occurrence": 1,
-        "lemma": "πειράζω",
-        "strong": "G39850",
-        "morph": "Gr,V,IPP1,,S,"
-      }
-    ],
-    "tags": [
-      "training",
-      "tempt"
-    ],
-    "madeUp": false,
-    "source": "fa_glt_jas_book 1:13, tW tempt, GL en ult/v91_unfoldingWord"
   },
   {
     "id": "train-fa-jas-1-14-tempt-pgkc",
@@ -5000,9 +4678,6 @@
     "history": {
       "wisdom": {
         "به حکمت": 1
-      },
-      "wise": {
-        "حکیم": 1
       }
     },
     "expected": [

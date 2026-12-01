@@ -1491,7 +1491,7 @@
         "good": 3
       },
       "buenas": {
-        "good": 2
+        "good": 1
       },
       "de buenas": {
         "good": 2
@@ -2566,9 +2566,6 @@
     "history": {
       "son puras": {
         "are pure": 1
-      },
-      "que son puros": {
-        "pure": 1
       }
     },
     "expected": [

@@ -336,9 +336,6 @@
     "history": {
       "have attested": {
         "шаҳодат медиҳанд": 1
-      },
-      "has been attested to": {
-        "шаҳодат додааст": 1
       }
     },
     "expected": [
@@ -396,12 +393,6 @@
     "history": {
       "have attested": {
         "шаҳодат медиҳанд": 1
-      },
-      "has been attested to": {
-        "шаҳодат додааст": 1
-      },
-      "we attest": {
-        "шаҳодат медиҳем": 1
       }
     },
     "expected": [
