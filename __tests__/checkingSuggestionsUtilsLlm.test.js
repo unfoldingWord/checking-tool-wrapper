@@ -564,3 +564,41 @@ describe('getAlgorithmCertainConfidenceSetting', () => {
     expect(getAlgorithmCertainConfidenceSetting({ algorithmCertainConfidence: undefined, llmAlgorithmCertainConfidence: 92 })).toBe(92);
   });
 });
+
+describe('parseLlmSelectionOptions on model output in odd shapes (plans/adversarial-suggestions.md, C3)', () => {
+  const wordList = ['para', 'la', 'iglesia', 'de', 'Éfeso'];
+  const verseWords = new Set(wordList);
+  const shown = options => options.map(({ selections, confidence }) =>
+    [selections.map(({ text }) => text).join(' '), confidence]);
+
+  test.each([
+    ['fenced JSON', '```json\n[{"text":"iglesia","confidence":95}]\n```', [['iglesia', 95]]],
+    ['prose around the rows', 'Sure! Here are the options:\n"iglesia",95\nHope this helps.', [['iglesia', 95]]],
+    ['a closed think block', '<think>reasoning about la iglesia</think>\n"iglesia",90', [['iglesia', 90]]],
+    ['an unclosed think block', '<think>reasoning about la iglesia and more', []],
+    ['confidence over 100', '"iglesia",150', [['iglesia', 100]]],
+    ['negative confidence', '"iglesia",-5', []],
+    ['a word for the confidence', '"iglesia",high', []],
+    ['NaN confidence', '"iglesia",NaN', []],
+    ['a decimal confidence', '"iglesia",95.7', [['iglesia', 96]]],
+    ['no confidence', '"iglesia"', [['iglesia', 50]]],
+    ['words not in the verse', '"casa",95', []],
+    ['empty text', '', []],
+    ['blank lines', '\n\n\n', []],
+    ['empty rows among good ones', '"iglesia",95\n\n"la iglesia",80\n,\n""', [['iglesia', 95], ['la iglesia', 80]]],
+    ['the same rows many times', Array(50).fill('"iglesia",90\n"la",50').join('\n'), [['iglesia', 90], ['la', 50]]],
+    ['JSON with other keys', '[{"answer":"iglesia","confidence":"90"}]', [['iglesia', 90]]],
+    ['a JSON object, not a list', '{"text":"iglesia","confidence":90}', [['iglesia', 90]]],
+    ['null', 'null', []],
+  ])('%s', (_, answer, expected) => {
+    const options = parseLlmSelectionOptions(answer, wordList);
+
+    expect(shown(options)).toEqual(expected);
+    // whatever the shape: verse words only, confidences 1-100
+    options.forEach(({ selections, confidence }) => {
+      expect(selections.every(({ text }) => verseWords.has(text))).toBe(true);
+      expect(confidence).toBeGreaterThanOrEqual(1);
+      expect(confidence).toBeLessThanOrEqual(100);
+    });
+  });
+});
