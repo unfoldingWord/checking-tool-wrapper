@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 `checking-tool-wrapper` is a shared npm package used by translationCore's checking tools (`translationWords`, `translationNotes`). It is not a standalone app — it's consumed by a tCore tool's own `index.js`, which wires up `Api`, `Container`, and `reducers` from this package via `tc-tool`'s `connectTool`. See `README.md` for the exact integration snippet.
 
-`src/index.js` is the public entry point and only exports: `Api`, `Container`, `reducers`, `getQuoteAsString`, `getAlignedTextFromBible`.
+`src/index.js` is the public entry point. It exports `Api`, `Container`, `reducers`, `getQuoteAsString`, `getAlignedTextFromBible`, and every named export of `src/utils/LlmRequestQueue.js` and `src/utils/checkingSuggestionsUtils.js` (via `export *`, so names in those two modules must not collide with each other or with the other exports).
 
 ## Commands
 
