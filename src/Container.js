@@ -34,6 +34,7 @@ import {
 } from './selectors';
 import * as gatewayLanguageHelpers from './helpers/gatewayLanguageHelpers';
 import {
+  ALGORITHM_CERTAIN_CONFIDENCE,
   cleanGlQuote,
   cleanQuote,
   compareUnicodeStrings,
@@ -1180,6 +1181,7 @@ function Container({
             getModelsForChecking={options => getModelsForChecking(options)}
             getLocalServerStatus={getLocalAiServerStatus}
             getAiResponse={data => getAiResponse(data)}
+            defaultAlgorithmCertainConfidence={ALGORITHM_CERTAIN_CONFIDENCE}
           />
         </div>
         <TranslationHelpsWrapper

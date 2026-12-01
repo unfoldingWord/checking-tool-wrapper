@@ -80,6 +80,7 @@ function VerseCheckWrapper({
   getModelsForChecking, // if defined will fetch available models
   getLocalServerStatus, // if defined will report whether the local AI server is usable
   getAiResponse, // if defined will send a generic prompt to the AI and return the response text
+  defaultAlgorithmCertainConfidence, // default algorithm certain confidence shown in the configure AI dialog
 }) {
   // Determine screen mode
   const initialMode = getInitialMode();
@@ -410,6 +411,7 @@ function VerseCheckWrapper({
         getLocalServerStatus={getLocalServerStatus}
         getAiResponse={getAiResponse}
         gatewayLanguageCode={gatewayLanguageCode}
+        defaultAlgorithmCertainConfidence={defaultAlgorithmCertainConfidence}
       />
     );
   } else {
@@ -453,6 +455,7 @@ VerseCheckWrapper.propTypes = {
   getModelsForChecking: PropTypes.func,
   getLocalServerStatus: PropTypes.func,
   getAiResponse: PropTypes.func,
+  defaultAlgorithmCertainConfidence: PropTypes.number,
 };
 
 const mapStateToProps = (state, ownProps) => {
