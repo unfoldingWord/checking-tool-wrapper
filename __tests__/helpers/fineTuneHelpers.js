@@ -68,6 +68,9 @@ export const DEFAULT_TEST_PROJECTS = [
   'hi_glt_1co', 'or_glt_1co', 'vi_glt_1co',
   // added 2026-11-27 as test-only languages (in no training project): Tamil (Arabic GL) and Tajik
   'ta_irv_1co', 'ta_irv_act', 'ta_irv_heb', 'ta_irv_jhn', 'ta_irv_luk', 'tg_ult_3jn',
+  // added 2026-12-01: an Old Testament test project (Arabic, English GL); the other held-out OT
+  // checks were Ruth only
+  'ar_avd_1sa',
 ];
 
 /**

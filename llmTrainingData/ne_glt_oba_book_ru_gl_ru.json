@@ -1,0 +1,229 @@
+[
+  {
+    "id": "train-ne-oba-1-10-cutoff-fxua",
+    "targetLang": "ne",
+    "glLang": "ru",
+    "glOwner": "ru_gl",
+    "groupId": "cutoff",
+    "verse": "तेरो भाइ याकूब विरुद्धको हिंसाको कारणले, शर्मले तँलाई ढाक्नेछ,\n\\q2 र तँ सदाको निम्ति नष्ट हुनेछस्।",
+    "glPhrase": "и будешь ты истреблён",
+    "history": {
+      "был истреблён": {
+        "सखाप हुनेछन्": 1
+      }
+    },
+    "expected": [
+      "र तँ नष्ट हुनेछस्"
+    ],
+    "selections": [
+      {
+        "text": "र",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "तँ",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "नष्ट",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "हुनेछस्",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "oba",
+        "chapter": 1,
+        "verse": 10
+      },
+      "tool": "translationWords",
+      "groupId": "cutoff",
+      "checkId": "fxua",
+      "quote": "וְ⁠נִכְרַ֖תָּ",
+      "quoteString": "וְ⁠נִכְרַ֖תָּ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "וְ⁠נִכְרַ֖תָּ",
+        "occurrence": 1,
+        "lemma": "כָּרַת",
+        "strong": "c:H3772",
+        "morph": "He,C:VNq2ms"
+      }
+    ],
+    "tags": [
+      "training",
+      "cutoff"
+    ],
+    "madeUp": false,
+    "source": "ne_glt_oba_book 1:10, tW cutoff, GL ru rlob/v13.0_ru_gl"
+  },
+  {
+    "id": "train-ne-oba-1-14-cutoff-twcy",
+    "targetLang": "ne",
+    "glLang": "ru",
+    "glOwner": "ru_gl",
+    "groupId": "cutoff",
+    "verse": "र त्यसका भागेर गएकाहरूलाई काट्न तँ दोबाटोमा खडा हुनुहुँदैनथ्यो।\n\\q2 अनि विपत्तिको दिनमा तैंले त्यसका बाँचेकाहरूलाई सुम्पिनु हुँदैनथ्यो।",
+    "glPhrase": "чтобы уничтожать",
+    "history": {
+      "был истреблён": {
+        "सखाप हुनेछन्": 1
+      },
+      "и будешь ты истреблён": {
+        "र तँ नष्ट हुनेछस्": 1
+      }
+    },
+    "expected": [
+      "काट्न"
+    ],
+    "selections": [
+      {
+        "text": "काट्न",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "oba",
+        "chapter": 1,
+        "verse": 14
+      },
+      "tool": "translationWords",
+      "groupId": "cutoff",
+      "checkId": "twcy",
+      "quote": "לְ⁠הַכְרִ֖ית",
+      "quoteString": "לְ⁠הַכְרִ֖ית",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "לְ⁠הַכְרִ֖ית",
+        "occurrence": 1,
+        "lemma": "כָּרַת",
+        "strong": "l:H3772",
+        "morph": "He,R:Vhc"
+      }
+    ],
+    "tags": [
+      "training",
+      "cutoff"
+    ],
+    "madeUp": false,
+    "source": "ne_glt_oba_book 1:14, tW cutoff, GL ru rlob/v13.0_ru_gl"
+  },
+  {
+    "id": "train-ne-oba-1-8-yahweh-kyy3",
+    "targetLang": "ne",
+    "glLang": "ru",
+    "glOwner": "ru_gl",
+    "groupId": "yahweh",
+    "verse": "के म त्यस दिन (परमप्रभु घोषणा गर्नुहुन्छ)\n\\q2 एदोमबाट ज्ञानी मानिसहरूलाई,\n\\q2 र एसावको डाँडाबाट समझदारहरूलाई नष्ट गर्नेछैनँ र ?",
+    "glPhrase": "Яхве",
+    "history": {
+      "яхве": {
+        "परमेश्‍वर": 1
+      }
+    },
+    "expected": [
+      "परमप्रभु"
+    ],
+    "selections": [
+      {
+        "text": "परमप्रभु",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "oba",
+        "chapter": 1,
+        "verse": 8
+      },
+      "tool": "translationWords",
+      "groupId": "yahweh",
+      "checkId": "kyy3",
+      "quote": "יְהוָ֑ה",
+      "quoteString": "יְהוָ֑ה",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "יְהוָ֑ה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "H3068",
+        "morph": "He,Np"
+      }
+    ],
+    "tags": [
+      "training",
+      "yahweh"
+    ],
+    "madeUp": false,
+    "source": "ne_glt_oba_book 1:8, tW yahweh, GL ru rlob/v13.0_ru_gl"
+  },
+  {
+    "id": "train-ne-oba-1-21-yahweh-qcq6",
+    "targetLang": "ne",
+    "glLang": "ru",
+    "glOwner": "ru_gl",
+    "groupId": "yahweh",
+    "verse": "र उद्धार गर्नेहरू एसावको पहाडी देशमा शासन गर्न सियोन पर्वतसम्म जानेछन्,\n\\q2 र राज्य चाहिं परमप्रभुको हुनेछ।",
+    "glPhrase": "у Яхве",
+    "history": {
+      "яхве": {
+        "परमेश्‍वर": 1,
+        "परमप्रभु": 1
+      }
+    },
+    "expected": [
+      "परमप्रभुको"
+    ],
+    "selections": [
+      {
+        "text": "परमप्रभुको",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "oba",
+        "chapter": 1,
+        "verse": 21
+      },
+      "tool": "translationWords",
+      "groupId": "yahweh",
+      "checkId": "qcq6",
+      "quote": "לַֽ⁠יהוָ֖ה",
+      "quoteString": "לַֽ⁠יהוָ֖ה",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "לַֽ⁠יהוָ֖ה",
+        "occurrence": 1,
+        "lemma": "יְהֹוָה",
+        "strong": "l:H3068",
+        "morph": "He,R:Np"
+      }
+    ],
+    "tags": [
+      "training",
+      "yahweh"
+    ],
+    "madeUp": false,
+    "source": "ne_glt_oba_book 1:21, tW yahweh, GL ru rlob/v13.0_ru_gl"
+  }
+]
