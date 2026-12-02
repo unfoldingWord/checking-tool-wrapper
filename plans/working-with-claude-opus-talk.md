@@ -44,7 +44,7 @@ Claude first; the case study appears as examples inside each point.
 | 2.5 | What it's like | Letting go of control; fewer rookie mistakes, but still some; humbled by elegant code and old bugs found; busy work gone; cheap to experiment; great at overview spreadsheets of the feature's goals; "I thought I was managing a junior developer; now it coaches me." | 5.1 |
 | 2 | Training our own model | Choosing Qwen3 (speed vs accuracy, a 0.6B for old PCs). The data: aligned bibles found on DCS → checked by Claude → imported into translationCore → Claude turns alignments into 77,704 checks (alignments as answers was the author's idea). Hold data out; lots of disk and time; Claude tests every model before it is used. You bring the domain; Claude builds the tooling. Show the Summary sheet of `spreadsheets/training-data.xlsx` (checks by language, training vs test). | 3.4, 3.5 |
 | 1.5 | Keep it honest | Ask for measurements, not opinions: real data (hand-written cases 83% vs real 36%), baselines, "not adopted" as a normal result. One surprise: "PREVIOUS TRANSLATIONS: none" took the model from 16.4% to 0.8%. | 3.3, 4.3 |
-| 1.5 | Tips | `/btw`, `/recap`, instructions during long runs, scripts for slow steps, "explain and give me options", `/export`. | 5.2 |
+| 1.5 | Tips | `/btw`, `/recap`, ESC to stop a mistaken message, instructions during long runs, scripts for slow steps, "explain and give me options", `/export`. | 5.2 |
 | 1.5 | The result | Show the spreadsheet Claude built, `accuracy-history.xlsx`: its Summary sheet and chart of accuracy from 2026-11-04 to 11-29, with and without history, plus Tamil (never trained on). Two points in one slide: the result, and the lesson that Claude is great at overview spreadsheets of a feature's goals. | 4.2, 5.1 |
 | 1 | Take-home | Start with a plan file; you decide, Claude recommends; bring the domain knowledge; measure. Point to the handout. | 5.3 |
 
@@ -131,12 +131,11 @@ a checker would leave out (`fine-tune-qwen3.md`, Risks).
    aligned project into a case: 26,369 checks from 26 projects at first.
 
 **How we gathered more aligned projects (the author's process, person and Claude together):**
-1. **Find aligned bibles on DCS** (Door43 Content Service). Claude wrote a plan in
-   `tc-source-content-updater` for using the DCS search API.
+1. **Find aligned bibles on DCS** (Door43 Content Service). The DCS search is built into `tc-source-content-updater`. So opened that repo and created the aligned Bible search plan.
 2. **Have Claude check** that the USFM files really contain alignment markers, and list the ones
-   that do.
-3. **Download** those repos as zip files.
-4. **Import** the aligned USFM into translationCore and select the gateway language for
+   that do.  After Claude generated list:
+3. Then I **Downloaded** those repos as zip files.
+4. I **Imported** the aligned USFM into translationCore and select the gateway language for
    translationWords.
 5. **Have Claude build the cases:** one per translationWords check in the project, with the right
    answer made by mapping the check's original-language quote to the target language through the
@@ -148,7 +147,7 @@ Spanish, Indonesian, Farsi), 25,819 Old Testament and 51,885 New Testament check
 60,207 checks in 78 files.)
 
 **How the data got better:**
-- **Split by project**, since the same verses appear in several files; otherwise test verses leak
+- **Split data by project** (target language, bibleId, translation type), since the same verses appear in several files; otherwise test verses leak
   into training.
 - **Filter cases that teach nothing**, judged per language: a fixed word limit would have dropped
   mostly Vietnamese, which writes each syllable as a word (348 of 382 cases, against 17).
@@ -158,6 +157,7 @@ Spanish, Indonesian, Farsi), 25,819 Old Testament and 51,885 New Testament check
   all right, so they were kept.
 - **Check the data is what you think:** the "Arabic" phrases were English, because the Arabic `arst`
   bible has English text aligned in most books. Fixed, and guarded by a check (`c804d99`, `cc63f03`).
+- **Ask Claude to identify gaps in the data**, identifies languages with insufficient book data, testaments with insufficient data.
 - **Broaden where thin:** 76% of training examples had the English GL and none an English target.
   More languages lifted the fine-tunes: English-target test files with no history went from
   33-53% to 56-74% (`improve-single-prompt.md`, Step 8A).
@@ -299,7 +299,7 @@ What to point out:
 - **A plan keeps me on track.** Working from a plan helps with ADHD: I just ask what the next
   step is.
 - **Model choice:** Opus 5.5 works well for this process. In my experience Fable used credits much
-  faster without a clear improvement.
+  faster (cost me money on Pro plan) without a clear improvement.
 
 ### 5.2 Tips
 
@@ -307,12 +307,29 @@ What to point out:
 - **Keep giving instructions during long runs.** Claude either queues them as the next task, or
   stops the running job and restarts it with the new directions.
 - **`/recap`** (or just ask) after a process has run for hours.
+- **ESC is your friend.** If you notice a mistake in your message only after you hit return,
+  press ESC to stop Claude before it acts on it, then send the corrected message. Pressing ESC
+  twice goes back to an earlier message so you can edit it and send it again.
 - **When a question from Claude doesn't make sense, ask it to explain and give options.**
-- **Turn slow steps into scripts.** For testing libraries locally with `npm pack`, Claude wrote a
+- **When you identify bottlenecks, have Claude write custom scripts.** For testing libraries locally with `npm pack`, Claude wrote a
   script that bumps the beta version and builds the `.tgz`, and another in translationCore that
   points `package.json` at the newest `.tgz` before building.
-- **Long jobs need resumable, cached runs.** The history table took about a day of machine time;
-  resume and caching made reruns cheap.
+- **Ask Claude to make long jobs safe to stop and restart.** The accuracy history table reruns old
+  versions of the code against local AI models. The plan estimated about 26 hours of model time
+  for it, on a sample of at most 300 checks per case file; the full data would have been over 100
+  hours (`plans/accuracy-history-spreadsheet.md`, "Size" and Step 4). Two things Claude built
+  in made that workable:
+  - *Resumable runs.* Each run writes its results one line per check as it goes
+    (`scripts/accuracy-sweep/run-sweep.js`). If the run stops (a crash, a reboot, the laptop
+    closed), running it again skips the checks that are already done and carries on.
+  - *A cache of AI answers.* A small proxy sits between the code and the model server
+    (`scripts/accuracy-sweep/ai-cache-proxy.js`). It saves every answer, and when it sees the
+    same request again (same model, same prompt) it returns the saved answer instead of asking
+    the model. Many old versions send identical prompts, so only the first one pays for the
+    model's time. With a fixed seed the model gives the same answer either way, so the cache
+    changes no result, only the time.
+  - The lesson: before starting a job that runs for hours, ask Claude to make it resumable and to
+    cache the expensive calls. Then stopping it, fixing a bug or rerunning it costs little.
 
 ### 5.3 Take-home lessons
 
