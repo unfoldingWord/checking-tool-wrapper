@@ -1,7 +1,7 @@
 """Builds the accuracy history spreadsheet (plans/accuracy-history-spreadsheet.md, Step 5).
 
 Reads llm-eval-results/accuracy-sweeps/table.json (from scripts/accuracy-sweep/report.js) and writes
-llm-eval-results/accuracy-sweeps/accuracy-history.xlsx. Run from the repo folder:
+spreadsheets/accuracy-history.xlsx. Run from the repo folder:
 
     scripts/accuracy-sweep/report.js
     llmTraining/.venv/bin/python llmTraining/accuracy_sheet.py [TABLE_JSON] [OUT_XLSX]
@@ -77,7 +77,7 @@ def title(ws, text, note=None):
 
 def main():
     table_path = Path(sys.argv[1] if len(sys.argv) > 1 else 'llm-eval-results/accuracy-sweeps/table.json')
-    out_path = Path(sys.argv[2] if len(sys.argv) > 2 else 'llm-eval-results/accuracy-sweeps/accuracy-history.xlsx')
+    out_path = Path(sys.argv[2] if len(sys.argv) > 2 else 'spreadsheets/accuracy-history.xlsx')
     table = json.loads(table_path.read_text())
     rows = table['rows']
     sweeps = table['sweeps']

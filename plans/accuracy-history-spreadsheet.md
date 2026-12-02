@@ -192,7 +192,7 @@ benchmark projects, Tamil, Tajik and `vi_glt_rut_book_Door43-Catalog_en`. Rebuil
   algorithm from the AI-only answers, the algorithm results and the sweep's cutoff (as
   `topOneByThreshold` does), and the McNemar comparison with the previous sweep. It writes one
   long table, `llm-eval-results/accuracy-sweeps/table.json`.
-- Spreadsheet: `llmTraining/accuracy_sheet.py` writes `llm-eval-results/accuracy-sweeps/accuracy-history.xlsx` with these sheets:
+- Spreadsheet: `llmTraining/accuracy_sheet.py` writes `spreadsheets/accuracy-history.xlsx` with these sheets:
   - **Summary:** one row per sweep. AI with algorithm for each model and subset, on held-out checks,
     plus algorithm only. A line chart of the same.
   - **By method:** algorithm only, AI only and AI with algorithm, for each sweep, model and subset,
