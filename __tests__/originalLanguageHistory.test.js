@@ -179,6 +179,9 @@ describe('original-language words and glosses for the AI prompt', () => {
     fs.__resetMockFS();
     fs.outputJsonSync(`${resourcesFolder}/en/lexicons/ugl/v0_Door43-Catalog/content/4102.json`, { brief: 'faith, belief, trust', long: 'x' });
     fs.outputJsonSync(`${resourcesFolder}/en/lexicons/uhl/v0.1_Door43-Catalog/content/5945.json`, { brief: 'elevation', long: 'x' });
+    fs.outputJsonSync(`${resourcesFolder}/en/lexicons/ugl/v0_Door43-Catalog/content/2853.json`, {
+      brief: 'I join closely, cleave to', brief_modern: 'I join closely, cling to', long: 'x',
+    });
   });
 
   test('getCheckOlWords finds the quote\'s words, or gives null', () => {
@@ -189,7 +192,7 @@ describe('original-language words and glosses for the AI prompt', () => {
     expect(getCheckOlWords({ ...contextId, quote: 'ἐλπίς' }, tit)).toBeNull();
   });
 
-  test('getOlLexiconGloss reads the brief and caches it; none for a lettered Hebrew number or a missing entry', () => {
+  test('getOlLexiconGloss reads brief_modern, else the brief, and caches it; none for a lettered Hebrew number or a missing entry', () => {
     const cache = {};
     expect(getOlLexiconGloss(resourcesFolder, 'G41020', cache)).toBe('faith, belief, trust');
     expect(getOlLexiconGloss(resourcesFolder, 'c:H5945', cache)).toBe('elevation');
@@ -197,6 +200,8 @@ describe('original-language words and glosses for the AI prompt', () => {
     expect(getOlLexiconGloss(resourcesFolder, 'G99990', cache)).toBe('');
     expect(getOlLexiconGloss('/no/resources', 'G41020', {})).toBe('');
     expect(cache.G4102).toBe('faith, belief, trust');
+    // brief_modern (plain modern English) comes first when the entry has one
+    expect(getOlLexiconGloss(resourcesFolder, 'G28530', cache)).toBe('I join closely, cling to');
   });
 
   test('getCheckOlWordsWithGlosses', () => {

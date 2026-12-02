@@ -1196,7 +1196,7 @@ describe('OL-words variants OL1 and OL2 (plans/original-language-history-ai.md, 
     expect(makeGlossLookup('/no/such/folder')('G15770')).toBe('');
   });
 
-  test('makeGlossLookup reads the brief, and gives none for a lettered Hebrew number', () => {
+  test('makeGlossLookup reads brief_modern, else the brief, and gives none for a lettered Hebrew number', () => {
     // eslint-disable-next-line global-require
     const fs = require('fs');
     const dir = fs.mkdtempSync(require('path').join(require('os').tmpdir(), 'lex-'));
@@ -1207,9 +1207,14 @@ describe('OL-words variants OL1 and OL2 (plans/original-language-history-ai.md, 
     };
     write('ugl', 1577, 'an assembly, congregation, church');
     write('uhl', 5945, 'elevation');
+    fs.writeFileSync(`${dir}/ugl/v1/content/2853.json`, JSON.stringify({
+      brief: 'I join closely, cleave to', brief_modern: 'I join closely, cling to', long: 'x',
+    }));
+
     const lookup = makeGlossLookup(dir);
     expect(lookup('G15770')).toBe('an assembly, congregation, church');
     expect(lookup('H5945')).toBe('elevation');
+    expect(lookup('G28530')).toBe('I join closely, cling to');
     expect(lookup('l:H5945b')).toBe('');
     expect(lookup('G99990')).toBe('');
   });

@@ -247,8 +247,10 @@ export function getCheckOlPlace(contextId, olBook) {
 const OL_LEXICONS = { G: 'ugl', H: 'uhl' };
 
 /**
- * The short English gloss of a Strong's number (the `brief` of its entry in translationCore's
- * English lexicon: `ugl` for Greek, `uhl` for Hebrew, newest version), using and filling
+ * The short English gloss of a Strong's number (the `brief_modern` of its entry in translationCore's
+ * English lexicon, else its `brief`: `ugl` for Greek, `uhl` for Hebrew, newest version; `brief_modern`
+ * is `brief` in plain modern English, added to `ugl` v0.1, translationCore's
+ * plan/improve-greek-lexicon.md), using and filling
  * `glossCache`. A Hebrew number with a letter (`H5945b`, "Most High") gets none: the lexicon has
  * entries only for the plain numbers, whose sense can differ (`H5945` is "elevation").
  * @param {string} resourcesFolder - translationCore's resources folder
@@ -281,7 +283,7 @@ export function getOlLexiconGloss(resourcesFolder, strong, glossCache) {
 
   if (!(key in glossCache)) {
     const entry = readJsonFile(path.join(contentFolder, `${parsed.number}.json`));
-    glossCache[key] = String(entry?.brief || '').replace(/<[^>]*>/g, '').trim();
+    glossCache[key] = String(entry?.brief_modern || entry?.brief || '').replace(/<[^>]*>/g, '').trim();
   }
   return glossCache[key];
 }

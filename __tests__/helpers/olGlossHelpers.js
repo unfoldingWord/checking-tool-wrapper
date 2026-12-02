@@ -3,7 +3,7 @@
  * Part 3): Strong's numbers as the lexicons key them, and short English glosses from the
  * unfoldingWord lexicons translationCore downloads (`ugl` for Greek, `uhl` for Hebrew, in
  * `~/translationCore/resources/en/lexicons/<id>/<version>/content/<number>.json`, each
- * `{brief, long}`).
+ * `{brief, long}`; newer versions add `brief_modern`, `brief` in plain modern English).
  */
 import fs from 'fs';
 import os from 'os';
@@ -46,7 +46,8 @@ function findContentFolder(folder) {
 }
 
 /**
- * Makes a lookup of a Strong's number's short English gloss (the lexicon entry's `brief`). A Hebrew
+ * Makes a lookup of a Strong's number's short English gloss (the lexicon entry's `brief_modern`, else its
+ * `brief`, as the app reads it in `getOlLexiconGloss`). A Hebrew
  * number with a letter (`H5945b`, "Most High") gets none: `uhl` has entries only for the plain
  * numbers, whose sense can differ (`H5945` is "elevation").
  * @param {string} [lexiconDir] - defaults to `LLM_LEXICON_DIR` or {@link DEFAULT_LEXICON_DIR}
@@ -70,7 +71,8 @@ export function makeGlossLookup(lexiconDir = process.env.LLM_LEXICON_DIR || DEFA
       let brief = '';
 
       try {
-        brief = String(JSON.parse(fs.readFileSync(file, 'utf8')).brief || '').replace(/<[^>]*>/g, '').trim();
+        const entry = JSON.parse(fs.readFileSync(file, 'utf8'));
+        brief = String(entry.brief_modern || entry.brief || '').replace(/<[^>]*>/g, '').trim();
       } catch (e) {
         brief = '';
       }
