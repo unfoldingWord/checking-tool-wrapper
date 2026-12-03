@@ -132,7 +132,7 @@ a checker would leave out (`fine-tune-qwen3.md`, Risks).
 
 **How we gathered more aligned projects (the author's process, person and Claude together):**
 1. **Find aligned bibles on DCS** (Door43 Content Service). The DCS search is built into `tc-source-content-updater`. So opened that repo and created the aligned Bible search plan.
-2. **Have Claude check** that the USFM files really contain alignment markers, and list the ones
+2. **Have Claude check** that the USFM files actually are aligned by verifying they contain alignment markers, and list the ones
    that do.  After Claude generated list:
 3. Then I **Downloaded** those repos as zip files.
 4. I **Imported** the aligned USFM into translationCore and select the gateway language for
@@ -277,8 +277,8 @@ What to point out:
 
 - **Letting go of control is scary,** mostly because of experience with older models: watching
   Claude run shell scripts, install software or change other repos.
-- **It still makes the occasional rookie mistake,** seen in code review: misreading something and
-  heading the wrong way, or the wrong variable in a condition. But fewer than before.
+- **It still makes the occasional rookie mistake,** caught by reviewing code changes before commit: it could misread something and
+  head the wrong way, or the use wrong variable in a condition. But makes fewer mistakes than in older molder.
 - **It removes the busy work** that used to take so much time, such as adding a UI element or
   localization.
 - **It is humbling:** it does things more elegantly than I have been doing them, and finds obvious
