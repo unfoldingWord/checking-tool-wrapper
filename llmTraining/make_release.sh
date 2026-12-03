@@ -34,10 +34,11 @@ OUT=llmTraining/outputs
 REL=$OUT/release
 # the training run whose builds are released: uw-tw-qwen3-1.7b-$RUN-5bit, uw-tw-qwen3-1.7b-$RUN-GGUF, ...
 RUN=${RUN:-r0v6}
-# per model, when the release mixes runs: the 0.6B is r0v7 (trained on the ORIGINAL WORDS line, which
-# the 1.7B and 4B use as well without it; plans/original-language-history-ai.md, Part 3)
+# per model, when the release mixes runs: the 0.6B is r0v8 (2026-12-02: trained on the ORIGINAL WORDS
+# line, which the 1.7B and 4B use as well without it, and on the 2026-12-01 data; it gained without
+# history, while the 1.7B r0v8 did not beat r0v6; llm-eval-results/r0v8, spreadsheets/model-results.xlsx)
 RUN_1_7B=${RUN_1_7B:-$RUN}
-RUN_0_6B=${RUN_0_6B:-r0v7}
+RUN_0_6B=${RUN_0_6B:-r0v8}
 RUN_4B=${RUN_4B:-$RUN}
 # the models to release (each needs its MLX and GGUF builds for RUN), e.g. MODELS="1.7b 0.6b" while the
 # 4B is still training
