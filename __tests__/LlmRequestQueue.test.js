@@ -242,8 +242,8 @@ describe('LlmRequestQueue merges algorithm suggestions into AI suggestions', () 
   const option = (text, confidence, isAlgorithmSuggestion) => ({
     selections: [{ text, occurrence: 1 }], confidence, ...(isAlgorithmSuggestion && { isAlgorithmSuggestion }),
   });
-  // an option the AI and the algorithm both give is kept once and marked as both (589a0fb)
-  const both = (text, confidence) => ({
+  // an option both the AI and the algorithm gave, kept once by mergeBestSelections
+  const sharedOption = (text, confidence) => ({
     ...option(text, confidence), isAiSuggestion: true, isAlgorithmSuggestion: true,
   });
 
@@ -281,7 +281,7 @@ describe('LlmRequestQueue merges algorithm suggestions into AI suggestions', () 
     expect(result.model).toBe('test-model');
     expect(result.algorithmFallback).toBeUndefined();
     expect(result.bestSelections).toEqual([
-      option('la iglesia', 100, true), both('iglesia', 90), option('de', 75, true), option('la', 60),
+      option('la iglesia', 100, true), sharedOption('iglesia', 90), option('de', 75, true), option('la', 60),
     ]);
     expect(queue.alreadyHaveSuggestionsForKey(KEY)).toBe(true); // saved with the merged options
   });
@@ -313,7 +313,7 @@ describe('LlmRequestQueue merges algorithm suggestions into AI suggestions', () 
   });
 
   test('mergeBestSelections keeps the AI option on a tie', () => {
-    expect(mergeBestSelections([option('iglesia', 80)], [option('iglesia', 80, true)])).toEqual([both('iglesia', 80)]);
+    expect(mergeBestSelections([option('iglesia', 80)], [option('iglesia', 80, true)])).toEqual([sharedOption('iglesia', 80)]);
   });
 
   test('mergeBestSelections logs the options it drops', () => {
