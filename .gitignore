@@ -20,7 +20,9 @@ llmTraining/.llama.cpp/
 # intelliJ environment settings
 .idea
 
-.claude
+# Claude Code: personal settings and worktrees stay local; project skills (.claude/skills) are shared
+.claude/settings.local.json
+.claude/worktrees/
 .travis.yml
 .mcp.json
 CLAUDE.md
