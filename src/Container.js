@@ -46,6 +46,8 @@ import {
   queryAiAPIModels,
   readSettingsForChecking_,
   redactOptions,
+  // kept for when saving alignment data is turned back on (disabled in adc505a)
+  // eslint-disable-next-line no-unused-vars
   saveAlignmentData,
   saveSettingsForChecking_,
   updatedPreviousSelectionsData,
@@ -126,6 +128,8 @@ const glBiblesCache = {
 };
 
 const __suggestionsCache = {};
+// for saveAlignmentData, kept while saving alignment data is disabled (adc505a)
+// eslint-disable-next-line no-unused-vars
 const __previousSelectionsCache = {};
 
 /**
@@ -680,9 +684,11 @@ function Container({
 
   /**
    * `selectionsData` without the alignment and original-language histories, for
-   * `saveAlignmentData` (they can be large and are read again from the projects).
+   * `saveAlignmentData` (they can be large and are read again from the projects). Unused while saving
+   * alignment data is disabled (adc505a).
    * @returns {object}
    */
+  // eslint-disable-next-line no-unused-vars
   function getSelectionsDataToSave() {
     const {
       alignmentEntries, olSelections, ...rest // eslint-disable-line no-unused-vars
