@@ -1,9 +1,9 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import PropTypes from 'prop-types';
 import { connect } from 'react-redux';
 import { ScripturePane } from 'tc-ui-toolkit';
 import { getAvailableScripturePaneSelections } from '../helpers/resourcesHelpers';
-import { getLexiconData } from '../helpers/lexiconHelpers';
+import { getLexiconDataForLanguage } from '../helpers/lexiconHelpers';
 import {
   getContextId,
   getBibles,
@@ -14,6 +14,7 @@ import {
   getUsername,
   getProjectPath,
   getCurrentToolName,
+  getGatewayLanguageCode,
 } from '../selectors';
 import { editTargetVerse } from '../state/actions/verseEditActions';
 import { contextNotEmpty } from '../utils/utils';
@@ -34,7 +35,11 @@ function ScripturePaneWrapper({
   makeSureBiblesLoadedForTool,
   onExpandedScripturePaneShow,
   editVerseInScrPane,
+  gatewayLanguageCode,
 }) {
+  // lexicon popups use the gateway language's lexicon, falling back to English for each entry
+  const getLexiconData = useMemo(() => getLexiconDataForLanguage(gatewayLanguageCode), [gatewayLanguageCode]);
+
   function makeTitle(manifest) {
     const { target_language, project } = manifest;
 
@@ -113,6 +118,7 @@ ScripturePaneWrapper.propTypes = {
   setToolSettings: PropTypes.func.isRequired,
   makeSureBiblesLoadedForTool: PropTypes.func.isRequired,
   editVerseInScrPane: PropTypes.string, // if given then open verse for edit (single verse)
+  gatewayLanguageCode: PropTypes.string,
   onExpandedScripturePaneShow: PropTypes.func.isRequired, // called when expanded Scripture Pane as shown or hidden
 };
 
@@ -128,6 +134,7 @@ export const mapStateToProps = (state, ownProps) => ({
   projectDetailsReducer: getProjectDetailsReducer(ownProps),
   makeSureBiblesLoadedForTool: ownProps.tc.makeSureBiblesLoadedForTool,
   addObjectPropertyToManifest: ownProps.tc.addObjectPropertyToManifest,
+  gatewayLanguageCode: getGatewayLanguageCode(ownProps),
 });
 
 const mapDispatchToProps = (dispatch, ownProps) => {
