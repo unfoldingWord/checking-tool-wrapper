@@ -9,5 +9,3 @@ The official Qwen3 release blog includes the full table of all 119 languages and
 • Tai-Kadai (2): Thai, Lao
 • Austroasiatic (2): Vietnamese, Khmer
 • Other / Isolates & Creoles (9): Japanese, Korean, Georgian, Basque, Haitian, Papiamento, Kabuverdianu, Tok Pisin, Swahili
-Would you like to know how well a specific language pair performs on smaller Qwen3 models (like 4B or 8B), or are you looking for translation prompt/settings tips?
-
