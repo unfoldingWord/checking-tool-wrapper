@@ -9,6 +9,7 @@ llm-eval-results/
 llmTrainingData/finetune/
 llmTrainingData/finetune-d*/
 llmTrainingData/finetune-smoke/
+llmTrainingData/cipher/
 llmTraining/outputs/
 llmTraining/.venv/
 llmTraining/.venv-gguf/
