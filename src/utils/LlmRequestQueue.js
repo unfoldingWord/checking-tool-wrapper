@@ -8,8 +8,8 @@ import {
 
 /**
  * Merges the AI's and the algorithm's suggestion options, best first. An option whose words and
- * occurrences are in both lists is kept once, with the higher confidence (the AI's on a tie); each
- * option dropped that way is logged.
+ * occurrences are in both lists is kept once, with the higher confidence (the AI's on a tie), and is
+ * marked both `isAiSuggestion` and `isAlgorithmSuggestion`; each option dropped that way is logged.
  * @param {Array<object>} aiOptions - the AI's `bestSelections`
  * @param {Array<object>} algorithmOptions - the algorithm's `bestSelections`
  * @returns {Array<object>} - the merged options, sorted by confidence (highest first)
