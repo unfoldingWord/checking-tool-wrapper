@@ -1,7 +1,7 @@
 # Plan: test the suggestions on a cipher language
 
 Written 2026-12-04 against commit `b8b4caa` on branch `feature-mcleanb-add-suggestions-support`.
-Status: not started. The cipher was tried on 8 case files with the algorithm (Section 2).
+Status: Steps 1 to 6 done for the 0.6B and 1.7B (2026-12-04); the 4B was not run. Results in Section 7. The cipher was tried on 8 case files with the algorithm (Section 2).
 
 Goal: find out how good the AI suggestions are for a language the model has never seen. Every target
 language in `llmTrainingData` is one Qwen3 was trained on, Tamil and Tajik included, so none of our
@@ -86,22 +86,101 @@ Setting up a new Mac:
 
    Check each file's SHA-256: GitHub lists it, and `.JOIN.txt` has the joined 4B's. Install `llama-server`
    (`brew install llama.cpp`) and score with it, not LM Studio.
+
+   Done 2026-12-04 on this Mac: all eight files matched GitHub's SHA-256, the joined 4B matched its
+   `.JOIN.txt` (`2fa59dc5…`), and the parts were deleted. The READMEs give the versions above.
+   `llama-server` is 1.1.0 (build 12774), newer than the 1.0.0 (build 12651) of the earlier plans, so
+   compare the cipher runs with each other, not with older results. Serve each model as the earlier
+   runs did: `llama-server -m llmTraining/outputs/release-gguf/<file> --alias <name> -np 1 -c 8192
+   --jinja --seed 42 --port 8080`.
 2. **Write the cipher** in `__tests__/helpers/cipherLanguage.js`, with `encode` and `decode`. Unit
    tests in `npm test`: decoding gives back the original text, no two words become the same, and NFKD
    lengths do not change.
+
+   Done 2026-12-04: `makeCipher(texts, seed)` and `cipherFromKey(key)` (save the key as JSON to decode
+   the answers later), tested in `__tests__/cipherLanguage.test.js`. Changes from the prototype: Indic
+   vowels are found by their place in the Unicode block, as Node has no character names (so vocalic R
+   and L count as vowels); lowercase letters with no capital (e.g. `ƛ`) swap only with each other, or
+   case is lost; the random generator differs, so the keys do not match the prototype's. Checked on
+   every check of the 8 source languages (54 files, 702,526 texts): every text decodes back, keeps its
+   NFKD length, and the 64,072 distinct words stay distinct. Latin letters in the other scripts' files
+   are ciphered too; in Arabic one Latin vowel is alone in its group, so it stays the same. Since
+   Step 3 the cipher reads NFD, not NFKD, and keeps characters with a compatibility form (`…`, `ﬁ`):
+   reading NFKD turned `…` into `...`, so the cipher differed from the plain text in more than letters.
+   Since Step 4 it also keeps USFM markers (a backslash and the letters after it, e.g. `\p`, `\q1`,
+   `\f*`): the verses hold markers, and ciphering `\p` into `\h` or `\q` into `\s` changed what text
+   `usfmjs.removeMarker` dropped.
 3. **Build the case files** in `llmTrainingData/cipher/` (git-ignored), one folder per version. Cipher
    each whole source file first, then sample the same check ids for every version. Use `toEvalCase`
    and `withoutHistory` from `promptEvalCases.js`, and point `LLM_TRAINING_OL_SOURCE_DIR` at the
    matching whole files, so the original-language history is ciphered too. Normalize the plain
    version to NFC, so it differs from the cipher only in its letters.
+
+   Done 2026-12-04: `npm run build:cipher-cases` (`__tests__/buildCipherCases.test.js`; the languages,
+   projects, codes and sample sizes are `CIPHER_SOURCES` in `__tests__/helpers/cipherLanguage.js`).
+   The R0v8 test projects give exactly the counts of Section 1. Four folders, each with `<lang>.json`
+   and `<lang>-nohist.json` for the 7 languages (2,978 checks, 5,956 cases) and `sources/` (the whole
+   files of that version, for `LLM_TRAINING_OL_SOURCE_DIR`): `plain`, `code`, `cipher` and `cipher2`
+   (the second key, seed + 1). `keys.json` has the keys for decoding and `manifest.json` the settings,
+   files and commit. The sample seed is 20261204. The build checks that every version has the same
+   ids and that every ciphered case decodes back to its plain case. Arabic Luke is in two files (Russian
+   and English GL), so the Arabic sample mixes them. Tamil and the other Indic scripts are ciphered in
+   NFD, so a two-part vowel sign (e.g. Tamil `ோ` = `ெ` + `ா`) becomes two unrelated signs, which
+   NFC cannot join; the text looks less natural than a real language and may take more tokens (Step 5
+   checks for cut-off answers). Run each version with, e.g.:
+
+   ```
+   LLM_TRAINING_DATA_DIR=llmTrainingData/cipher/cipher \
+   LLM_TRAINING_OL_SOURCE_DIR=llmTrainingData/cipher/cipher/sources \
+   LLM_TRAINING_OL_HISTORY=same npm run run:llm-training-data
+   ```
 4. **Run the algorithm** on all versions with `LLM_TRAINING_OL_HISTORY=same`. Stop if plain and cipher
    differ on any check: the cipher has a bug.
+
+   Done 2026-12-04. `npm run compare:cipher-runs` (`__tests__/compareCipherRuns.test.js`) decodes each
+   ciphered run with `keys.json`, writes it as `<file>_<label>.decoded.results.json` (for Step 6), and
+   counts the checks whose options, occurrences or confidences differ from plain; with
+   `CIPHER_COMPARE_SAME=1` it fails on any. The first run found 18 differing checks (Tamil 1 and 3,
+   Vietnamese 14 with the second key), all from ciphered USFM markers (see Step 2). After that fix,
+   all 2,978 checks, with and without history, are the same in `code`, `cipher` and `cipher2` as in
+   `plain`. The algorithm's top-1 with history: Tamil 62.3%, Arabic 63.3%, Nepali 56.7%, English
+   49.8%, Vietnamese 43.4%, Bengali 70.5%, Spanish 42.9%; without history it gives no answers (0%),
+   so those runs measure the AI alone.
 5. **Run the models** with `npm run run:llm-training-data`. Do 100 Tamil checks first: ciphered text
    takes more tokens, so look for cut-off answers.
+
+   Trial done 2026-12-04: the first 100 checks of `ta.json` and `ta-nohist.json`, plain and cipher, on
+   the 1.7B (`llmTrainingData/cipher/trial/`), through `scripts/cipher-usage-proxy.js`, which logs each
+   reply's `finish_reason` and token counts. All 378 AI requests ended with `stop` (none cut off;
+   `max_tokens` is the app's 2048); answers were 17 and 19 tokens (median) and at most 56. Ciphered
+   prompts were a little longer: median 827 tokens against 791, at most 1,132 (the context is 8,192). No
+   empty answers. About 1 second per check. Top-1 of the AI alone (not the full scoring of Step 6;
+   100 checks, so only a first look):
+
+   | Tamil, 100 checks | Plain | Cipher |
+   |---|---|---|
+   | With history | 62 | 57 |
+   | No history | 54 | 17 |
+
+   Full runs started 2026-12-04 for the 0.6B and 1.7B only (the 4B is left out for now):
+   `scripts/cipher-run-models.sh 0.6b 1.7b`, which starts `llama-server` and the usage proxy for each
+   model, runs every file of `plain`, `code` and `cipher` (and `cipher2` for the 1.7B), skips files
+   whose results exist (so it can be run again after a stop), and logs in
+   `llmTrainingData/cipher/run-models.log` and `usage-<model>.jsonl`.
+
+   Finished the same day: 98 case files, 36,295 AI requests (the rest were answered by the algorithm
+   first), every reply `stop`, none empty, prompts at most 1,267 tokens.
 6. **Compare.** Decode the cipher answers, then use `scripts/compare-prompt-variants.js` against the
    plain cases. Report for each model and source language: top-1, wrong answers at confidence 80 or
    more, and answers with words that are not in the verse.
+   Done 2026-12-04: `npm run compare:cipher-runs` with `CIPHER_COMPARE_LABEL=<model>_ol-same` decodes
+   each model's runs, then `node scripts/cipher-report.js` runs `compare-prompt-variants.js` for every
+   model, language and version (plain as A, with the plain algorithm results for the app's fallback),
+   pools all languages, and writes `llmTrainingData/cipher/report.md` and `report.json`. No top answer
+   had a word that is not in the verse (the app keeps only answers whose words it finds in the verse).
 7. **Write the results here** and add a sheet to `spreadsheets/model-results.xlsx`.
+
+   Results are in Section 7. The spreadsheet sheet is not added yet.
 
 ## 5. What the results decide
 
@@ -121,3 +200,53 @@ keys that are never used in training.
 The cipher is harder than most real languages. Names no longer sound alike ("Paul", "Pablo"), and there
 are no loanwords or related languages to help. Read the result as a low estimate. It also keeps the
 source language's word order and grammar, so it does not test unfamiliar grammar.
+
+## 7. Results (2026-12-04)
+
+The 0.6B (R0v8) and 1.7B (R0v6), 2,978 checks of 7 source languages, `llama-server` 1.1.0. Top-1 as the
+app shows answers (the AI, else the algorithm's answer), all languages pooled. p is the exact McNemar p
+of the paired comparison with plain. Full tables per language: `llmTrainingData/cipher/report.md`.
+
+| All languages | Algorithm | Plain | Code only | Cipher | Cipher, 2nd key |
+|---|---|---|---|---|---|
+| 0.6B, with history | 59.5% | 73.1% | 73.0% (p 0.82) | 61.0% (p 5e-57) | — |
+| 1.7B, with history | 59.5% | 77.3% | 77.4% (p 0.83) | 59.2% (p 1e-102) | 58.6% |
+| 0.6B, no history | — | 55.8% | 56.0% (p 0.28) | 6.7% | — |
+| 1.7B, no history | — | 70.3% | 69.9% (p 0.20) | 5.3% | 5.3% |
+
+Wrong answers at confidence 80 or more, with history: algorithm 46; 1.7B plain 211, cipher 270 (second
+key 246); 0.6B plain 242, cipher 288. Without history the app caps the AI at 70, so there are none, but
+the AI still answered 94% (1.7B) and 98% (0.6B) of the ciphered checks, at a median confidence of 55,
+and about 1 in 18 (1.7B) and 1 in 15 (0.6B) of those answers were right.
+
+What the numbers show:
+
+- **The language code does not matter.** Code only is the same as plain for both models (p 0.2 to 0.8).
+  The drop on the cipher comes from the text.
+- **With history, the AI on an unknown language is no better than the algorithm.** 1.7B 59.2% against
+  59.5% (paired p 0.77; second key 58.6%, p 0.24); 0.6B 61.0% against 59.5% (p 0.036). But it is wrong
+  at confidence 80 or more about 6 times as often (270 and 288 against 46). On plain text it beats the
+  algorithm by 14 to 18 points.
+- **Without history, the AI is rarely right on an unknown language:** 5 to 7%, against 56 to 70% on
+  plain text. Only the history and the original-language words are left to go on, and the model has
+  not learned to use the glosses without knowing the language.
+- **Tamil, which no fine-tune trained on, behaves like the trained languages.** With history it
+  dropped from 77.6% to 66.7% (1.7B), the others similarly; without history to 6.3%. So the drop is
+  what the stock model knows of the language, not only what fine-tuning taught.
+- **The result does not depend on the key:** the second key is within a point pooled (58.6% and 59.2%;
+  5.3% and 5.3%), though single languages moved by up to 7 points (Spanish and Nepali, 84 and 353 checks).
+
+Against Section 5:
+
+| Result on the cipher | Found | Then |
+|---|---|---|
+| With history, the AI beats the algorithm | No | — |
+| With history, the AI is no better than the algorithm | Yes, and more confidently wrong | Use the algorithm for languages not in the spreadsheet |
+| Without history, the AI is rarely right | Yes, 5 to 7% | Hide AI suggestions without history for languages not in the spreadsheet |
+| More wrong answers at 80 or more than on plain text | Yes, 270 against 211 (1.7B) | Covered by using the algorithm with history |
+
+Read this as a low estimate (Section 6): the cipher is harder than a real unknown language, and a
+language close to one Qwen3 knows (a related language, shared names and loanwords) should do better.
+Not decided here: how to treat languages between the two, such as a language related to one in the
+spreadsheet, or whether the follow-up in Section 5 (training on ciphered checks so the model learns to
+lean on the history) is worth its own plan. The 4B was not run.
