@@ -1,7 +1,7 @@
 # Plan: test the suggestions on a cipher language
 
 Written 2026-12-04 against commit `b8b4caa` on branch `feature-mcleanb-add-suggestions-support`.
-Status: Steps 1 to 6 done for the 0.6B and 1.7B (2026-12-04); the 4B was not run. Results in Section 7. The cipher was tried on 8 case files with the algorithm (Section 2).
+Status: Steps 1 to 7 done for the 0.6B and 1.7B (2026-12-04, sheet 2026-12-06); the 4B was not run. Results in Section 7. The cipher was tried on 8 case files with the algorithm (Section 2).
 
 Goal: find out how good the AI suggestions are for a language the model has never seen. Every target
 language in `llmTrainingData` is one Qwen3 was trained on, Tamil and Tajik included, so none of our
@@ -180,7 +180,9 @@ Setting up a new Mac:
    had a word that is not in the verse (the app keeps only answers whose words it finds in the verse).
 7. **Write the results here** and add a sheet to `spreadsheets/model-results.xlsx`.
 
-   Results are in Section 7. The spreadsheet sheet is not added yet.
+   Done 2026-12-06: results in Section 7, and the 'Cipher language' sheet of `spreadsheets/model-results.xlsx`,
+   which `llmTraining/model_results_sheet.py` builds from `llmTrainingData/cipher/report.json` (pooled rows and
+   a chart first, then each source language).
 
 ## 5. What the results decide
 

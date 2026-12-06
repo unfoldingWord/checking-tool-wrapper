@@ -3,7 +3,10 @@
 Reads llm-eval-results/model-results.json (from scripts/model-results/report.js). Run from the repo folder:
 
     scripts/model-results/report.js
-    llmTraining/.venv/bin/python llmTraining/model_results_sheet.py [TABLE_JSON] [OUT_XLSX]
+    llmTraining/.venv/bin/python llmTraining/model_results_sheet.py [TABLE_JSON] [OUT_XLSX] [CIPHER_JSON]
+
+The 'Cipher language' sheet comes from llmTrainingData/cipher/report.json (scripts/cipher-report.js), when
+it exists. The venv may lack openpyxl; any python3 with openpyxl works.
 
 Cells of runs not finished yet (e.g. the R0v8 4B while it trains) are left empty.
 """
@@ -24,6 +27,7 @@ TITLE_FONT = Font(bold=True, size=16, color=OCEAN)
 NOTE_FONT = Font(italic=True, color='555555')
 THIN = Side(style='thin', color='BBBBBB')
 PCT = '0.0%'
+LIGHT_GREY = 'A6A6A6'
 
 
 def header(ws, row, values):
@@ -46,6 +50,101 @@ def title(ws, text, note=None):
 def widths(ws, values):
     for i, w in enumerate(values, start=1):
         ws.column_dimensions[get_column_letter(i)].width = w
+
+
+CIPHER_MODELS = [('uw-tw-qwen3-0.6b', '0.6B R0v8'), ('uw-tw-qwen3-1.7b', '1.7B R0v6'), ('uw-tw-qwen3-4b', '4B R0v8')]
+CIPHER_LANGS = [('all', 'All languages'), ('ta', 'Tamil'), ('ar', 'Arabic'), ('ne', 'Nepali'), ('en', 'English'),
+                ('vi', 'Vietnamese'), ('bn', 'Bengali'), ('es-419', 'Spanish')]
+
+
+def cipher_rows(report):
+    """One row per model, history and language, from the rows of scripts/cipher-report.js (plain is A in each)."""
+    by_key = {(r['model'], r['hist'], r['lang'], r['version']): r for r in report}
+    rows = []
+    for model, model_label in CIPHER_MODELS:
+        for hist in (True, False):
+            for lang, lang_label in CIPHER_LANGS:
+                versions = {v: by_key.get((model, hist, lang, v)) for v in ('code', 'cipher', 'cipher2')}
+                base = versions['code'] or versions['cipher']
+                if not base:
+                    continue
+                cases = base['cases']
+                top = lambda v: versions[v]['bTop'] / cases if versions[v] else None
+                wrong = lambda v: versions[v]['bWrong80'] if versions[v] else None
+                cipher = versions['cipher']
+                rows.append({
+                    'model': model_label, 'history': 'with history' if hist else 'no history', 'lang': lang_label,
+                    'checks': cases, 'algorithm': base['algorithmTop'] / cases if hist else None,
+                    'plain': base['aTop'] / cases, 'code': top('code'), 'cipher': top('cipher'), 'cipher2': top('cipher2'),
+                    'p': float(cipher['p']) if cipher else None,
+                    'plainWrong': base['aWrong80'], 'cipherWrong': wrong('cipher'), 'cipher2Wrong': wrong('cipher2'),
+                })
+    return rows
+
+
+def cipher_sheet(wb, report):
+    ws = wb.create_sheet('Cipher language')
+    title(ws, 'A language the model has never seen (cipher test)',
+          'Top-1 as the app shows it. Cipher: the target letters swapped by a fixed key, with a private-use code; '
+          'code only: real text, private-use code. p: exact McNemar, cipher against plain. '
+          'Without history the algorithm gives no answers. Bold: the cipher is no better than the algorithm.')
+    cols = ['Model', 'History', 'Language', 'Checks', 'Algorithm top-1', 'Plain top-1', 'Code only top-1',
+            'Cipher top-1', 'Cipher, 2nd key top-1', 'Cipher − plain (points)', 'p', 'Plain wrong at 80+',
+            'Cipher wrong at 80+', 'Cipher, 2nd key wrong at 80+']
+    header(ws, 4, cols)
+    rows = cipher_rows(report)
+    # pooled rows first (they feed the chart), then every language
+    ordered = [r for r in rows if r['lang'] == 'All languages'] + [r for r in rows if r['lang'] != 'All languages']
+    pooled = sum(1 for r in rows if r['lang'] == 'All languages')
+    row = 5
+    for i, r in enumerate(ordered):
+        if i == pooled:
+            row += 1
+            ws.cell(row=row, column=1, value='By source language').font = Font(bold=True, color=OCEAN)
+            row += 1
+        change = round(100 * (r['cipher'] - r['plain']), 1) if r['cipher'] is not None else None
+        values = [r['model'], r['history'], r['lang'], r['checks'], r['algorithm'], r['plain'], r['code'], r['cipher'],
+                  r['cipher2'], change, r['p'], r['plainWrong'], r['cipherWrong'], r['cipher2Wrong']]
+        band = (i < pooled and i % 2) or (i >= pooled and ((i - pooled) // len(CIPHER_LANGS[1:])) % 2)
+        for c, value in enumerate(values, start=1):
+            cell = ws.cell(row=row, column=c, value=value)
+            if c in (5, 6, 7, 8, 9):
+                cell.number_format = PCT
+            if c == 11:
+                cell.number_format = '0.0E+00'
+            if c in (4, 12, 13, 14):
+                cell.number_format = '#,##0'
+            if band:
+                cell.fill = BAND_FILL
+        if r['algorithm'] is not None and r['cipher'] is not None and r['cipher'] <= r['algorithm'] + 0.02:
+            ws.cell(row=row, column=8).font = Font(bold=True, color=KINDLE)
+        row += 1
+    widths(ws, [11, 13, 14, 8, 11, 10, 11, 10, 11, 11, 9, 11, 11, 12])
+    ws.freeze_panes = 'D5'
+
+    # chart: pooled top-1 for algorithm, plain and cipher
+    labels_col = 16
+    ws.cell(row=4, column=labels_col, value='Label')
+    for i in range(pooled):
+        r = ordered[i]
+        ws.cell(row=5 + i, column=labels_col, value=f"{r['model']}, {r['history']}")
+    ws.column_dimensions[get_column_letter(labels_col)].hidden = True
+    chart = BarChart()
+    chart.type = 'col'
+    chart.title = 'All languages: algorithm, plain text and cipher'
+    chart.y_axis.number_format = '0%'
+    chart.y_axis.scaling.min = 0
+    chart.y_axis.scaling.max = 1
+    chart.height, chart.width = 9, 20
+    for col, color in ((5, LIGHT_GREY), (6, OCEAN), (8, KINDLE)):
+        chart.add_data(Reference(ws, min_col=col, min_row=4, max_row=4 + pooled), titles_from_data=True)
+        series = chart.series[-1]
+        series.graphicalProperties.solidFill = color
+        series.graphicalProperties.line.solidFill = color
+    chart.set_categories(Reference(ws, min_col=labels_col, min_row=5, max_row=4 + pooled))
+    chart.legend.position = 'b'
+    chart.visible_cells_only = False  # the label column is hidden
+    ws.add_chart(chart, f'A{row + 2}')
 
 
 def main():
@@ -123,6 +222,12 @@ def main():
                 cell.fill = BAND_FILL
     widths(ws, [14, 9, 13, 14, 11, 18])
 
+    cipher_path = Path(sys.argv[3] if len(sys.argv) > 3 else 'llmTrainingData/cipher/report.json')
+    if cipher_path.exists():
+        cipher_sheet(wb, json.loads(cipher_path.read_text()))
+    else:
+        print(f'no {cipher_path}, so no cipher sheet')
+
     # Notes
     ws = wb.create_sheet('Notes')
     title(ws, 'Notes')
@@ -137,6 +242,10 @@ def main():
         'algorithm\'s answer counts, as in the app. p: exact McNemar test on the checks right with one model only.',
         'Same prompt on both sides: the release 1.7B and 4B no-history runs on the benchmark and Tamil are the '
         'ones with the ORIGINAL WORDS line (their earlier runs predate it).',
+        'Cipher language (plans/cipher-language.md, 2026-12-04): 2,978 held-out checks of 7 languages, with the letters '
+        'of the target text swapped by a fixed key and a private-use language code, so the model has never seen the '
+        'language. Code only: the real text with the private-use code. Read by scripts/cipher-report.js '
+        '(llmTrainingData/cipher/report.json).',
         'Built by scripts/model-results/report.js and llmTraining/model_results_sheet.py in checking-tool-wrapper.',
     ]
     for i, note in enumerate(notes):
