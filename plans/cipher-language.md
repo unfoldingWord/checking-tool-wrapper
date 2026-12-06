@@ -216,6 +216,22 @@ of the paired comparison with plain. Full tables per language: `llmTrainingData/
 | 0.6B, no history | — | 55.8% | 56.0% (p 0.28) | 6.7% | — |
 | 1.7B, no history | — | 70.3% | 69.9% (p 0.20) | 5.3% | 5.3% |
 
+The AI alone (added 2026-12-06), on the 2,207 checks sent to the AI with history (the 771 the algorithm
+answered first at 95 or more are left out) and all 2,978 without; no algorithm fallback, so no answer
+counts as wrong. The algorithm column is its top-1 on the same checks. Scored by `scoreAiOnly` in
+`scripts/cipher-report.js` (the `ai*` fields of `report.json`).
+
+| AI only | Algorithm | Plain | Code only | Cipher | Cipher, 2nd key |
+|---|---|---|---|---|---|
+| 0.6B, with history | 46.6% | 64.9% | 64.8% | 48.6% (p 3e-57) | — |
+| 1.7B, with history | 46.6% | 70.6% | 70.7% | 46.3% (p 1e-102) | 45.4% |
+| 0.6B, no history | — | 55.8% | 56.0% | 6.7% | — |
+| 1.7B, no history | — | 70.3% | 69.9% | 5.3% | 5.3% |
+
+So the AI on its own also only matches the algorithm on the checks it gets (46.3% and 48.6% against
+46.6%), with more wrong answers at 80 or more (1.7B: 242 against 182 on plain text). Without history the
+ciphered 1.7B gave no answer for 172 checks (plain 5).
+
 Wrong answers at confidence 80 or more, with history: algorithm 46; 1.7B plain 211, cipher 270 (second
 key 246); 0.6B plain 242, cipher 288. Without history the app caps the AI at 70, so there are none, but
 the AI still answered 94% (1.7B) and 98% (0.6B) of the ciphered checks, at a median confidence of 55,

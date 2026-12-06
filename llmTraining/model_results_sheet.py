@@ -52,99 +52,134 @@ def widths(ws, values):
         ws.column_dimensions[get_column_letter(i)].width = w
 
 
-CIPHER_MODELS = [('uw-tw-qwen3-0.6b', '0.6B R0v8'), ('uw-tw-qwen3-1.7b', '1.7B R0v6'), ('uw-tw-qwen3-4b', '4B R0v8')]
+CIPHER_MODELS = [('uw-tw-qwen3-0.6b', '0.6B R0v8'), ('uw-tw-qwen3-1.7b', '1.7B R0v6'), ('uw-tw-qwen3-4b', '4B R0v8'),
+                 ('qwen3-4b-2507-stock', '4B stock')]
 CIPHER_LANGS = [('all', 'All languages'), ('ta', 'Tamil'), ('ar', 'Arabic'), ('ne', 'Nepali'), ('en', 'English'),
                 ('vi', 'Vietnamese'), ('bn', 'Bengali'), ('es-419', 'Spanish')]
+CIPHER_VERSIONS = ('code', 'cipher', 'cipher2')
+
+# the fields of a scripts/cipher-report.js row for each scoring (plain is A in every row)
+APP_FIELDS = {'checks': 'cases', 'algorithm': 'algorithmTop', 'plain': 'aTop', 'top': 'bTop', 'plainWrong': 'aWrong80',
+              'wrong': 'bWrong80', 'plainEmpty': None, 'empty': None, 'p': 'p'}
+AI_FIELDS = {'checks': 'aiChecks', 'algorithm': 'aiAlgorithmTop', 'plain': 'aiTopA', 'top': 'aiTopB',
+             'plainWrong': 'aiWrong80A', 'wrong': 'aiWrong80B', 'plainEmpty': 'aiEmptyA', 'empty': 'aiEmptyB', 'p': 'aiP'}
 
 
-def cipher_rows(report):
-    """One row per model, history and language, from the rows of scripts/cipher-report.js (plain is A in each)."""
+def cipher_rows(report, fields):
+    """One row per model, history and language, scored by `fields` (APP_FIELDS or AI_FIELDS); pooled rows first."""
     by_key = {(r['model'], r['hist'], r['lang'], r['version']): r for r in report}
     rows = []
-    for model, model_label in CIPHER_MODELS:
-        for hist in (True, False):
-            for lang, lang_label in CIPHER_LANGS:
-                versions = {v: by_key.get((model, hist, lang, v)) for v in ('code', 'cipher', 'cipher2')}
+    for lang, lang_label in CIPHER_LANGS:
+        for model, model_label in CIPHER_MODELS:
+            for hist in (True, False):
+                versions = {v: by_key.get((model, hist, lang, v)) for v in CIPHER_VERSIONS}
                 base = versions['code'] or versions['cipher']
-                if not base:
+                if not base or fields['checks'] not in base:
                     continue
-                cases = base['cases']
-                top = lambda v: versions[v]['bTop'] / cases if versions[v] else None
-                wrong = lambda v: versions[v]['bWrong80'] if versions[v] else None
-                cipher = versions['cipher']
+                checks = base[fields['checks']]
+                get = lambda v, key: versions[v][fields[key]] if versions[v] and fields[key] else None
+                share = lambda v: get(v, 'top') / checks if checks and versions[v] else None
+                p = get('cipher', 'p')
                 rows.append({
                     'model': model_label, 'history': 'with history' if hist else 'no history', 'lang': lang_label,
-                    'checks': cases, 'algorithm': base['algorithmTop'] / cases if hist else None,
-                    'plain': base['aTop'] / cases, 'code': top('code'), 'cipher': top('cipher'), 'cipher2': top('cipher2'),
-                    'p': float(cipher['p']) if cipher else None,
-                    'plainWrong': base['aWrong80'], 'cipherWrong': wrong('cipher'), 'cipher2Wrong': wrong('cipher2'),
+                    'checks': checks,
+                    'algorithm': base[fields['algorithm']] / checks if hist and checks else None,
+                    'plain': base[fields['plain']] / checks if checks else None,
+                    'code': share('code'), 'cipher': share('cipher'), 'cipher2': share('cipher2'),
+                    'p': float(p) if p is not None else None,
+                    'plainWrong': base[fields['plainWrong']], 'cipherWrong': get('cipher', 'wrong'),
+                    'cipher2Wrong': get('cipher2', 'wrong'),
+                    'plainEmpty': base[fields['plainEmpty']] if fields['plainEmpty'] else None,
+                    'cipherEmpty': get('cipher', 'empty'), 'cipher2Empty': get('cipher2', 'empty'),
                 })
-    return rows
+    # pooled rows, then by language with the models and histories together
+    pooled = [r for r in rows if r['lang'] == 'All languages']
+    others = [r for r in rows if r['lang'] != 'All languages']
+    others.sort(key=lambda r: (r['model'], r['history'] != 'with history'))
+    return pooled, others
 
 
-def cipher_sheet(wb, report):
-    ws = wb.create_sheet('Cipher language')
-    title(ws, 'A language the model has never seen (cipher test)',
-          'Top-1 as the app shows it. Cipher: the target letters swapped by a fixed key, with a private-use code; '
-          'code only: real text, private-use code. p: exact McNemar, cipher against plain. '
-          'Without history the algorithm gives no answers. Bold: the cipher is no better than the algorithm.')
+def cipher_table(ws, row, heading, explain, fields, report, with_empty):
+    """Writes one scoring of the cipher runs from `row`, with a chart of the pooled rows; returns the next free row."""
+    ws.cell(row=row, column=1, value=heading).font = Font(bold=True, size=13, color=OCEAN)
+    ws.cell(row=row + 1, column=1, value=explain).font = NOTE_FONT
+    row += 2
     cols = ['Model', 'History', 'Language', 'Checks', 'Algorithm top-1', 'Plain top-1', 'Code only top-1',
-            'Cipher top-1', 'Cipher, 2nd key top-1', 'Cipher − plain (points)', 'p', 'Plain wrong at 80+',
-            'Cipher wrong at 80+', 'Cipher, 2nd key wrong at 80+']
-    header(ws, 4, cols)
-    rows = cipher_rows(report)
-    # pooled rows first (they feed the chart), then every language
-    ordered = [r for r in rows if r['lang'] == 'All languages'] + [r for r in rows if r['lang'] != 'All languages']
-    pooled = sum(1 for r in rows if r['lang'] == 'All languages')
-    row = 5
-    for i, r in enumerate(ordered):
-        if i == pooled:
+            'Cipher top-1', 'Cipher, 2nd key top-1', 'Cipher − plain (points)', 'p (cipher vs plain)',
+            'Plain wrong at 80+', 'Cipher wrong at 80+', 'Cipher, 2nd key wrong at 80+']
+    if with_empty:
+        cols += ['Plain, no answer', 'Cipher, no answer', 'Cipher, 2nd key, no answer']
+    header(ws, row, cols)
+    head_row = row
+    row += 1
+    pooled, others = cipher_rows(report, fields)
+    for i, r in enumerate(pooled + others):
+        if i == len(pooled):
             row += 1
             ws.cell(row=row, column=1, value='By source language').font = Font(bold=True, color=OCEAN)
             row += 1
         change = round(100 * (r['cipher'] - r['plain']), 1) if r['cipher'] is not None else None
         values = [r['model'], r['history'], r['lang'], r['checks'], r['algorithm'], r['plain'], r['code'], r['cipher'],
                   r['cipher2'], change, r['p'], r['plainWrong'], r['cipherWrong'], r['cipher2Wrong']]
-        band = (i < pooled and i % 2) or (i >= pooled and ((i - pooled) // len(CIPHER_LANGS[1:])) % 2)
+        if with_empty:
+            values += [r['plainEmpty'], r['cipherEmpty'], r['cipher2Empty']]
+        group = i if i < len(pooled) else (i - len(pooled)) // (len(CIPHER_LANGS) - 1)
         for c, value in enumerate(values, start=1):
             cell = ws.cell(row=row, column=c, value=value)
             if c in (5, 6, 7, 8, 9):
                 cell.number_format = PCT
-            if c == 11:
+            elif c == 11:
                 cell.number_format = '0.0E+00'
-            if c in (4, 12, 13, 14):
+            elif c in (4, 12, 13, 14, 15, 16, 17):
                 cell.number_format = '#,##0'
-            if band:
+            if group % 2:
                 cell.fill = BAND_FILL
         if r['algorithm'] is not None and r['cipher'] is not None and r['cipher'] <= r['algorithm'] + 0.02:
             ws.cell(row=row, column=8).font = Font(bold=True, color=KINDLE)
         row += 1
-    widths(ws, [11, 13, 14, 8, 11, 10, 11, 10, 11, 11, 9, 11, 11, 12])
-    ws.freeze_panes = 'D5'
 
-    # chart: pooled top-1 for algorithm, plain and cipher
-    labels_col = 16
-    ws.cell(row=4, column=labels_col, value='Label')
-    for i in range(pooled):
-        r = ordered[i]
-        ws.cell(row=5 + i, column=labels_col, value=f"{r['model']}, {r['history']}")
-    ws.column_dimensions[get_column_letter(labels_col)].hidden = True
+    # chart of the pooled rows: algorithm, plain and cipher (labels in a hidden column)
+    labels_col = 20
+    for i, r in enumerate(pooled):
+        ws.cell(row=head_row + 1 + i, column=labels_col, value=f"{r['model']}, {r['history']}")
     chart = BarChart()
     chart.type = 'col'
-    chart.title = 'All languages: algorithm, plain text and cipher'
+    chart.title = f'{heading}: all languages'
     chart.y_axis.number_format = '0%'
     chart.y_axis.scaling.min = 0
     chart.y_axis.scaling.max = 1
-    chart.height, chart.width = 9, 20
+    chart.height, chart.width = 8, 18
     for col, color in ((5, LIGHT_GREY), (6, OCEAN), (8, KINDLE)):
-        chart.add_data(Reference(ws, min_col=col, min_row=4, max_row=4 + pooled), titles_from_data=True)
-        series = chart.series[-1]
-        series.graphicalProperties.solidFill = color
-        series.graphicalProperties.line.solidFill = color
-    chart.set_categories(Reference(ws, min_col=labels_col, min_row=5, max_row=4 + pooled))
+        chart.add_data(Reference(ws, min_col=col, min_row=head_row, max_row=head_row + len(pooled)),
+                       titles_from_data=True)
+        chart.series[-1].graphicalProperties.solidFill = color
+        chart.series[-1].graphicalProperties.line.solidFill = color
+    chart.set_categories(Reference(ws, min_col=labels_col, min_row=head_row + 1, max_row=head_row + len(pooled)))
     chart.legend.position = 'b'
     chart.visible_cells_only = False  # the label column is hidden
-    ws.add_chart(chart, f'A{row + 2}')
+    ws.add_chart(chart, f'{get_column_letter(len(cols) + 2)}{head_row}')
+    return row + 2
+
+
+def cipher_sheet(wb, report):
+    ws = wb.create_sheet('Cipher language')
+    title(ws, 'A language the model has never seen (cipher test)',
+          'Cipher: the target letters swapped by a fixed key, with a private-use code; code only: real text, '
+          'private-use code. p: exact McNemar, cipher against plain. Without history the algorithm gives no answers. '
+          'Bold orange: the cipher is no better than the algorithm (within 2 points).')
+    row = cipher_table(
+        ws, 4, 'AI model only',
+        'The checks sent to the AI: the ones the algorithm answered first (confidence 95 or more) are left out. '
+        'No algorithm fallback: no answer counts as wrong. Algorithm: its top-1 on the same checks.',
+        AI_FIELDS, report, with_empty=True)
+    cipher_table(
+        ws, row, 'Algorithm plus AI',
+        'As the app shows it, on every check: the algorithm\'s answer at confidence 95 or more, else the AI\'s, '
+        'else the algorithm\'s (fallback). Algorithm: the algorithm alone on every check.',
+        APP_FIELDS, report, with_empty=False)
+    ws.column_dimensions[get_column_letter(20)].hidden = True
+    widths(ws, [11, 13, 14, 8, 11, 10, 11, 10, 11, 11, 11, 11, 11, 12, 10, 10, 11])
+    ws.freeze_panes = 'D4'
 
 
 def main():
@@ -245,7 +280,8 @@ def main():
         'Cipher language (plans/cipher-language.md, 2026-12-04): 2,978 held-out checks of 7 languages, with the letters '
         'of the target text swapped by a fixed key and a private-use language code, so the model has never seen the '
         'language. Code only: the real text with the private-use code. Read by scripts/cipher-report.js '
-        '(llmTrainingData/cipher/report.json).',
+        '(llmTrainingData/cipher/report.json). 4B stock: Qwen3-4B-Instruct-2507, the base of the 4B fine-tune, '
+        'at the release\'s quantization (Q5_K_M), with the app\'s prompt.',
         'Built by scripts/model-results/report.js and llmTraining/model_results_sheet.py in checking-tool-wrapper.',
     ]
     for i, note in enumerate(notes):

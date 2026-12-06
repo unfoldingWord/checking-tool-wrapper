@@ -1,12 +1,14 @@
 #!/bin/bash
 # Runs the release models on the cipher case files of plans/cipher-language.md (Step 5).
 #
-#   scripts/cipher-run-models.sh [-p PORT] MODEL...      MODEL: 0.6b, 1.7b or 4b
+#   scripts/cipher-run-models.sh [-p PORT] MODEL...      MODEL: 0.6b, 1.7b, 4b or 4b-stock
 #
 # For each model it starts llama-server as the earlier runs did (-np 1 -c 8192 --jinja --seed 42),
 # with scripts/cipher-usage-proxy.js in front to log each reply's finish_reason and token counts in
 # llmTrainingData/cipher/usage-<model>.jsonl, then runs every case file of the `plain`, `code` and
 # `cipher` versions (and `cipher2` for the 1.7B, the plan's second key) with LLM_TRAINING_OL_HISTORY=same.
+# 4b-stock is Qwen3-4B-Instruct-2507 (the 4B's base) at the release's quantization, Q5_K_M, made with
+# llama-quantize from llmTraining/outputs/qwen3-4b-2507-stock-GGUF/qwen3-4b-2507-stock-bf16.gguf.
 # A file whose results exist is skipped, so the script can be run again after a stop.
 # Run `npm run build:cipher-cases` and the algorithm on every version first (Steps 3 and 4).
 set -euo pipefail
@@ -26,13 +28,15 @@ DIR=llmTrainingData/cipher
 
 for model in "$@"; do
   case $model in
-    0.6b) file=uw-tw-qwen3-0.6b-Q6_K.gguf; versions="plain code cipher" ;;
-    1.7b) file=uw-tw-qwen3-1.7b-Q5_K_M.gguf; versions="plain code cipher cipher2" ;;
-    4b) file=uw-tw-qwen3-4b-Q5_K_M.gguf; versions="plain code cipher" ;;
+    0.6b) gguf=release-gguf/uw-tw-qwen3-0.6b-Q6_K.gguf; versions="plain code cipher" ;;
+    1.7b) gguf=release-gguf/uw-tw-qwen3-1.7b-Q5_K_M.gguf; versions="plain code cipher cipher2" ;;
+    4b) gguf=release-gguf/uw-tw-qwen3-4b-Q5_K_M.gguf; versions="plain code cipher" ;;
+    4b-stock) gguf=qwen3-4b-2507-stock-GGUF/qwen3-4b-2507-stock-Q5_K_M.gguf; versions="plain code cipher" ;;
     *) echo "unknown model $model"; exit 2 ;;
   esac
   alias=uw-tw-qwen3-$model
-  gguf=llmTraining/outputs/release-gguf/$file
+  [ "$model" = 4b-stock ] && alias=qwen3-4b-2507-stock
+  gguf=llmTraining/outputs/$gguf
   [ -f "$gguf" ] || { echo "missing $gguf (Step 1)"; exit 1; }
 
   echo "== $alias: $(llama-server --version 2>&1 | grep version)"

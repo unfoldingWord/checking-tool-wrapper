@@ -186,11 +186,16 @@ def main():
                          sum(p['checks'] for p in part if p['testament'] == 'NT'),
                          sum(p['checks'] for p in part if p['split'] == 'training'),
                          sum(p['checks'] for p in part if p['split'] == 'test'), sum(p['checks'] for p in part)])
-        lrow.append(['All', '', len({f['project'] for f in files}), len(files)] +
-                    [sum(r[i] for r in lrow) for i in range(4, 9)])
+        total = ['All', '', len({f['project'] for f in files}), len(files)] + \
+            [sum(r[i] for r in lrow) for i in range(4, 9)]
         write_rows(ws, 5, lrow, number_cols=(3, 4, 5, 6, 7, 8, 9))
+        # sort and filter the language rows; the total sits below a blank row, outside the filter
+        ws.auto_filter.ref = f'A4:I{4 + len(lrow)}'
+        total_row = 6 + len(lrow)
+        write_rows(ws, total_row, [total], number_cols=(3, 4, 5, 6, 7, 8, 9))
         for c in range(1, 10):
-            ws.cell(row=4 + len(lrow), column=c).font = Font(bold=True)
+            ws.cell(row=total_row, column=c).font = Font(bold=True)
+        ws.freeze_panes = 'B5'
         widths(ws, [24, 8, 10, 11, 11, 11, 14, 11, 11])
 
     # Notes

@@ -2,19 +2,21 @@
 /**
  * Scores the cipher runs of plans/cipher-language.md (Step 6) against the plain version.
  *
- *   node scripts/cipher-report.js [MODEL...]     MODEL e.g. uw-tw-qwen3-1.7b (default: every model run)
+ *   node scripts/cipher-report.js [MODEL...]     MODEL e.g. uw-tw-qwen3-1.7b or qwen3-4b-2507-stock (default: every model run)
  *
  * For each model, source language and version (`code`, `cipher`, `cipher2`), with history and without,
  * it runs scripts/compare-prompt-variants.js on the plain cases (plain run as A, the version's run as
  * B, decoded by `npm run compare:cipher-runs`, with the plain algorithm results for the app's
  * fallback) and reads top-1, wrong answers at confidence 80 or more and the paired McNemar p. It also
- * counts top answers with a word that is not in the verse. "all" pools every language (written to
+ * counts top answers with a word that is not in the verse, and scores the AI alone (`scoreAiOnly`: the checks
+ * sent to the AI, no algorithm fallback; the `ai*` fields). "all" pools every language (written to
  * llmTrainingData/cipher/pooled/). Prints Markdown tables and writes llmTrainingData/cipher/report.json.
  * Run `npm run compare:cipher-runs` with CIPHER_COMPARE_LABEL=<model>_ol-same for each model first.
  */
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
+const { mcnemarP, scoreRun } = require('./compare-prompt-variants');
 
 const DIR = path.join(__dirname, '..', 'llmTrainingData', 'cipher');
 const LABEL = '_ol-same';
@@ -28,7 +30,7 @@ const langs = fs.readdirSync(path.join(DIR, 'plain')).filter(f => f.endsWith('.j
   .map(f => f.replace(/\.json$/, '')).sort();
 const models = process.argv.slice(2).length ? process.argv.slice(2) :
   [...new Set(fs.readdirSync(path.join(DIR, 'plain', 'results'))
-    .map(f => (f.match(/_(uw-[^_]+)_ol-same\.results\.json$/) || [])[1]).filter(Boolean))].sort();
+    .map(f => (f.match(/_((?:uw-|qwen)[^_]+)_ol-same\.results\.json$/) || [])[1]).filter(Boolean))].sort();
 
 /** the result file of a run; ciphered runs are read decoded */
 function resultsFile(version, file, model) {
@@ -47,6 +49,42 @@ function notInVerse(cases, results) {
     const verse = verses.get(r.id);
     return top && verse && top.selections.some(s => words(s.text).some(w => !verse.has(w)));
   }).length;
+}
+
+/**
+ * The AI alone, on the checks sent to it: the checks the algorithm answered first (confidence 95 or more) are
+ * left out, and an empty AI answer counts as wrong (no algorithm fallback). The algorithm is scored on the
+ * same checks for comparison. Plain and ciphered runs send the same checks, as the algorithm's answers match.
+ */
+function scoreAiOnly(files) {
+  const cases = readJson(files.cases);
+  const a = readJson(files.a);
+  const b = readJson(files.b);
+  const asked = new Set(a.filter(r => r.result && !r.result.algorithmFirst).map(r => r.id));
+  const askedCases = cases.filter(c => asked.has(c.id));
+  const none = new Map();
+  const score = results => scoreRun(askedCases, results.filter(r => !r.result?.algorithmFirst), none)
+    .filter(Boolean);
+  const scoredA = score(a);
+  const scoredB = score(b);
+  const algorithm = scoreRun(askedCases, readJson(files.algorithm), none).filter(Boolean);
+  const right = scored => scored.filter(s => s.right).length;
+  const wrong80 = scored => scored.filter(s => !s.right && s.confidence !== null && s.confidence >= 80).length;
+  const rightA = new Set(scoredA.filter(s => s.right).map(s => s.id));
+  const rightB = new Set(scoredB.filter(s => s.right).map(s => s.id));
+  const onlyA = [...rightA].filter(id => !rightB.has(id)).length;
+  const onlyB = [...rightB].filter(id => !rightA.has(id)).length;
+  return {
+    aiChecks: askedCases.length,
+    aiAlgorithmTop: right(algorithm),
+    aiTopA: right(scoredA),
+    aiTopB: right(scoredB),
+    aiEmptyA: scoredA.filter(s => s.aiEmpty).length,
+    aiEmptyB: scoredB.filter(s => s.aiEmpty).length,
+    aiWrong80A: wrong80(scoredA),
+    aiWrong80B: wrong80(scoredB),
+    aiP: askedCases.length ? mcnemarP(onlyA, onlyB) : null,
+  };
 }
 
 /** runs compare-prompt-variants and reads the B column */
@@ -117,7 +155,7 @@ for (const model of models) {
         scored.notInVerseA = notInVerse(cases, readJson(files.a));
         scored.notInVerseB = notInVerse(cases, readJson(files.b));
         report.push({
-          model, hist, lang, version, algorithmTop, ...scored,
+          model, hist, lang, version, algorithmTop, ...scored, ...scoreAiOnly(files),
         });
         first = first || { ...scored, algorithmTop };
         cells.push(`${pct(scored.bTop, scored.cases)} (p ${scored.p}) | ${scored.bWrong80}`);
