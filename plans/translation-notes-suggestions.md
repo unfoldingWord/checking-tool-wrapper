@@ -1,0 +1,217 @@
+# Plan: translationNotes suggestions
+
+Started 2026-12-07. Status: plan only; nothing built yet. Decided 2026-12-07 (author): the AI uses
+the same fine-tuned models as tW, and both the AI and the algorithm use the tW selection history of
+the original-language words inside the tN quote (Decisions 4 and 6, Step 4).
+
+## Goal
+
+Offer auto-select suggestions in translationNotes (tN), as translationWords (tW) does now. The
+suggestions come mainly from:
+
+1. **Word alignment history** (user selectable, as the "Use word alignments" checkbox is for tW,
+   `plans/alignment-history.md`): what the translators aligned to the same original-language
+   words elsewhere, and what is aligned to the check's quote in the current verse.
+2. **translationWords history**: the tW selection history (and tW alignment history, when that
+   setting is on) for the original-language words that are in the tN quote, used by both the AI
+   and the algorithm.
+3. **translationNotes history**: other tN checks' selections. It is unclear how much this adds;
+   measure it (Step 6) before relying on it.
+
+## What exists now (checked 2026-12-07)
+
+- **The suggestion code already runs with any `toolName`.** `Container.js` passes `toolName` to
+  `fetchPreviousSelectionData` and `fetchAlignmentHistoryEntries`, and `generateKey` includes
+  it. Nothing excludes tN.
+- **But the history is keyed for tW and is wrong for tN.** It is read per group
+  (`index/<toolName>/<book>/<groupId>.json`) and keyed by the GL phrase. A tW group is one word
+  (`faith`), so its history is that word's renderings. A tN group is a category
+  (`figs-metaphor`, `figs-explicit`), so its history would mix the renderings of unrelated
+  phrases. tN needs history keyed by the quote's words, gathered across all groups.
+- **The UI is probably not on for tN (inferred, not verified).** translationCore's
+  `src/tC_apps/translationNotes/src/locale/English-en_US.json` has no `suggestions` strings,
+  while the translationWords and wordAlignment locale files do. Check how tc-ui-toolkit and the
+  tN tool turn the suggestions UI on before Step 7.
+- **tN quotes are long.** `contextId.quote` is usually an array of `{ word, occurrence }`,
+  including separators such as `־`. `TN_MAX_SELECTIONS` is 10 (tW: 4).
+- **Saved tN selections hardly exist locally.** In `~/translationCore/projects`: 101,943 tN
+  checks, 25 with selections (16 in `es-419_tpl_eph_book`). tW: 104,745 checks, 144 with
+  selections. So alignments must provide both the history and the eval answers, and there is
+  almost nothing to measure the alignment-vs-selection agreement on.
+- **Alignments cover most tN quotes.** Quick count (a Python script in the session, not in the
+  repo; same rules as `getAlignedTargetWords`) over the 81,018 tN checks with an array quote, in
+  projects with alignment data:
+
+  | Quote alignment in the check's verse | Checks | Share |
+  |---|---|---|
+  | aligned exactly to the quote's words, with target words | 57,942 | 71.5% |
+  | aligned exactly, but no target words | 3,209 | 4.0% |
+  | all quote words aligned, but merged with other original words | 5,183 | 6.4% |
+  | some quote words not aligned | 14,541 | 17.9% |
+  | verse not aligned | 143 | 0.2% |
+
+  Another 20,925 checks have a string quote (not counted). The 57,942 usable checks are in 60
+  projects and 16 target languages (most: ar 8,255, ta 6,846, hi 6,494, en 6,097, vi 5,351).
+  Their answers are long: 2-3 target words for 37%, 6 or more for 28%, 11 or more for 5%.
+  Top groups: figs-explicit 8,762, figs-metaphor 5,997, figs-activepassive 4,621, figs-idiom
+  4,123, figs-metonymy 3,804.
+- **Reusable code.** `getQuoteWords` and `getAlignedTargetWords` (`alignmentHistoryUtils.js`)
+  already handle array quotes. `getCheckOlKeys` / `countOlSelections`
+  (`originalLanguageUtils.js`) key history by lemma and surface form. `placeSelectionsInVerse`
+  places repeated words. The algorithm (`getBestTWordSelectionWithConfidenceAlgorithm`) searches
+  renderings with gaps and out of order, which tN answers will need.
+
+## Decisions to confirm
+
+1. **Key the history by the original-language quote, not the group.** Recommend: the quote's
+   lemma sequence (and surface forms) from the newest `ugnt`/`uhb`, with sub-spans as a fallback.
+   The GL phrase can be a second key, as for tW.
+2. **The current verse's alignment (the "verse alignment suggestion").** This is not about saved
+   tN selections. If the translator has aligned the verse being checked in wordAlignment, the
+   target words aligned to the tN quote's original-language words are very likely what the
+   checker would select, so they can be offered directly (this is Step 5 of `plans/alignment-history.md`, deferred for tW). For tN
+   it is the strongest source we have: usable for ~72% of checks. Recommend doing it first, under
+   the existing `llmUseVerseAlignment` design (its own checkbox), shared with tW.
+3. **How sure the verse alignment suggestion is.** Saved tN selections are what it would be
+   checked against, and with only 25 we cannot measure how often the alignment equals what a
+   checker would select. Options: use the 144 tW selections as a proxy, ask the
+   team for projects with more checked tN, or offer the alignment without auto-apply until
+   measured. Recommend: no auto-apply until measured.
+4. **Same models as tW (decided 2026-12-07).** The AI path uses the shipped tW fine-tunes
+   (`uw-tw-qwen3-1.7b-Q5_K_M`, `uw-tw-qwen3-0.6b-Q6_K`) with the existing prompts, so no new
+   model is needed to start. The risk: they were trained to find one tW rendering (tW allows at most 4
+   selections, `DEFAULT_MAX_SELECTIONS`), while tN answers are longer (6+ target words for 28% of the usable checks), and the history
+   lines will cover only parts of the quote. Measure in Step 6; a tN fine-tune (Step 8) only if
+   they fall short.
+5. **tW history by original-language word (decided 2026-12-07).** Both the AI and the algorithm
+   get the tW selection history of the original-language words in the tN quote (Step 4).
+6. **The note text.** `occurrenceNote` bolds the GL words (`**trespasses** and **sins**`) and
+   gives alternate translations. It may help the AI find the span. Test it as a prompt variant in
+   Step 6; don't add it by default.
+
+## Steps
+
+### Step 1: tN eval data
+
+- Build tN cases the way the tW training data is built (`__tests__/buildLlmTrainingData.test.js`,
+  see the `llm-eval-training` skill): for each tN check with an exact alignment, `expected` is
+  `getAlignedTargetWords`.
+- Keep the 57,942 usable checks; record the others by reason (as in the table above) so the
+  coverage is reproducible.
+- Split by project, as the tW data is, so history from other projects is fair. Leave out the
+  check's own verse from every history (it holds the answer).
+
+### Step 2: current-verse alignment as a suggestion
+
+- `alignmentFirst` option from `getAlignedTargetWords` for the check's quote, returned without
+  the AI or the algorithm (design in `plans/alignment-history.md`, Step 5).
+- Check that tc-ui-toolkit shows and applies non-contiguous selections of up to 10 words, and
+  what happens with answers over `TN_MAX_SELECTIONS`.
+- For the "merged with other original words" case (6.4%): measure whether offering the whole
+  merged alignment, at a lower confidence, is right often enough to keep.
+- Clear the cached suggestion when the verse's alignment changes (same open question as for tW).
+
+### Step 3: alignment history keyed by the quote
+
+- New index over every aligned verse of the projects with the same target language and resource
+  id (not only tN checks): original lemma sequence → target renderings with counts.
+- For a tN quote: look up the whole lemma sequence; when it has no entry, combine the renderings
+  of its sub-spans (longest first).
+- Measure on Step 1 data, with the current verse left out. Report exact match and partial (word
+  overlap) separately, since long answers will rarely match exactly.
+- Watch the cost: this reads every alignment chapter of every matching project. Build it once
+  per target language and cache it, rather than per group as tW does.
+
+### Step 4: translationWords history for the original-language words in the tN quote
+
+**4a. Build the history.**
+
+- Today the OL tally (`countOlSelections`, `newOlSelections`) is counted only for the group being
+  checked. tN needs one tally over all tW groups: scan every tW index file
+  (`index/translationWords/<book>/*.json`) of the projects the selection history already reads,
+  and count each saved selection by its OL keys (lemma and form, `getCheckOlKeys`).
+- Keep the GL phrase of each tW check with its renderings (as the GL-keyed history does), so the
+  AI's history lines can say what the rendering was chosen for.
+- With "Use word alignments" on, add the tW alignment entries the same way
+  (`fetchAlignmentHistoryEntries` with `olKeysForCheck`), across all tW groups.
+- Build it once per project and cache it, not per tN group: it does not depend on the tN group.
+  Update it in place when the user saves a tW selection, as `updatedPreviousSelectionsData` does.
+- In the same verse, a tW check whose quote is inside the tN quote and has a saved selection (or
+  alignment) gives part of the answer directly; mark those renderings as same-verse.
+
+**4b. Look up a tN quote.**
+
+- Get the quote's OL words from the OL bible (`getCheckOlWords`), then their keys. A tW quote can
+  be several OL words, so match tW keys against runs of the tN quote's words, longest first, as
+  well as single words.
+- Result: for each part of the quote, its renderings with counts and their GL phrases. Record
+  which quote words have no tW history (articles, particles and verbs often won't).
+
+**4c. Algorithm.**
+
+- Search each part's renderings in the verse as today (contiguous, gaps, out of order, fuzzy).
+- Assemble candidates from the found parts in verse order: (1) the parts only; (2) the span from
+  the first found part to the last, with the words between. Measure which shape matches the
+  aligned answers more often, by tN category if needed (e.g. figs-activepassive may need the verb
+  between).
+- Pass it as `olHistory` where it fits the current option shape; extend that option for several
+  parts rather than adding a second mechanism.
+
+**4d. AI (same models as tW).**
+
+- GATEWAY PHRASE: the GL text aligned to the whole tN quote (`getAlignedTextFromBible`), as now.
+- PREVIOUS TRANSLATIONS: the parts' renderings in the existing line format
+  (`"fe" (chosen 12 times for "faith")`), each with its own tW GL phrase, ranked as
+  `formatPreviousTranslations` ranks them. This keeps the prompt the models were trained on;
+  the lines are partial renderings, which they have not seen.
+- Without any tW history: the no-history prompt with the ORIGINAL WORDS line (OL2), as now.
+- Merge the algorithm's options in as `LlmRequestQueue` already does.
+
+**4e. Measure** (in Step 6): how many tN quotes have tW history for at least one word, how much of
+the expected span the parts cover, and accuracy with and without it, for the algorithm and the
+AI.
+
+### Step 5: algorithm path for tN
+
+- Feed Steps 3-4 to the algorithm as renderings. Check that its scoring (`scoreAlgorithmicMatch`,
+  `scoreSuggestionFromHistory`, `HISTORY_SCORE`) works for long renderings with gaps. Its weights
+  were fitted on tW, so refit them on tN data if not.
+- Keep the return contract: up to 3 `{ selections, confidence }`, best first.
+
+### Step 6: measure each source
+
+On Step 1 data, measure each source alone and combined:
+
+1. current-verse alignment (when used, the checks it covers are out of the rest of the measure);
+2. alignment history by quote;
+3. tW history inside the quote;
+4. tN history (other tN checks with the same quote, any group);
+5. the AI with the shipped tW fine-tunes (Decision 4): no history, tW history lines (Step 4d),
+   and with and without the note text.
+
+Score exact match and word overlap (precision and recall of the selected words) separately: with
+long answers, a suggestion that misses one small word is still useful to the checker.
+
+Drop any source that doesn't add accuracy. Record the results in this file.
+
+### Step 7: settings and UI
+
+- tN uses the same checkboxes as tW ("Use word alignments", and the verse-alignment one from
+  Step 2).
+- Add the `suggestions` locale strings to translationCore's translationNotes tool and turn on the
+  suggestions UI there.
+- Cache keys already include `toolName`, so tN and tW suggestions don't mix.
+
+### Step 8 (only if the tW models fall short in Step 6): tN training data and fine-tune
+
+- If the tW models do worse than the algorithm on tN, or mishandle the partial history lines,
+  build tN training data from Step 1 (with Step 4 history lines) and fine-tune. Follow the
+  `llm-eval-training` skill. Changing the prompts for tN also means rebuilding the tW training
+  data unless the tN prompts are kept separate.
+
+## Open questions
+
+- How does tc-ui-toolkit turn the suggestions UI on per tool? (Step 7)
+- Can we get projects with checked tN, so the alignment-vs-selection agreement can be measured?
+  (Decision 3)
+- Do the 20,925 string-quote tN checks need the same handling as array quotes?
