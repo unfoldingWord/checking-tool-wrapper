@@ -115,6 +115,24 @@ is the same project only. 22 of the 100 cases have `history_tw`, 43 `history_tw_
 (the two together: median 3 GL phrases and 5 renderings; at most 46 and 94, for the long greeting in 1:4;
 the prompt shows at most 10 lines).
 
+All Vietnamese projects built 2026-12-08 (their manifests name no tN GL, and their notes are English,
+so `LLM_TRAINING_GL_LANG=en LLM_TRAINING_GL_OWNER=unfoldingWord`):
+
+| File | Cases | Groups | `history_tw` | `history_tw_other_books` | either |
+|---|---|---|---|---|---|
+| `vi_glt_1co_book` | 1,506 | 48 | 805 | 646 | 889 |
+| `vi_glt_heb_book` | 1,148 | 44 | 492 | 667 | 694 |
+| `vi_glt_luk_book` | 2,748 | 61 | 1,708 | 1,565 | 1,931 |
+| `vi_glt_rut_book` | 148 | 29 | 68 | 0 | 68 |
+| `vi_glt_tit_book` | 100 | 13 | 22 | 43 | 46 |
+
+Ruth gets no other-books history: the other Vietnamese projects are NT, so no lemma matches. Ruth first
+gave 79 cases: 79 other checks were dropped only because Hebrew tN quotes list the maqaf `־` as a word,
+which alignments never hold. `getQuoteWords` now leaves it out of quote arrays and splits quote strings
+at it (also used by the app's alignment history and OL words; tests added). The tW case files of OT
+projects in `llmTrainingData` were built before this and may gain checks when rebuilt. The Luke file is
+32 MB, mostly `history` (the earlier answers of large tN groups such as figs-explicit).
+
 
 - Build tN cases the way the tW training data is built (`__tests__/buildLlmTrainingData.test.js`,
   see the `llm-eval-training` skill): for each tN check with an exact alignment, `expected` is

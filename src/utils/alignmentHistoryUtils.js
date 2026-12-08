@@ -133,6 +133,11 @@ export function getAlignedTargetWords(contextId, verseText, alignments, language
   };
 }
 
+/** splits a quote string into words: spaces, '&' (between the parts of a split quote) and the maqaf */
+const QUOTE_SEPARATORS = /[\s&\u05BE]+/;
+/** a quote item that is only separators, such as the maqaf '־' */
+const QUOTE_SEPARATORS_ONLY = /^[\s&\u05BE]+$/;
+
 /**
  * The original-language words of a check's quote, each with its occurrence in the verse.
  * @param {object} contextId
@@ -143,10 +148,13 @@ export function getQuoteWords(contextId) {
   const quote = contextId.quote;
 
   if (Array.isArray(quote)) {
-    return quote.filter(item => item?.word).map(({ word, occurrence }) => ({ word, occurrence: occurrence || 1 }));
+    // Hebrew quotes list the maqaf (word joiner) as a word, but alignments never hold it
+    return quote.filter(item => item?.word && !QUOTE_SEPARATORS_ONLY.test(item.word))
+      .map(({ word, occurrence }) => ({ word, occurrence: occurrence || 1 }));
   }
 
-  const words = (quote || '').split(/[\s&]+/).filter(Boolean);
+  // a Hebrew word joined by a maqaf is two words in the original-language bible and its alignments
+  const words = (quote || '').split(QUOTE_SEPARATORS).filter(Boolean);
 
   if (words.length === 1) {
     return [{ word: words[0], occurrence: contextId.occurrence || 1 }];

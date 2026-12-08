@@ -45,6 +45,16 @@ describe('getQuoteWords', () => {
     ]);
   });
 
+  test('a Hebrew quote array leaves out the maqaf, which alignments never hold', () => {
+    expect(getQuoteWords({ quote: [{ word: 'אַל', occurrence: 1 }, { word: '־', occurrence: 1 }, { word: 'תִּפְגְּעִי', occurrence: 1 }] }))
+      .toEqual([{ word: 'אַל', occurrence: 1 }, { word: 'תִּפְגְּעִי', occurrence: 1 }]);
+  });
+
+  test('a Hebrew quote string is split at the maqaf', () => {
+    expect(getQuoteWords({ quote: 'אַל־תִּפְגְּעִי', occurrence: 1 }))
+      .toEqual([{ word: 'אַל', occurrence: 1 }, { word: 'תִּפְגְּעִי', occurrence: 1 }]);
+  });
+
   test('a multi-word string at a later occurrence cannot be placed', () => {
     expect(getQuoteWords({ quote: 'καὶ θεοῦ', occurrence: 2 })).toBeNull();
   });
