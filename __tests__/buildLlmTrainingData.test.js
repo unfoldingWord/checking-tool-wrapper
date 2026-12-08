@@ -14,7 +14,10 @@
  * projects with the same target language and resource id as the folder names give them (e.g.
  * `vi_glt_*`, as the app's selection history reads them), each book's GL phrases from its own book
  * of the GL bible. They are kept apart to measure the other books' part; the full translationWords
- * history is both together. Each is `{}` when no translationWords check matches.
+ * history is both together. Each is `{}` when no translationWords check matches. `tw_parts` holds the
+ * same answers by the original-language words they are for, in quote order, for combining them into
+ * renderings of the whole quote (`twHistoryHelpers.js`):
+ * `[{ lemmas: ['ἐλπίς'], quoteIndex: 1, same: { rendering: count }, otherBooks: { rendering: count } }]`.
  *
  * Skipped unless `LLM_TRAINING_BUILD=1`, so `npm test` does not read the translationCore folder.
  * Run it with `npm run build:llm-training-data`, e.g.
@@ -84,7 +87,9 @@ import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import { bibleIdSort, getAlignedTextFromBible } from '../src/helpers/gatewayLanguageHelpers';
-import { cleanGlQuote, getSelectionsForBook } from '../src/utils/checkingSuggestionsUtils';
+import {
+  cleanGlQuote, getSelectionHistoryKey, getSelectionsForBook,
+} from '../src/utils/checkingSuggestionsUtils';
 import { getAlignedTargetWords, getVerseAlignments } from '../src/utils/alignmentHistoryUtils';
 import { toAppSelectionHistory } from './helpers/suggestionsHelpers';
 import { getCaseOlWords, makeOlBibleLoader } from './helpers/olHistoryHelpers';
@@ -263,14 +268,16 @@ function buildProject(name) {
       if (!Object.keys(history).length) {
         return null;
       }
+
       const olWords = getCaseOlWords(check.contextId, getOlBook);
       const twHistoryOf = sameProject => getTwHistoryForQuote(
         twChecks.filter(twCheck => (twCheck.projectName === name) === sameProject),
         check.contextId, olWords, glLang, targetLang);
       const historyTw = twChecks ? twHistoryOf(true) : undefined;
       const historyTwOtherBooks = twChecks ? twHistoryOf(false) : undefined;
+      const twParts = twChecks ? getTwPartsForQuote(twChecks, check.contextId, olWords, name, targetLang) : undefined;
       return toEntry(name, check, {
-        targetLang, glLang, glOwner, glPhrase: cleanGlQuote(glText), history, historyTw, historyTwOtherBooks, glBibleName,
+        targetLang, glLang, glOwner, glPhrase: cleanGlQuote(glText), history, historyTw, historyTwOtherBooks, twParts, glBibleName,
         olWords,
       });
     }).filter(Boolean);
@@ -287,6 +294,7 @@ function buildProject(name) {
     const withOther = entries.filter(has('history_tw_other_books')).length;
     const withEither = entries.filter(entry => has('history_tw')(entry) || has('history_tw_other_books')(entry)).length;
     const projects = [...new Set(twChecks.map(check => check.projectName))].sort();
+
     console.log(`${name}: ${twChecks.length} translationWords checks with an answer in ${projects.join(', ')}; ` +
       `of ${entries.length} cases, ${withTw} have history_tw (same project), ${withOther} history_tw_other_books, ` +
       `${withEither} either`);
@@ -344,7 +352,9 @@ function loadTwChecksOfLanguage(name, targetLang, glLang, glOwner, getOlBook) {
     }
 
     for (const check of loadTwChecks(projectPath, bookId, targetLang, getOlBook, {}, {})) {
-      checks.push({ projectName, glBook: glBooks[bookId], ...check });
+      checks.push({
+        projectName, glBook: glBooks[bookId], ...check,
+      });
     }
   }
   return checks;
@@ -422,6 +432,43 @@ export function getTwHistoryForQuote(twChecks, contextId, olWords, glLang, targe
 }
 
 /**
+ * The translationWords answers for the words of a translationNotes quote, by the original-language
+ * words they are for (the tW check's lemmas), in quote order: the same matching as
+ * {@link getTwHistoryForQuote}, with the renderings lowercased as the history keys them.
+ * @param {Array<{projectName: string, contextId: object, selections: Array, lemmas: Array<string>}>} twChecks
+ * @param {object} contextId - the translationNotes check
+ * @param {Array<{lemma: string}>|null} olWords - its quote's original-language words
+ * @param {string} projectName - the current project, whose answers go in `same`
+ * @param {string} targetLang
+ * @returns {Array<{lemmas: Array<string>, quoteIndex: number, same: object, otherBooks: object}>} -
+ *   sorted by `quoteIndex` (the first quote word with the part's first lemma), then longest first
+ */
+export function getTwPartsForQuote(twChecks, contextId, olWords, projectName, targetLang) {
+  const quoteLemmas = (olWords || []).map(word => word.lemma);
+  const quoteLemmaSet = new Set(quoteLemmas.filter(Boolean));
+  const parts = new Map();
+
+  for (const check of twChecks) {
+    if (isSameVerse(check.contextId, contextId) || !check.lemmas.every(lemma => quoteLemmaSet.has(lemma))) {
+      continue;
+    }
+
+    const key = check.lemmas.join(' ');
+
+    if (!parts.has(key)) {
+      parts.set(key, {
+        lemmas: check.lemmas, quoteIndex: quoteLemmas.indexOf(check.lemmas[0]), same: {}, otherBooks: {},
+      });
+    }
+
+    const rendering = getSelectionHistoryKey(check.selections.map(word => word.text).join(' '), targetLang);
+    const tally = parts.get(key)[check.projectName === projectName ? 'same' : 'otherBooks'];
+    tally[rendering] = (tally[rendering] || 0) + 1;
+  }
+  return [...parts.values()].sort((a, b) => (a.quoteIndex - b.quoteIndex) || (b.lemmas.length - a.lemmas.length));
+}
+
+/**
  * Whether two checks are in the same verse (same book, chapter and verse, as their references give them).
  * @param {object} a - contextId
  * @param {object} b - contextId
@@ -439,7 +486,7 @@ export function isSameVerse(a, b) {
  * @returns {object}
  */
 function toEntry(projectName, check, {
-  targetLang, glLang, glOwner, glPhrase, history, historyTw, historyTwOtherBooks, glBibleName, olWords,
+  targetLang, glLang, glOwner, glPhrase, history, historyTw, historyTwOtherBooks, twParts, glBibleName, olWords,
 }) {
   const {
     contextId, verseText, answer, selections,
@@ -462,6 +509,7 @@ function toEntry(projectName, check, {
     history,
     ...(historyTw ? { history_tw: historyTw } : {}),
     ...(historyTwOtherBooks ? { history_tw_other_books: historyTwOtherBooks } : {}),
+    ...(twParts ? { tw_parts: twParts } : {}),
     expected: [answer.text],
     selections,
     contextId: {

@@ -133,6 +133,62 @@ at it (also used by the app's alignment history and OL words; tests added). The 
 projects in `llmTrainingData` were built before this and may gain checks when rebuilt. The Luke file is
 32 MB, mostly `history` (the earlier answers of large tN groups such as figs-explicit).
 
+**Algorithm baseline (2026-12-08).** `LLM_TRAINING_DATA_DIR=llmTrainingData/translationNotes npm run
+run:llm-training-data`; results in `llmTrainingData/translationNotes/results/`. It uses `history` only
+(what the app sends tN today); `history_tw` and `history_tw_other_books` are not read yet.
+
+| File | Cases | Top-1 | Top-3 | No answer |
+|---|---|---|---|---|
+| 1co | 1,506 | 13% | 15% | 1% |
+| heb | 1,148 | 12% | 14% | 2% |
+| luk | 2,748 | 10% | 11% | 1% |
+| rut | 148 | 2% | 2% | 4% |
+| tit | 100 | 18% | 18% | 3% |
+| total | 5,650 | 11% | 13% | 1% |
+
+Top answers against the expected words (a script in the session, not in the repo): 617 exact, 1,755
+too short (a subset of the expected words), 22 too long, 243 partly overlapping, 2,947 with no expected
+word, 66 no answer. Mean word precision 45%, recall 23%. By the top answer's confidence: 0-19: 3,646
+answers, 1% right; 20-39: 1,062, 6%; 40-59: 380, 25%; 60-79: 172, 81%; 80-99: 244, 84%; 100: 80, 94%.
+So the confidence separates well: the few answers at 60 or more are mostly right, and the rest come
+from the tN group's unrelated GL phrases. The answers are short because the history renderings are
+short and nothing assembles a span from parts (Step 4c).
+
+**Quote separators (2026-12-08).** Greek tN quotes in parts list `&` as a word, like the Hebrew maqaf,
+and alignments never hold it, so those checks were dropped too. With the `getQuoteWords` fix the files
+were rebuilt: 1co 1,889 cases, heb 1,384, luk 3,048, rut 148, tit 106; 6,575 in all (925 more, every
+earlier case kept). The table above is from before; the rebuilt baseline is in the next table.
+
+**tW history in the algorithm (2026-12-08).** `LLM_TRAINING_TW_HISTORY=same|books` adds a case's tW
+history to its `history` at run time (`__tests__/helpers/twHistoryHelpers.js`, `addTwHistoryToCase`);
+`LLM_TRAINING_TW_PARTS` picks `raw` (`history_tw`, plus `history_tw_other_books` with `books`),
+`combos` or `both`. Combos (author's idea): from the case's `tw_parts` (added to the case files: tW
+renderings by the original-language words they are for, in quote order), one rendering of each part
+for different words (a multi-word tW part first), in every order of the parts with the quote order
+first, keyed by the tN GL phrase; at most 4 parts, 3 renderings each (2 with 4 parts), 300 combos; the
+count is the smallest count combined. Results (scored by a script in the session; prec/rec are the mean
+word precision and recall of the top answer):
+
+| Run | Top-1 | Top-3 | Prec | Rec | Answers >= 60 | right | Answers 100 | right |
+|---|---|---|---|---|---|---|---|---|
+| baseline (`history` only) | 9.8% | 11.5% | 45.7% | 22.9% | 508 | 85.0% | 80 | 93.8% |
+| same, both | 12.0% | 14.1% | 62.7% | 30.5% | 691 | 76.8% | 122 | 90.2% |
+| books, raw | 11.8% | 14.0% | 66.8% | 30.8% | 629 | 83.3% | 135 | 90.4% |
+| books, combos | 10.7% | 12.4% | 51.4% | 26.7% | 627 | 75.1% | 89 | 91.0% |
+| books, both | 12.7% | 15.0% | 66.1% | 32.1% | 744 | 75.7% | 135 | 90.4% |
+
+- Best: books + both, +2.9 points top-1 over the baseline. The raw tW renderings give most of it;
+  the combos add about 1 point.
+- Combos reach few cases: only 1,598 of 6,575 have tW renderings for two or more different words. On
+  those, top-1 goes from 1.4% (books, raw) to 5.0-5.5% with combos. In only 425 of them does every
+  part's rendering appear in the expected answer; in 881 only some do and in 292 none. Even when all
+  appear, the answer usually has words between the parts (e.g. `với hy vọng chắc chắn về sự sống đời
+  đời` for `ἐπ’ ἐλπίδι ζωῆς αἰωνίου`), which a combo can't hold: that needs the span assembly of Step 4c.
+- Confidence gets worse: answers at 60 or more were right 85.0% of the time in the baseline and 75.7%
+  with books + both. Combos are keyed by the tN GL phrase itself, so the algorithm treats them as
+  exact-key history. Since the UI auto-applies suggestions, check this before using combos in the app
+  (e.g. key them apart, or lower their weight).
+
 
 - Build tN cases the way the tW training data is built (`__tests__/buildLlmTrainingData.test.js`,
   see the `llm-eval-training` skill): for each tN check with an exact alignment, `expected` is

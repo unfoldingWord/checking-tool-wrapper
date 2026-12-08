@@ -42,6 +42,46 @@
         "niềm hy vọng": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ἐλπίς"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "niềm hy vọng": 1,
+          "niềm hy vọng chắc chắn": 1
+        },
+        "otherBooks": {
+          "hy vọng": 2,
+          "sự mong đợi": 1,
+          "niềm hy vọng": 2
+        }
+      },
+      {
+        "lemmas": [
+          "ζωή"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "sự sống": 1,
+          "cuộc sống": 1
+        }
+      },
+      {
+        "lemmas": [
+          "αἰώνιος"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "đời đời": 1
+        },
+        "otherBooks": {
+          "đời đời": 10
+        }
+      }
+    ],
     "expected": [
       "với hy vọng chắc chắn về sự sống đời đời:2"
     ],
@@ -210,6 +250,26 @@
         "đức tin": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "πίστις"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "đức tin": 3,
+          "trong đức tin": 1,
+          "tín nhiệm": 1
+        },
+        "otherBooks": {
+          "đức tin": 26,
+          "về đức tin": 1,
+          "của đức tin": 1,
+          "trong đức tin": 1,
+          "bởi đức tin": 18
+        }
+      }
+    ],
     "expected": [
       "trong đức tin chung"
     ],
@@ -523,6 +583,237 @@
         "đấng giải cứu": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "χάρις"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ân điển": 2,
+          "nhờ ân điển": 1
+        },
+        "otherBooks": {
+          "ân điển": 8,
+          "bởi ân điển": 3,
+          "ơn phước": 1,
+          "lòng biết ơn": 1,
+          "ơn": 1,
+          "trong sự đẹp lòng": 1,
+          "đầy ân sủng": 1
+        }
+      },
+      {
+        "lemmas": [
+          "εἰρήνη"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "sự bình an": 4,
+          "của sự hòa bình": 1,
+          "bình an": 11,
+          "lòng hòa nhã": 1,
+          "hòa bình": 1,
+          "của sự bình an": 1,
+          "an toàn": 1,
+          "hòa": 1
+        }
+      },
+      {
+        "lemmas": [
+          "θεός",
+          "ὁ",
+          "πατήρ"
+        ],
+        "quoteIndex": 4,
+        "same": {},
+        "otherBooks": {
+          "thiên chúa là cha": 1
+        }
+      },
+      {
+        "lemmas": [
+          "θεός",
+          "πατήρ"
+        ],
+        "quoteIndex": 4,
+        "same": {},
+        "otherBooks": {
+          "thiên chúa cha": 1
+        }
+      },
+      {
+        "lemmas": [
+          "θεός"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "của thiên chúa": 6,
+          "thiên chúa": 5
+        },
+        "otherBooks": {
+          "của thiên chúa": 46,
+          "thiên chúa": 104,
+          "của ngài": 1,
+          "thuộc thiên chúa": 1,
+          "là thiên chúa": 5,
+          "thuộc về thiên chúa": 2,
+          "thần thánh": 1,
+          "thần": 2,
+          "cho thiên chúa": 5,
+          "với thiên chúa": 5,
+          "về thiên chúa": 1,
+          "dâng lên thiên chúa": 1,
+          "thiên của chúa": 4,
+          "quy về thiên chúa": 1,
+          "con thiên chúa": 1,
+          "lạy thiên chúa": 2
+        }
+      },
+      {
+        "lemmas": [
+          "πατήρ"
+        ],
+        "quoteIndex": 5,
+        "same": {},
+        "otherBooks": {
+          "cha": 12,
+          "của cha": 3,
+          "tổ phụ": 1,
+          "lạy cha": 4
+        }
+      },
+      {
+        "lemmas": [
+          "χριστός",
+          "Ἰησοῦς"
+        ],
+        "quoteIndex": 7,
+        "same": {},
+        "otherBooks": {
+          "của chúa cứu thế giê xu": 1
+        }
+      },
+      {
+        "lemmas": [
+          "χριστός"
+        ],
+        "quoteIndex": 7,
+        "same": {
+          "của chúa cứu thế": 1,
+          "chúa cứu thế": 2
+        },
+        "otherBooks": {
+          "của chúa cứu thế": 14,
+          "chúa cứu thế": 62,
+          "thế về chúa cứu": 1,
+          "thuộc về chúa cứu thế": 2,
+          "đấng cứu thế": 2,
+          "cứu đấng thế": 1
+        }
+      },
+      {
+        "lemmas": [
+          "Ἰησοῦς"
+        ],
+        "quoteIndex": 8,
+        "same": {
+          "giê xu": 3
+        },
+        "otherBooks": {
+          "giê xu": 33,
+          "chúa giê xu": 84,
+          "của chúa giê xu": 1,
+          "với chúa giê xu": 1,
+          "giô suê": 1,
+          "là giê xu": 1,
+          "ôi giê xu": 2,
+          "thầy giê xu": 1,
+          "chúa": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "χριστός"
+        ],
+        "quoteIndex": 9,
+        "same": {},
+        "otherBooks": {
+          "của chúa cứu thế": 2,
+          "chúa cứu thế": 2,
+          "về chúa cứu thế": 1,
+          "của người được xức dầu": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "θεός"
+        ],
+        "quoteIndex": 9,
+        "same": {},
+        "otherBooks": {
+          "thiên chúa": 35,
+          "lạy thiên chúa": 1,
+          "của thiên chúa": 6,
+          "cho thiên chúa": 1,
+          "thiên của chúa": 1,
+          "thưa thiên chúa": 1,
+          "cùng thiên chúa": 1,
+          "là thiên chúa": 1,
+          "chúa": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "πατήρ"
+        ],
+        "quoteIndex": 9,
+        "same": {},
+        "otherBooks": {
+          "cha đối với": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "χάρις"
+        ],
+        "quoteIndex": 9,
+        "same": {},
+        "otherBooks": {
+          "ân điển": 2,
+          "của ân điển": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "εἰρήνη"
+        ],
+        "quoteIndex": 9,
+        "same": {},
+        "otherBooks": {
+          "bình an": 1
+        }
+      },
+      {
+        "lemmas": [
+          "σωτήρ"
+        ],
+        "quoteIndex": 10,
+        "same": {
+          "cứu chúa": 5
+        },
+        "otherBooks": {
+          "là cứu chúa": 1,
+          "đấng giải cứu": 1
+        }
+      }
+    ],
     "expected": [
       "ân điển và sự bình an từ Thiên Chúa là Cha và:2 Chúa:2 Cứu Thế Giê xu Cứu:2 Chúa:3 của:2 chúng ta:2"
     ],
@@ -857,6 +1148,39 @@
         "của đức tin": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ὁ",
+          "πίστις"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "với đức tin": 1,
+          "đức tin": 1,
+          "của đức tin": 1
+        }
+      },
+      {
+        "lemmas": [
+          "πίστις"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "đức tin": 3,
+          "trong đức tin": 1,
+          "tín nhiệm": 1
+        },
+        "otherBooks": {
+          "đức tin": 26,
+          "về đức tin": 1,
+          "của đức tin": 1,
+          "trong đức tin": 1,
+          "bởi đức tin": 18
+        }
+      }
+    ],
     "expected": [
       "trong đức tin"
     ],
@@ -997,6 +1321,38 @@
         "của đức tin": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ὁ",
+          "πίστις"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "với đức tin": 1,
+          "đức tin": 1,
+          "của đức tin": 1
+        }
+      },
+      {
+        "lemmas": [
+          "πίστις"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "đức tin": 4,
+          "tín nhiệm": 1
+        },
+        "otherBooks": {
+          "đức tin": 26,
+          "về đức tin": 1,
+          "của đức tin": 1,
+          "trong đức tin": 1,
+          "bởi đức tin": 18
+        }
+      }
+    ],
     "expected": [
       "lành mạnh trong đức tin"
     ],
@@ -1124,6 +1480,22 @@
         "là tình yêu thương": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ἀγάπη"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "tình yêu thương": 13,
+          "và tình yêu thương": 1,
+          "là tình yêu thương": 1,
+          "lòng yêu thương": 1,
+          "lòng yêu mến": 1
+        }
+      }
+    ],
     "expected": [
       "trong:2 tình yêu thương"
     ],
@@ -1232,6 +1604,21 @@
         "sự bền lòng": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ὑπομονή"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "về tính kiên nhẫn chịu đựng": 1,
+          "sự kiên trì": 1,
+          "sự kiên trì chịu đựng": 1,
+          "sự bền lòng": 1
+        }
+      }
+    ],
     "expected": [
       "và trong:3 sự nhịn nhục"
     ],
@@ -1345,6 +1732,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "sự bất kính"
     ],
@@ -1456,6 +1844,28 @@
         "dưới đất": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "κοσμικός"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "dưới đất": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἐπιθυμία"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "đam mê": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "những đam mê của thế gian"
     ],
@@ -1595,6 +2005,18 @@
         "mạng lịnh": 2
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ἐπιταγή"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "mạng lịnh": 2
+        }
+      }
+    ],
     "expected": [
       "với tất cả thẩm quyền"
     ],
@@ -1728,6 +2150,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "tỏ ra hết sức khiêm nhường"
     ],
@@ -1873,6 +2296,18 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ἐπιθυμία"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "những đam mê": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "cho đủ thứ đam mê cùng lạc thú"
     ],
@@ -2042,6 +2477,19 @@
         "đối với điều ác": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "κακία"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "gian tà": 1,
+          "đối với điều ác": 1
+        }
+      }
+    ],
     "expected": [
       "sống trong sự gian ác và:3 đố kỵ"
     ],
@@ -2235,10 +2683,50 @@
         "của sự công chính": 2,
         "công chính": 1
       },
+      "of the righteousness": {
+        "sự công chính": 1
+      },
       "justice": {
         "công lý": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ἔργον"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "công việc": 7,
+          "việc": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "δικαιοσύνη"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "sự công chính": 1
+        }
+      },
+      {
+        "lemmas": [
+          "δικαιοσύνη"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "sự công chính": 2,
+          "của sự công chính": 2,
+          "công chính": 2,
+          "công lý": 1
+        }
+      }
+    ],
     "expected": [
       "các việc làm ra từ sự công chính"
     ],
@@ -2422,6 +2910,30 @@
         "lòng thương xót": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "αὐτός"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "của họ": 2
+        }
+      },
+      {
+        "lemmas": [
+          "ἔλεος"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "sự thương xót": 1,
+          "lòng thương xót": 5,
+          "ơn thương xót": 1
+        }
+      }
+    ],
     "expected": [
       "bởi:2 lòng thương xót của Ngài:2"
     ],
@@ -2620,6 +3132,38 @@
         "đầy ân sủng": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ὁ",
+          "χάρις"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "ân điển": 2,
+          "của ân điển": 1
+        }
+      },
+      {
+        "lemmas": [
+          "χάρις"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "ân điển": 3
+        },
+        "otherBooks": {
+          "ân điển": 8,
+          "bởi ân điển": 3,
+          "ơn phước": 1,
+          "lòng biết ơn": 1,
+          "ơn": 1,
+          "trong sự đẹp lòng": 1,
+          "đầy ân sủng": 1
+        }
+      }
+    ],
     "expected": [
       "nhờ ân điển Ngài"
     ],
@@ -2770,6 +3314,18 @@
         "tranh chấp": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ἔρις"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "tranh chấp": 1
+        }
+      }
+    ],
     "expected": [
       "sự cãi cọ"
     ],
@@ -2884,6 +3440,33 @@
         "sẽ giao phó": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "πιστεύω"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "đã tin": 1
+        },
+        "otherBooks": {
+          "tin": 5,
+          "anh chị em có đức tin": 1,
+          "tôi tin": 1,
+          "tin tưởng": 1,
+          "anh chị em đã tin": 2,
+          "tôi đã chịu ủy thác rồi": 1,
+          "đã tin": 1,
+          "phải tin": 1,
+          "ông đã tin": 1,
+          "chỉ tin": 1,
+          "hãy có lòng tin": 1,
+          "các ông tin": 2,
+          "để tin": 1,
+          "sẽ giao phó": 1
+        }
+      }
+    ],
     "expected": [
       "mà ta đã:2 được giao phó"
     ],
@@ -3005,6 +3588,29 @@
         "rượu": 6
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "οἶνος"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "rượu": 6
+        }
+      },
+      {
+        "lemmas": [
+          "δουλόω"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "bị ràng buộc": 1,
+          "tôi đã khiến làm đầy tớ": 1
+        }
+      }
+    ],
     "expected": [
       "bị nô lệ:2 cho rượu"
     ],
@@ -3215,6 +3821,100 @@
         "những lời": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ὁ",
+          "θεός"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "thiên chúa": 35,
+          "lạy thiên chúa": 1,
+          "của thiên chúa": 6,
+          "cho thiên chúa": 1,
+          "thiên của chúa": 1,
+          "thưa thiên chúa": 1,
+          "cùng thiên chúa": 1,
+          "là thiên chúa": 1,
+          "chúa": 1
+        }
+      },
+      {
+        "lemmas": [
+          "λόγος",
+          "ὁ",
+          "θεός"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "lời của thiên chúa": 2,
+          "lời thiên chúa": 4,
+          "đạo của thiên chúa": 1
+        }
+      },
+      {
+        "lemmas": [
+          "λόγος"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "lời": 1
+        },
+        "otherBooks": {
+          "lời tường trình": 1,
+          "tin đồn": 1,
+          "tin": 1,
+          "của đạo chúa": 1,
+          "đạo": 3,
+          "những lời": 1
+        }
+      },
+      {
+        "lemmas": [
+          "θεός"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "của thiên chúa": 6,
+          "thiên chúa": 5
+        },
+        "otherBooks": {
+          "của thiên chúa": 46,
+          "thiên chúa": 104,
+          "của ngài": 1,
+          "thuộc thiên chúa": 1,
+          "là thiên chúa": 5,
+          "thuộc về thiên chúa": 2,
+          "thần thánh": 1,
+          "thần": 2,
+          "cho thiên chúa": 5,
+          "với thiên chúa": 5,
+          "về thiên chúa": 1,
+          "dâng lên thiên chúa": 1,
+          "thiên của chúa": 4,
+          "quy về thiên chúa": 1,
+          "con thiên chúa": 1,
+          "lạy thiên chúa": 2
+        }
+      },
+      {
+        "lemmas": [
+          "βλασφημέω"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "sỉ vả": 1
+        },
+        "otherBooks": {
+          "tôi bị xúc phạm": 1,
+          "xúc phạm": 2,
+          "sỉ nhục": 1
+        }
+      }
+    ],
     "expected": [
       "để lời của Thiên Chúa không bị xúc phạm"
     ],
@@ -3423,6 +4123,29 @@
         "dân": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "λαός"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "dân chúng": 19,
+          "với dân": 1,
+          "một dân": 1,
+          "cho con dân": 1,
+          "cho dân": 2,
+          "người": 5,
+          "dân": 4,
+          "cho dân chúng": 1,
+          "đoàn dân": 1,
+          "của dân chúng": 1,
+          "người dân": 1,
+          "trong dân chúng": 1
+        }
+      }
+    ],
     "expected": [
       "một dân đặc biệt"
     ],
@@ -3544,6 +4267,24 @@
         "đều xưng là công chính": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "δικαιόω"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "tôi được xưng công chính": 1,
+          "đã được xưng công chính": 1,
+          "đã được biện minh": 1,
+          "chứng tỏ công chính": 1,
+          "xưng công chính": 1,
+          "được xưng công chính": 1,
+          "đều xưng là công chính": 1
+        }
+      }
+    ],
     "expected": [
       "sau khi được xưng công chính"
     ],
@@ -3633,6 +4374,20 @@
         "cho không chỗ trách được": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ἀνέγκλητος"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "không chỗ chê trách": 1
+        },
+        "otherBooks": {
+          "cho không chỗ trách được": 1
+        }
+      }
+    ],
     "expected": [
       "không chỗ chê trách"
     ],
@@ -3707,6 +4462,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "sự liêm chính:2"
     ],
@@ -3779,6 +4535,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Đừng để ai coi thường con"
     ],
@@ -3896,6 +4653,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "không:2 hiếu chiến phải"
     ],
@@ -3999,6 +4757,18 @@
         "của họ": 2
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "αὐτός"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "của họ": 2
+        }
+      }
+    ],
     "expected": [
       "sao cho họ không thiếu thốn gì"
     ],
@@ -4142,6 +4912,18 @@
         "chẳng kết quả gì": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ἄκαρπος"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "chẳng kết quả gì": 1
+        }
+      }
+    ],
     "expected": [
       "để chẳng trở nên không kết quả"
     ],
@@ -4315,6 +5097,44 @@
         "bình an": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "χάρις"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ân điển": 2,
+          "nhờ ân điển": 1
+        },
+        "otherBooks": {
+          "ân điển": 8,
+          "bởi ân điển": 3,
+          "ơn phước": 1,
+          "lòng biết ơn": 1,
+          "ơn": 1,
+          "trong sự đẹp lòng": 1,
+          "đầy ân sủng": 1
+        }
+      },
+      {
+        "lemmas": [
+          "εἰρήνη"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "sự bình an": 4,
+          "của sự hòa bình": 1,
+          "bình an": 11,
+          "lòng hòa nhã": 1,
+          "hòa bình": 1,
+          "của sự bình an": 1,
+          "an toàn": 1,
+          "hòa": 1
+        }
+      }
+    ],
     "expected": [
       "ân điển và sự bình an"
     ],
@@ -4409,6 +5229,120 @@
     "source": "vi_glt_tit_book 1:4, tN figs-ellipsis, GL en ult/v92_unfoldingWord"
   },
   {
+    "id": "train-vi-tit-2-2-figs-ellipsis-xyz3",
+    "targetLang": "vi",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "figs-ellipsis",
+    "verse": "Hãy khích lệ quý ông có tuổi phải tiết độ, nghiêm trang, biết chừng mực, lành mạnh trong đức tin, trong tình yêu thương, và trong sự nhịn nhục.",
+    "glPhrase": "Older men to be",
+    "history": {
+      "and knowledge of the truth": {
+        "và sự am hiểu chân lý": 1
+      },
+      "grace and peace": {
+        "ân điển và sự bình an": 1
+      }
+    },
+    "history_tw": {},
+    "history_tw_other_books": {
+      "an old man": {
+        "già": 1
+      }
+    },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "πρεσβύτης"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "già": 1
+        }
+      }
+    ],
+    "expected": [
+      "quý ông có tuổi phải"
+    ],
+    "selections": [
+      {
+        "text": "quý",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "ông",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "có",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "tuổi",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "phải",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 2
+      },
+      "tool": "translationNotes",
+      "groupId": "figs-ellipsis",
+      "checkId": "xyz3",
+      "quote": [
+        {
+          "word": "πρεσβύτας",
+          "occurrence": 1
+        },
+        {
+          "word": "&"
+        },
+        {
+          "word": "εἶναι",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "πρεσβύτας & εἶναι",
+      "occurrence": 1,
+      "occurrenceNote": "A verb is lacking here that in many languages a sentence would need in order to be complete. If it would be clearer in your language, you could supply a verb here, drawing from the idea of “speak” in the previous verse, such as “teach” or “exhort.” Alternate translation: [Teach older men to be]"
+    },
+    "olWords": [
+      {
+        "word": "πρεσβύτας",
+        "occurrence": 1,
+        "lemma": "πρεσβύτης",
+        "strong": "G42460",
+        "morph": "Gr,N,,,,,AMP,"
+      },
+      {
+        "word": "εἶναι",
+        "occurrence": 1,
+        "lemma": "εἰμί",
+        "strong": "G15100",
+        "morph": "Gr,V,NPA,,,,,"
+      }
+    ],
+    "tags": [
+      "training",
+      "translationNotes",
+      "figs-ellipsis"
+    ],
+    "madeUp": false,
+    "source": "vi_glt_tit_book 2:2, tN figs-ellipsis, GL en ult/v92_unfoldingWord"
+  },
+  {
     "id": "train-vi-tit-2-3-figs-ellipsis-gl8e",
     "targetLang": "vi",
     "glLang": "en",
@@ -4422,6 +5356,9 @@
       },
       "grace and peace": {
         "ân điển và sự bình an": 1
+      },
+      "older men to be": {
+        "quý ông có tuổi phải": 1
       }
     },
     "history_tw": {
@@ -4439,6 +5376,23 @@
         "cứ thế": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ὡσαύτως"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "tương tự": 1
+        },
+        "otherBooks": {
+          "một cách đó": 1,
+          "cũng như vậy": 1,
+          "cứ thế": 1,
+          "tương tự như vậy": 1
+        }
+      }
+    ],
     "expected": [
       "Cũng vậy quý bà có tuổi"
     ],
@@ -4535,6 +5489,9 @@
       },
       "grace and peace": {
         "ân điển và sự bình an": 1
+      },
+      "older men to be": {
+        "quý ông có tuổi phải": 1
       },
       "older women likewise": {
         "cũng vậy quý bà có tuổi": 1
@@ -4638,6 +5595,67 @@
         "bị khuất phục": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "δοῦλος"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "tôi tớ": 1
+        },
+        "otherBooks": {
+          "trong thân phận nô lệ": 1,
+          "là nô lệ": 1,
+          "nô lệ": 3,
+          "tôi tớ": 1,
+          "một đầy tớ": 3,
+          "đầy tớ": 12,
+          "với đầy tớ": 3,
+          "người đầy tớ": 2,
+          "những đầy tớ": 2,
+          "của đầy tớ": 1,
+          "các đầy tớ": 1,
+          "tên đầy tớ": 1
+        }
+      },
+      {
+        "lemmas": [
+          "δεσπότης"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "lạy chúa": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὑποτάσσω"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "và vâng phục": 1,
+          "vâng phục": 1
+        },
+        "otherBooks": {
+          "chịu phục": 1,
+          "ngài đã đặt": 2,
+          "khiến thuận phục": 1,
+          "đã bị bắt phải phục": 1,
+          "sẽ chịu phục": 1,
+          "đã bắt phục": 1,
+          "thuận phục": 2,
+          "phải thuận phục": 1,
+          "thiên mà chúa bắt phục": 1,
+          "ngài đặt": 1,
+          "chúng ta sẽ thuận phục": 1,
+          "phục": 1,
+          "cũng bị khuất phục": 1,
+          "bị khuất phục": 1
+        }
+      }
+    ],
     "expected": [
       "các nô lệ phải vâng phục chủ mình"
     ],
@@ -4767,6 +5785,9 @@
       "grace and peace": {
         "ân điển và sự bình an": 1
       },
+      "older men to be": {
+        "quý ông có tuổi phải": 1
+      },
       "older women likewise": {
         "cũng vậy quý bà có tuổi": 1
       },
@@ -4776,6 +5797,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Các anh chị em tín hữu của chúng ta"
     ],
@@ -4888,6 +5910,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "của:2 chúng ta:2"
     ],
@@ -4954,6 +5977,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -5018,6 +6042,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -5083,6 +6108,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -5148,6 +6174,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -5213,6 +6240,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "chúng:2 ta:2"
     ],
@@ -5278,6 +6306,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -5346,6 +6375,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -5414,6 +6444,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -5482,6 +6513,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "chúng:2 ta:2"
     ],
@@ -5550,6 +6582,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Các anh chị em tín hữu của chúng ta"
     ],
@@ -5672,6 +6705,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "chúng ta:2"
     ],
@@ -5741,6 +6775,20 @@
         "cho không chỗ trách được": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ἀνέγκλητος"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "không chỗ chê trách": 1
+        },
+        "otherBooks": {
+          "cho không chỗ trách được": 1
+        }
+      }
+    ],
     "expected": [
       "người đó phải không chỗ chê trách là"
     ],
@@ -5870,6 +6918,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "chồng của một vợ"
     ],
@@ -5954,6 +7003,163 @@
     "source": "vi_glt_tit_book 1:6, tN figs-explicit, GL en ult/v92_unfoldingWord"
   },
   {
+    "id": "train-vi-tit-1-6-figs-explicit-wd6q",
+    "targetLang": "vi",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "figs-explicit",
+    "verse": "người đó phải không chỗ chê trách, là chồng của một vợ, có con cái trung tín, không bị cáo buộc về lối sống buông thả hoặc vô kỷ luật.",
+    "glPhrase": "faithful children",
+    "history": {
+      "by the proclamation": {
+        "qua việc công bố sứ điệp": 1
+      }
+    },
+    "history_tw": {
+      "trustworthy": {
+        "đáng tin cậy": 1
+      },
+      "is trustworthy": {
+        "là đáng tin cậy": 1
+      }
+    },
+    "history_tw_other_books": {
+      "children": {
+        "con": 1,
+        "con cái": 1
+      },
+      "child": {
+        "người con": 1
+      },
+      "is faithful": {
+        "là thành tín": 2,
+        "thành tín": 1
+      },
+      "faithful": {
+        "trung tín": 7,
+        "đáng tin cậy": 2
+      },
+      "trustworthy": {
+        "một người đáng tin cậy": 1
+      },
+      "was faithful": {
+        "thì trung tín": 1
+      },
+      "to be faithful": {
+        "là thành tín": 1
+      },
+      "who is faithful": {
+        "trung tín": 1
+      }
+    },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "τέκνον"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "con": 1,
+          "người con": 1,
+          "con cái": 1
+        }
+      },
+      {
+        "lemmas": [
+          "πιστός"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "đáng tin cậy": 1,
+          "là đáng tin cậy": 1
+        },
+        "otherBooks": {
+          "là thành tín": 3,
+          "trung tín": 8,
+          "một người đáng tin cậy": 1,
+          "thành tín": 1,
+          "thì trung tín": 1,
+          "đáng tin cậy": 2
+        }
+      }
+    ],
+    "expected": [
+      "con cái trung tín"
+    ],
+    "selections": [
+      {
+        "text": "con",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "cái",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "trung",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "tín",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 1,
+        "verse": 6
+      },
+      "tool": "translationNotes",
+      "groupId": "figs-explicit",
+      "checkId": "wd6q",
+      "quote": [
+        {
+          "word": "τέκνα",
+          "occurrence": 1
+        },
+        {
+          "word": "&"
+        },
+        {
+          "word": "πιστά",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τέκνα & πιστά",
+      "occurrence": 1,
+      "occurrenceNote": "This could refer to: (1) children who believe in Jesus. Alternate translation: [children who are faithful to God]; (2) children who are trustworthy. Alternate translation: [children who are honest]"
+    },
+    "olWords": [
+      {
+        "word": "τέκνα",
+        "occurrence": 1,
+        "lemma": "τέκνον",
+        "strong": "G50430",
+        "morph": "Gr,N,,,,,ANP,"
+      },
+      {
+        "word": "πιστά",
+        "occurrence": 1,
+        "lemma": "πιστός",
+        "strong": "G41030",
+        "morph": "Gr,NS,,,,ANP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "translationNotes",
+      "figs-explicit"
+    ],
+    "madeUp": false,
+    "source": "vi_glt_tit_book 1:6, tN figs-explicit, GL en ult/v92_unfoldingWord"
+  },
+  {
     "id": "train-vi-tit-1-11-figs-explicit-f4iy",
     "targetLang": "vi",
     "glLang": "en",
@@ -5970,6 +7176,9 @@
       },
       "a husband of one wife": {
         "chồng của một vợ": 1
+      },
+      "faithful children": {
+        "con cái trung tín": 1
       }
     },
     "history_tw": {},
@@ -6000,6 +7209,26 @@
         "cầu nguyện": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "δέω"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "anh em được ràng buộc": 1,
+          "bị ràng buộc": 1,
+          "cầu xin": 1,
+          "tôi van": 1,
+          "nài xin": 1,
+          "xin": 1,
+          "tôi đã xin": 1,
+          "đã trói buộc": 1,
+          "cầu nguyện": 1
+        }
+      }
+    ],
     "expected": [
       "Việc thiết yếu là buộc bọn họ im miệng"
     ],
@@ -6125,6 +7354,9 @@
       },
       "a husband of one wife": {
         "chồng của một vợ": 1
+      },
+      "faithful children": {
+        "con cái trung tín": 1
       }
     },
     "history_tw": {},
@@ -6155,6 +7387,24 @@
         "nhà là": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "οἶκος"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "nhà": 36,
+          "cho nhà": 1,
+          "ngôi nhà": 2,
+          "dòng dõi": 1,
+          "gia tộc": 1,
+          "nhà là": 1,
+          "đền thờ": 1
+        }
+      }
+    ],
     "expected": [
       "đang gây xào xáo toàn thể các gia đình"
     ],
@@ -6280,6 +7530,9 @@
       },
       "a husband of one wife": {
         "chồng của một vợ": 1
+      },
+      "faithful children": {
+        "con cái trung tín": 1
       }
     },
     "history_tw": {},
@@ -6289,6 +7542,19 @@
         "đáng xấu hổ": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "αἰσχρός"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "là sự ô nhục": 1,
+          "đáng xấu hổ": 1
+        }
+      }
+    ],
     "expected": [
       "vì cớ lợi lộc đáng xấu hổ"
     ],
@@ -6405,6 +7671,9 @@
       "a husband of one wife": {
         "chồng của một vợ": 1
       },
+      "faithful children": {
+        "con cái trung tín": 1
+      },
       "it is necessary to stop them": {
         "việc thiết yếu là buộc bọn họ im miệng": 1
       },
@@ -6417,6 +7686,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Nhưng con"
     ],
@@ -6497,6 +7767,9 @@
       "a husband of one wife": {
         "chồng của một vợ": 1
       },
+      "faithful children": {
+        "con cái trung tín": 1
+      },
       "it is necessary to stop them": {
         "việc thiết yếu là buộc bọn họ im miệng": 1
       },
@@ -6512,6 +7785,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "làm vui lòng chủ:2"
     ],
@@ -6602,6 +7876,9 @@
       "a husband of one wife": {
         "chồng của một vợ": 1
       },
+      "faithful children": {
+        "con cái trung tín": 1
+      },
       "it is necessary to stop them": {
         "việc thiết yếu là buộc bọn họ im miệng": 1
       },
@@ -6620,6 +7897,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "không ăn cắp"
     ],
@@ -6705,6 +7983,9 @@
       "a husband of one wife": {
         "chồng của một vợ": 1
       },
+      "faithful children": {
+        "con cái trung tín": 1
+      },
       "it is necessary to stop them": {
         "việc thiết yếu là buộc bọn họ im miệng": 1
       },
@@ -6726,6 +8007,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Đấng đã phó chính mình Ngài vì chúng ta"
     ],
@@ -6874,6 +8156,9 @@
       "a husband of one wife": {
         "chồng của một vợ": 1
       },
+      "faithful children": {
+        "con cái trung tín": 1
+      },
       "it is necessary to stop them": {
         "việc thiết yếu là buộc bọn họ im miệng": 1
       },
@@ -6952,6 +8237,35 @@
         "khuyên dỗ": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "παρακαλέω"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "để khích lệ người khác": 1,
+          "con hãy khuyên dạy": 1
+        },
+        "otherBooks": {
+          "tôi nài khuyên": 3,
+          "chúng tôi xoa dịu": 1,
+          "được khích lệ": 1,
+          "tôi đã khích lệ": 1,
+          "tôi khích lệ": 1,
+          "hãy khích lệ": 1,
+          "khích lệ nhau": 1,
+          "tôi khích lệ anh chị em": 1,
+          "họ nài xin": 1,
+          "chúng cứ van xin": 1,
+          "chúng xin": 1,
+          "ông cầu xin": 1,
+          "anh ta được an ủi": 1,
+          "trong khi khuyên dạy": 1,
+          "khuyên dỗ": 1
+        }
+      }
+    ],
     "expected": [
       "khích lệ"
     ],
@@ -7016,6 +8330,9 @@
       "a husband of one wife": {
         "chồng của một vợ": 1
       },
+      "faithful children": {
+        "con cái trung tín": 1
+      },
       "it is necessary to stop them": {
         "việc thiết yếu là buộc bọn họ im miệng": 1
       },
@@ -7040,6 +8357,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Đừng để ai coi thường con"
     ],
@@ -7151,6 +8469,9 @@
       "a husband of one wife": {
         "chồng của một vợ": 1
       },
+      "faithful children": {
+        "con cái trung tín": 1
+      },
       "it is necessary to stop them": {
         "việc thiết yếu là buộc bọn họ im miệng": 1
       },
@@ -7181,6 +8502,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "các bảng phả hệ"
     ],
@@ -7255,6 +8577,9 @@
       "a husband of one wife": {
         "chồng của một vợ": 1
       },
+      "faithful children": {
+        "con cái trung tín": 1
+      },
       "it is necessary to stop them": {
         "việc thiết yếu là buộc bọn họ im miệng": 1
       },
@@ -7301,6 +8626,24 @@
         "trong các luật gia": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "νομικός"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "luật sư": 1
+        },
+        "otherBooks": {
+          "các thầy dạy luật": 1,
+          "một luật gia": 1,
+          "trong các luật gia": 1,
+          "giới luật gia": 2,
+          "các luật gia": 1
+        }
+      }
+    ],
     "expected": [
       "về luật pháp"
     ],
@@ -7353,6 +8696,189 @@
     "source": "vi_glt_tit_book 3:9, tN figs-explicit, GL en ult/v92_unfoldingWord"
   },
   {
+    "id": "train-vi-tit-3-10-figs-explicit-x3fh",
+    "targetLang": "vi",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "figs-explicit",
+    "verse": "Hãy loại trừ người nào theo dị giáo sau một hoặc hai lần cảnh cáo,",
+    "glPhrase": "Reject a divisive person",
+    "history": {
+      "by the proclamation": {
+        "qua việc công bố sứ điệp": 1
+      },
+      "if anyone is blameless": {
+        "người đó phải không chỗ chê trách là": 1
+      },
+      "a husband of one wife": {
+        "chồng của một vợ": 1
+      },
+      "faithful children": {
+        "con cái trung tín": 1
+      },
+      "it is necessary to stop them": {
+        "việc thiết yếu là buộc bọn họ im miệng": 1
+      },
+      "are upsetting whole households": {
+        "đang gây xào xáo toàn thể các gia đình": 1
+      },
+      "for the sake of shameful profit": {
+        "vì cớ lợi lộc đáng xấu hổ": 1
+      },
+      "but you": {
+        "nhưng con": 1
+      },
+      "to be pleasing": {
+        "làm vui lòng chủ": 1
+      },
+      "not to steal": {
+        "không ăn cắp": 1
+      },
+      "he gave himself for us": {
+        "đấng đã phó chính mình ngài vì chúng ta": 1
+      },
+      "exhort": {
+        "khích lệ": 1
+      },
+      "let no one disregard you": {
+        "đừng để ai coi thường con": 1
+      },
+      "genealogies": {
+        "các bảng phả hệ": 1
+      },
+      "about the law": {
+        "về luật pháp": 1
+      }
+    },
+    "history_tw": {},
+    "history_tw_other_books": {
+      "you do refuse": {
+        "anh chị em khước từ": 1
+      },
+      "having refused": {
+        "sau khi khước từ": 1
+      }
+    },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "παραιτέομαι"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "anh chị em khước từ": 1,
+          "sau khi khước từ": 1
+        }
+      }
+    ],
+    "expected": [
+      "Hãy loại trừ người nào theo dị giáo"
+    ],
+    "selections": [
+      {
+        "text": "Hãy",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "loại",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "trừ",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "người",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "nào",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "theo",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "dị",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "giáo",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 3,
+        "verse": 10
+      },
+      "tool": "translationNotes",
+      "groupId": "figs-explicit",
+      "checkId": "x3fh",
+      "quote": [
+        {
+          "word": "αἱρετικὸν",
+          "occurrence": 1
+        },
+        {
+          "word": "ἄνθρωπον",
+          "occurrence": 1
+        },
+        {
+          "word": "&"
+        },
+        {
+          "word": "παραιτοῦ",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "αἱρετικὸν ἄνθρωπον & παραιτοῦ",
+      "occurrence": 1,
+      "occurrenceNote": "The implication is that this person is causing division in the church. You could include this information if that would be helpful to your readers. Alternate translation: [Stay away from a person who causes division in the church]"
+    },
+    "olWords": [
+      {
+        "word": "αἱρετικὸν",
+        "occurrence": 1,
+        "lemma": "αἱρετικός",
+        "strong": "G01410",
+        "morph": "Gr,AA,,,,AMS,"
+      },
+      {
+        "word": "ἄνθρωπον",
+        "occurrence": 1,
+        "lemma": "ἄνθρωπος",
+        "strong": "G04440",
+        "morph": "Gr,N,,,,,AMS,"
+      },
+      {
+        "word": "παραιτοῦ",
+        "occurrence": 1,
+        "lemma": "παραιτέομαι",
+        "strong": "G38680",
+        "morph": "Gr,V,MPM2,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "translationNotes",
+      "figs-explicit"
+    ],
+    "madeUp": false,
+    "source": "vi_glt_tit_book 3:10, tN figs-explicit, GL en ult/v92_unfoldingWord"
+  },
+  {
     "id": "train-vi-tit-3-10-figs-explicit-xzx1",
     "targetLang": "vi",
     "glLang": "en",
@@ -7369,6 +8895,9 @@
       },
       "a husband of one wife": {
         "chồng của một vợ": 1
+      },
+      "faithful children": {
+        "con cái trung tín": 1
       },
       "it is necessary to stop them": {
         "việc thiết yếu là buộc bọn họ im miệng": 1
@@ -7410,6 +8939,18 @@
         "việc răn bảo": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "νουθεσία"
+        ],
+        "quoteIndex": 4,
+        "same": {},
+        "otherBooks": {
+          "việc răn bảo": 1
+        }
+      }
+    ],
     "expected": [
       "sau một hoặc hai lần cảnh cáo"
     ],
@@ -7548,6 +9089,9 @@
       "a husband of one wife": {
         "chồng của một vợ": 1
       },
+      "faithful children": {
+        "con cái trung tín": 1
+      },
       "it is necessary to stop them": {
         "việc thiết yếu là buộc bọn họ im miệng": 1
       },
@@ -7581,6 +9125,9 @@
       "about the law": {
         "về luật pháp": 1
       },
+      "reject a divisive person": {
+        "hãy loại trừ người nào theo dị giáo": 1
+      },
       "after one or two warnings": {
         "sau một hoặc hai lần cảnh cáo": 1
       }
@@ -7594,6 +9141,19 @@
         "tôi sẽ sai phái": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "πέμπω"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "tôi sai đi": 1,
+          "tôi sẽ sai phái": 1
+        }
+      }
+    ],
     "expected": [
       "Khi ta sai A tê ma hoặc Ti chi cơ đến chỗ con"
     ],
@@ -7784,6 +9344,9 @@
       "a husband of one wife": {
         "chồng của một vợ": 1
       },
+      "faithful children": {
+        "con cái trung tín": 1
+      },
       "it is necessary to stop them": {
         "việc thiết yếu là buộc bọn họ im miệng": 1
       },
@@ -7817,6 +9380,9 @@
       "about the law": {
         "về luật pháp": 1
       },
+      "reject a divisive person": {
+        "hãy loại trừ người nào theo dị giáo": 1
+      },
       "after one or two warnings": {
         "sau một hoặc hai lần cảnh cáo": 1
       },
@@ -7826,6 +9392,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Hãy đưa lên đường thật chu đáo"
     ],
@@ -7931,6 +9498,9 @@
       "a husband of one wife": {
         "chồng của một vợ": 1
       },
+      "faithful children": {
+        "con cái trung tín": 1
+      },
       "it is necessary to stop them": {
         "việc thiết yếu là buộc bọn họ im miệng": 1
       },
@@ -7964,6 +9534,9 @@
       "about the law": {
         "về luật pháp": 1
       },
+      "reject a divisive person": {
+        "hãy loại trừ người nào theo dị giáo": 1
+      },
       "after one or two warnings": {
         "sau một hoặc hai lần cảnh cáo": 1
       },
@@ -7976,6 +9549,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "đáp ứng những nhu cầu cần thiết"
     ],
@@ -8103,6 +9677,9 @@
       "a husband of one wife": {
         "chồng của một vợ": 1
       },
+      "faithful children": {
+        "con cái trung tín": 1
+      },
       "it is necessary to stop them": {
         "việc thiết yếu là buộc bọn họ im miệng": 1
       },
@@ -8136,6 +9713,9 @@
       "about the law": {
         "về luật pháp": 1
       },
+      "reject a divisive person": {
+        "hãy loại trừ người nào theo dị giáo": 1
+      },
       "after one or two warnings": {
         "sau một hoặc hai lần cảnh cáo": 1
       },
@@ -8151,6 +9731,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Tất cả những người ở với ta"
     ],
@@ -8275,6 +9856,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "với mọi người"
     ],
@@ -8371,6 +9953,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "cho:2 nhiều người"
     ],
@@ -8439,6 +10022,105 @@
     "source": "vi_glt_tit_book 3:8, tN figs-gendernotations, GL en ult/v92_unfoldingWord"
   },
   {
+    "id": "train-vi-tit-1-4-figs-metaphor-gu55",
+    "targetLang": "vi",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "figs-metaphor",
+    "verse": "Gửi cho Tít, con thật của ta trong đức tin chung. Nguyện ân điển và sự bình an từ Thiên Chúa, là Cha, và Chúa Cứu Thế Giê-xu, Cứu Chúa của chúng ta, đến trên con.\n\\p",
+    "glPhrase": "a true son",
+    "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      }
+    },
+    "history_tw": {},
+    "history_tw_other_books": {
+      "children": {
+        "con": 1,
+        "con cái": 1
+      },
+      "child": {
+        "người con": 1
+      }
+    },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "τέκνον"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "con": 1,
+          "người con": 1,
+          "con cái": 1
+        }
+      }
+    ],
+    "expected": [
+      "con thật"
+    ],
+    "selections": [
+      {
+        "text": "con",
+        "occurrence": 1,
+        "occurrences": 2
+      },
+      {
+        "text": "thật",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 1,
+        "verse": 4
+      },
+      "tool": "translationNotes",
+      "groupId": "figs-metaphor",
+      "checkId": "gu55",
+      "quote": [
+        {
+          "word": "γνησίῳ",
+          "occurrence": 1
+        },
+        {
+          "word": "τέκνῳ",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "γνησίῳ τέκνῳ",
+      "occurrence": 1,
+      "occurrenceNote": "Though Titus was not Paul’s biological **son**, they share a common faith in Christ. Paul considers relationship to Christ through faith to be more important than biological relationship. Thus, because of their relative ages and shared faith in Christ, Paul considers Titus as his own son. It may also be that Paul led Titus to faith in Christ, and so Titus is like a son in this spiritual sense. Alternate translation: [like a son to me]"
+    },
+    "olWords": [
+      {
+        "word": "γνησίῳ",
+        "occurrence": 1,
+        "lemma": "γνήσιος",
+        "strong": "G11030",
+        "morph": "Gr,AA,,,,DNS,"
+      },
+      {
+        "word": "τέκνῳ",
+        "occurrence": 1,
+        "lemma": "τέκνον",
+        "strong": "G50430",
+        "morph": "Gr,N,,,,,DNS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "translationNotes",
+      "figs-metaphor"
+    ],
+    "madeUp": false,
+    "source": "vi_glt_tit_book 1:4, tN figs-metaphor, GL en ult/v92_unfoldingWord"
+  },
+  {
     "id": "train-vi-tit-1-7-figs-metaphor-g2zf",
     "targetLang": "vi",
     "glLang": "en",
@@ -8447,6 +10129,9 @@
     "verse": "Vì người chăn bầy bắt buộc phải không chỗ chê trách, như là người quản lý nhà của Thiên Chúa, không kiêu ngạo, không nhạy giận, không nghiện rượu, không gây gổ, và không tham lam,",
     "glPhrase": "a household manager of God",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       }
@@ -8518,6 +10203,49 @@
         "một viên quản lý": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "θεός"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "của thiên chúa": 5,
+          "thiên chúa": 5
+        },
+        "otherBooks": {
+          "của thiên chúa": 46,
+          "thiên chúa": 104,
+          "của ngài": 1,
+          "thuộc thiên chúa": 1,
+          "là thiên chúa": 5,
+          "thuộc về thiên chúa": 2,
+          "thần thánh": 1,
+          "thần": 2,
+          "cho thiên chúa": 5,
+          "với thiên chúa": 5,
+          "về thiên chúa": 1,
+          "dâng lên thiên chúa": 1,
+          "thiên của chúa": 4,
+          "quy về thiên chúa": 1,
+          "con thiên chúa": 1,
+          "lạy thiên chúa": 2
+        }
+      },
+      {
+        "lemmas": [
+          "οἰκονόμος"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "những người quản lý": 2,
+          "người quản gia": 1,
+          "một viên quản lý": 1,
+          "viên quản lý": 2
+        }
+      }
+    ],
     "expected": [
       "người:2 quản lý nhà của Thiên Chúa"
     ],
@@ -8614,6 +10342,9 @@
     "verse": "thay vào đó là phải hiếu khách, yêu mến điều tốt lành, điềm tĩnh, ngay thẳng, thánh thiện, tự chủ,",
     "glPhrase": "a friend of what is good",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -8623,6 +10354,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "yêu mến điều tốt lành"
     ],
@@ -8693,6 +10425,9 @@
     "verse": "giữ vững sứ điệp đáng tin cậy phù hợp với giáo lý, hầu cho người ấy có năng lực để vừa khích lệ người khác bằng sự dạy dỗ lành mạnh, vừa chỉnh sửa kẻ chống đối.\n\\p",
     "glPhrase": "He must hold tightly to",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -8705,6 +10440,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "giữ vững"
     ],
@@ -8760,6 +10496,9 @@
     "verse": "giữ vững sứ điệp đáng tin cậy phù hợp với giáo lý, hầu cho người ấy có năng lực để vừa khích lệ người khác bằng sự dạy dỗ lành mạnh, vừa chỉnh sửa kẻ chống đối.\n\\p",
     "glPhrase": "sound teaching",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -8779,6 +10518,19 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "διδασκαλία"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "sự dạy dỗ": 1,
+          "việc dạy dỗ": 2
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "sự dạy dỗ lành mạnh"
     ],
@@ -8887,6 +10639,9 @@
     "verse": "Vì có nhiều kẻ phản loạn, đám nói năng huênh hoang, và bọn lừa lọc, đặc biệt là những kẻ thuộc nhóm cắt bì.",
     "glPhrase": "empty talkers",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -8905,6 +10660,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "đám nói năng huênh hoang"
     ],
@@ -8975,6 +10731,9 @@
     "verse": "Một trong số họ, tức là các nhà tiên tri của chính họ, đã nói rằng: “Người Cơ-rết luôn là những kẻ nói dối, những con thú dữ, những cái bụng căng tròn lười biếng.”",
     "glPhrase": "evil beasts",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -9015,6 +10774,32 @@
         "điều ác": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "κακός"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "những điều xấu xa": 1,
+          "điều gian ác": 1,
+          "điều dữ": 1,
+          "phần khổ": 1,
+          "điều ác": 1
+        }
+      },
+      {
+        "lemmas": [
+          "θηρίον"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "con thú nào": 1
+        }
+      }
+    ],
     "expected": [
       "những:2 con thú dữ"
     ],
@@ -9096,6 +10881,9 @@
     "verse": "Lời làm chứng này là thật. Vì lý do ấy, hãy quở trách họ cách nghiêm khắc, để họ có thể được lành mạnh trong đức tin,",
     "glPhrase": "so that they may be sound in the faith",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -9158,6 +10946,39 @@
         "của đức tin": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ὁ",
+          "πίστις"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "với đức tin": 1,
+          "đức tin": 1,
+          "của đức tin": 1
+        }
+      },
+      {
+        "lemmas": [
+          "πίστις"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "đức tin": 3,
+          "trong đức tin": 1,
+          "tín nhiệm": 1
+        },
+        "otherBooks": {
+          "đức tin": 26,
+          "về đức tin": 1,
+          "của đức tin": 1,
+          "trong đức tin": 1,
+          "bởi đức tin": 18
+        }
+      }
+    ],
     "expected": [
       "để họ:2 có thể được lành mạnh trong đức tin"
     ],
@@ -9302,6 +11123,9 @@
     "verse": "không để tâm vào các chuyện hoang đường của người Do Thái hay lời răn dạy của những kẻ xoay lưng với chân lý.",
     "glPhrase": "turning away from the truth",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -9336,6 +11160,19 @@
         "trong chân lý": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ἀλήθεια"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "chân lý": 1,
+          "trong chân lý": 1
+        }
+      }
+    ],
     "expected": [
       "xoay lưng với chân lý"
     ],
@@ -9433,6 +11270,9 @@
     "verse": "Nhưng con, hãy nói những gì là đúng đắn với sự dạy dỗ lành mạnh.",
     "glPhrase": "with sound teaching",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -9468,6 +11308,19 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "διδασκαλία"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "sự dạy dỗ": 1,
+          "việc dạy dỗ": 2
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "sự dạy dỗ lành mạnh"
     ],
@@ -9565,6 +11418,9 @@
     "verse": "Cũng vậy, hãy khích lệ quý bà có tuổi thể hiện sự đáng kính trong cách cư xử, không nói xấu hoặc bị nô lệ cho rượu, nhưng phải là người dạy dỗ điều tốt lành,",
     "glPhrase": "enslaved to much wine",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -9608,6 +11464,29 @@
         "rượu": 6
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "οἶνος"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "rượu": 6
+        }
+      },
+      {
+        "lemmas": [
+          "δουλόω"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "bị ràng buộc": 1,
+          "tôi đã khiến làm đầy tớ": 1
+        }
+      }
+    ],
     "expected": [
       "bị nô lệ:2 cho rượu"
     ],
@@ -9705,6 +11584,9 @@
     "verse": "với sứ điệp đúng đắn không thể chỉ trích được, để bất kỳ ai từ phe chống đối phải bị hổ thẹn vì chẳng có điều xấu nào để nói về chúng ta.",
     "glPhrase": "sound",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -9741,6 +11623,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "đúng đắn"
     ],
@@ -9796,6 +11679,9 @@
     "verse": "Đấng đã phó chính mình Ngài vì chúng ta để chuộc mua chúng ta khỏi mọi sự gian ác và để thanh tẩy cho Ngài một dân đặc biệt, là dân sốt sắng với việc lành.\n\\p",
     "glPhrase": "to redeem us from all lawlessness",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -9842,6 +11728,28 @@
         "để cứu chuộc": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "λυτρόω"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "để cứu chuộc": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἀνομία"
+        ],
+        "quoteIndex": 4,
+        "same": {},
+        "otherBooks": {
+          "sự vô đạo": 1
+        }
+      }
+    ],
     "expected": [
       "chuộc mua chúng:2 ta:2 khỏi mọi sự gian ác"
     ],
@@ -9981,6 +11889,9 @@
     "verse": "thì Ngài cứu chúng ta, chẳng phải bởi các việc làm ra từ sự công chính mà chúng ta đã thực hiện, nhưng bởi lòng thương xót của Ngài, qua việc rửa sạch của ơn tái sinh và sự đổi mới bởi Chúa Thánh Linh,",
     "glPhrase": "the washing of new birth",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -10023,6 +11934,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "việc:2 rửa sạch của:2 ơn tái sinh"
     ],
@@ -10119,6 +12031,9 @@
     "verse": "là Đấng mà Thiên Chúa đã tuôn đổ cách dư dật trên chúng ta qua Cứu Chúa chúng ta là Chúa Cứu Thế Giê-xu,",
     "glPhrase": "whom he richly poured on us",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -10164,6 +12079,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "là Đấng mà Thiên Chúa đã tuôn đổ cách dư dật trên chúng ta"
     ],
@@ -10328,6 +12244,9 @@
     "verse": "vì biết rằng người như thế đã bị lầm lạc và cứ phạm tội, là kẻ tự kết án mình.\n\\p",
     "glPhrase": "has turned from the right way",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -10376,6 +12295,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "đã bị lầm lạc"
     ],
@@ -10441,6 +12361,9 @@
     "verse": "Các anh chị em tín hữu của chúng ta cũng phải học dấn thân vào các việc thiện lành đáp ứng những nhu cầu cần thiết, để chẳng trở nên không kết quả.\n\\p",
     "glPhrase": "in order not to be unfruitful",
     "history": {
+      "he revealed his word": {
+        "ngài đã mạc khải lời ngài": 1
+      },
       "a true son": {
         "con thật": 1
       },
@@ -10496,6 +12419,18 @@
         "chẳng kết quả gì": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ἄκαρπος"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "chẳng kết quả gì": 1
+        }
+      }
+    ],
     "expected": [
       "để chẳng trở nên không kết quả"
     ],
@@ -10606,6 +12541,128 @@
     "source": "vi_glt_tit_book 3:14, tN figs-metaphor, GL en ult/v92_unfoldingWord"
   },
   {
+    "id": "train-vi-tit-2-12-figs-personification-qy8k",
+    "targetLang": "vi",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "figs-personification",
+    "verse": "hiện đang đào luyện chúng ta, để khi đã bỏ đi sự bất kính cùng những đam mê của thế gian, chúng ta có thể sống một cách cẩn trọng, công chính và số sắng trong đời này,",
+    "glPhrase": "training us",
+    "history": {
+      "the grace of god has appeared": {
+        "ân điển của thiên chúa đã được bày tỏ": 1
+      },
+      "salvific for all men": {
+        "để cứu rỗi mọi người": 1
+      }
+    },
+    "history_tw": {},
+    "history_tw_other_books": {
+      "we are disciplined": {
+        "chúng ta bị sửa phạt": 1
+      },
+      "having punished": {
+        "sau khi phạt": 1,
+        "khi phạt xong": 1
+      }
+    },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "παιδεύω"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "chúng ta bị sửa phạt": 1,
+          "sau khi phạt": 1,
+          "khi phạt xong": 1
+        }
+      }
+    ],
+    "expected": [
+      "hiện đang đào luyện chúng ta"
+    ],
+    "selections": [
+      {
+        "text": "hiện",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "đang",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "đào",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "luyện",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "chúng",
+        "occurrence": 1,
+        "occurrences": 2
+      },
+      {
+        "text": "ta",
+        "occurrence": 1,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 12
+      },
+      "tool": "translationNotes",
+      "groupId": "figs-personification",
+      "checkId": "qy8k",
+      "quote": [
+        {
+          "word": "παιδεύουσα",
+          "occurrence": 1
+        },
+        {
+          "word": "ἡμᾶς",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "παιδεύουσα ἡμᾶς",
+      "occurrence": 1,
+      "occurrenceNote": "Paul speaks of the grace of God ([2:11](rc://en/ult/book/tit/02/11)) as if it were a person who trains other people how to live holy lives. Alternate translation: [by which God trains us]"
+    },
+    "olWords": [
+      {
+        "word": "παιδεύουσα",
+        "occurrence": 1,
+        "lemma": "παιδεύω",
+        "strong": "G38110",
+        "morph": "Gr,V,PPA,NFS,"
+      },
+      {
+        "word": "ἡμᾶς",
+        "occurrence": 1,
+        "lemma": "ἐγώ",
+        "strong": "G14730",
+        "morph": "Gr,RP,,,1A,P,"
+      }
+    ],
+    "tags": [
+      "training",
+      "translationNotes",
+      "figs-personification"
+    ],
+    "madeUp": false,
+    "source": "vi_glt_tit_book 2:12, tN figs-personification, GL en ult/v92_unfoldingWord"
+  },
+  {
     "id": "train-vi-tit-3-7-figs-pronouns-yrwd",
     "targetLang": "vi",
     "glLang": "en",
@@ -10620,6 +12677,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Ngài"
     ],
@@ -10698,6 +12756,25 @@
         "những lời": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "λόγος"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "lời": 1
+        },
+        "otherBooks": {
+          "lời tường trình": 1,
+          "tin đồn": 1,
+          "tin": 1,
+          "của đạo chúa": 1,
+          "đạo": 3,
+          "những lời": 1
+        }
+      }
+    ],
     "expected": [
       "Sứ điệp này"
     ],
@@ -10783,6 +12860,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "những điều ấy"
     ],
@@ -10849,6 +12927,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "gửi lời chào thăm con"
     ],
@@ -10941,6 +13020,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "anh chị em"
     ],
@@ -11007,6 +13087,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Nhưng"
     ],
@@ -11066,6 +13147,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "tuy nhiên"
     ],
@@ -11131,6 +13213,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "người dạy dỗ điều tốt lành"
     ],
@@ -11219,6 +13302,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "mà thay vào đó"
     ],
@@ -11298,6 +13382,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Nhưng"
     ],
@@ -11340,6 +13425,100 @@
     "source": "vi_glt_tit_book 3:4, tN grammar-connect-logic-contrast, GL en ult/v92_unfoldingWord"
   },
   {
+    "id": "train-vi-tit-3-9-grammar-connect-logic-contrast-j1hf",
+    "targetLang": "vi",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "grammar-connect-logic-contrast",
+    "verse": "Nhưng hãy tránh những cuộc tranh luận khờ dại, các bảng phả hệ, sự cãi cọ và xung khắc về luật pháp vì chúng là những thứ vô bổ và vô giá trị.",
+    "glPhrase": "But avoid",
+    "history": {
+      "instead": {
+        "thay vào đó là phải": 1
+      },
+      "but": {
+        "nhưng": 2,
+        "tuy nhiên": 1,
+        "mà thay vào đó": 1
+      },
+      "teachers of what is good": {
+        "người dạy dỗ điều tốt lành": 1
+      }
+    },
+    "history_tw": {},
+    "history_tw_other_books": {},
+    "tw_parts": [],
+    "expected": [
+      "Nhưng hãy tránh"
+    ],
+    "selections": [
+      {
+        "text": "Nhưng",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "hãy",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "tránh",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 3,
+        "verse": 9
+      },
+      "tool": "translationNotes",
+      "groupId": "grammar-connect-logic-contrast",
+      "checkId": "j1hf",
+      "quote": [
+        {
+          "word": "δὲ",
+          "occurrence": 1
+        },
+        {
+          "word": "&"
+        },
+        {
+          "word": "περιΐστασο",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "δὲ & περιΐστασο",
+      "occurrence": 1,
+      "occurrenceNote": "The word **But** here indicates a contrast between good things to do ([verse 8](rc://en/ult/book/tit/03/08)) and bad things to avoid doing ([verse 9](rc://en/ult/book/tit/03/09)). In your translation, indicate this contrast in a way that is natural in your language. Alternate translation: [In contrast, avoid]"
+    },
+    "olWords": [
+      {
+        "word": "δὲ",
+        "occurrence": 1,
+        "lemma": "δέ",
+        "strong": "G11610",
+        "morph": "Gr,CC,,,,,,,,"
+      },
+      {
+        "word": "περιΐστασο",
+        "occurrence": 1,
+        "lemma": "περιΐστημι",
+        "strong": "G40260",
+        "morph": "Gr,V,MPM2,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "translationNotes",
+      "grammar-connect-logic-contrast"
+    ],
+    "madeUp": false,
+    "source": "vi_glt_tit_book 3:9, tN grammar-connect-logic-contrast, GL en ult/v92_unfoldingWord"
+  },
+  {
     "id": "train-vi-tit-1-9-grammar-connect-logic-goal-abcj",
     "targetLang": "vi",
     "glLang": "en",
@@ -11354,6 +13533,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "hầu cho"
     ],
@@ -11418,6 +13598,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "để"
     ],
@@ -11478,6 +13659,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "hầu cho"
     ],
@@ -11543,6 +13725,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "để"
     ],
@@ -11603,6 +13786,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "để"
     ],
@@ -11663,6 +13847,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "để"
     ],
@@ -11723,6 +13908,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "để"
     ],
@@ -11787,6 +13973,18 @@
         "của họ": 2
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "αὐτός"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "của họ": 2
+        }
+      }
+    ],
     "expected": [
       "sao cho họ không thiếu thốn gì"
     ],
@@ -11911,6 +14109,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Vì"
     ],
@@ -11974,6 +14173,18 @@
         "có từng": 1
       }
     },
+    "tw_parts": [
+      {
+        "lemmas": [
+          "ποτέ"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "có từng": 1
+        }
+      }
+    ],
     "expected": [
       "Vì chúng ta trước đây cũng là"
     ],

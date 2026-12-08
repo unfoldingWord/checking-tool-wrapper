@@ -28,6 +28,7 @@ import {
 } from '../../src/utils/checkingSuggestionsUtils';
 import { normalizeString } from '../../src/helpers/stringHelpers';
 import { addTallies, buildRunOlHistories } from './olHistoryHelpers';
+import { addTwHistoryToCase, getTwHistoryLabel } from './twHistoryHelpers';
 import { addGlosses } from './olGlossHelpers';
 
 // moved to src (plans/alignment-history.md, Step 1); exported here for the builders that use them
@@ -313,6 +314,9 @@ export async function runTestCases(testCases, settings = {}) {
  * @param {string} [settings.olSourceDir] - folder of the training files that cases with
  *   `sourceFile` come from (default: the folder of `testDataPath`)
  * @param {Map} [settings.olHistoryCache] - built histories by source file, shared between files
+ * @param {string} [settings.twHistoryMode] - 'same' or 'books': adds a translationNotes case's
+ *   translationWords history to its `history` (`addTwHistoryToCase`)
+ * @param {string} [settings.twPartsMode] - 'raw', 'combos' or 'both' (default)
  * @returns {Promise<Array<{id: string, result: object, options: object, elapsedMs: number}>|null>}
  *   - one element per case, as {@link runTestCases} returns them; `null` when the file does not
  *   exist. Throws if the file is not valid JSON
@@ -321,7 +325,11 @@ export async function runTestCases(testCases, settings = {}) {
  */
 export async function runTestCasesFromJson(testDataPath, settings = {}) {
   if (fs.existsSync(testDataPath)) {
-    const testCases = JSON.parse(fs.readFileSync(testDataPath, 'utf8'));
+    const fileCases = JSON.parse(fs.readFileSync(testDataPath, 'utf8'));
+    // translationNotes cases: their translationWords history added to `history` (twHistoryHelpers.js)
+    const testCases = settings.twHistoryMode ?
+      fileCases.map(testCase => addTwHistoryToCase(testCase, { mode: settings.twHistoryMode, parts: settings.twPartsMode })) :
+      fileCases;
     const runSettings = ['same', 'books'].includes(settings.olHistoryMode) && !settings.olHistories ?
       {
         ...settings,
@@ -492,7 +500,8 @@ export function percentile(sorted, fraction) {
  * @returns {string}
  */
 export function getRunDataLabel(settings = {}) {
-  return settings?.olHistoryMode ? `_ol-${settings.olHistoryMode}` : '';
+  return (settings?.olHistoryMode ? `_ol-${settings.olHistoryMode}` : '') +
+    getTwHistoryLabel(settings?.twHistoryMode, settings?.twPartsMode);
 }
 
 /**

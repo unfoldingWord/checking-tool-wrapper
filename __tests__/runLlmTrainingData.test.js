@@ -38,6 +38,15 @@
  *                              its history and OL-keyed into the OL history, as the app's history reads
  *                              them (plans/original-language-history-ai.md, Part 2a; `promptEval` cases;
  *                              GL bibles from LLM_TRAINING_TC_HOME, default ~/translationCore); `_ol-books`.
+ *   LLM_TRAINING_TW_HISTORY    translationNotes cases (llmTrainingData/translationNotes): `same` adds each
+ *                              case's translationWords history of the same project to its `history`,
+ *                              `books` that of the other books too (`addTwHistoryToCase` in
+ *                              `helpers/twHistoryHelpers.js`; plans/translation-notes-suggestions.md).
+ *                              The result files get `_tw-<mode>-<parts>` after the model name.
+ *   LLM_TRAINING_TW_PARTS      with LLM_TRAINING_TW_HISTORY: `raw` (the renderings as they are),
+ *                              `combos` (their combinations for the whole quote, keyed by its GL
+ *                              phrase: one rendering of each original-language word, in every order)
+ *                              or `both` (default)
  *   LLM_TRAINING_OL_SOURCE_DIR folder of the training files that `promptEval` cases name in
  *                              `sourceFile` (default llmTrainingData)
  *
@@ -65,6 +74,7 @@ import {
   summarizeByAlgorithmConfidence, topOneByThreshold,
 } from './helpers/suggestionsHelpers';
 import { getPromptVariantFromEnv, installPromptVariant } from './helpers/promptVariants';
+import { TW_HISTORY_MODES, TW_PARTS_MODES } from './helpers/twHistoryHelpers';
 
 const env = process.env;
 const RUN = env.LLM_TRAINING_RUN === '1';
@@ -89,6 +99,19 @@ if (OL_HISTORY_MODE) {
   SETTINGS.olSourceDir = path.resolve(__dirname, '..', env.LLM_TRAINING_OL_SOURCE_DIR || 'llmTrainingData');
   SETTINGS.olHistoryCache = new Map();
   SETTINGS.olTcHome = env.LLM_TRAINING_TC_HOME || path.join(os.homedir(), 'translationCore');
+}
+
+const TW_HISTORY_MODE = (env.LLM_TRAINING_TW_HISTORY || '').trim();
+
+if (TW_HISTORY_MODE) {
+  const parts = (env.LLM_TRAINING_TW_PARTS || 'both').trim();
+
+  if (!TW_HISTORY_MODES.includes(TW_HISTORY_MODE) || !TW_PARTS_MODES.includes(parts)) {
+    throw new Error(`unknown LLM_TRAINING_TW_HISTORY "${TW_HISTORY_MODE}" or LLM_TRAINING_TW_PARTS "${parts}"; ` +
+      `known: ${TW_HISTORY_MODES.join(', ')} and ${TW_PARTS_MODES.join(', ')}`);
+  }
+  SETTINGS.twHistoryMode = TW_HISTORY_MODE;
+  SETTINGS.twPartsMode = parts;
 }
 
 /** prompt variant of an AI run, '' for the app's prompt (plans/improve-single-prompt.md) */

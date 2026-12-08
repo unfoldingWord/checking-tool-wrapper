@@ -14,6 +14,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "nên người:2 đàn bà bị bỏ lại không có hai:2 con trai lẫn chồng mình"
     ],
@@ -192,6 +193,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "đã:2 được tường thuật đầy đủ cho ta"
     ],
@@ -327,6 +329,21 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בָּרַךְ"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "nguyện ban phước cho ông": 1,
+          "nguyện được phước": 1,
+          "đáng được ban phước": 1,
+          "chúc tụng": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nguyện người đã:2 quan tâm con:3 được phước"
     ],
@@ -474,6 +491,32 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בָּרַךְ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nguyện ban phước cho ông": 1,
+          "được phước": 1,
+          "đáng được ban phước": 1,
+          "chúc tụng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "chúa hằng hữu": 16,
+          "về còn chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nguyện ông ấy được phước từ Chúa Hằng Hữu"
     ],
@@ -622,6 +665,30 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "קָצִיר"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "vụ gặt": 1,
+          "vụ thu hoạch": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שְׂעֹרָה"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "lúa mạch": 3,
+          "đấu lúa mạch": 2
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "cho đến khi mùa gặt lúa:2 mạch và mùa:2 gặt:2 lúa:3 mì kết thúc"
     ],
@@ -826,6 +893,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "người đó:2 giật mình"
     ],
@@ -931,6 +999,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Đừng để bị phát giác"
     ],
@@ -1034,6 +1103,19 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "שַׁעַר"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "tới cổng thành": 1,
+          "tại cổng thành": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "danh của:2 hầu cho người:4 đã:2 khuất:2 sẽ:2 không bị cắt đứt ra khỏi vòng các anh em mình và khỏi:2 thành của:5 quê nhà mình:2"
     ],
@@ -1352,6 +1434,34 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "người có quyền chuộc sản nghiệp": 1,
+          "một người khác được chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1,
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "anh muốn chuộc nó": 1,
+          "hãy thì chuộc đi": 1,
+          "anh chuộc": 1,
+          "có quyền chuộc nó": 1,
+          "chuộc tôi sẽ nó": 1,
+          "chuộc nó": 2,
+          "hãy nhận lấy": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "chẳng để cho bà thiếu đi người có quyền chuộc sản nghiệp ngày nay"
     ],
@@ -1522,6 +1632,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "đổ vào cho nàng:2"
     ],
@@ -1612,6 +1723,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Bấy giờ đây là"
     ],
@@ -1683,6 +1795,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "ông ăn ở với nàng:2"
     ],
@@ -1788,6 +1901,21 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "זָקֵן"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "trong số các trưởng lão trong": 1,
+          "các trưởng lão của": 1,
+          "với các trưởng lão": 1,
+          "và các trưởng lão": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "mẹ:2 quá già để lấy chồng"
     ],
@@ -1910,6 +2038,20 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "chúa hằng hữu": 15,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "tay Chúa Hằng Hữu đã giơ ra nghịch với mẹ:3"
     ],
@@ -2059,6 +2201,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "và nàng:2 tình cờ đến:2"
     ],
@@ -2170,6 +2313,19 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "נַעַר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người đầy tớ": 2,
+          "các tôi tớ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "các gã trai trẻ"
     ],
@@ -2302,6 +2458,34 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bô ô": 14,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "khi ấy bô ô": 1,
+          "với bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַעַר"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "người đầy tớ": 2,
+          "mấy thanh niên": 1,
+          "các tôi tớ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Rồi Bô ô truyền cho các gã trai trẻ hầu việc mình"
     ],
@@ -2467,6 +2651,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "và chớ làm cho:2 nàng:3 xấu hổ"
     ],
@@ -2587,6 +2772,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Nàng vác lên và đi vào trong thành"
     ],
@@ -2736,6 +2922,19 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "נַעַר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người đầy tớ": 2,
+          "mấy thanh niên": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "con phải theo sát bên các tôi tớ của ta"
     ],
@@ -2928,6 +3127,20 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "נַעֲרָה"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "các đầy tớ gái của ta": 1,
+          "các đầy tớ gái của ông ấy": 1,
+          "các đầy tớ gái của": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "mà con:2 vốn làm việc chung với các đầy tớ gái của:2 người:2"
     ],
@@ -3120,6 +3333,19 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "חֶסֶד"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "trong sự thương xót": 1,
+          "sự thành tín ngài": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "con đã khiến cho nghĩa cử tử tế sau này của mình tốt hơn cả lúc đầu"
     ],
@@ -3336,6 +3562,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "lúc đầu"
     ],
@@ -3462,6 +3689,30 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "người có quyền chuộc sản nghiệp": 2,
+          "một người khác được chuộc sản nghiệp": 1,
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "anh muốn chuộc nó": 1,
+          "hãy thì chuộc đi": 1,
+          "anh chuộc": 1,
+          "có quyền chuộc nó": 1,
+          "chuộc tôi sẽ nó": 1,
+          "chuộc nó": 2,
+          "hãy nhận lấy": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "nếu người đó chuộc con"
     ],
@@ -3594,6 +3845,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Vậy là nàng nằm"
     ],
@@ -3720,6 +3972,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "mọi điều mà Bô ô đã làm cho:2 mình:2"
     ],
@@ -3926,6 +4179,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "ngoại trừ ông ấy:2 đã làm xong vấn đề này"
     ],
@@ -4118,6 +4372,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "trước mặt mọi người đang ngồi đây"
     ],
@@ -4298,6 +4553,29 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "người có quyền chuộc sản nghiệp": 2,
+          "một người khác được chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1,
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "chuộc nó": 2,
+          "hãy nhận lấy": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nếu anh:2 muốn chuộc nó:2"
     ],
@@ -4450,6 +4728,19 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "נַחֲלָה"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "sản nghiệp của người ấy": 1,
+          "sản nghiệp của người": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Tôi việc ấy gây ra tổn hại cho:2 sản:2 nghiệp:2 riêng của"
     ],
@@ -4650,6 +4941,18 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "נַעַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "giày": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "rồi ông ta cởi giày mình:2 ra"
     ],
@@ -4809,6 +5112,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Còn cũng"
     ],
@@ -4955,6 +5259,34 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "עַם"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "với dân tộc của mẹ": 1,
+          "dân tộc mình": 1,
+          "dân tộc của mẹ": 1,
+          "dân là tộc của con": 1,
+          "một dân tộc": 1,
+          "dân chúng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שַׁעַר"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "tới cổng thành": 1,
+          "và khỏi thành của": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "những người có mặt tại cổng thành"
     ],
@@ -5135,6 +5467,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "ông nội của:2 Đa vít"
     ],
@@ -5227,6 +5560,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "cả thị trấn"
     ],
@@ -5344,6 +5678,35 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "זָקֵן"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "trong số các trưởng lão trong": 1,
+          "các trưởng lão của": 1,
+          "và các trưởng lão": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עַם"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "với dân tộc của mẹ": 1,
+          "dân tộc mình": 1,
+          "dân tộc của mẹ": 1,
+          "dân là tộc của con": 1,
+          "một dân tộc": 1,
+          "dân chúng": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "với các trưởng lão và mọi người"
     ],
@@ -5480,6 +5843,23 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "עַם"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "với dân tộc của mẹ": 1,
+          "dân tộc mình": 1,
+          "dân tộc của mẹ": 1,
+          "dân là tộc của con": 1,
+          "một dân tộc": 1,
+          "dân chúng": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "đã thăm viếng dân Ngài"
     ],
@@ -5593,6 +5973,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "và họ:2 cất tiếng lên khóc"
     ],
@@ -5707,6 +6088,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Họ cất tiếng lên khóc"
     ],
@@ -5817,6 +6199,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Mẹ phân rẽ giữa con:3 và:3"
     ],
@@ -5935,6 +6318,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "một:2 người:2 rất giàu có:2"
     ],
@@ -6055,6 +6439,18 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "חֵן"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "ân huệ": 2
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "người:2 nào mà con:2 có được ân huệ trong mắt người:3 ấy:2"
     ],
@@ -6224,6 +6620,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "đã được đặt để ở trên"
     ],
@@ -6340,6 +6737,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Ru tơ cúi mặt xuống và quỳ mọp trên đất"
     ],
@@ -6517,6 +6915,18 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "חֵן"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ân huệ": 2
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "con có được ân huệ trong mắt ông"
     ],
@@ -6664,6 +7074,18 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "חֵן"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ân huệ": 2
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "nguyện con:2 tìm được ân huệ trước mặt ông"
     ],
@@ -6819,6 +7241,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "ông Xin trải mép áo choàng của:2 ông:2 lên trên đầy:2 tớ:2 gái:2 của:3"
     ],
@@ -7013,6 +7436,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "khi không đi theo"
     ],
@@ -7149,6 +7573,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "một phụ nữ hiền đức"
     ],
@@ -7278,6 +7703,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "người ta có thể nhìn biết nhau"
     ],
@@ -7457,6 +7883,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Con thế nào"
     ],
@@ -7586,6 +8013,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "con chẳng nên về tay không"
     ],
@@ -7744,6 +8172,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Thế sự việc ngã ngũ nào:2"
     ],
@@ -7901,6 +8330,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "người anh em đó:3 ơi"
     ],
@@ -8045,6 +8475,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "mình cần bày tỏ rõ ràng cho anh nghe"
     ],
@@ -8222,6 +8653,20 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "רוּת"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ru tơ": 7,
+          "nhưng ru tơ": 1,
+          "và ru tơ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "cũng Ru tơ"
     ],
@@ -8380,6 +8825,28 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "קוּם"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "cách chứng thực": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַחֲלָה"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "sản nghiệp của người": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "để nối danh của:2 người:3 đã:2 khuất:2 trên sản nghiệp của:3 người:4 ấy"
     ],
@@ -8614,6 +9081,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "cho người:2 kia"
     ],
@@ -8751,6 +9219,19 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "טוֹב"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "thật là tốt thay": 1,
+          "thì tốt thôi": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "đối với bà:5 thì tốt hơn bảy người:3 con:2 trai"
     ],
@@ -8957,6 +9438,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Một con trai đã sinh cho:2 Na ô mi"
     ],
@@ -9151,6 +9633,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "ô Nên họ đặt:2 tên:2 cậu:2 là bết"
     ],
@@ -9269,6 +9752,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Rồi chuyện sẽ xảy ra"
     ],
@@ -9358,6 +9842,20 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בֵּית לֶחֶם",
+          "בֵּית לֶחֶם"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "từ bết lê hem": 3,
+          "bết lê hem": 3
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Lê ra Hãy trở nên cường thịnh tại:2 Ép ta và:3 được nổi danh tại:3 Bết hem"
     ],
@@ -9577,6 +10075,18 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "לֶחֶם"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "lương thực": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "và dùng phần thức ăn:2 này nhúng mẫu bánh của con vào giấm đi"
     ],
@@ -9765,6 +10275,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "và làm y theo mọi điều mà mẹ chồng đã chỉ dẫn cho mình"
     ],
@@ -9939,6 +10450,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "chuyện này:2 khiến cho:2 mẹ:2 quá mức cay đắng"
     ],
@@ -10076,6 +10588,19 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "רוּת"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ru tơ": 8,
+          "và ru tơ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "nhưng Ru tơ bám chặt lấy bà"
     ],
@@ -10206,6 +10731,29 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "שׁוּב"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "người lấy lại": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "chúa hằng hữu": 15,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Về phần tôi tôi:2 ra đi đầy đủ nhưng Chúa Hằng Hữu đã làm cho tôi:3 quay tay không"
     ],
@@ -10418,6 +10966,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Ngài đã:2 làm:2 chứng nghịch cùng tôi:5"
     ],
@@ -10532,6 +11081,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "là Đấng mà con:3 đã đến:2 để nương náu dưới bóng cánh của:3 Ngài"
     ],
@@ -10725,6 +11275,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "chạm vào tấm lòng"
     ],
@@ -10834,6 +11385,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "một chốn an thân"
     ],
@@ -10933,6 +11485,19 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "שַׁעַר"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "tới cổng thành": 1,
+          "tại cổng thành": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "danh của:2 hầu cho người:4 đã:2 khuất:2 sẽ:2 không bị cắt đứt ra khỏi vòng các anh em mình và khỏi:2 thành của:5 quê nhà mình:2"
     ],
@@ -11228,6 +11793,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "người lấy lại sinh lực"
     ],
@@ -11320,6 +11886,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "cả thị trấn"
     ],
@@ -11409,6 +11976,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Mắt con chú ý cánh đồng"
     ],
@@ -11528,6 +12096,22 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "עַם"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "với dân tộc của mẹ": 1,
+          "dân tộc mình": 1,
+          "dân tộc của mẹ": 1,
+          "dân là tộc của con": 1,
+          "dân chúng": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "rồi đến với:3 một dân tộc"
     ],
@@ -11649,6 +12233,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "lòng ông khoan khoái"
     ],
@@ -11755,6 +12340,19 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "שַׁעַר"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "tới cổng thành": 1,
+          "tại cổng thành": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "và khỏi:2 thành của:5 quê nhà mình:2"
     ],
@@ -11888,6 +12486,22 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בַּיִת"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "nhà": 1,
+          "nơi nhà": 1,
+          "dưới chòi": 1,
+          "nhà ông": 1,
+          "giống như nhà của": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "sắp bước vào nhà ông"
     ],
@@ -12026,6 +12640,21 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בַּיִת"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "nhà": 1,
+          "nơi nhà": 1,
+          "dưới chòi": 1,
+          "nhà ông": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Và nguyện nhà ông trở nên giống như nhà:2 của Phê rết"
     ],
@@ -12196,6 +12825,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "và phụng dưỡng tuổi cao tác lớn của bà:2"
     ],
@@ -12323,6 +12953,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "với:2 người sống"
     ],
@@ -12409,6 +13040,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "lẫn kẻ chết"
     ],
@@ -12506,6 +13138,20 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "chúa hằng hữu": 14,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nguyện và phần thưởng toàn vẹn của con:2 đến từ Chúa:2 Hằng:2 Hữu:2"
     ],
@@ -12699,6 +13345,27 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "לָקַט"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "và mót": 1,
+          "mót lúa": 1,
+          "tôi mót": 1,
+          "mót": 1,
+          "để mót lúa": 2,
+          "hãy để nàng mót": 1,
+          "để nàng mót": 1,
+          "vậy là nàng mót": 1,
+          "mình đã mót được": 1,
+          "mình đã mót": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Hôm nay con mót lúa ở đâu con:2 đã làm việc chỗ nào"
     ],
@@ -12883,6 +13550,21 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 13,
+        "same": {
+          "bô ô": 15,
+          "của bô ô": 1,
+          "khi ấy bô ô": 1,
+          "với bô ô": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "nàng Hôm Nàng kể cho mẹ:2 chồng:2 biết mình đã:3 làm:2 việc:2 với ai thưa Tên của người:2 mà nay:2 con:4 làm:3 việc:3 với:2 là:2 Bô ô"
     ],
@@ -13271,6 +13953,33 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "người có quyền chuộc sản nghiệp": 2,
+          "một người khác được chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1,
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "anh muốn chuộc nó": 1,
+          "hãy thì chuộc đi": 1,
+          "anh chuộc": 1,
+          "có quyền chuộc nó": 1,
+          "chuộc tôi sẽ nó": 1,
+          "chuộc nó": 2,
+          "hãy nhận lấy": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "ông người Người đó là:2 họ hàng gần với:4 chúng ta ấy:2 là:3 một trong số những bà con:2 có quyền chuộc lại tài sản chúng:2 ta:2"
     ],
@@ -13528,6 +14237,20 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בֵּית לֶחֶם",
+          "בֵּית לֶחֶם"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "từ bết lê hem": 3,
+          "bết lê hem": 3
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Lê ra Hãy trở nên cường thịnh tại:2 Ép ta và:3 được nổi danh tại:3 Bết hem"
     ],
@@ -13784,6 +14507,34 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bô ô": 14,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "khi ấy bô ô": 1,
+          "với bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "רוּת"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "ru tơ": 8,
+          "nhưng ru tơ": 1,
+          "và ru tơ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Như vậy Bô ô cưới Ru tơ và nàng trở thành vợ của ông"
     ],
@@ -13984,6 +14735,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "sau họ:2"
     ],
@@ -14052,6 +14804,18 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "עָזַב"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "rời bỏ mẹ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "là Đấng không từ:2 bỏ"
     ],
@@ -14165,6 +14929,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "con:2 kẻo e người ta làm hại"
     ],
@@ -14291,6 +15056,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "mẹ chồng Ru tơ"
     ],
@@ -14379,6 +15145,31 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "נַעַר"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "người đầy tớ": 2,
+          "mấy thanh niên": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "קָצִיר"
+        ],
+        "quoteIndex": 12,
+        "same": {
+          "vụ gặt": 1,
+          "mùa gặt": 1,
+          "và mùa gặt": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "ông ấy đã nói với con phải theo sát bên các tôi tớ của ta cho đến khi nào họ hoàn tất toàn bộ vụ thu hoạch của:2 ta:2"
     ],
@@ -14757,6 +15548,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Ông con vì ấy:2 bảo chẳng nên về tay không với mẹ chồng mình"
     ],
@@ -14989,6 +15781,30 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "người có quyền chuộc sản nghiệp": 2,
+          "một người khác được chuộc sản nghiệp": 1,
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "anh muốn chuộc nó": 1,
+          "hãy thì chuộc đi": 1,
+          "anh chuộc": 1,
+          "có quyền chuộc nó": 1,
+          "chuộc tôi sẽ nó": 1,
+          "chuộc nó": 2,
+          "hãy nhận lấy": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "thì:2 chính ta:3 sẽ chuộc:4 con:2"
     ],
@@ -15122,6 +15938,29 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "người có quyền chuộc sản nghiệp": 2,
+          "một người khác được chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1,
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "chuộc nó": 2,
+          "hãy nhận lấy": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "chuộc:5 Chính tôi:6 sẽ nó:4"
     ],
@@ -15217,6 +16056,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Dù mẹ:3 nói mẹ:4 còn hy vọng và thậm chí tối nay mẹ:5 lấy:2 chồng:2 và:2 ngay cả mẹ:6 có thể sinh ra mấy đứa con:2 trai"
     ],
@@ -15539,6 +16379,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Na ô mi đó:2 sao"
     ],
@@ -15640,6 +16481,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Sao các cô có thể gọi tôi:4 là Na ô mi"
     ],
@@ -15796,6 +16638,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Con gái của ta sẽ lắng nghe ta:2 phải không"
     ],
@@ -15949,6 +16792,19 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "נַעַר"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "người đầy tớ": 2,
+          "các tôi tớ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Chẳng phải ta đã dặn các gã trai trẻ chớ đụng đến con:2 rồi:2"
     ],
@@ -16152,6 +17008,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Con chẳng phải mẹ:3 nên kiếm cho con một chốn an thân tức là điều tốt đẹp dành cho:2"
     ],
@@ -16424,6 +17281,34 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bô ô": 14,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "khi ấy bô ô": 1,
+          "với bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַעֲרָה"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "các đầy tớ gái của ta": 1,
+          "các đầy tớ gái của ông ấy": 1,
+          "các đầy tớ gái của": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "chẳng phải Bô ô là người bà con của chúng ta mà con:2 vốn làm việc chung với các đầy tớ gái của:2 người:2"
     ],
@@ -16670,6 +17555,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "từ tay Na ô:2 mi"
     ],
@@ -16765,6 +17651,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "từ tay Na ô:2 mi"
     ],
@@ -16861,6 +17748,18 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "חֵן"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "ân huệ": 2
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nhờ đâu con có được ân huệ trong mắt ông đến nỗi ông:2 quan tâm tới con:2 bởi con:3 là một người nữ ngoại quốc"
     ],
@@ -17111,6 +18010,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "nhưng thậm chí"
     ],
@@ -17237,6 +18137,57 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "người có quyền chuộc sản nghiệp": 2,
+          "một người khác được chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1,
+          "người có quyền chuộc sản nghiệp kia": 2,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "anh muốn chuộc nó": 1,
+          "hãy thì chuộc đi": 1,
+          "anh chuộc": 1,
+          "có quyền chuộc nó": 1,
+          "chuộc tôi sẽ nó": 1,
+          "chuộc nó": 2,
+          "hãy nhận lấy": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "bô ô": 15,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "khi ấy bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַעַל"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "giày": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Vậy người có quyền chuộc sản nghiệp kia nói với Bô ô Hãy mua nó cho mình rồi ông ta cởi giày mình:2 ra"
     ],
@@ -17512,6 +18463,34 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bô ô": 14,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "khi ấy bô ô": 1,
+          "với bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "רוּת"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "ru tơ": 8,
+          "nhưng ru tơ": 1,
+          "và ru tơ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Như vậy Bô ô cưới Ru tơ"
     ],
@@ -17651,6 +18630,20 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "chúa hằng hữu": 15,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nguyện Chúa Hằng Hữu làm ơn cho các con để các:2 con:2 tìm được"
     ],
@@ -17824,6 +18817,20 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "chúa hằng hữu": 14,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Chúa Hằng Hữu ở cùng anh chị em"
     ],
@@ -17955,6 +18962,33 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בָּרַךְ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "được phước": 1,
+          "nguyện được phước": 1,
+          "đáng được ban phước": 1,
+          "chúc tụng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "chúa hằng hữu": 14,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nguyện Chúa:2 Hằng:2 Hữu:2 ban phước cho ông:3"
     ],
@@ -18082,6 +19116,21 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בָּרַךְ"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "nguyện ban phước cho ông": 1,
+          "nguyện được phước": 1,
+          "đáng được ban phước": 1,
+          "chúc tụng": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nguyện người đã:2 quan tâm con:3 được phước"
     ],
@@ -18232,6 +19281,32 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בָּרַךְ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nguyện ban phước cho ông": 1,
+          "được phước": 1,
+          "đáng được ban phước": 1,
+          "chúc tụng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "chúa hằng hữu": 16,
+          "về còn chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nguyện ông ấy được phước từ Chúa Hằng Hữu"
     ],
@@ -18392,6 +19467,33 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בָּרַךְ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nguyện ban phước cho ông": 1,
+          "được phước": 1,
+          "nguyện được phước": 1,
+          "chúc tụng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "chúa hằng hữu": 15,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Con đáng được Chúa Hằng Hữu ban phước"
     ],
@@ -18539,6 +19641,20 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "chúa hằng hữu": 15,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "bởi hậu tự mà:2 Chúa Hằng Hữu ban cho:2 ông:2"
     ],
@@ -18748,6 +19864,33 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בָּרַךְ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nguyện ban phước cho ông": 1,
+          "được phước": 1,
+          "nguyện được phước": 1,
+          "đáng được ban phước": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "chúa hằng hữu": 15,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Chúc tụng Chúa Hằng Hữu"
     ],
@@ -18844,6 +19987,18 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "מִשְׁפָּחָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "từ dòng tộc của": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "thuộc dòng tộc Ê li mê léc"
     ],
@@ -18962,6 +20117,21 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "נַעֲרָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "các đầy tớ gái của ta": 1,
+          "các đầy tớ gái của ông ấy": 1,
+          "các đầy tớ gái của": 1,
+          "các đầy tớ gái": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Cô gái trẻ này thuộc về ai thế"
     ],
@@ -19086,6 +20256,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "mẹ chồng Ru tơ"
     ],
@@ -19163,6 +20334,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Na ô mi mẹ chồng Ru tơ"
     ],
@@ -19320,6 +20492,33 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "người có quyền chuộc sản nghiệp": 2,
+          "một người khác được chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1,
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "anh muốn chuộc nó": 1,
+          "hãy thì chuộc đi": 1,
+          "anh chuộc": 1,
+          "có quyền chuộc nó": 1,
+          "chuộc tôi sẽ nó": 1,
+          "chuộc nó": 2,
+          "hãy nhận lấy": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Con người bà có quyền chuộc sản nghiệp"
     ],
@@ -19469,6 +20668,33 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1,
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "anh muốn chuộc nó": 1,
+          "hãy thì chuộc đi": 1,
+          "anh chuộc": 1,
+          "có quyền chuộc nó": 1,
+          "chuộc tôi sẽ nó": 1,
+          "chuộc nó": 2,
+          "hãy nhận lấy": 1,
+          "người có quyền chuộc sản nghiệp": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "người có quyền chuộc sản nghiệp một người:2 khác được chuộc:2 sản:2 nghiệp:2"
     ],
@@ -19620,6 +20846,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "anh em của chúng ta"
     ],
@@ -19719,6 +20946,18 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "יִשַׁי"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "và gie sê": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Người là:2 cha của Gie sê"
     ],
@@ -19831,6 +21070,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Đừng gọi tôi là Na ô mi"
     ],
@@ -19959,6 +21199,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Ma ra"
     ],
@@ -20026,6 +21267,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Phê:2 rết:2 sinh Hết rôn"
     ],
@@ -20153,6 +21395,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "A mi na đáp Na ha:2 sôn:2 Sanh môn"
     ],
@@ -20297,6 +21540,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Na ô mi bế đứa bé"
     ],
@@ -20420,6 +21664,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Thậm chí"
     ],
@@ -20489,6 +21734,19 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "גֹּרֶן"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "sân đạp lúa": 1,
+          "sân đập lúa": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "sân đập lúa"
     ],
@@ -20571,6 +21829,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Bấy giờ Na ô mi có bên chồng"
     ],
@@ -20692,6 +21951,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Sau đó chuyện xảy ra vào lúc nửa đêm"
     ],
@@ -20821,6 +22081,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Bấy giờ đây là"
     ],
@@ -20898,6 +22159,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "vào thời xưa"
     ],
@@ -20971,6 +22233,28 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "קוּם"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "cách chứng thực": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שׁוּב"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "người lấy lại": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Lúc ấy bà và hai cô con dâu trỗi dậy để quay về"
     ],
@@ -21128,6 +22412,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Chuyện xảy ra"
     ],
@@ -21200,6 +22485,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Na ô mi mẹ chồng Ru tơ nói với nàng"
     ],
@@ -21368,6 +22654,32 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "bô ô": 14,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "với bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שַׁעַר"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "và khỏi thành của": 1,
+          "tại cổng thành": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Khi ấy Bô ô đã đi lên tới cổng thành"
     ],
@@ -21568,6 +22880,57 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "người có quyền chuộc sản nghiệp": 2,
+          "một người khác được chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1,
+          "người có quyền chuộc sản nghiệp kia": 2,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "anh muốn chuộc nó": 1,
+          "hãy thì chuộc đi": 1,
+          "anh chuộc": 1,
+          "có quyền chuộc nó": 1,
+          "chuộc tôi sẽ nó": 1,
+          "chuộc nó": 2,
+          "hãy nhận lấy": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "bô ô": 15,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "khi ấy bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַעַל"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "giày": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Vậy người có quyền chuộc sản nghiệp kia nói với Bô ô Hãy mua nó cho mình rồi ông ta cởi giày mình:2 ra"
     ],
@@ -21829,6 +23192,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "dòng dõi của Phê rết"
     ],
@@ -21928,6 +23292,28 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "קוּם"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "cách chứng thực": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שׁוּב"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "người lấy lại": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Lúc ấy bà và hai cô con dâu trỗi dậy để quay về"
     ],
@@ -22085,6 +23471,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Bấy giờ Na ô mi có bên chồng"
     ],
@@ -22228,6 +23615,32 @@
       }
     },
     "history_tw_other_books": {},
+    "tw_parts": [
+      {
+        "lemmas": [
+          "רוּת"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ru tơ": 7,
+          "nhưng ru tơ": 1,
+          "và ru tơ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מוֹאָבִי"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "nơi những phụ nữ mô áp": 1,
+          "người phụ nữ mô áp": 4,
+          "người mô áp": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Ru tơ người phụ nữ Mô áp"
     ],
@@ -22333,6 +23746,7 @@
     },
     "history_tw": {},
     "history_tw_other_books": {},
+    "tw_parts": [],
     "expected": [
       "Ông đầy tớ gái của ông:2 đầy:2 tớ:2 gái:2 của:3"
     ],
