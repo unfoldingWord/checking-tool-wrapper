@@ -28,7 +28,9 @@ import {
 } from '../../src/utils/checkingSuggestionsUtils';
 import { normalizeString } from '../../src/helpers/stringHelpers';
 import { addTallies, buildRunOlHistories } from './olHistoryHelpers';
-import { addTwHistoryToCase, getTwHistoryLabel } from './twHistoryHelpers';
+import {
+  addSpanOptions, addTwHistoryToCase, getTwHistoryLabel,
+} from './twHistoryHelpers';
 import { addGlosses } from './olGlossHelpers';
 
 // moved to src (plans/alignment-history.md, Step 1); exported here for the builders that use them
@@ -258,6 +260,12 @@ export async function runTestCase(testCase, settings) {
   const options = testCaseToSelectionOptions(testCase, settings);
   const start = process.hrtime.bigint();
   const [result] = await getBestSelections(options);
+
+  // translationNotes: span suggestions from the translationWords parts of the quote (twHistoryHelpers.js)
+  if (settings?.twSpans && settings.twHistoryMode && testCase.tw_parts && result && !result.error) {
+    result.bestSelections = addSpanOptions(testCase, result.bestSelections, { mode: settings.twHistoryMode });
+  }
+
   const elapsedMs = Number(process.hrtime.bigint() - start) / 1e6;
 
   const _options = Object.fromEntries(
@@ -501,7 +509,7 @@ export function percentile(sorted, fraction) {
  */
 export function getRunDataLabel(settings = {}) {
   return (settings?.olHistoryMode ? `_ol-${settings.olHistoryMode}` : '') +
-    getTwHistoryLabel(settings?.twHistoryMode, settings?.twPartsMode);
+    getTwHistoryLabel(settings?.twHistoryMode, settings?.twPartsMode, settings?.twSpans);
 }
 
 /**

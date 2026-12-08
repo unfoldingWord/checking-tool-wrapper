@@ -47,6 +47,9 @@
  *                              `combos` (their combinations for the whole quote, keyed by its GL
  *                              phrase: one rendering of each original-language word, in every order)
  *                              or `both` (default)
+ *   LLM_TRAINING_TW_SPANS      with LLM_TRAINING_TW_HISTORY: set to 1 to add span suggestions built
+ *                              from the tW parts of the quote (`assembleSpanOptions` in
+ *                              `src/utils/spanAssemblyUtils.js`); the result files get `-span`
  *   LLM_TRAINING_OL_SOURCE_DIR folder of the training files that `promptEval` cases name in
  *                              `sourceFile` (default llmTrainingData)
  *
@@ -112,6 +115,7 @@ if (TW_HISTORY_MODE) {
   }
   SETTINGS.twHistoryMode = TW_HISTORY_MODE;
   SETTINGS.twPartsMode = parts;
+  SETTINGS.twSpans = env.LLM_TRAINING_TW_SPANS === '1';
 }
 
 /** prompt variant of an AI run, '' for the app's prompt (plans/improve-single-prompt.md) */

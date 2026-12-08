@@ -189,6 +189,86 @@ word precision and recall of the top answer):
   exact-key history. Since the UI auto-applies suggestions, check this before using combos in the app
   (e.g. key them apart, or lower their weight).
 
+**Span assembly (Step 4c, built 2026-12-08).** `assembleSpanOptions` in `src/utils/spanAssemblyUtils.js`
+(not exported from `src/index.js` yet; unit tests in `__tests__/spanAssemblyUtils.test.js`) finds each
+part's renderings in the verse (exact words in a row, else by `wordSimilarity`), picks one placement for
+as many parts as possible (at most 6 parts, 4 placements each) with at most `max(3, quote words)` verse
+words between them, then the shortest span, and returns: the extended span (one verse word added for
+each quote word outside the parts, on the same side, the Greek article not counted), the span from the
+first part to the last, and the parts' words alone. Confidence (provisional): 80 x the share of quote
+words the parts cover, less 5 per word between parts; the plain span 3 less when there is an extended one,
+the parts alone 10 less. In the runs, `LLM_TRAINING_TW_SPANS=1` merges them into the algorithm's options
+(`addSpanOptions` in `twHistoryHelpers.js`: same words keep the higher confidence; best 3 kept). Needs at
+least two parts found in the verse.
+
+| Run | Top-1 | Top-3 | Prec | Rec | Answers >= 60 | right |
+|---|---|---|---|---|---|---|
+| books, raw | 11.8% | 14.0% | 66.8% | 30.8% | 629 | 83.3% |
+| books, raw, span (no extension) | 12.9% | 15.3% | 66.9% | 32.5% | 697 | 80.9% |
+| books, raw, span | 13.0% | 15.7% | 66.7% | 32.8% | 697 | 80.8% |
+| books, both | 12.7% | 15.0% | 66.1% | 32.1% | 744 | 75.7% |
+| books, both, span | **13.4%** | **16.0%** | 66.2% | 33.3% | 777 | 74.5% |
+| same, both, span (no extension) | 12.4% | 14.6% | 62.8% | 31.1% | 707 | 76.1% |
+
+- Spans add about 1 point top-1 (13.4% best, against 9.8% for what the app sends tN today).
+- Spans are made for few cases: books + raw gave a span top answer 282 times, right 31%; a span option
+  was right in 115 cases. With the extension, 211 extended spans: 29 exact, 103 still too short,
+  27 too long, 44 overlapping wrongly. Plain spans (406): 86 exact, 300 too short.
+- Too short is the main failure: the answer holds words for quote words no tW part covers (e.g.
+  `không có` for "there is no", `cho` for "to", `Nguyện` for a wish), and the target word order does not
+  always follow the quote's, so adding words on one side often picks the wrong ones.
+- The span confidences are too high for how often they are right (31% on top); they need fitting
+  before any app use.
+- The algorithm path is limited by the history: tW parts cover only some of a tN quote's words. The
+  next measure is the AI (1.7B tW fine-tune), which the author reports already does well on tN, with and
+  without the tW history lines.
+
+**AI baseline (2026-12-08).** The released 1.7B fine-tune (r0v6, GGUF Q5_K_M from
+`llmTraining/outputs/release-gguf`, SHA-256 `6f757aed…`; the `eval-models` copy `c1b04b6b…` is an older
+release) on translationCore's bundled `llama-server`, seed 42, temperature 0.1, one request per query, on
+what the app sends tN today (`history` only). Results `<file>_uw-tw-qwen3-1.7b-Q5_K_M.results.json`.
+r0v6 trained on the tW cases of these five Vietnamese projects, so it has seen their verses (not their tN
+answers); a held-out language is needed for a clean measure.
+
+| File | Cases | Top-1 |
+|---|---|---|
+| 1co | 1,889 | 48% |
+| heb | 1,384 | 50% |
+| luk | 3,048 | 49% |
+| rut | 148 | 9% |
+| tit | 106 | 62% |
+| total | 6,575 | 48.5% (with the app's fallback to the algorithm) |
+
+- Against 9.8% for the algorithm. Top-3 is the same as top-1: the AI gives one option.
+- Word precision 92.7%, recall 78.6%. Wrong answers: 2,422 too short, 246 too long, 295 overlapping,
+  319 no expected word, 55 no answer.
+- By answer length: 1-3 words 70.6% right, 4-6 48.5%, 7 or more 33.1%.
+- By the algorithm's confidence: the 80 cases at 100 and 245 at 95-99 are answered by the algorithm
+  (93.8% and 85.7%); below that the AI wins by far (45.3% against 3.5% at 1-59). Any
+  `ALGORITHM_CERTAIN_CONFIDENCE` from 80 to 100 gives the same 48.5%.
+- AI confidence of the top answer: 90 or more, 709 answers, 69.5% right; 60-89, 957, ~33%; below 60,
+  4,065, 45.9%. Not calibrated for tN.
+- **Ruth (9%): the GL phrases are cut short.** `getAlignedText` (tc-ui-toolkit) compares the quote's
+  Hebrew words with the ULT's alignment words exactly, but they are in different Unicode normal forms:
+  `בָּר֥וּךְ` in the tN quote equals the ULT's only after NFC. So "Blessed" is missing from "he by
+  Yahweh", and "Do not" stands for `Đừng để bị phát giác`. Fix in tc-ui-toolkit (normalize both sides),
+  then rebuild the OT files. It may also affect the GL quote translationCore shows for OT tN checks, and
+  tW Hebrew GL phrases (not checked).
+
+**AI with tW history (2026-12-08).** Same setup with `LLM_TRAINING_TW_HISTORY=books LLM_TRAINING_TW_PARTS=raw`
+(the tW renderings, same project and other books, added to `history`, so they become history lines in
+the prompt): 45.1% top-1 with the app's fallback, against 48.5%. Paired, by exact words (a script in the
+session; it scores the baseline 49.2%, as it compares words without the runner's `normalizer`): 413
+cases right only without tW history, 182 only with it, exact McNemar p ≈ 1e-21. On the 4,334 cases with
+tW history 47.7% → 42.4%; the 2,241 without are unchanged (52.2%). On the cases with tW history, too-short
+answers go from 1,737 to 2,042: the model, trained to pick one history rendering, answers with a tW
+word's rendering instead of the whole phrase. Word recall 78.6% → 75.4%.
+
+So the raw tW history should not go to the AI with the shipped prompt and models. It helps the
+algorithm (+2 points) but the AI answers far better without it. Options: give the AI the span or combo
+renderings for the whole quote instead (not measured), keep tW history for the algorithm only, or train
+on tN cases with tW history lines (Step 8).
+
 
 - Build tN cases the way the tW training data is built (`__tests__/buildLlmTrainingData.test.js`,
   see the `llm-eval-training` skill): for each tN check with an exact alignment, `expected` is
