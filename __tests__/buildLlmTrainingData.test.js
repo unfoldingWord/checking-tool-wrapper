@@ -2,7 +2,19 @@
 /**
  * Builds AI training data from the translationWords checks of a word-aligned translationCore
  * project. Writes `llmTrainingData/<project>_<glOwner>_<glLang>.json` (one file per
- * project) in the repo folder.
+ * project) in the repo folder. With `LLM_TRAINING_TOOL=translationNotes` it builds from the
+ * project's translationNotes checks instead, into `llmTrainingData/translationNotes/`
+ * (`npm run build:tn-training-data`; plans/translation-notes-suggestions.md, Step 1). The history is
+ * then what the app gives a translationNotes check today: the earlier answers of the same tN group
+ * (e.g. figs-metaphor), keyed by GL phrase. Each tN case also gets `history_tw`: the translationWords
+ * history of the original-language words in its quote. It holds the aligned answers of the
+ * translationWords checks (any group) of the same project whose quote lemmas all occur in the tN
+ * quote (`olWords`), other than checks in the same verse, counted like `history`
+ * (`{ glPhrase: { targetText: count } }`). `history_tw_other_books` is the same from the other
+ * projects with the same target language and resource id as the folder names give them (e.g.
+ * `vi_glt_*`, as the app's selection history reads them), each book's GL phrases from its own book
+ * of the GL bible. They are kept apart to measure the other books' part; the full translationWords
+ * history is both together. Each is `{}` when no translationWords check matches.
  *
  * Skipped unless `LLM_TRAINING_BUILD=1`, so `npm test` does not read the translationCore folder.
  * Run it with `npm run build:llm-training-data`, e.g.
@@ -42,12 +54,14 @@
  * Environment variables:
  *   LLM_TRAINING_BUILD      set to 1 to build
  *   LLM_TRAINING_PROJECTS   space-separated project folder names (required)
+ *   LLM_TRAINING_TOOL       translationWords (default) or translationNotes
  *   LLM_TRAINING_GL_OWNER   GL organization, e.g. unfoldingWord (default: the project's
  *                           translationWords owner in its manifest)
  *   LLM_TRAINING_GL_LANG    GL language code, e.g. en (default: the project's translationWords
  *                           gateway language in its manifest)
  *   LLM_TRAINING_TC_HOME    translationCore folder (default ~/translationCore)
- *   LLM_TRAINING_OUT_DIR    output folder (default <repo>/llmTrainingData)
+ *   LLM_TRAINING_OUT_DIR    output folder (default <repo>/llmTrainingData, or
+ *                           <repo>/llmTrainingData/translationNotes for translationNotes)
  *   LLM_TRAINING_MAX_WORDS  longest answer kept, in words (default: no limit)
  *   LLM_TRAINING_GL_BIBLE   GL bible id to use, e.g. avd (default: the first aligned one, see
  *                           `loadGlBook`). For a GL bible whose book has the wrong text: Arabic
@@ -79,8 +93,11 @@ const env = process.env;
 const BUILD = env.LLM_TRAINING_BUILD === '1';
 const TC_HOME = env.LLM_TRAINING_TC_HOME || path.join(os.homedir(), 'translationCore');
 const PROJECTS = (env.LLM_TRAINING_PROJECTS || '').split(/\s+/).filter(Boolean);
-const OUT_DIR = env.LLM_TRAINING_OUT_DIR || path.join(__dirname, '..', 'llmTrainingData');
-const TOOL_NAME = 'translationWords';
+const TOOL_NAME = env.LLM_TRAINING_TOOL || 'translationWords';
+const TOOL_ABBREVIATIONS = { translationWords: 'tW', translationNotes: 'tN' };
+const IS_TN = TOOL_NAME === 'translationNotes';
+const OUT_DIR = env.LLM_TRAINING_OUT_DIR ||
+  path.join(__dirname, '..', 'llmTrainingData', ...(IS_TN ? ['translationNotes'] : []));
 /** a group is saved only when it has more checks with a correct answer than this */
 const MIN_GROUP_CHECKS = 2;
 /** longest answer kept, in words */
@@ -89,6 +106,7 @@ const MAX_WORDS = parseInt(env.LLM_TRAINING_MAX_WORDS, 10) || Infinity;
 console.log('buildLlmTrainingData.test.js - environment data:', {
   BUILD,
   TC_HOME,
+  TOOL_NAME,
   PROJECTS,
   OUT_DIR,
 });
@@ -146,6 +164,10 @@ describeIfLowercaseHistory('convert case files to the app\'s lowercase history k
 });
 
 describeIfBuild('build llm training data', () => {
+  test('LLM_TRAINING_TOOL is a checking tool', () => {
+    expect(Object.keys(TOOL_ABBREVIATIONS)).toContain(TOOL_NAME);
+  });
+
   test('LLM_TRAINING_PROJECTS is set', () => {
     expect(PROJECTS.length).toBeGreaterThan(0);
   });
@@ -203,6 +225,8 @@ function buildProject(name) {
   let groups = 0;
   let total = 0;
   let answered = 0;
+  // translationNotes: the project's translationWords checks with an answer, for `history_tw`
+  const twChecks = IS_TN ? loadTwChecksOfLanguage(name, targetLang, glLang, glOwner, getOlBook) : null;
 
   for (const file of fs.readdirSync(indexFolder).filter(f => f.endsWith('.json')).sort()) {
     const groupChecks = readJson(path.join(indexFolder, file)).filter(check => check?.contextId);
@@ -239,9 +263,15 @@ function buildProject(name) {
       if (!Object.keys(history).length) {
         return null;
       }
+      const olWords = getCaseOlWords(check.contextId, getOlBook);
+      const twHistoryOf = sameProject => getTwHistoryForQuote(
+        twChecks.filter(twCheck => (twCheck.projectName === name) === sameProject),
+        check.contextId, olWords, glLang, targetLang);
+      const historyTw = twChecks ? twHistoryOf(true) : undefined;
+      const historyTwOtherBooks = twChecks ? twHistoryOf(false) : undefined;
       return toEntry(name, check, {
-        targetLang, glLang, glOwner, glPhrase: cleanGlQuote(glText), history, glBibleName,
-        olWords: getCaseOlWords(check.contextId, getOlBook),
+        targetLang, glLang, glOwner, glPhrase: cleanGlQuote(glText), history, historyTw, historyTwOtherBooks, glBibleName,
+        olWords,
       });
     }).filter(Boolean);
 
@@ -249,6 +279,17 @@ function buildProject(name) {
       groups++;
       entries.push(...groupEntries);
     }
+  }
+
+  if (twChecks) {
+    const has = key => entry => Object.keys(entry[key]).length > 0;
+    const withTw = entries.filter(has('history_tw')).length;
+    const withOther = entries.filter(has('history_tw_other_books')).length;
+    const withEither = entries.filter(entry => has('history_tw')(entry) || has('history_tw_other_books')(entry)).length;
+    const projects = [...new Set(twChecks.map(check => check.projectName))].sort();
+    console.log(`${name}: ${twChecks.length} translationWords checks with an answer in ${projects.join(', ')}; ` +
+      `of ${entries.length} cases, ${withTw} have history_tw (same project), ${withOther} history_tw_other_books, ` +
+      `${withEither} either`);
   }
 
   const outFile = path.join(OUT_DIR, `${name}_${glOwner}_${glLang}.json`);
@@ -260,6 +301,124 @@ function buildProject(name) {
   return {
     file: outFile, entries, groups, total, answered,
   };
+}
+
+/**
+ * Reads the translationWords checks of every project with the same target language and resource id
+ * as `name` (from the folder names: `vi_glt_tit_book` → `vi`, `glt`), with each book's GL bible book.
+ * A project whose GL bible book is missing is skipped.
+ * @param {string} name - the current project's folder name
+ * @param {string} targetLang
+ * @param {string} glLang
+ * @param {string} glOwner
+ * @param {function(string): (object|null)} getOlBook
+ * @returns {Array<{projectName: string, glBook: object, contextId: object, selections: Array,
+ *   lemmas: Array<string>}>}
+ */
+function loadTwChecksOfLanguage(name, targetLang, glLang, glOwner, getOlBook) {
+  const prefix = name.split('_').slice(0, 2).join('_') + '_';
+  const projectsFolder = path.join(TC_HOME, 'projects');
+  const checks = [];
+  const glBooks = {};
+
+  for (const projectName of fs.readdirSync(projectsFolder).filter(f => f.startsWith(prefix)).sort()) {
+    const projectPath = path.join(projectsFolder, projectName);
+    const manifest = readJsonIfExists(path.join(projectPath, 'manifest.json'));
+    const bookId = manifest?.project?.id;
+
+    if (!bookId || manifest.target_language?.id !== targetLang) {
+      continue;
+    }
+
+    if (!(bookId in glBooks)) {
+      try {
+        glBooks[bookId] = loadGlBook(glLang, glOwner, bookId).glBook;
+      } catch (e) {
+        glBooks[bookId] = null;
+      }
+    }
+
+    if (!glBooks[bookId]) {
+      console.log(`${projectName}: no ${glLang} GL bible book ${bookId}, so its translationWords checks are not used`);
+      continue;
+    }
+
+    for (const check of loadTwChecks(projectPath, bookId, targetLang, getOlBook, {}, {})) {
+      checks.push({ projectName, glBook: glBooks[bookId], ...check });
+    }
+  }
+  return checks;
+}
+
+/**
+ * Reads a project's translationWords checks (every group) whose quote has aligned target words, with
+ * their original-language lemmas, for the `history_tw` of its translationNotes cases. The answers
+ * come from the alignments, as the cases' own answers do; saved selections are not used.
+ * @param {string} projectPath
+ * @param {string} bookId
+ * @param {string} targetLang
+ * @param {function(string): (object|null)} getOlBook
+ * @param {object} chapters - cache of target chapter files, changed in place
+ * @param {object} alignmentChapters - cache of alignment chapter files, changed in place
+ * @returns {Array<{contextId: object, selections: Array, lemmas: Array<string>}>} - empty when the
+ *   project has no translationWords checks
+ */
+function loadTwChecks(projectPath, bookId, targetLang, getOlBook, chapters, alignmentChapters) {
+  const folder = path.join(projectPath, '.apps', 'translationCore', 'index', 'translationWords', bookId);
+
+  if (!fs.existsSync(folder)) {
+    return [];
+  }
+
+  const checks = [];
+
+  for (const file of fs.readdirSync(folder).filter(f => f.endsWith('.json')).sort()) {
+    for (const { contextId } of readJson(path.join(folder, file)).filter(check => check?.contextId)) {
+      const verseText = getVerseText(projectPath, bookId, contextId.reference, chapters);
+      const alignments = getVerseAlignments(projectPath, bookId, contextId.reference, alignmentChapters, readJsonIfExists);
+      const answer = verseText && alignments ?
+        getAlignedTargetWords(contextId, verseText, alignments, targetLang, MAX_WORDS) : null;
+      const lemmas = answer && (getCaseOlWords(contextId, getOlBook) || []).map(word => word.lemma).filter(Boolean);
+
+      if (lemmas?.length) {
+        checks.push({
+          contextId, selections: answer.selections, lemmas,
+        });
+      }
+    }
+  }
+  return checks;
+}
+
+/**
+ * The translationWords history of a translationNotes quote: the answers of the translationWords checks
+ * whose lemmas all occur in the quote, other than checks in the same verse (their answers would give
+ * part of this check's words away), counted as the app counts selection history.
+ * @param {Array<{glBook: object, contextId: object, selections: Array, lemmas: Array<string>}>}
+ *   twChecks - from {@link loadTwChecksOfLanguage}; `glBook` gives the check's GL phrase
+ * @param {object} contextId - the translationNotes check
+ * @param {Array<{lemma: string}>|null} olWords - its quote's original-language words
+ * @param {string} glLang
+ * @param {string} targetLang
+ * @returns {object} - `{ glPhrase: { targetText: count } }`; `{}` when nothing matches
+ */
+export function getTwHistoryForQuote(twChecks, contextId, olWords, glLang, targetLang) {
+  const quoteLemmas = new Set((olWords || []).map(word => word.lemma).filter(Boolean));
+
+  if (!quoteLemmas.size) {
+    return {};
+  }
+
+  const matching = twChecks.filter(check => !isSameVerse(check.contextId, contextId) &&
+    check.lemmas.every(lemma => quoteLemmas.has(lemma)));
+  const history = {};
+
+  // each book's checks with that book of the GL bible
+  for (const glBook of new Set(matching.map(check => check.glBook))) {
+    getSelectionsForBook(matching.filter(check => check.glBook === glBook), glLang, null, glBook, history,
+      null, undefined, targetLang);
+  }
+  return history;
 }
 
 /**
@@ -280,7 +439,7 @@ export function isSameVerse(a, b) {
  * @returns {object}
  */
 function toEntry(projectName, check, {
-  targetLang, glLang, glOwner, glPhrase, history, glBibleName, olWords,
+  targetLang, glLang, glOwner, glPhrase, history, historyTw, historyTwOtherBooks, glBibleName, olWords,
 }) {
   const {
     contextId, verseText, answer, selections,
@@ -301,6 +460,8 @@ function toEntry(projectName, check, {
     glPhrase,
     ...(occurrence > 1 ? { occurrence } : {}),
     history,
+    ...(historyTw ? { history_tw: historyTw } : {}),
+    ...(historyTwOtherBooks ? { history_tw_other_books: historyTwOtherBooks } : {}),
     expected: [answer.text],
     selections,
     contextId: {
@@ -311,11 +472,13 @@ function toEntry(projectName, check, {
       quote: contextId.quote,
       quoteString: contextId.quoteString,
       occurrence,
+      // the note text, for testing it in the prompt (plans/translation-notes-suggestions.md)
+      ...(IS_TN ? { occurrenceNote: contextId.occurrenceNote || '' } : {}),
     },
     olWords,
-    tags: ['training', contextId.groupId],
+    tags: ['training', ...(IS_TN ? [TOOL_NAME] : []), contextId.groupId],
     madeUp: false,
-    source: `${projectName} ${chapter}:${verse}, tW ${contextId.groupId}, GL ${glLang} ${glBibleName}`,
+    source: `${projectName} ${chapter}:${verse}, ${TOOL_ABBREVIATIONS[TOOL_NAME]} ${contextId.groupId}, GL ${glLang} ${glBibleName}`,
   };
 }
 

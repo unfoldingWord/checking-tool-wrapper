@@ -93,6 +93,29 @@ suggestions come mainly from:
 
 ### Step 1: tN eval data
 
+**Started 2026-12-08.** The AI already gives good tN suggestions with the 1.7B tW fine-tune (author),
+so test and training data come first. `npm run build:tn-training-data` (`buildLlmTrainingData.test.js`
+with `LLM_TRAINING_TOOL=translationNotes`) writes to `llmTrainingData/translationNotes/`, apart from
+the tW files. The history is what the app gives tN today: earlier answers of the same tN group,
+keyed by GL phrase. Cases also keep `contextId.occurrenceNote`. First file:
+`vi_glt_tit_book_unfoldingWord_en.json`, 100 cases from 13 groups out of 157 tN checks in 28 groups
+(the rest: quote not aligned exactly, group with 2 or fewer answered checks, or first answered check of
+its group, which has no history). Answers: 1-3 words 38, 4-6 33, 7 or more 29.
+
+`history_tw` (added 2026-12-08): each tN case also has the tW history of the original-language words in
+its quote, under its own key so `history` stays what the app sends today. It holds the aligned answers
+of the project's tW checks (any group) whose quote lemmas all occur in the tN quote, other than checks
+in the same verse, keyed by GL phrase like `history`. With the current project's tW checks only, 22 of
+the Titus cases got one (25 more matched only tW checks in their own verse, left out as they give the
+answer away; 53 had no Titus tW word in the quote). Since 2026-12-08 the tW checks come from every
+project with the same language and resource id (`vi_glt_*`: 1co, heb, luk, rut, tit; 6,350 tW checks
+with an aligned answer), each book's GL phrases from its own GL bible book. The other projects' part is
+kept apart in `history_tw_other_books`, so results can be compared with and without it; `history_tw`
+is the same project only. 22 of the 100 cases have `history_tw`, 43 `history_tw_other_books`, 46 either
+(the two together: median 3 GL phrases and 5 renderings; at most 46 and 94, for the long greeting in 1:4;
+the prompt shows at most 10 lines).
+
+
 - Build tN cases the way the tW training data is built (`__tests__/buildLlmTrainingData.test.js`,
   see the `llm-eval-training` skill): for each tN check with an exact alignment, `expected` is
   `getAlignedTargetWords`.
