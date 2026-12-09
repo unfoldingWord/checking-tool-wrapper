@@ -255,6 +255,29 @@ answers); a held-out language is needed for a clean measure.
   then rebuild the OT files. It may also affect the GL quote translationCore shows for OT tN checks, and
   tW Hebrew GL phrases (not checked).
 
+**Ruth NFC fix (2026-12-09).** 227 of the 418 alignment words of the ULT's Ruth 2 (v90-v92) are not NFC;
+all 957 tN quote words of `vi_glt_rut` are. Fixed in two places:
+- tc-ui-toolkit (`../tc-ui-toolkit`, `getAlignedText` in `src/VerseCheck/helpers/checkAreaHelpers.js`):
+  compares the NFC forms of the quote and alignment words (`normalizeWordForMatch`). Not released yet.
+- checking-tool-wrapper: `matchQuoteToAlignedWords` (`src/helpers/gatewayLanguageHelpers.js`) rewrites the
+  quote's words in the form the alignment uses before calling `getAlignedText`, in
+  `getAlignedTextFromBible` and `getAlignedGLText`, so the fix works with tc-ui-toolkit 6.2.8 and
+  whatever version translationCore ships.
+
+Rebuilt `vi_glt_rut`: 194 cases (was 148; the 46 new checks had no GL phrase before), 114 of the 148
+GL phrases changed (e.g. "he by Yahweh" → "May he be blessed by Yahweh"), mean 3.8 → 6.4 words. The tW
+file of `vi_glt_rut` rebuilt the same (0 of 159 GL phrases changed), so only tN quotes were affected.
+`es-419_est_rut` and `ar_avd_1sa` are no longer in the projects folder, so their tW files were not checked.
+
+| Ruth | before (148) | after (194) |
+|---|---|---|
+| Algorithm | 2.0% | 4.6% |
+| Algorithm, tW books both + span | 3.4% | 6.2% |
+| AI 1.7B r0v6 | 8.8% | 36.1% |
+
+All five files (6,621 cases): algorithm 9.8%, tW books both + span 13.3%, AI 49.0% (was 48.5%).
+`uw-tw-qwen3-1.7b-Q5_K_M.byAlgorithmConfidence.json` now holds only the Ruth run.
+
 **AI with tW history (2026-12-08).** Same setup with `LLM_TRAINING_TW_HISTORY=books LLM_TRAINING_TW_PARTS=raw`
 (the tW renderings, same project and other books, added to `history`, so they become history lines in
 the prompt): 45.1% top-1 with the app's fallback, against 48.5%. Paired, by exact words (a script in the

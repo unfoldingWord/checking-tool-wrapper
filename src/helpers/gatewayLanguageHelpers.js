@@ -281,13 +281,83 @@ function updateOriginalWordsOccurrence(verseObjects, verseCnt, multiVerse, curre
 }
 
 /**
+ * Adds the original-language words of the alignment milestones in `verseObjects` to `forms`,
+ * keyed by their NFC form.
+ * @param {Array<object>} verseObjects
+ * @param {Map<string, string>} forms - NFC form -> the form the alignment uses
+ */
+function addAlignedWordForms(verseObjects, forms) {
+  for (const vo of verseObjects || []) {
+    if (vo?.type === 'milestone' && typeof vo.content === 'string') {
+      const nfc = vo.content.normalize('NFC');
+
+      if (!forms.has(nfc) || nfc === vo.content) {
+        forms.set(nfc, vo.content);
+      }
+    }
+
+    if (vo?.children) {
+      addAlignedWordForms(vo.children, forms);
+    }
+  }
+}
+
+/**
+ * Rewrites the words of a check's quote in the Unicode form the alignment uses, so
+ * `getAlignedText()` finds them. tc-ui-toolkit 6.2.8 compares the words exactly, but the
+ * translationNotes quotes are NFC while many words of the ULT alignments are not (e.g. Hebrew
+ * with dagesh before qamats), and those quote words were not found.
+ * @param {Array<object>} verseObjects - the aligned verse objects
+ * @param {string|Array<{word: string, occurrence: number}>} quote - the check's quote
+ * @returns {string|Array<{word: string, occurrence: number}>} `quote` itself when every word
+ *   already matches or has no other form in the verse, else a copy with those words changed
+ */
+export function matchQuoteToAlignedWords(verseObjects, quote) {
+  const isArray = Array.isArray(quote);
+
+  if (!quote || (!isArray && typeof quote !== 'string')) {
+    return quote;
+  }
+
+  const forms = new Map();
+  addAlignedWordForms(verseObjects, forms);
+  let changed = false;
+
+  const toAligned = (word) => {
+    if (typeof word !== 'string') {
+      return word;
+    }
+
+    const aligned = forms.get(word.normalize('NFC'));
+
+    if (aligned !== undefined && aligned !== word) {
+      changed = true;
+      return aligned;
+    }
+    return word;
+  };
+
+  if (isArray) {
+    const items = quote.map(item => {
+      const word = toAligned(item?.word);
+      return (word === item?.word) ? item : { ...item, word };
+    });
+    return changed ? items : quote;
+  }
+
+  const words = quote.split(' ').map(toAligned);
+  return changed ? words.join(' ') : quote;
+}
+
+/**
  * Gets the gateway-language words in one bible book that are aligned to a check's
  * original-language quote.
  *
  * The verse (or verse range) in `contextId.reference` is looked up with `getVerses()`. For a
  * range, the verse objects are deep-copied, joined, and their occurrence numbers made continuous
  * (see `updateOriginalWordsOccurrence`), so `bookData` is not changed. The joined verse objects
- * are then passed to `getAlignedText()` from tc-ui-toolkit with `contextId.quote` and
+ * are then passed to `getAlignedText()` from tc-ui-toolkit with `contextId.quote` (its words in
+ * the Unicode form the alignment uses, see {@link matchQuoteToAlignedWords}) and
  * `contextId.occurrence`.
  * @param {ContextId|null} contextId - context of the current check. Uses `reference.chapter`,
  *   `reference.verse` (a single verse or a range such as '16-17'), `quote` and `occurrence`;
@@ -336,7 +406,9 @@ export function getAlignedTextFromBible(contextId, bookData) {
         }
       }
     }
-    return getAlignedText(verseObjects, contextId.quote, contextId.occurrence);
+
+    const quote = matchQuoteToAlignedWords(verseObjects, contextId.quote);
+    return getAlignedText(verseObjects, quote, contextId.occurrence);
   }
 }
 
