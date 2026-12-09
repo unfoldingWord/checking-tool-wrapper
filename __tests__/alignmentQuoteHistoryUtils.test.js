@@ -1,7 +1,11 @@
 /* eslint-env jest */
+import fs from 'fs-extra';
 import {
-  buildAlignmentQuoteIndex, calibrateQuoteConfidences, getAlignmentQuoteHistory, getLemmaKey, toAlignedVerse,
+  addQuoteAlignmentHistory, buildAlignmentQuoteIndex, calibrateQuoteConfidences, fetchAlignmentQuoteIndex,
+  getAlignmentQuoteHistory, getLemmaKey, getQuoteAlignmentHistory, toAlignedVerse,
 } from '../src/utils/alignmentQuoteHistoryUtils';
+import { getAlignmentChapterPath } from '../src/utils/alignmentHistoryUtils';
+import { getBestSelections } from '../src/utils/checkingSuggestionsUtils';
 import {
   addAlignmentHistoryToCase, addSpanOptions, getAlignmentHistoryLabel,
 } from './helpers/twHistoryHelpers';
@@ -145,5 +149,107 @@ describe('calibrateQuoteConfidences', () => {
 
   it('handles no options', () => {
     expect(calibrateQuoteConfidences(undefined, details)).toEqual([]);
+  });
+});
+
+describe('app: quote alignment history from the projects folder', () => {
+  const projectsFolder = '/home/tc/projects';
+  const current = 'vi_glt_tit_book';
+  const olVerse = { verseObjects: [olWord('ἔχει', 'ἔχω'), olWord('ζωῆς', 'ζωή'), olWord('αἰωνίου', 'αἰώνιος')] };
+  const olBooks = { tit: { 1: { 1: olVerse, 2: olVerse } }, jhn: { 3: { 16: olVerse } } };
+  const loadOlBook = jest.fn((folder, bookId) => olBooks[bookId] || null);
+  const aligned = (life, eternal) => ({
+    alignments: [
+      align([['ἔχει']], [['có']]),
+      align([['ζωῆς']], life.map(word => [word])),
+      align([['αἰωνίου']], eternal.map((word, i) => [word, i + 1])),
+    ],
+  });
+
+  /** writes a project's target verses and alignments for one chapter */
+  function writeProject(name, bookId, chapter, verses, alignmentsByVerse) {
+    const projectPath = `${projectsFolder}/${name}`;
+    fs.outputJsonSync(`${projectPath}/${bookId}/${chapter}.json`, verses);
+    fs.outputJsonSync(getAlignmentChapterPath(projectPath, bookId, chapter), alignmentsByVerse);
+  }
+
+  const contextId = {
+    reference: {
+      bookId: 'tit', chapter: 1, verse: 2,
+    },
+    tool: 'translationNotes', groupId: 'figs-explicit',
+    quote: [{ word: 'ζωῆς', occurrence: 1 }, { word: 'αἰωνίου', occurrence: 1 }], occurrence: 1,
+  };
+  const details = {
+    projectName: current, glPhrase: 'Eternal life,', glLanguageId: 'en', targetLang: 'vi',
+  };
+
+  beforeEach(() => {
+    fs.__resetMockFS();
+    writeProject(current, 'tit', 1, { 1: 'có sự sống đời đời', 2: 'có Sự sống mãi mãi' },
+      { 1: aligned(['sự', 'sống'], ['đời', 'đời']), 2: aligned(['Sự', 'sống'], ['mãi', 'mãi']) });
+    writeProject('vi_glt_jhn_book', 'jhn', 3, { 16: 'có sự sống đời đời' }, { 16: aligned(['sự', 'sống'], ['đời', 'đời']) });
+    // another resource and another language are left out
+    writeProject('vi_ulb_jhn_book', 'jhn', 3, { 16: 'có sự sống vĩnh cửu' }, { 16: aligned(['sự', 'sống'], ['vĩnh', 'cửu']) });
+    writeProject('fr_glt_jhn_book', 'jhn', 3, { 16: 'a la vie éternelle' }, { 16: aligned(['la', 'vie'], ['éternelle']) });
+  });
+
+  it('indexes the aligned verses of the projects with the same language and resource', () => {
+    const index = fetchAlignmentQuoteIndex(`${projectsFolder}/${current}`, { loadOlBook });
+
+    expect(index.verses.map(verse => `${verse.projectName} ${verse.bookId} ${verse.chapter}:${verse.verse}`).sort())
+      .toEqual(['vi_glt_jhn_book jhn 3:16', 'vi_glt_tit_book tit 1:1', 'vi_glt_tit_book tit 1:2']);
+  });
+
+  it('gives the whole quote\'s renderings keyed by the GL phrase, without the check\'s own verse', () => {
+    const index = fetchAlignmentQuoteIndex(`${projectsFolder}/${current}`, { loadOlBook });
+
+    expect(getQuoteAlignmentHistory(index, contextId, olBooks.tit, details))
+      .toEqual({ 'eternal life': { 'sự sống đời đời': 2 } });
+    // another verse of the current project gets the check's own verse (lowercased)
+    expect(getQuoteAlignmentHistory(index, { ...contextId, reference: { ...contextId.reference, verse: 1 } }, olBooks.tit, details))
+      .toEqual({ 'eternal life': { 'sự sống đời đời': 1, 'sự sống mãi mãi': 1 } });
+  });
+
+  it('gives nothing without aligned verses, the quote\'s OL words or a GL phrase', () => {
+    const index = fetchAlignmentQuoteIndex(`${projectsFolder}/${current}`, { loadOlBook });
+
+    expect(getQuoteAlignmentHistory(buildAlignmentQuoteIndex([]), contextId, olBooks.tit, details)).toEqual({});
+    expect(getQuoteAlignmentHistory(index, contextId, null, details)).toEqual({});
+    expect(getQuoteAlignmentHistory(index, contextId, olBooks.tit, { ...details, glPhrase: '' })).toEqual({});
+    expect(fetchAlignmentQuoteIndex('/nowhere/vi_glt_tit_book', { loadOlBook }).verses).toEqual([]);
+  });
+
+  it('adds the quote history to the selection history without changing it', () => {
+    const selections = { 'eternal life': { 'sự sống đời đời': 1 }, life: { 'sự sống': 2 } };
+    const merged = addQuoteAlignmentHistory(selections, { 'eternal life': { 'sự sống đời đời': 2, 'sự sống vĩnh cửu': 1 } });
+
+    expect(merged).toEqual({ 'eternal life': { 'sự sống đời đời': 3, 'sự sống vĩnh cửu': 1 }, life: { 'sự sống': 2 } });
+    expect(selections['eternal life']).toEqual({ 'sự sống đời đời': 1 });
+    expect(addQuoteAlignmentHistory(selections, {})).toBe(selections);
+  });
+});
+
+describe('getBestSelections with quoteCalibration', () => {
+  const job = selections => ({
+    verseText: 'Họ có sự sống đời đời trong Ngài.',
+    targetLanguageDetails: { id: 'vi' },
+    alignedGLText: 'eternal life',
+    gatewayLanguageCode: 'en',
+    contextId: { reference: { bookId: 'tit', chapter: 1, verse: 2 }, occurrence: 1 },
+    selectionsData: { selections: { 'eternal life': { 'sự sống đời đời': 6 } }, ...selections },
+  });
+
+  it('scales the algorithm\'s confidence of a rendering from alignment history only', async () => {
+    const [plain] = await getBestSelections(job({}));
+    const [fromAlignment] = await getBestSelections(job({ quoteCalibration: { selectionHistory: {} } }));
+    const [fromSelection] = await getBestSelections(job({
+      quoteCalibration: { selectionHistory: { 'eternal life': { 'sự sống đời đời': 6 } } },
+    }));
+    const top = result => result.bestSelections[0];
+
+    expect(top(plain).selections.map(s => s.text).join(' ')).toBe('sự sống đời đời');
+    expect(top(fromAlignment).confidence).toBe(Math.round(top(plain).confidence * 0.8));
+    expect(top(fromSelection).confidence).toBe(top(plain).confidence);
   });
 });

@@ -61,6 +61,12 @@ import {
   updateAlignmentEntrySelection,
 } from './utils/alignmentHistoryUtils';
 import {
+  addQuoteAlignmentHistory,
+  fetchAlignmentQuoteIndex,
+  getQuoteAlignmentHistory,
+} from './utils/alignmentQuoteHistoryUtils';
+import { TRANSLATION_NOTES } from './common/constants';
+import {
   countOlSelections,
   getCheckOlKeys,
   getCheckOlPlace,
@@ -105,6 +111,11 @@ const selectionsData = {
   // the `llmUseAlignmentHistory` setting is off
   alignmentEntries: null,
   alignmentGroupId: null,
+  // translationNotes: every aligned verse of the projects, indexed by original-language lemmas
+  // (`fetchAlignmentQuoteIndex`; plans/translation-notes-suggestions.md, Step 3), or null when the
+  // `llmUseAlignmentHistory` setting is off; read once per tool session, since it reads every
+  // alignment chapter of the projects
+  quoteIndex: null,
   // the group's history keyed by the original-language quote, `{ lemma: {}, form: {} }`
   // (plans/original-language-history.md, Step 3); not saved, and sent to the algorithm only as
   // each check's `olHistory`
@@ -409,7 +420,7 @@ function Container({
                 const request = {
                   ...data,
                   // copy - selectionsData is reused for each check
-                  selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId),
+                  selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId, gatewayLanguageQuote_),
                   olWords: getOlWordsForCheck(projectSaveLocation, contextId),
                   placement: getPlacementForCheck(projectSaveLocation, contextId, verseText, targetLanguageDetails?.id),
                 };
@@ -460,6 +471,7 @@ function Container({
     // alignments may have changed in another tool since the group's alignment history was read
     selectionsData.alignmentGroupId = null;
     selectionsData.alignmentEntries = null;
+    selectionsData.quoteIndex = null;
 
     settingsHelper.loadCorrectPaneSettings(
       setToolSettings,
@@ -563,6 +575,27 @@ function Container({
     if (!settingsForSuggestionsRef.current?.llmUseAlignmentHistory) {
       selectionsData.alignmentEntries = null;
       selectionsData.alignmentGroupId = null;
+      selectionsData.quoteIndex = null;
+      return;
+    }
+
+    if (toolName === TRANSLATION_NOTES) {
+      // a tN group is a category (figs-metaphor), so the group's alignments would mix unrelated
+      // quotes: tN looks up the check's own quote in every aligned verse instead
+      selectionsData.alignmentEntries = null;
+      selectionsData.alignmentGroupId = null;
+
+      if (!selectionsData.quoteIndex && projectSaveLocation) {
+        try {
+          const loadOlBook = (projectsFolder, bookId) => loadOlBookForSuggestions(projectsFolder, bookId, olBooksCache);
+          selectionsData.quoteIndex = fetchAlignmentQuoteIndex(projectSaveLocation, { loadOlBook });
+        } catch (e) {
+          console.warn('updateAlignmentHistory - alignment quote index not read', e);
+          selectionsData.quoteIndex = {
+            verses: [], runs: new Map(), renderings: new Map(),
+          };
+        }
+      }
       return;
     }
 
@@ -678,19 +711,38 @@ function Container({
 
   /**
    * The history data sent with a check's suggestion request: a copy of `selectionsData` whose
-   * `selections` also hold the group's alignment history, without the check's own verse.
+   * `selections` also hold the group's alignment history, without the check's own verse. For
+   * translationNotes with "Use word alignments" on, the alignment history is that of the check's
+   * whole quote (`getQuoteAlignmentHistory`), and `quoteCalibration` has the selection history
+   * without it, so `getBestSelections` scales the algorithm's confidences
+   * (`calibrateQuoteConfidences`) before choosing between it and the AI.
    * @param {string} projectSaveLocation - path to the current project folder
    * @param {object} checkContextId - the check the request is for
+   * @param {string} alignedGLText - the check's GL phrase
    * @returns {object}
    */
-  function getSelectionsDataForCheck(projectSaveLocation, checkContextId) {
+  function getSelectionsDataForCheck(projectSaveLocation, checkContextId, alignedGLText) {
     const {
-      alignmentEntries, olSelections, ...rest
+      alignmentEntries, olSelections, quoteIndex, ...rest
     } = selectionsData;
+    const projectName = getProjectName(projectSaveLocation);
+    let selections = getSuggestionHistory(selectionsData.selections, alignmentEntries, projectName, checkContextId);
+    let quoteCalibration;
+
+    if (quoteIndex && toolName === TRANSLATION_NOTES) {
+      selections = addQuoteAlignmentHistory(selections, getQuoteAlignmentHistory(quoteIndex, checkContextId,
+        getOlBookForCheck(projectSaveLocation, checkContextId), {
+          projectName,
+          glPhrase: alignedGLText,
+          glLanguageId: gatewayLanguageCode,
+          targetLang: manifest?.target_language?.id,
+        }));
+      quoteCalibration = { selectionHistory: selectionsData.selections };
+    }
     return {
       ...rest,
-      selections: getSuggestionHistory(selectionsData.selections, alignmentEntries,
-        getProjectName(projectSaveLocation), checkContextId),
+      ...(quoteCalibration ? { quoteCalibration } : {}),
+      selections,
       olHistory: getOlHistoryForCheck(
         getSuggestionOlHistory(olSelections, alignmentEntries, getProjectName(projectSaveLocation), checkContextId),
         checkContextId, getOlBookForCheck(projectSaveLocation, checkContextId)),
@@ -1098,7 +1150,7 @@ function Container({
       llmQueryUrl: llmQueryUrl_,
       llmUseLocalServer: llmUseLocalServer_,
       llmTemperature,
-      selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId),
+      selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId, alignedGLText),
       olWords: getOlWordsForCheck(projectSaveLocation, contextId),
       placement: getPlacementForCheck(projectSaveLocation, contextId, verseText, targetLanguageDetails?.id),
       targetLanguageDetails,

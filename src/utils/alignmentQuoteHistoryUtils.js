@@ -7,13 +7,21 @@
  * languages have no aligned books, so callers keep it apart from the selection history and must work
  * without it.
  *
- * Not exported from `src/index.js` yet: the training data builder uses it to measure the source first.
+ * The app uses it for translationNotes checks when "Use word alignments" is on (`Container.js`:
+ * {@link fetchAlignmentQuoteIndex} once per tool session, {@link getQuoteAlignmentHistory} per check),
+ * with the whole quote only: the combinations of its parts helped the algorithm but not the AI. The
+ * training data builder uses the same index. Not exported from `src/index.js`.
  */
+import fs from 'fs-extra';
+import path from 'path-extra';
 import { NT_ORIG_LANG, OT_ORIG_LANG } from '../common/constants';
-import { isNT } from '../common/booksOfTheBible';
-import { getAlignedTargetWords } from './alignmentHistoryUtils';
-import { getSelectionHistoryKey, normalizeForCompare } from './checkingSuggestionsUtils';
-import { getOlVerseWords } from './originalLanguageUtils';
+import { isBibleBookId, isNT } from '../common/booksOfTheBible';
+import { getDetailsFromProjectNameMini, readJsonFile } from '../helpers/fileHelpers';
+import { getAlignedTargetWords, getAlignmentChapterPath } from './alignmentHistoryUtils';
+import {
+  cleanGlQuote, getProjectInfo, getSelectionHistoryKey, normalizeForCompare,
+} from './checkingSuggestionsUtils';
+import { getCheckOlWords, getOlVerseWords } from './originalLanguageUtils';
 
 /** longest run of original-language words indexed (a longer quote has no whole-quote match) */
 export const MAX_QUOTE_RUN = 10;
@@ -247,51 +255,137 @@ function topRenderings(tally, max) {
 }
 
 /**
- * How much the algorithm's confidence is scaled for a translationNotes answer, by where its rendering
- * comes from and whether it has fewer words than the GL phrase (plans/translation-notes-suggestions.md,
- * Step 3, calibration). Fitted on the Vietnamese tN cases of 1 Corinthians and Hebrews (factor = right
- * answers / sum of confidences, for confidences of 60 or more), rounded, and checked on Luke, Ruth and
- * Titus: answers from alignment history alone were right far less often than their confidence said,
- * mostly because the translator's answer had a small word more (e.g. "là sự chết" for "sự chết").
+ * Indexes every aligned verse of the projects with the current project's target language and resource
+ * id (from the project folder names, as for the selection history), the current project included, for
+ * {@link getQuoteAlignmentHistory}. It reads every alignment chapter of those projects, so build it
+ * once (per tool session) rather than per group.
+ * @param {string} projectSaveLocation - path to the current project folder
+ * @param {object} options
+ * @param {function(string, string): (object|null)} options.loadOlBook - the original-language bible
+ *   book `(projectsFolder, bookId)`, keyed by chapter then verse
+ * @param {number} [options.maxRun=MAX_QUOTE_RUN]
+ * @returns {object} - from {@link buildAlignmentQuoteIndex}; with no verses when nothing is aligned
  */
-export const QUOTE_CONFIDENCE_FACTORS = {
-  selection: { full: 1, short: 0.8 },
-  alignment: { full: 0.8, short: 0.4 },
-};
+export function fetchAlignmentQuoteIndex(projectSaveLocation, { loadOlBook, maxRun = MAX_QUOTE_RUN }) {
+  const {
+    projectsFolder, currentLanguageId, currentResourceId,
+  } = getProjectInfo(projectSaveLocation);
+  const verses = [];
 
-/**
- * Scales the algorithm's confidences for a translationNotes check with {@link QUOTE_CONFIDENCE_FACTORS}:
- * a rendering that is not in the selection history (so it came from alignment history) and a rendering
- * with fewer words than the GL phrase get lower confidences. Span options (`isSpanSuggestion`) keep
- * theirs, which are capped already. The options are returned best first.
- * @param {Array<{selections: Array<{text: string}>, confidence: number}>} options - the algorithm's options
- * @param {object} details
- * @param {string} details.glPhrase - the check's GL phrase
- * @param {Object<string, Object<string, number>>} details.selectionHistory - the history without the
- *   alignment history (`{ glKey: { rendering: count } }`)
- * @param {string} details.targetLang
- * @returns {Array<object>} - new option objects; `[]` for none
- */
-export function calibrateQuoteConfidences(options, {
-  glPhrase, selectionHistory, targetLang,
-}) {
-  const selected = new Set();
-
-  for (const tally of Object.values(selectionHistory || {})) {
-    for (const rendering of Object.keys(tally || {})) {
-      selected.add(getSelectionHistoryKey(rendering, targetLang));
-    }
+  if (!projectsFolder || !fs.existsSync(projectsFolder)) {
+    return buildAlignmentQuoteIndex(verses, { maxRun });
   }
 
-  const glWords = (glPhrase || '').split(/\s+/).filter(Boolean).length;
-  return (options || []).map(option => {
-    if (option.isSpanSuggestion) {
-      return option;
+  for (const projectName of fs.readdirSync(projectsFolder).sort()) {
+    const {
+      bookId, languageId, resourceId,
+    } = getDetailsFromProjectNameMini(projectName);
+
+    if (!isBibleBookId(bookId) || languageId !== currentLanguageId || resourceId !== currentResourceId) {
+      continue;
     }
 
-    const words = (option.selections || []).map(selection => selection.text);
-    const source = selected.has(getSelectionHistoryKey(words.join(' '), targetLang)) ? 'selection' : 'alignment';
-    const factor = QUOTE_CONFIDENCE_FACTORS[source][words.length < glWords ? 'short' : 'full'];
-    return factor === 1 ? option : { ...option, confidence: Math.round(option.confidence * factor) };
-  }).sort((a, b) => b.confidence - a.confidence);
+    const projectPath = path.join(projectsFolder, projectName);
+    const alignmentFolder = path.dirname(getAlignmentChapterPath(projectPath, bookId, 1));
+
+    if (!fs.existsSync(alignmentFolder)) {
+      continue;
+    }
+
+    const olBook = loadOlBook(projectsFolder, bookId);
+
+    if (!olBook) {
+      continue;
+    }
+
+    for (const file of fs.readdirSync(alignmentFolder).filter(name => /^\d+\.json$/.test(name))) {
+      const chapter = file.replace('.json', '');
+      const alignmentChapter = readJsonFile(path.join(alignmentFolder, file));
+      const verseTexts = alignmentChapter && readJsonFile(path.join(projectPath, bookId, file));
+
+      if (!alignmentChapter || !verseTexts) {
+        continue;
+      }
+
+      for (const verse of Object.keys(alignmentChapter)) {
+        const verseText = typeof verseTexts[verse] === 'string' ? verseTexts[verse].trim() : '';
+        const aligned = verseText && toAlignedVerse({
+          projectName, bookId, chapter, verse, verseText, alignments: alignmentChapter[verse]?.alignments,
+        }, olBook[chapter]?.[verse]?.verseObjects);
+
+        if (aligned) {
+          verses.push(aligned);
+        }
+      }
+    }
+  }
+  return buildAlignmentQuoteIndex(verses, { maxRun });
 }
+
+/**
+ * A check's word alignment history for its whole quote: the target words aligned to the same run of
+ * lemmas in the indexed verses (all projects), leaving out the check's own verse in the current
+ * project, whose alignment is the answer. Keyed by the check's own GL phrase, as the selection history
+ * keys it: the renderings are of the same original words, so they are for this phrase.
+ * @param {object} index - from {@link fetchAlignmentQuoteIndex}
+ * @param {object} contextId - the check
+ * @param {object|null} olBook - the check's book of the original-language bible
+ * @param {object} details
+ * @param {string} details.projectName - the current project folder name
+ * @param {string} details.glPhrase - the check's GL phrase (aligned GL text)
+ * @param {string} details.glLanguageId
+ * @param {string} details.targetLang
+ * @returns {Object<string, Object<string, number>>} - `{ glKey: { rendering: count } }`; `{}` when none
+ */
+export function getQuoteAlignmentHistory(index, contextId, olBook, {
+  projectName, glPhrase, glLanguageId, targetLang,
+}) {
+  const olWords = index?.verses?.length ? getCheckOlWords(contextId, olBook) : null;
+  const glKey = glPhrase ? getSelectionHistoryKey(cleanGlQuote(glPhrase), glLanguageId) : '';
+
+  if (!olWords?.length || !glKey) {
+    return {};
+  }
+
+  const {
+    bookId, chapter, verse,
+  } = contextId.reference || {};
+  const { whole } = getAlignmentQuoteHistory(index, olWords.map(word => word.lemma), {
+    targetLang,
+    isExcluded: indexed => indexed.projectName === projectName && indexed.bookId === bookId &&
+      String(indexed.chapter) === String(chapter) && String(indexed.verse) === String(verse),
+    sourceOf: () => 'same',
+  });
+  return Object.keys(whole.same).length ? { [glKey]: whole.same } : {};
+}
+
+/**
+ * The selection history with a check's quote alignment history added (counts summed).
+ * @param {Object<string, Object<string, number>>} selections - not changed
+ * @param {Object<string, Object<string, number>>} quoteHistory - from {@link getQuoteAlignmentHistory}
+ * @returns {Object<string, Object<string, number>>} - `selections` itself when there is nothing to add
+ */
+export function addQuoteAlignmentHistory(selections, quoteHistory) {
+  if (!Object.keys(quoteHistory || {}).length) {
+    return selections;
+  }
+
+  const merged = {};
+
+  for (const [glKey, renderings] of Object.entries(selections || {})) {
+    merged[glKey] = { ...renderings };
+  }
+
+  for (const [glKey, renderings] of Object.entries(quoteHistory)) {
+    const target = merged[glKey] || (merged[glKey] = {});
+
+    for (const [rendering, count] of Object.entries(renderings)) {
+      target[rendering] = (target[rendering] || 0) + count;
+    }
+  }
+  return merged;
+}
+
+// moved to checkingSuggestionsUtils.js, which applies it in getBestSelections; exported here too for
+// the measuring helpers
+export { QUOTE_CONFIDENCE_FACTORS, calibrateQuoteConfidences } from './checkingSuggestionsUtils';

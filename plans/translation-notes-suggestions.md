@@ -437,6 +437,59 @@ the algorithm adds almost nothing on top of the AI: the AI is right about as oft
 the algorithm is sure. For tN the algorithm's role is the suggestions without an AI model (23.0% best,
 against 9.8% today), and keeping the AI from being overruled by wrong sure answers.
 
+**Tamil (2026-12-09).** The same measurements on `ta_irv` 1 Corinthians, Acts, Hebrews, John and Luke
+(7,989 cases, built as above; a language in no fine-tune's training data). The calibration factors are
+the Vietnamese ones, unchanged, so Tamil is a held-out language for them.
+
+| Algorithm run | Top-1 | ≥95 | ≥95 right |
+|---|---|---|---|
+| baseline | 13.0% | 310 | 89.7% |
+| baseline `_cal` | 12.7% | | |
+| `al-books-whole` | 23.1% | 1,048 | 81.1% |
+| `al-books-whole_cal` | 22.9% | 122 | 93.4% |
+| `al-books-combos_cal` | 26.1% | | |
+| `tw-books-both-span` | 18.3% | | 91.1% |
+| `tw-books-both-span` + `al-books-combos-span` `_cal` | 27.1% | 122 | 93.4% |
+
+AI (r0v6 1.7B GGUF Q5_K_M, llama-server, one request per query; paired, exact McNemar p):
+
+| Cases | n | baseline | `al-books-whole` | diff | p |
+|---|---|---|---|---|---|
+| all | 7,989 | 34.7% | 37.3% | +2.6 | 5e-23 (332 gained, 124 lost) |
+| whole quote in alignment history | 3,161 | 55.7% | 62.3% | +6.6 | |
+| parts only | 4,639 | 20.1% | 20.1% | 0 | (no change in input) |
+| no alignment history | 189 | 41.8% | 41.8% | 0 | |
+
+Unlike Vietnamese (+0.4, p=0.15), whole-quote alignment history helps the AI clearly on Tamil. Asking
+the AI for every case (`certain-101`) gave 37.4% (+0.1 against the shipped threshold, p=0.42).
+Threshold with the AI (algorithm answers at or above the threshold, the always-ask AI's otherwise):
+
+| Algorithm answers from | AI always | ≥100 | ≥95 | ≥80 | ≥60 |
+|---|---|---|---|---|---|
+| baseline (no alignment history) | 37.4% | 37.5% | 37.6% (310, 89.7%; AI 84.5%) | 37.6% | 37.6% |
+| `al-books-whole` (uncalibrated) | 37.4% | 37.5% | 37.3% (1,048, 81.1%; AI 81.7%) | 37.1% | 37.1% |
+| `al-books-whole_cal` | 37.4% | 37.4% | 37.5% (122, 93.4%; AI 88.5%) | 37.5% | 37.6% |
+| `tw-books-both-span` + `al-books-combos-span` `_cal` | 37.4% | 37.4% | 37.5% (122, 93.4%; AI 88.5%) | **38.2%** (909, 67.7%; AI 60.9%) | 37.3% |
+
+Findings: the calibration holds on a new language (95+ answers 81% → 93% right, a little under the 97%
+on Vietnamese); the threshold changes top-1 by at most about 1 point either way; the best Tamil mix is
+the span run at ≥80 (38.2%), but that threshold is 49.1% against 50.6% on Vietnamese, so it is not a
+general setting. Keep 95 with calibration. Tamil top-1 is much lower than Vietnamese (37% against 51%),
+mostly in the parts-only cases (20.1%), where neither history has the whole quote.
+
+**In the app (2026-12-09).** With "Use word alignments" on, `Container.js` builds the index for a
+translationNotes session (`fetchAlignmentQuoteIndex`, in `updateAlignmentHistory`; the group alignment
+entries tW uses are not read for tN) and each request's history gets the check's whole-quote alignment
+history (`getQuoteAlignmentHistory`, `addQuoteAlignmentHistory`). Its `selectionsData.quoteCalibration`
+makes `getBestSelections` apply `calibrateQuoteConfidences` to the algorithm's options (moved to
+`checkingSuggestionsUtils.js`) before the threshold, as the threshold tables above assume. Only the
+whole quote: combos and spans helped the algorithm alone but cost the AI 2.2 points on Vietnamese.
+Checked against the case files (a temporary test): the app's history equals `history_alignment` +
+`history_alignment_other_books` for all 7,989 Tamil and 6,621 Vietnamese cases. Building the index took
+0.5 s for Tamil (3,777 aligned verses in 5 projects) and lookups about 0.1-2 ms per check. Not done:
+whether translationCore shows the suggestions UI for tN at all (Step 7), and the current project's
+alignments are read once per session, so alignments changed in wordAlignment show after reopening tN.
+
 ### Step 4: translationWords history for the original-language words in the tN quote
 
 **4a. Build the history.**
