@@ -126,7 +126,6 @@ export function mergeBestSelections(aiOptions = [], algorithmOptions = []) {
  *       retryOrFallback(phrase);
  *     } else {
  *       displaySuggestions(results.bestSelections);
- *       updateMetrics(results.elapsedStr, results.model);
  *     }
  *   });
  * }

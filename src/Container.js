@@ -48,7 +48,6 @@ import {
   redactOptions,
   saveSettingsForChecking_,
   updatedPreviousSelectionsData,
-  updateLlmMetrics,
   usesAiServer,
 } from './utils/checkingSuggestionsUtils';
 import { LlmRequestQueue } from './utils/LlmRequestQueue';
@@ -1162,7 +1161,6 @@ function Container({
       bestSelections,
       elapsedStr,
       model,
-      cached,
     } = results || {};
 
     if (!error) {
@@ -1198,12 +1196,6 @@ function Container({
             }
           }
         }
-      }
-
-      if (!cached) {
-        delay(100).then(() => {
-          updateLlmMetrics(projectSaveLocation, llmUseLocalServer_ ? 'localServer' : llmQueryUrl, model, elapsedStr);
-        });
       }
     } else {
       console.log('getSuggestions error', {});
