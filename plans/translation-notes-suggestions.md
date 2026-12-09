@@ -18,6 +18,12 @@ suggestions come mainly from:
 3. **translationNotes history**: other tN checks' selections. It is unclear how much this adds;
    measure it (Step 6) before relying on it.
 
+**Word alignments have two roles; keep them apart (clarified 2026-12-09).** The test and training
+cases always take their expected answers from the word alignments. As a suggestion source, alignment
+history is used only when alignment data exists and the user has turned it on, and many languages have
+no aligned books. So alignment history goes under its own keys in the case files, every result is
+reported with and without it, and the suggestions must stand on their own without it.
+
 ## What exists now (checked 2026-12-07)
 
 - **The suggestion code already runs with any `toolName`.** `Container.js` passes `toolName` to
@@ -321,6 +327,61 @@ on tN cases with tW history lines (Step 8).
   overlap) separately, since long answers will rarely match exactly.
 - Watch the cost: this reads every alignment chapter of every matching project. Build it once
   per target language and cache it, rather than per group as tW does.
+
+**Built (2026-12-09).** `src/utils/alignmentQuoteHistoryUtils.js` (not exported from `src/index.js`
+yet): `toAlignedVerse` (a verse's OL words with occurrences and NFC lemmas), `buildAlignmentQuoteIndex`
+(every run of up to `MAX_QUOTE_RUN` = 10 consecutive OL words, by lemmas) and
+`getAlignmentQuoteHistory` (the whole quote as one run; parts = the longest run with a rendering
+starting at each quote word, shorter than the quote, leaving out runs inside another; at most
+`MAX_HITS_PER_RUN` = 300 verses read per run and `MAX_PART_RENDERINGS` = 10 renderings kept per part).
+A run's rendering is `getAlignedTargetWords` for those OL words in that verse, so a run aligned
+together with other OL words gives nothing. Quotes split with `&` are looked up as one run, so their
+whole quote rarely matches; their parts still do.
+
+The builder (`loadAlignmentIndexOfLanguage`, `getAlignmentHistoryForCase`) indexes the 2,022 aligned
+verses of the five `vi_glt_*` projects (about 4 s per build) and gives each tN case, without its own
+verse: `history_alignment` (same project), `history_alignment_other_books`, both keyed by the case's
+own GL phrase (the renderings are of the same OL words), and `alignment_parts` (shape of `tw_parts`).
+The runner adds them with `LLM_TRAINING_ALIGNMENT_HISTORY=same|books`, `LLM_TRAINING_ALIGNMENT_PARTS=
+whole|combos` and `LLM_TRAINING_ALIGNMENT_SPANS=1` (`addAlignmentHistoryToCase`, `addSpanOptions` in
+`__tests__/helpers/twHistoryHelpers.js`; result files `_al-<mode>-<parts>[-span]`).
+
+Coverage (6,621 cases): 2,653 (40%) have whole-quote alignment history, and the expected answer is among
+those renderings in 1,278 of them (the most aligned rendering in 721, 10.9% of all); 5,084 have parts;
+6,459 (97.6%) have one or the other.
+
+The rebuild also picked up changes in the projects: after the files were committed (2026-12-08),
+the projects were saved again in translationCore (e.g. 417 tW index files and 24 alignment chapters of
+`vi_glt_luk_book`), so `history_tw`, `tw_parts` and some note texts changed. The expected answers,
+`history` and GL phrases did not.
+
+**Algorithm results (2026-12-09, 6,621 cases; `score_tn.py` in the session scores by exact words, so
+its numbers are 0.1-0.2 above the runner's).**
+
+| Run | Top-1 | Top-3 | Word precision | Word recall | ≥60 (right) | 100 (right) |
+|---|---|---|---|---|---|---|
+| baseline (`history` only) | 9.8% | 11.5% | 45.7% | 22.9% | 513 (85.2%) | 80 (93.8%) |
+| `al-same-whole` | 17.6% | 19.8% | 55.2% | 32.2% | 1,321 (73.9%) | 243 (89.7%) |
+| `al-books-whole` | 18.6% | 21.4% | 56.4% | 33.4% | 1,442 (71.4%) | 244 (87.3%) |
+| `al-books-combos` | 20.6% | 23.8% | 68.5% | 42.3% | 1,646 (67.8%) | 295 (82.4%) |
+| `al-books-combos-span` | 21.9% | 26.3% | 70.0% | 46.1% | 2,120 (56.7%) | 295 (82.4%) |
+| `tw-books-both-span` | 12.3% | 14.8% | 62.7% | 30.9% | 706 (76.9%) | 118 (89.8%) |
+| `tw-books-both-span` + `al-books-whole` | 19.3% | 22.7% | 69.1% | 38.3% | 1,539 (69.1%) | 205 (86.3%) |
+| `tw-books-both-span` + `al-books-combos-span` | **22.6%** | **27.4%** | **74.5%** | **47.4%** | 2,228 (56.0%) | 230 (83.0%) |
+
+`tw-books-both-span` is 12.3% here against 13.4% on 2026-12-08: the projects' tW data changed (above).
+Alignment history more than doubles the algorithm's top-1, and the same project's other verses give most
+of it (17.6% of 18.6%). But the confidences no longer hold: the answers at 100 drop from 93.8% to
+87.3% (whole) and 82.4% (combos), and at 95 or more the app takes the algorithm's answer without the AI.
+
+**AI results (1.7B r0v6, `al-books-whole`, the whole-quote renderings as history lines).** 49.6% top-1
+with the app's fallback (runner), against 49.0% without. Paired by exact words: 50.3% against 49.9%,
+252 cases right only with alignment history, 220 only without, exact McNemar p = 0.15, so no clear
+change. On the 2,653 cases with whole-quote alignment history: 64.1% against 62.9% (algorithm alone
+45.0%); the 3,968 without are unchanged (41.2%). By the algorithm's confidence on those cases: at 95+
+(611, answered by the algorithm) 79.4%; at 60-79 the algorithm 67.4%, the app 73.1%; below 60 the
+algorithm 13.9%, the app 50.9%. Unlike the single-word tW lines (45.1%), whole-quote lines don't
+hurt the AI, but they don't help it much either: the model already finds most of what they give.
 
 ### Step 4: translationWords history for the original-language words in the tN quote
 

@@ -15,6 +15,50 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "שָׁאַר"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "và bà bị bỏ lại": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אִשָּׁה",
+          "שְׁנַיִם"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "cùng với vợ và hai": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אִישׁ"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "chồng": 4,
+          "người đó": 3,
+          "người này": 2,
+          "người": 2,
+          "một người nọ": 1,
+          "chồng của": 1,
+          "chồng mình": 1,
+          "bên chồng": 1,
+          "một người": 1,
+          "chồng con": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "nên người:2 đàn bà bị bỏ lại không có hai:2 con trai lẫn chồng mình"
     ],
@@ -194,6 +238,36 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "נָגַד"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nàng kể cho biết": 1,
+          "ông ấy sẽ cho biết": 1,
+          "rồi nàng kể": 1,
+          "hãy thì nói": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נָגַד"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "nàng kể cho biết": 1,
+          "ông ấy sẽ cho biết": 1,
+          "rồi nàng kể": 1,
+          "hãy thì nói": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "đã:2 được tường thuật đầy đủ cho ta"
     ],
@@ -333,6 +407,53 @@
       {
         "lemmas": [
           "בָּרַךְ"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "nguyện ban phước cho ông": 1,
+          "nguyện được phước": 1,
+          "đáng được ban phước": 1,
+          "chúc tụng": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "הָיָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "chuyện xảy ra": 2,
+          "lúc ấy có": 1,
+          "và sống": 1,
+          "mình vốn ở": 1,
+          "để chúng nó có thể trở thành": 1,
+          "để lấy": 1,
+          "mẹ lấy": 1,
+          "lấy": 1,
+          "nguyện và đến": 1,
+          "con được": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נָכַר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "đến nỗi ông quan tâm tới con": 1,
+          "có thể nhìn biết": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בָּרַךְ"
         ],
         "quoteIndex": 2,
         "same": {
@@ -517,6 +638,50 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "בָּרַךְ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nguyện ban phước cho ông": 1,
+          "được phước": 1,
+          "đáng được ban phước": 1,
+          "chúc tụng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "הוּא"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bà": 2,
+          "nàng": 2,
+          "ông": 1,
+          "cô ấy là": 1,
+          "ông ấy": 1,
+          "rồi chính": 1,
+          "người là": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "chúa hằng hữu": 16,
+          "về còn chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nguyện ông ấy được phước từ Chúa Hằng Hữu"
     ],
@@ -685,6 +850,43 @@
         "same": {
           "lúa mạch": 3,
           "đấu lúa mạch": 2
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "עַד",
+          "כָּלָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "cho đến khi ông ấy đã xong": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "קָצִיר",
+          "שְׂעֹרָה"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "vụ gặt lúa mạch": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "קָצִיר"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "vụ gặt": 1,
+          "vụ thu hoạch": 1
         },
         "otherBooks": {}
       }
@@ -894,6 +1096,29 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אִישׁ"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "chồng": 4,
+          "người này": 2,
+          "người": 2,
+          "người đó": 2,
+          "một người nọ": 1,
+          "chồng của": 1,
+          "lẫn chồng mình": 1,
+          "chồng mình": 1,
+          "bên chồng": 1,
+          "một người": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "người đó:2 giật mình"
     ],
@@ -1000,6 +1225,40 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "do not let it be known": {
+        "đừng để biết là con": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "đừng": 5,
+          "không đâu": 1,
+          "chẳng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יָדַע"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "con biết": 2,
+          "để biết là con": 1,
+          "con phải biết": 1,
+          "biết": 1,
+          "để tôi được biết": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Đừng để bị phát giác"
     ],
@@ -1112,6 +1371,82 @@
         "same": {
           "tới cổng thành": 1,
           "tại cổng thành": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לֹא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "không": 6,
+          "chẳng phải": 3,
+          "chẳng": 2,
+          "phải không": 1,
+          "đừng": 1,
+          "chưa từng": 1,
+          "và chớ": 1,
+          "và đừng gì cả": 1,
+          "kẻo e": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שֵׁם",
+          "מוּת"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "danh của người đã khuất": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מוּת",
+          "עִם"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "những người đã khuất và với mẹ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אָח"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "anh em của chúng ta": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שַׁעַר"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "thành này": 1,
+          "tới cổng thành": 1,
+          "tại cổng thành": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מָקוֹם"
+        ],
+        "quoteIndex": 7,
+        "same": {
+          "chỗ": 1
         },
         "otherBooks": {}
       }
@@ -1462,6 +1797,60 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לֹא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "không": 6,
+          "chẳng phải": 3,
+          "phải không": 1,
+          "đừng": 1,
+          "chưa từng": 1,
+          "và chớ": 1,
+          "và đừng gì cả": 1,
+          "kẻo e": 1,
+          "chẳng": 1,
+          "hầu cho không": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "chuộc nó": 2,
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "người có quyền chuộc sản nghiệp": 1,
+          "một người khác được chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יוֹם"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "hôm nay": 5,
+          "trong thời": 1,
+          "vào ngày": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "chẳng để cho bà thiếu đi người có quyền chuộc sản nghiệp ngày nay"
     ],
@@ -1652,6 +2041,35 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "six of barley": {
+        "sáu đấu lúa mạch": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "שֵׁשׁ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "sáu": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שְׂעֹרָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "lúa mạch": 4,
+          "đấu lúa mạch": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "sáu đấu lúa mạch"
     ],
@@ -1744,6 +2162,38 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "שִׁית"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "rồi ôm cậu": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ở trên": 2,
+          "trên": 2,
+          "vì cớ họ": 1,
+          "xuống": 1,
+          "chạm vào": 1,
+          "vào": 1,
+          "lên trên": 1,
+          "liên quan đến": 1,
+          "hay liên quan": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "đổ vào cho nàng:2"
     ],
@@ -1857,6 +2307,35 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "six of barley": {
+        "sáu đấu lúa mạch": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "שֵׁשׁ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "sáu": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שְׂעֹרָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "lúa mạch": 4,
+          "đấu lúa mạch": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "sáu đấu lúa mạch"
     ],
@@ -1955,6 +2434,14 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "now this": {
+        "đó sao": 1,
+        "này": 2
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Bấy giờ đây là"
     ],
@@ -2027,6 +2514,14 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "his feet": {
+        "ở chân ông lên": 1,
+        "nơi chân mình": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "ở chân ông:3 ấy:3"
     ],
@@ -2102,6 +2597,36 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "and uncovered his feet": {
+        "giở mền ở chân ông ấy": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "גָּלָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "giở mền": 1,
+          "mình cần bày tỏ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מַרְגְלָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ở chân ông ấy": 1,
+          "nơi chân mình": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "rồi:2 giở mền ở:2 chân ông:3 lên"
     ],
@@ -2211,6 +2736,52 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "and he went in to her": {
+        "sau đó nàng về với": 1,
+        "sắp bước vào": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "בּוֹא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "đã đến": 2,
+          "họ vậy đến": 1,
+          "họ đến": 1,
+          "vừa khi họ đến": 1,
+          "và đến": 1,
+          "khi đã đến": 1,
+          "cô ấy đã đến": 1,
+          "con đã đến": 1,
+          "và đi": 1,
+          "bấy giờ hãy đến": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֵל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "với": 8,
+          "đến": 3,
+          "và với": 1,
+          "nàng": 1,
+          "lại họ": 1,
+          "với bô ô": 1,
+          "với con": 1,
+          "với bà": 1,
+          "vào": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "ông ăn ở với nàng:2"
     ],
@@ -2317,6 +2888,35 @@
         "same": {
           "mô áp": 4,
           "xứ mô áp": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "שָׁמַע"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "con sẽ lắng nghe ta": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שָׂדֶה",
+          "מוֹאָב"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "tại những cánh đồng của mô áp": 1,
+          "những cánh đồng của mô áp": 1,
+          "từ các cánh đồng mô áp": 1,
+          "từ xứ mô áp": 1,
+          "từ các cánh đồng xứ mô áp": 1
         },
         "otherBooks": {}
       }
@@ -2460,6 +3060,34 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "זָקֵן"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "trong số các trưởng lão trong": 1,
+          "các trưởng lão của": 1,
+          "với các trưởng lão": 1,
+          "và các trưởng lão": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "הָיָה",
+          "אִישׁ"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "lấy chồng": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "mẹ:2 quá già để lấy chồng"
     ],
@@ -2586,6 +3214,44 @@
     },
     "history_tw_other_books": {},
     "tw_parts": [
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "chúa hằng hữu": 15,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "יָצָא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "vậy bà rời": 1,
+          "nàng sau đó lấy ra": 1,
+          "con ra ngoài": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יָד"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "từ tay": 2
+        },
+        "otherBooks": {}
+      },
       {
         "lemmas": [
           "יְהֹוָה"
@@ -2752,6 +3418,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "và nàng:2 tình cờ đến:2"
     ],
@@ -2879,6 +3548,42 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "the young men": {
+        "các gã trai trẻ hầu việc mình": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֵת"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "với": 2,
+          "cùng mẹ": 1,
+          "cùng mình": 1,
+          "lẫn": 1,
+          "cùng với": 1,
+          "chung với": 1,
+          "cũng": 1,
+          "cùng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַעַר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người đầy tớ": 2,
+          "các tôi tớ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "các gã trai trẻ"
     ],
@@ -2986,6 +3691,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "việc con làm"
     ],
@@ -3123,6 +3831,46 @@
           "người đầy tớ": 2,
           "mấy thanh niên": 1,
           "các tôi tớ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "צָוָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ta đã dặn rồi": 1,
+          "đã chỉ dẫn cho mình": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bô ô": 14,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "khi ấy bô ô": 1,
+          "với bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֵת",
+          "נַעַר"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "các gã trai trẻ": 1
         },
         "otherBooks": {}
       }
@@ -3299,6 +4047,28 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לֹא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "không": 6,
+          "chẳng phải": 3,
+          "chẳng": 2,
+          "phải không": 1,
+          "đừng": 1,
+          "chưa từng": 1,
+          "và đừng gì cả": 1,
+          "kẻo e": 1,
+          "hầu cho không": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "và chớ làm cho:2 nàng:3 xấu hổ"
     ],
@@ -3426,6 +4196,33 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "נָשָׂא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "rồi những người con ấy cưới": 1,
+          "và họ cất lên": 1,
+          "họ cất lên": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בּוֹא",
+          "עִיר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ông rồi đi vào trong thành": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nàng vác lên và đi vào trong thành"
     ],
@@ -3590,6 +4387,71 @@
         "same": {
           "người đầy tớ": 2,
           "mấy thanh niên": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "עִם"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "cùng với": 3,
+          "với": 3,
+          "với các con": 1,
+          "và với mẹ": 1,
+          "cùng với mẹ": 1,
+          "đồng hành với bà": 1,
+          "ở cùng anh chị em": 1,
+          "bên": 1,
+          "từ": 1,
+          "ra khỏi vòng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַעַר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người đầy tớ": 2,
+          "mấy thanh niên": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֲשֶׁר"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "mà": 12,
+          "là người": 2,
+          "thuộc về": 2,
+          "như cách mà": 1,
+          "khi": 1,
+          "nơi nào": 1,
+          "và nơi nào": 1,
+          "ở đâu": 1,
+          "người nào mà người ấy": 1,
+          "nào mà": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "דָּבַק"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "bám chặt lấy": 1,
+          "cứ theo sát": 1,
+          "vậy nàng theo sát": 1
         },
         "otherBooks": {}
       }
@@ -3806,6 +4668,51 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֲשֶׁר",
+          "הָיָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "mà mình vốn ở": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֵת"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "với": 2,
+          "cùng mẹ": 1,
+          "cùng mình": 1,
+          "lẫn": 1,
+          "cùng với": 1,
+          "cũng": 1,
+          "cùng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַעֲרָה"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "cô gái trẻ": 2,
+          "các đầy tớ gái của ta": 1,
+          "các đầy tớ gái của ông ấy": 1,
+          "các đầy tớ gái của": 1,
+          "thiếu phụ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "mà con:2 vốn làm việc chung với các đầy tớ gái của:2 người:2"
     ],
@@ -4013,6 +4920,48 @@
         "same": {
           "trong sự thương xót": 1,
           "sự thành tín ngài": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "יָטַב"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "là điều tốt đẹp": 1,
+          "khoan khoái": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "חֶסֶד"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "trong sự thương xót": 1,
+          "sự thành tín ngài": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מִן"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "khỏi": 1,
+          "các hơn con": 1,
+          "phần": 1,
+          "từ": 1,
+          "còn hơn ta": 1,
+          "bởi": 1,
+          "nơi": 1
         },
         "otherBooks": {}
       }
@@ -4240,6 +5189,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "lúc đầu"
     ],
@@ -4396,6 +5348,48 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "if he will redeem you": {
+        "người có quyền chuộc sản nghiệp": 1,
+        "nếu anh muốn chuộc nó": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אִם"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "khi nào": 1,
+          "bất luận": 1,
+          "hay": 1,
+          "nếu": 1,
+          "nếu còn": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "người có quyền chuộc sản nghiệp": 2,
+          "chuộc nó": 2,
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "một người khác được chuộc sản nghiệp": 1,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "anh muốn chuộc nó": 1,
+          "hãy thì chuộc đi": 1,
+          "anh chuộc": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "nếu người đó chuộc con"
     ],
@@ -4535,6 +5529,40 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "so she lay at his feet": {
+        "đang nằm nơi chân mình": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "שָׁכַב"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "khi ông ấy đi nghỉ": 1,
+          "nằm nghỉ": 1,
+          "và nằm xuống": 1,
+          "đang nằm": 1,
+          "hãy nằm xuống ngủ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מַרְגְלָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ở chân ông ấy": 1,
+          "ở chân ông lên": 1,
+          "nơi chân mình": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Vậy là nàng nằm"
     ],
@@ -4668,6 +5696,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֵת",
+          "כֹּל",
+          "אֲשֶׁר"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "mọi thứ thuộc về": 1,
+          "cùng mọi thứ thuộc về": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "כֹּל",
+          "אֲשֶׁר",
+          "עָשָׂה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "mọi điều mà con đã làm": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אִישׁ"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "chồng": 4,
+          "người đó": 3,
+          "người này": 2,
+          "người": 2,
+          "một người nọ": 1,
+          "chồng của": 1,
+          "lẫn chồng mình": 1,
+          "chồng mình": 1,
+          "bên chồng": 1,
+          "một người": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "mọi điều mà Bô ô đã làm cho:2 mình:2"
     ],
@@ -4881,6 +5957,49 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "כִּי"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "vì": 11,
+          "rằng": 5,
+          "bởi": 2,
+          "thà rằng thì hơn": 1,
+          "dù": 1,
+          "ngoại trừ": 1,
+          "và vì": 1,
+          "khi": 1,
+          "tuy": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אִם",
+          "כָּלָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "khi nào họ hoàn tất": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "דָּבָר"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "vấn đề": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "ngoại trừ ông ấy:2 đã làm xong vấn đề này"
     ],
@@ -5099,6 +6218,15 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "to the gate": {
+        "thành này": 1,
+        "và khỏi thành của": 1,
+        "tại cổng thành": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "tới cổng thành"
     ],
@@ -5220,6 +6348,28 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "יָשַׁב"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "và ngồi xuống": 2,
+          "họ cư ngụ": 1,
+          "là đang ngồi nghỉ": 1,
+          "thế là nàng ngồi": 1,
+          "nàng cứ sống": 1,
+          "hãy ngồi đợi": 1,
+          "rồi ngồi xuống": 1,
+          "mời ngồi": 1,
+          "vậy họ ngồi xuống": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "trước mặt mọi người đang ngồi đây"
     ],
@@ -5432,6 +6582,48 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "if you will redeem it": {
+        "người có quyền chuộc sản nghiệp": 1,
+        "nếu người đó chuộc con": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אִם"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "khi nào": 1,
+          "bất luận": 1,
+          "hay": 1,
+          "nếu": 1,
+          "còn nếu": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "người có quyền chuộc sản nghiệp": 2,
+          "chuộc nó": 2,
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "một người khác được chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nếu anh:2 muốn chuộc nó:2"
     ],
@@ -5594,6 +6786,38 @@
     },
     "history_tw_other_books": {},
     "tw_parts": [
+      {
+        "lemmas": [
+          "נַחֲלָה"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "sản nghiệp của người ấy": 1,
+          "sản nghiệp của người": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֵת"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "với": 2,
+          "cùng mẹ": 1,
+          "cùng mình": 1,
+          "lẫn": 1,
+          "cùng với": 1,
+          "chung với": 1,
+          "cũng": 1,
+          "cùng": 1
+        },
+        "otherBooks": {}
+      },
       {
         "lemmas": [
           "נַחֲלָה"
@@ -5827,6 +7051,30 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "שָׁלַף"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "cần phải cởi ra": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַעַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "giày": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "rồi ông ta cởi giày mình:2 ra"
     ],
@@ -5996,6 +7244,18 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "and also": {
+        "cũng": 1,
+        "và thậm chí": 2,
+        "và ngay cả": 1,
+        "ngay cả": 1,
+        "thậm chí": 1,
+        "nhưng thậm chí": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Còn cũng"
     ],
@@ -6173,6 +7433,33 @@
         ],
         "quoteIndex": 2,
         "same": {
+          "tới cổng thành": 1,
+          "và khỏi thành của": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "עַם",
+          "אֲשֶׁר"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "một dân tộc mà": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שַׁעַר"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "thành này": 1,
           "tới cổng thành": 1,
           "và khỏi thành của": 1
         },
@@ -6369,6 +7656,22 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "the women": {
+        "cùng với vợ": 1,
+        "vợ ông": 1,
+        "vợ": 2,
+        "người đàn bà": 1,
+        "mỗi đứa": 2,
+        "một người phụ nữ": 1,
+        "một phụ nữ": 2,
+        "vợ của": 1,
+        "vợ goá của": 1,
+        "làm vợ": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "các phụ nữ"
     ],
@@ -6511,6 +7814,20 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אָב"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "cha": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "ông nội của:2 Đa vít"
     ],
@@ -6645,6 +7962,39 @@
           "mình đã mót được": 1,
           "mình đã mót": 1,
           "con mót lúa": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לָקַט"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "để mót lúa": 2,
+          "và mót": 1,
+          "mót lúa": 1,
+          "mót": 1,
+          "hãy để nàng mót": 1,
+          "để nàng mót": 1,
+          "vậy là nàng mót": 1,
+          "mình đã mót được": 1,
+          "mình đã mót": 1,
+          "con mót lúa": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נָא"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "xin cho phép": 1
         },
         "otherBooks": {}
       }
@@ -6815,6 +8165,32 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "עָנָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ngài đã làm chứng": 1,
+          "rồi đã đáp lại": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֹּעַז",
+          "אָמַר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bô ô ông gọi": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Bô ô trả lời và nói"
     ],
@@ -6924,6 +8300,38 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "כֹּל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "mọi điều": 2,
+          "mọi việc": 1,
+          "y theo mọi điều": 1,
+          "hết thảy": 1,
+          "mọi": 1,
+          "và mọi": 1,
+          "mọi thứ": 1,
+          "tất cả": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עִיר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "vào trong thành": 2,
+          "thành": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "cả thị trấn"
     ],
@@ -7066,6 +8474,34 @@
           "dân là tộc của con": 1,
           "một dân tộc": 1,
           "dân chúng": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "זָקֵן"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "mẹ quá già": 1,
+          "trong số các trưởng lão trong": 1,
+          "các trưởng lão của": 1,
+          "và các trưởng lão": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "כֹּל",
+          "עַם"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "tất cả những người": 1
         },
         "otherBooks": {}
       }
@@ -7223,6 +8659,45 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֵת"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "với": 2,
+          "cùng mẹ": 1,
+          "cùng mình": 1,
+          "lẫn": 1,
+          "cùng với": 1,
+          "chung với": 1,
+          "cũng": 1,
+          "cùng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עַם"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "với dân tộc của mẹ": 1,
+          "dân tộc mình": 1,
+          "dân tộc của mẹ": 1,
+          "dân là tộc của con": 1,
+          "một dân tộc": 1,
+          "người dân": 1,
+          "dân chúng": 1,
+          "người": 1,
+          "những người": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "đã thăm viếng dân Ngài"
     ],
@@ -7337,6 +8812,36 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "and they lifted up their voices and cried": {
+        "họ cất tiếng lên khóc": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "נָשָׂא",
+          "קוֹל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "họ cất tiếng lên": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "קוֹל",
+          "בָּכָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "tiếng khóc": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "và họ:2 cất tiếng lên khóc"
     ],
@@ -7452,6 +8957,36 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "then they lifted up their voices and cried": {
+        "và họ cất tiếng lên khóc": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "נָשָׂא",
+          "קוֹל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "và họ cất tiếng lên": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "קוֹל",
+          "בָּכָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "tiếng khóc": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Họ cất tiếng lên khóc"
     ],
@@ -7565,6 +9100,30 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "בֵּין"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ở giữa": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֵּין"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "ở giữa": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Mẹ phân rẽ giữa con:3 và:3"
     ],
@@ -7686,6 +9245,40 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אִישׁ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "chồng": 4,
+          "người đó": 3,
+          "người này": 2,
+          "người": 2,
+          "một người nọ": 1,
+          "chồng của": 1,
+          "lẫn chồng mình": 1,
+          "chồng mình": 1,
+          "chồng con": 1,
+          "người ta": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "חַיִל"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "hiền đức": 1,
+          "cường thịnh": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "một:2 người:2 rất giàu có:2"
     ],
@@ -7816,6 +9409,42 @@
         "quoteIndex": 2,
         "same": {
           "ân huệ": 2
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֲשֶׁר"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "mà": 12,
+          "là người": 2,
+          "thuộc về": 2,
+          "như cách mà": 1,
+          "khi": 1,
+          "nơi nào": 1,
+          "và nơi nào": 1,
+          "ở đâu": 1,
+          "nào mà": 1,
+          "nước nơi": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מָצָא",
+          "חֵן",
+          "עַיִן"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "con có được ân huệ trong mắt ông": 1,
+          "nguyện con tìm được ân huệ trước mặt ông": 1
         },
         "otherBooks": {}
       }
@@ -7992,6 +9621,43 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "who was set over": {
+        "được đặt để ở trên": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "נָצַב"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "được đặt để": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "trên": 2,
+          "vì cớ họ": 1,
+          "ở trên": 1,
+          "xuống": 1,
+          "chạm vào": 1,
+          "vào": 1,
+          "lên trên": 1,
+          "con đang mặc": 1,
+          "cho nàng": 1,
+          "liên quan đến": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "đã được đặt để ở trên"
     ],
@@ -8111,6 +9777,16 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "my daughter": {
+        "các con gái của mẹ": 3,
+        "con gái của mẹ": 4,
+        "con gái của mẹ ôi": 1,
+        "con gái ta": 2
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Con gái của ta"
     ],
@@ -8207,6 +9883,61 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "נָפַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ngã ngũ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ở trên": 2,
+          "trên": 2,
+          "vì cớ họ": 1,
+          "chạm vào": 1,
+          "vào": 1,
+          "lên trên": 1,
+          "con đang mặc": 1,
+          "cho nàng": 1,
+          "liên quan đến": 1,
+          "hay liên quan": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "פָּנִים"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "vào thời xưa": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֶרֶץ"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "trong xứ": 1,
+          "xứ": 1,
+          "cùng mảnh đất": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Ru tơ cúi mặt xuống và quỳ mọp trên đất"
     ],
@@ -8401,6 +10132,39 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "have i found favor in your eyes": {
+        "con có được ân huệ trong mắt": 1,
+        "nguyện con tìm được ân huệ trước mặt ông": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "מָצָא",
+          "חֵן"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "con có được ân huệ": 1,
+          "nguyện con tìm được ân huệ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "חֵן",
+          "עַיִן"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ân huệ trong mắt": 1,
+          "ân huệ trước mặt ông": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "con có được ân huệ trong mắt ông"
     ],
@@ -8550,6 +10314,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "trước đây"
     ],
@@ -8672,6 +10439,38 @@
         "quoteIndex": 1,
         "same": {
           "ân huệ": 2
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {
+      "may i find favor in your eyes": {
+        "con có được ân huệ trong mắt": 1,
+        "con có được ân huệ trong mắt ông": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "מָצָא",
+          "חֵן"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "con có được ân huệ": 2
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "חֵן",
+          "עַיִן"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ân huệ trong mắt": 1,
+          "ân huệ trong mắt ông": 1
         },
         "otherBooks": {}
       }
@@ -8840,6 +10639,39 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "כָּנָף"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bóng cánh": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עַל"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "ở trên": 2,
+          "trên": 2,
+          "vì cớ họ": 1,
+          "xuống": 1,
+          "chạm vào": 1,
+          "vào": 1,
+          "con đang mặc": 1,
+          "cho nàng": 1,
+          "liên quan đến": 1,
+          "hay liên quan": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "ông Xin trải mép áo choàng của:2 ông:2 lên trên đầy:2 tớ:2 gái:2 của:3"
     ],
@@ -9043,6 +10875,17 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "my daughter": {
+        "các con gái của mẹ": 3,
+        "con gái của mẹ": 4,
+        "con gái của ta": 1,
+        "con gái của mẹ ôi": 1,
+        "con gái ta": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Con gái ta"
     ],
@@ -9149,6 +10992,56 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "בִּלְתִּי"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "khỏi": 1,
+          "chớ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יָלַךְ"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "đi": 3,
+          "đi đi": 2,
+          "đã dọn đi": 1,
+          "họ dọn đi": 1,
+          "các con đi": 1,
+          "mẹ đi": 1,
+          "con sẽ đi": 1,
+          "vậy là đi đường": 1,
+          "con đi": 1,
+          "vậy là nàng ra": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אַחַר"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "đằng sau": 2,
+          "theo": 1,
+          "mà không theo mẹ": 1,
+          "theo sau": 1,
+          "sau họ": 1,
+          "sau": 1,
+          "sau anh": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "khi không đi theo"
     ],
@@ -9295,6 +11188,17 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "my daughter": {
+        "các con gái của mẹ": 3,
+        "con gái của mẹ": 4,
+        "con gái của ta": 1,
+        "con gái của mẹ ôi": 1,
+        "con gái ta": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "con gái ta"
     ],
@@ -9405,6 +11309,40 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אִשָּׁה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "vợ": 2,
+          "mỗi đứa": 2,
+          "cùng với vợ": 1,
+          "vợ ông": 1,
+          "người đàn bà": 1,
+          "một người phụ nữ": 1,
+          "một phụ nữ": 1,
+          "vợ của": 1,
+          "vợ goá của": 1,
+          "làm vợ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "חַיִל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "giàu có": 1,
+          "cường thịnh": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "một phụ nữ hiền đức"
     ],
@@ -9544,6 +11482,67 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "נָכַר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "đến nỗi ông quan tâm tới con": 1,
+          "người đã quan tâm con": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אִישׁ"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "chồng": 4,
+          "người đó": 3,
+          "người này": 2,
+          "người": 2,
+          "một người nọ": 1,
+          "chồng của": 1,
+          "lẫn chồng mình": 1,
+          "chồng mình": 1,
+          "bên chồng": 1,
+          "một người": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֵת"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "với": 2,
+          "cùng mẹ": 1,
+          "cùng mình": 1,
+          "lẫn": 1,
+          "cùng với": 1,
+          "chung với": 1,
+          "cũng": 1,
+          "cùng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "רֵעַ"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "cho người kia": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "người ta có thể nhìn biết nhau"
     ],
@@ -9733,6 +11732,40 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "who are you": {
+        "cô là ai": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "מִי"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "thuộc về ai thế": 1,
+          "ai": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אַתָּה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "các vị là": 2,
+          "cô là": 1,
+          "ông là": 1,
+          "con": 1,
+          "con là": 1,
+          "anh": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Con thế nào"
     ],
@@ -9872,6 +11905,50 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "đừng": 6,
+          "không đâu": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בּוֹא"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "đã đến": 2,
+          "họ vậy đến": 1,
+          "họ đến": 1,
+          "vừa khi họ đến": 1,
+          "và đến": 1,
+          "khi đã đến": 1,
+          "cô ấy đã đến": 1,
+          "con đã đến": 1,
+          "và đi": 1,
+          "bấy giờ hãy đến": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "רֵיקָם"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "nhưng tay không": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "con chẳng nên về tay không"
     ],
@@ -10040,6 +12117,21 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "sit": {
+        "họ cư ngụ": 1,
+        "là đang ngồi nghỉ": 1,
+        "thế là nàng ngồi": 1,
+        "nàng cứ sống": 1,
+        "rồi ngồi xuống": 1,
+        "và ngồi xuống": 2,
+        "mời ngồi": 1,
+        "vậy họ ngồi xuống": 1,
+        "mọi người đang ngồi đây": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "hãy ngồi đợi"
     ],
@@ -10162,6 +12254,30 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "נָפַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ru tơ cúi": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "דָּבָר"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "vấn đề": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Thế sự việc ngã ngũ nào:2"
     ],
@@ -10332,6 +12448,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "người anh em đó:3 ơi"
     ],
@@ -10489,6 +12608,57 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "i said that": {
+        "khi ấy nói": 1,
+        "nhưng họ thưa": 1,
+        "nhưng nói": 1,
+        "mẹ nói": 1,
+        "rồi bà nói": 1,
+        "nhưng thưa": 1,
+        "những người phụ nữ hỏi": 1,
+        "nhưng bà đáp": 1,
+        "khi ấy thưa": 1,
+        "na ô mi đáp": 1,
+        "ông nói với": 1,
+        "và họ thưa": 1,
+        "kế đó hỏi": 1,
+        "và thưa": 1,
+        "cô ấy thưa": 1,
+        "thế là nói": 2,
+        "rồi thưa": 1,
+        "và nói": 2,
+        "nàng thưa": 3,
+        "kế đó nói": 1,
+        "rằng": 1,
+        "thế là hỏi": 1,
+        "rồi nói": 2,
+        "cũng nói": 1,
+        "thưa": 1,
+        "ông ấy đã nói": 1,
+        "thế rồi nói": 1,
+        "nói": 1,
+        "mẹ dặn": 1,
+        "ông hỏi": 1,
+        "nàng đáp": 1,
+        "rồi ông nói": 2,
+        "con nói": 1,
+        "vì ông đã nói": 1,
+        "bô ô bảo": 1,
+        "và bà hỏi": 1,
+        "nàng cũng thưa": 1,
+        "ông ấy bảo": 1,
+        "thế rồi na ô mi nói": 1,
+        "ông gọi": 1,
+        "thế là đáp": 1,
+        "vậy nói": 1,
+        "lúc đó nói": 1,
+        "đáp": 1,
+        "vì nói rằng": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "tôi:2 xét thấy"
     ],
@@ -10620,6 +12790,21 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "גָּלָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "giở mền": 1,
+          "rồi giở mền": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "mình cần bày tỏ rõ ràng cho anh nghe"
     ],
@@ -10803,6 +12988,15 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "on the day of": {
+        "trong thời": 1,
+        "hôm nay": 5,
+        "ngày nay": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Vào ngày"
     ],
@@ -10954,6 +13148,34 @@
           "ru tơ": 7,
           "nhưng ru tơ": 1,
           "và ru tơ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֵת",
+          "רוּת"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ru tơ": 2
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "קָנָה"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "hãy mua nó đi": 1,
+          "hãy mua nó": 1,
+          "tôi mua": 1,
+          "tôi sẽ lấy": 1
         },
         "otherBooks": {}
       }
@@ -11149,6 +13371,40 @@
         "quoteIndex": 4,
         "same": {
           "sản nghiệp của người": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {
+      "in order to raise up the name of the dead over his inheritance": {
+        "để nối danh của người đã khuất trên sản nghiệp của người": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "קוּם",
+          "שֵׁם",
+          "מוּת",
+          "עַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "để nối danh của người đã khuất trên": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שֵׁם",
+          "מוּת",
+          "עַל",
+          "נַחֲלָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "danh của người đã khuất trên sản nghiệp của người": 1
         },
         "otherBooks": {}
       }
@@ -11406,6 +13662,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "cho người:2 kia"
     ],
@@ -11570,6 +13829,35 @@
         "same": {
           "thật là tốt thay": 1,
           "thì tốt thôi": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "טוֹב"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "thật là tốt thay": 1,
+          "thì tốt thôi": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֵּן"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "mấy đứa con trai": 2,
+          "một con trai": 2,
+          "con trai": 1,
+          "con trai ông": 1,
+          "con trai mình": 1
         },
         "otherBooks": {}
       }
@@ -11799,6 +14087,33 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "יָלַד",
+          "בֵּן"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "mẹ có thể sinh ra mấy đứa con trai": 1,
+          "và sinh được một con trai": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נׇעֳמִי"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "na ô mi": 19,
+          "bấy giờ na ô mi có": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Một con trai đã sinh cho:2 Na ô mi"
     ],
@@ -12012,6 +14327,32 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "קָרָא",
+          "שֵׁם"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "và được nổi danh": 1,
+          "nguyện danh người được nổi tiếng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עוֹבֵד"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "ô bết": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "ô Nên họ đặt:2 tên:2 cậu:2 là bết"
     ],
@@ -12131,6 +14472,31 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "and let it be": {
+        "chuyện xảy ra": 2,
+        "lúc ấy có": 1,
+        "và sống": 1,
+        "mình vốn ở": 1,
+        "để chúng nó có thể trở thành": 1,
+        "để lấy": 1,
+        "mẹ lấy": 1,
+        "lấy": 1,
+        "nguyện và đến": 1,
+        "con được": 1,
+        "và số đó": 1,
+        "nguyện": 1,
+        "con vốn làm việc": 1,
+        "sau đó chuyện xảy ra": 1,
+        "đến": 1,
+        "và nguyện trở nên": 1,
+        "và nàng trở thành": 1,
+        "giờ đây cậu bé sẽ trở nên": 1,
+        "và bà trở thành": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Rồi chuyện sẽ xảy ra"
     ],
@@ -12225,6 +14591,64 @@
         "lemmas": [
           "בֵּית לֶחֶם",
           "בֵּית לֶחֶם"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "từ bết lê hem": 3,
+          "bết lê hem": 3
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "עָשָׂה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nguyện đối đãi": 1,
+          "các con đã đối đãi": 1,
+          "nguyện khiến cho": 1,
+          "con đã làm": 1,
+          "con đã làm việc": 1,
+          "mình đã làm việc": 1,
+          "con làm việc": 1,
+          "con cần thực hiện": 1,
+          "con sẽ làm": 1,
+          "và làm": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "חַיִל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "giàu có": 1,
+          "hiền đức": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "קָרָא",
+          "שֵׁם"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "nguyện danh người được nổi tiếng": 1,
+          "nên họ đặt tên cậu là": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֵּית לֶחֶם",
+          "בֵּית לֶחֶם"
         ],
         "quoteIndex": 5,
         "same": {
@@ -12465,6 +14889,47 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אָכַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ăn": 1,
+          "còn ăn": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מִן"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "khỏi": 1,
+          "các hơn con": 1,
+          "từ": 1,
+          "hơn cả": 1,
+          "còn hơn ta": 1,
+          "bởi": 1,
+          "nơi": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "לֶחֶם"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "lương thực": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "và dùng phần thức ăn:2 này nhúng mẫu bánh của con vào giấm đi"
     ],
@@ -12654,6 +15119,66 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "עָשָׂה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nguyện đối đãi": 1,
+          "các con đã đối đãi": 1,
+          "nguyện khiến cho": 1,
+          "con đã làm": 1,
+          "con đã làm việc": 1,
+          "mình đã làm việc": 1,
+          "con làm việc": 1,
+          "con cần thực hiện": 1,
+          "con sẽ làm": 1,
+          "ta sẽ làm": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "כֹּל",
+          "אֲשֶׁר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "mọi điều mà": 2,
+          "mọi việc mà": 1,
+          "mọi thứ thuộc về": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "צָוָה"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "ta đã dặn rồi": 1,
+          "rồi truyền cho": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "חֲמוֹת"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "mẹ chồng": 4,
+          "mẹ chồng mình": 3,
+          "mẹ chồng của mình": 1,
+          "mẹ chồng ru tơ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "và làm y theo mọi điều mà mẹ chồng đã chỉ dẫn cho mình"
     ],
@@ -12835,6 +15360,58 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "and he said": {
+        "khi ấy nói": 1,
+        "nhưng họ thưa": 1,
+        "nhưng nói": 1,
+        "mẹ nói": 1,
+        "rồi bà nói": 1,
+        "nhưng thưa": 1,
+        "những người phụ nữ hỏi": 1,
+        "nhưng bà đáp": 1,
+        "khi ấy thưa": 1,
+        "na ô mi đáp": 1,
+        "ông nói với": 1,
+        "và họ thưa": 1,
+        "kế đó hỏi": 1,
+        "và thưa": 1,
+        "cô ấy thưa": 1,
+        "thế là nói": 2,
+        "rồi thưa": 1,
+        "và nói": 2,
+        "nàng thưa": 3,
+        "kế đó nói": 1,
+        "rằng": 2,
+        "thế là hỏi": 1,
+        "rồi nói": 2,
+        "cũng nói": 1,
+        "thưa": 1,
+        "ông ấy đã nói": 1,
+        "thế rồi nói": 1,
+        "nói": 1,
+        "mẹ dặn": 1,
+        "ông hỏi": 1,
+        "nàng đáp": 1,
+        "rồi ông nói": 2,
+        "con nói": 1,
+        "bô ô bảo": 1,
+        "và bà hỏi": 1,
+        "nàng cũng thưa": 1,
+        "ông ấy bảo": 1,
+        "thế rồi na ô mi nói": 1,
+        "ông gọi": 1,
+        "tôi xét thấy": 1,
+        "người kia đáp": 1,
+        "thế là đáp": 1,
+        "vậy nói": 1,
+        "lúc đó nói": 1,
+        "đáp": 1,
+        "vì nói rằng": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Vì ông:2 đã nói"
     ],
@@ -12907,6 +15484,30 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "מָרַר"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "đã khiến cay đắng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מְאֹד"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "quá mức": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "chuyện này:2 khiến cho:2 mẹ:2 quá mức cay đắng"
     ],
@@ -13057,6 +15658,33 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "רוּת"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ru tơ": 8,
+          "và ru tơ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "דָּבַק"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "cứ theo sát": 1,
+          "con phải theo sát": 1,
+          "vậy nàng theo sát": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "nhưng Ru tơ bám chặt lấy bà"
     ],
@@ -13177,6 +15805,15 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "behold": {
+        "và nhìn kìa": 1,
+        "xem kìa": 2,
+        "và nhìn này": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Xem kìa"
     ],
@@ -13266,6 +15903,71 @@
         "quoteIndex": 4,
         "same": {
           "người lấy lại": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "chúa hằng hữu": 15,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֲנִי"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "về phần tôi": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "הָלַךְ"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "rồi thì đi theo": 1,
+          "hãy đi": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "רֵיקָם"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "tay không": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שׁוּב"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "hãy quay về đi": 2,
+          "để quay về": 1,
+          "để trở về": 1,
+          "hãy quay về": 1,
+          "chúng con sẽ trở về": 1,
+          "quay về đi": 1,
+          "đã trở về": 1,
+          "hoặc quay về": 1,
+          "như vậy đã trở về": 1,
+          "người phụ nữ ấy trở về": 1
         },
         "otherBooks": {}
       },
@@ -13497,6 +16199,21 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "עָנָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "rồi đã đáp lại": 1,
+          "trả lời": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Ngài đã:2 làm:2 chứng nghịch cùng tôi:5"
     ],
@@ -13615,6 +16332,14 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "then behold": {
+        "xem kìa": 3,
+        "và nhìn này": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Và nhìn kìa"
     ],
@@ -13700,6 +16425,58 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֲשֶׁר"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "mà": 12,
+          "là người": 2,
+          "thuộc về": 2,
+          "như cách mà": 1,
+          "khi": 1,
+          "nơi nào": 1,
+          "và nơi nào": 1,
+          "ở đâu": 1,
+          "người nào mà người ấy": 1,
+          "nào mà": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בּוֹא"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "đã đến": 2,
+          "họ vậy đến": 1,
+          "họ đến": 1,
+          "vừa khi họ đến": 1,
+          "và đến": 1,
+          "khi đã đến": 1,
+          "cô ấy đã đến": 1,
+          "và đi": 1,
+          "bấy giờ hãy đến": 1,
+          "rồi ông đi": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "כָּנָף"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "ông mép áo choàng của": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "là Đấng mà con:3 đã đến:2 để nương náu dưới bóng cánh của:3 Ngài"
     ],
@@ -13900,6 +16677,39 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "עַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ở trên": 2,
+          "trên": 2,
+          "vì cớ họ": 1,
+          "xuống": 1,
+          "vào": 1,
+          "lên trên": 1,
+          "con đang mặc": 1,
+          "cho nàng": 1,
+          "liên quan đến": 1,
+          "hay liên quan": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "לֵב"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "lòng ông": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "chạm vào tấm lòng"
     ],
@@ -14016,6 +16826,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "một chốn an thân"
     ],
@@ -14115,6 +16928,15 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "behold": {
+        "xem kìa": 2,
+        "và nhìn kìa": 1,
+        "và nhìn này": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Xem kìa"
     ],
@@ -14204,6 +17026,15 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "and behold": {
+        "xem kìa": 2,
+        "và nhìn kìa": 1,
+        "và nhìn này": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Xem kìa"
     ],
@@ -14311,6 +17142,82 @@
         "same": {
           "tới cổng thành": 1,
           "tại cổng thành": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לֹא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "không": 6,
+          "chẳng phải": 3,
+          "chẳng": 2,
+          "phải không": 1,
+          "đừng": 1,
+          "chưa từng": 1,
+          "và chớ": 1,
+          "và đừng gì cả": 1,
+          "kẻo e": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שֵׁם",
+          "מוּת"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "danh của người đã khuất": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מוּת",
+          "עִם"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "những người đã khuất và với mẹ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אָח"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "anh em của chúng ta": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שַׁעַר"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "thành này": 1,
+          "tới cổng thành": 1,
+          "tại cổng thành": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מָקוֹם"
+        ],
+        "quoteIndex": 7,
+        "same": {
+          "chỗ": 1
         },
         "otherBooks": {}
       }
@@ -14620,6 +17527,29 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "שׁוּב"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "hãy quay về đi": 2,
+          "để quay về": 1,
+          "để trở về": 1,
+          "hãy quay về": 1,
+          "chúng con sẽ trở về": 1,
+          "quay về đi": 1,
+          "đã trở về": 1,
+          "hoặc quay về": 1,
+          "về đã làm cho tôi quay": 1,
+          "như vậy đã trở về": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "người lấy lại sinh lực"
     ],
@@ -14724,6 +17654,44 @@
     },
     "history_tw_other_books": {},
     "tw_parts": [
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "chúa hằng hữu": 15,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "יָצָא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "vậy bà rời": 1,
+          "nàng sau đó lấy ra": 1,
+          "con ra ngoài": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יָד"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "từ tay": 2
+        },
+        "otherBooks": {}
+      },
       {
         "lemmas": [
           "יְהֹוָה"
@@ -14884,6 +17852,38 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "כֹּל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "mọi điều": 2,
+          "mọi việc": 1,
+          "y theo mọi điều": 1,
+          "hết thảy": 1,
+          "mọi": 1,
+          "và mọi": 1,
+          "mọi thứ": 1,
+          "tất cả": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עִיר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "vào trong thành": 2,
+          "thành": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "cả thị trấn"
     ],
@@ -14977,6 +17977,41 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "עַיִן"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "trong mắt": 1,
+          "trong mắt ông": 1,
+          "trước mặt ông": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שָׂדֶה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "từ các cánh đồng": 2,
+          "đất ruộng": 2,
+          "tại những cánh đồng của": 1,
+          "những cánh đồng của": 1,
+          "từ các cánh đồng của": 1,
+          "tại đất": 1,
+          "ra đồng": 1,
+          "ngoài đồng": 1,
+          "ruộng": 1,
+          "từ xứ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Mắt con chú ý cánh đồng"
     ],
@@ -15115,6 +18150,40 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "יָלַךְ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "đi": 3,
+          "đi đi": 2,
+          "đã dọn đi": 1,
+          "họ dọn đi": 1,
+          "các con đi": 1,
+          "mẹ đi": 1,
+          "con sẽ đi": 1,
+          "vậy là đi đường": 1,
+          "con đi": 1,
+          "vậy là nàng ra": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֵל",
+          "עַם"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "với dân tộc mình": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "rồi đến với:3 một dân tộc"
     ],
@@ -15240,6 +18309,14 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "the one who noticed you": {
+        "đến nỗi ông quan tâm tới con": 1,
+        "có thể nhìn biết": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "người đã:2 quan tâm con:3"
     ],
@@ -15332,6 +18409,31 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "יָטַב"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "là điều tốt đẹp": 1,
+          "con đã khiến cho tốt": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "לֵב"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "tấm lòng": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "lòng ông khoan khoái"
     ],
@@ -15494,6 +18596,56 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "כֹּל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "cả": 1,
+          "mọi điều": 1,
+          "mọi việc": 1,
+          "y theo mọi điều": 1,
+          "mọi": 1,
+          "và mọi": 1,
+          "mọi thứ": 1,
+          "tất cả": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שַׁעַר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "tới cổng thành": 1,
+          "và khỏi thành của": 1,
+          "tại cổng thành": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עַם"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "với dân tộc của mẹ": 1,
+          "dân tộc mình": 1,
+          "dân tộc của mẹ": 1,
+          "dân là tộc của con": 1,
+          "một dân tộc": 1,
+          "dân chúng": 1,
+          "người": 1,
+          "những người": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "hết thảy người dân thành này"
     ],
@@ -15647,6 +18799,32 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "שַׁעַר"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "thành này": 1,
+          "tới cổng thành": 1,
+          "tại cổng thành": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מָקוֹם"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "chỗ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "và khỏi:2 thành của:5 quê nhà mình:2"
     ],
@@ -15793,6 +18971,36 @@
       {
         "lemmas": [
           "בַּיִת"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "nhà": 1,
+          "nơi nhà": 1,
+          "dưới chòi": 1,
+          "nhà ông": 1,
+          "giống như nhà của": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "בּוֹא",
+          "אֵל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "sau đó nàng về với": 1,
+          "ông ăn ở với nàng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בַּיִת"
         ],
         "quoteIndex": 2,
         "same": {
@@ -15963,6 +19171,65 @@
           "nơi nhà": 1,
           "dưới chòi": 1,
           "nhà ông": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "הָיָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "chuyện xảy ra": 2,
+          "lúc ấy có": 1,
+          "và sống": 1,
+          "mình vốn ở": 1,
+          "để chúng nó có thể trở thành": 1,
+          "để lấy": 1,
+          "mẹ lấy": 1,
+          "lấy": 1,
+          "nguyện và đến": 1,
+          "con được": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בַּיִת"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "nhà": 1,
+          "nơi nhà": 1,
+          "dưới chòi": 1,
+          "nhà ông": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בַּיִת"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "nhà": 1,
+          "nơi nhà": 1,
+          "dưới chòi": 1,
+          "nhà ông": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "פֶּרֶץ"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "phê rết": 2
         },
         "otherBooks": {}
       }
@@ -16168,6 +19435,34 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "קָרָא",
+          "שֵׁם"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "và được nổi danh": 1,
+          "nên họ đặt tên cậu là": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יִשְׂרָאֵל"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "tại y sơ ra ên": 2,
+          "y sơ ra ên": 1,
+          "ra y sơ ên": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nguyện danh người:2 được nổi tiếng trong Y sơ ra ên"
     ],
@@ -16335,6 +19630,27 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֵת"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "với": 2,
+          "cùng mẹ": 1,
+          "cùng mình": 1,
+          "lẫn": 1,
+          "cùng với": 1,
+          "chung với": 1,
+          "cũng": 1,
+          "cùng": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "và phụng dưỡng tuổi cao tác lớn của bà:2"
     ],
@@ -16463,6 +19779,36 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֵת"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "cùng mẹ": 1,
+          "cùng mình": 1,
+          "với": 1,
+          "cùng với": 1,
+          "chung với": 1,
+          "cũng": 1,
+          "cùng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "חַי"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "thật như vẫn sống": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "với:2 người sống"
     ],
@@ -16550,6 +19896,41 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֵת"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "cùng mẹ": 1,
+          "cùng mình": 1,
+          "với": 1,
+          "cùng với": 1,
+          "chung với": 1,
+          "cũng": 1,
+          "cùng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מוּת"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người đã khuất": 4,
+          "sau đó qua đời": 1,
+          "và qua đời": 1,
+          "những người đã khuất": 1,
+          "mẹ qua đời": 1,
+          "con sẽ chết": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "lẫn kẻ chết"
     ],
@@ -16643,6 +20024,46 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "the dead the dead": {
+        "mẹ qua đời con sẽ chết": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "מוּת"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "người đã khuất": 2,
+          "sau đó qua đời": 1,
+          "và qua đời": 1,
+          "những người đã khuất": 1,
+          "mẹ qua đời": 1,
+          "con sẽ chết": 1,
+          "kẻ chết": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מוּת"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người đã khuất": 2,
+          "sau đó qua đời": 1,
+          "và qua đời": 1,
+          "những người đã khuất": 1,
+          "mẹ qua đời": 1,
+          "con sẽ chết": 1,
+          "kẻ chết": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "người:2 đã khuất người:3 đã:2 khuất:2"
     ],
@@ -16753,6 +20174,46 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "the dead the dead": {
+        "mẹ qua đời con sẽ chết": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "מוּת"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "người đã khuất": 2,
+          "sau đó qua đời": 1,
+          "và qua đời": 1,
+          "những người đã khuất": 1,
+          "mẹ qua đời": 1,
+          "con sẽ chết": 1,
+          "kẻ chết": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מוּת"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người đã khuất": 2,
+          "sau đó qua đời": 1,
+          "và qua đời": 1,
+          "những người đã khuất": 1,
+          "mẹ qua đời": 1,
+          "con sẽ chết": 1,
+          "kẻ chết": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "người:2 đã khuất người:4 đã:2 khuất:2"
     ],
@@ -16865,6 +20326,59 @@
     },
     "history_tw_other_books": {},
     "tw_parts": [
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "chúa hằng hữu": 14,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "הָיָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "chuyện xảy ra": 2,
+          "lúc ấy có": 1,
+          "và sống": 1,
+          "mình vốn ở": 1,
+          "để chúng nó có thể trở thành": 1,
+          "để lấy": 1,
+          "mẹ lấy": 1,
+          "lấy": 1,
+          "con được": 1,
+          "và số đó": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עִם"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "cùng với": 3,
+          "với": 3,
+          "bên": 2,
+          "với các con": 1,
+          "và với mẹ": 1,
+          "cùng với mẹ": 1,
+          "đồng hành với bà": 1,
+          "ở cùng anh chị em": 1,
+          "ra khỏi vòng": 1
+        },
+        "otherBooks": {}
+      },
       {
         "lemmas": [
           "יְהֹוָה"
@@ -17092,6 +20606,61 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לָקַט"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "để mót lúa": 2,
+          "và mót": 1,
+          "mót lúa": 1,
+          "tôi mót": 1,
+          "mót": 1,
+          "hãy để nàng mót": 1,
+          "để nàng mót": 1,
+          "vậy là nàng mót": 1,
+          "mình đã mót được": 1,
+          "mình đã mót": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יוֹם"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "hôm nay": 3,
+          "trong thời": 1,
+          "vào ngày": 1,
+          "ngày nay": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עָשָׂה"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "nguyện đối đãi": 1,
+          "các con đã đối đãi": 1,
+          "nguyện khiến cho": 1,
+          "con đã làm": 1,
+          "con cần thực hiện": 1,
+          "con sẽ làm": 1,
+          "và làm": 1,
+          "ta sẽ làm": 1,
+          "đã làm": 1,
+          "hãy trở nên": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Hôm nay con mót lúa ở đâu con:2 đã làm việc chỗ nào"
     ],
@@ -17280,6 +20849,120 @@
       {
         "lemmas": [
           "בֹּעַז"
+        ],
+        "quoteIndex": 13,
+        "same": {
+          "bô ô": 15,
+          "của bô ô": 1,
+          "khi ấy bô ô": 1,
+          "với bô ô": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "נָגַד"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "đầy đủ": 1,
+          "đã được tường thuật": 1,
+          "ông ấy sẽ cho biết": 1,
+          "rồi nàng kể": 1,
+          "hãy thì nói": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "חֲמוֹת",
+          "אֵת",
+          "אֲשֶׁר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "mẹ chồng những gì mà": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֵת",
+          "אֲשֶׁר",
+          "עָשָׂה"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "điều gì mà con cần thực hiện": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֲשֶׁר",
+          "עָשָׂה",
+          "עִם"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "như cách mà các con đã đối đãi với": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עִם",
+          "אָמַר"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "ở cùng anh chị em và họ thưa": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שֵׁם",
+          "אִישׁ"
+        ],
+        "quoteIndex": 7,
+        "same": {
+          "tên của người này là": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֲשֶׁר",
+          "עָשָׂה",
+          "עִם"
+        ],
+        "quoteIndex": 9,
+        "same": {
+          "như cách mà các con đã đối đãi với": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יוֹם"
+        ],
+        "quoteIndex": 12,
+        "same": {
+          "hôm nay": 3,
+          "trong thời": 1,
+          "vào ngày": 1,
+          "ngày nay": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֹּעַז"
         ],
         "quoteIndex": 13,
         "same": {
@@ -17706,6 +21389,74 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "קָרוֹב"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "gần": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אִישׁ"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "chồng": 4,
+          "người này": 2,
+          "người": 2,
+          "người đó": 2,
+          "một người nọ": 1,
+          "chồng của": 1,
+          "lẫn chồng mình": 1,
+          "chồng mình": 1,
+          "bên chồng": 1,
+          "một người": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "người có quyền chuộc sản nghiệp": 2,
+          "chuộc nó": 2,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "một người khác được chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1,
+          "với người có quyền chuộc sản nghiệp đó": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "הוּא"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "bà": 2,
+          "nàng": 2,
+          "ông": 1,
+          "cô ấy là": 1,
+          "ông ấy": 1,
+          "rồi chính": 1,
+          "người là": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "ông người Người đó là:2 họ hàng gần với:4 chúng ta ấy:2 là:3 một trong số những bà con:2 có quyền chuộc lại tài sản chúng:2 ta:2"
     ],
@@ -17968,6 +21719,64 @@
         "lemmas": [
           "בֵּית לֶחֶם",
           "בֵּית לֶחֶם"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "từ bết lê hem": 3,
+          "bết lê hem": 3
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "עָשָׂה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nguyện đối đãi": 1,
+          "các con đã đối đãi": 1,
+          "nguyện khiến cho": 1,
+          "con đã làm": 1,
+          "con đã làm việc": 1,
+          "mình đã làm việc": 1,
+          "con làm việc": 1,
+          "con cần thực hiện": 1,
+          "con sẽ làm": 1,
+          "và làm": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "חַיִל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "giàu có": 1,
+          "hiền đức": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "קָרָא",
+          "שֵׁם"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "nguyện danh người được nổi tiếng": 1,
+          "nên họ đặt tên cậu là": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֵּית לֶחֶם",
+          "בֵּית לֶחֶם"
         ],
         "quoteIndex": 5,
         "same": {
@@ -18261,6 +22070,85 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לָקַח"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "bấy giờ ông chọn lấy": 1,
+          "bế": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bô ô": 14,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "khi ấy bô ô": 1,
+          "với bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֵת",
+          "רוּת"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "cũng ru tơ": 1,
+          "ru tơ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "הָיָה"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "chuyện xảy ra": 2,
+          "lúc ấy có": 1,
+          "và sống": 1,
+          "mình vốn ở": 1,
+          "để chúng nó có thể trở thành": 1,
+          "để lấy": 1,
+          "mẹ lấy": 1,
+          "lấy": 1,
+          "nguyện và đến": 1,
+          "con được": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אִשָּׁה"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "mỗi đứa": 2,
+          "một phụ nữ": 2,
+          "cùng với vợ": 1,
+          "vợ ông": 1,
+          "vợ": 1,
+          "người đàn bà": 1,
+          "một người phụ nữ": 1,
+          "vợ của": 1,
+          "vợ goá của": 1,
+          "làm vợ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Như vậy Bô ô cưới Ru tơ và nàng trở thành vợ của ông"
     ],
@@ -18462,6 +22350,18 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "behind them": {
+        "theo": 2,
+        "mà không theo mẹ": 1,
+        "đằng sau": 2,
+        "theo sau": 1,
+        "sau": 1,
+        "sau anh": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "sau họ:2"
     ],
@@ -18538,6 +22438,34 @@
         "quoteIndex": 2,
         "same": {
           "rời bỏ mẹ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֲשֶׁר",
+          "לֹא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "mà chưa từng": 1,
+          "đấng chẳng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עָזַב"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "rời bỏ mẹ": 1,
+          "con đã lìa": 1,
+          "rồi rời đi": 1
         },
         "otherBooks": {}
       }
@@ -18656,6 +22584,38 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לֹא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "không": 6,
+          "chẳng phải": 3,
+          "chẳng": 2,
+          "phải không": 1,
+          "đừng": 1,
+          "chưa từng": 1,
+          "và chớ": 1,
+          "và đừng gì cả": 1,
+          "hầu cho không": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "פָּגַע"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "xin ép": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "con:2 kẻo e người ta làm hại"
     ],
@@ -18783,6 +22743,15 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "her mother in law": {
+        "mẹ chồng mình": 3,
+        "mẹ chồng": 5,
+        "mẹ chồng của mình": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "mẹ chồng Ru tơ"
     ],
@@ -18892,6 +22861,168 @@
           "vụ gặt": 1,
           "mùa gặt": 1,
           "và mùa gặt": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אָמַר",
+          "אֵל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nhưng bà đáp lại họ": 1,
+          "rồi thưa với bô ô": 1,
+          "nàng thưa với bà": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עִם"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "cùng với": 3,
+          "với": 3,
+          "với các con": 1,
+          "và với mẹ": 1,
+          "cùng với mẹ": 1,
+          "đồng hành với bà": 1,
+          "ở cùng anh chị em": 1,
+          "bên": 1,
+          "từ": 1,
+          "ra khỏi vòng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַעַר"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "người đầy tớ": 2,
+          "mấy thanh niên": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֲשֶׁר"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "mà": 12,
+          "là người": 2,
+          "thuộc về": 2,
+          "như cách mà": 1,
+          "khi": 1,
+          "nơi nào": 1,
+          "và nơi nào": 1,
+          "ở đâu": 1,
+          "người nào mà người ấy": 1,
+          "nào mà": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "דָּבַק"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "bám chặt lấy": 1,
+          "cứ theo sát": 1,
+          "vậy nàng theo sát": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עַד"
+        ],
+        "quoteIndex": 7,
+        "same": {
+          "cho đến": 3,
+          "cho tới": 2,
+          "cho đến khi": 2,
+          "cho tới khi": 1,
+          "đến cho": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אִם"
+        ],
+        "quoteIndex": 8,
+        "same": {
+          "nếu": 2,
+          "bất luận": 1,
+          "hay": 1,
+          "còn nếu": 1,
+          "nếu còn": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "כָּלָה"
+        ],
+        "quoteIndex": 9,
+        "same": {
+          "kết thúc": 1,
+          "ông ấy đã xong": 1,
+          "ông ấy đã làm xong": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֵת",
+          "כֹּל"
+        ],
+        "quoteIndex": 10,
+        "same": {
+          "mọi điều": 1,
+          "mọi thứ": 1,
+          "cùng mọi thứ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "קָצִיר"
+        ],
+        "quoteIndex": 12,
+        "same": {
+          "vụ gặt": 1,
+          "mùa gặt": 1,
+          "và mùa gặt": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֲשֶׁר"
+        ],
+        "quoteIndex": 13,
+        "same": {
+          "mà": 12,
+          "là người": 2,
+          "thuộc về": 2,
+          "như cách mà": 1,
+          "khi": 1,
+          "nơi nào": 1,
+          "và nơi nào": 1,
+          "ở đâu": 1,
+          "người nào mà người ấy": 1,
+          "nào mà": 1
         },
         "otherBooks": {}
       }
@@ -19275,6 +23406,72 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "כִּי",
+          "אָמַר"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "dù mẹ nói": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אָמַר",
+          "אַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "vì ông đã nói đừng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בּוֹא"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "đã đến": 2,
+          "họ vậy đến": 1,
+          "họ đến": 1,
+          "vừa khi họ đến": 1,
+          "và đến": 1,
+          "khi đã đến": 1,
+          "cô ấy đã đến": 1,
+          "con đã đến": 1,
+          "và đi": 1,
+          "bấy giờ hãy đến": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "רֵיקָם"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "nhưng tay không": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֵל",
+          "חֲמוֹת"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "với mẹ chồng mình": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Ông con vì ấy:2 bảo chẳng nên về tay không với mẹ chồng mình"
     ],
@@ -19531,6 +23728,49 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "then i will redeem you myself": {
+        "người có quyền chuộc sản nghiệp là ta": 1,
+        "có quyền chuộc nó mà là tôi": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "người có quyền chuộc sản nghiệp": 2,
+          "chuộc nó": 2,
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "một người khác được chuộc sản nghiệp": 1,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "anh muốn chuộc nó": 1,
+          "hãy thì chuộc đi": 1,
+          "anh chuộc": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אָנֹכִי"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bởi con là": 1,
+          "dù phần con": 1,
+          "con là": 1,
+          "là ta": 1,
+          "mà là tôi": 1,
+          "chính": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "thì:2 chính ta:3 sẽ chuộc:4 con:2"
     ],
@@ -19687,6 +23927,43 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אָנֹכִי"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "bởi con là": 1,
+          "dù phần con": 1,
+          "con là": 1,
+          "là ta": 1,
+          "chính": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "người có quyền chuộc sản nghiệp": 2,
+          "chuộc nó": 2,
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "một người khác được chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "chuộc:5 Chính tôi:6 sẽ nó:4"
     ],
@@ -19783,6 +24060,123 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "כִּי",
+          "אָמַר"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ông vì ấy bảo": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יֵשׁ"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "có": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "גַּם"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "cũng": 1,
+          "và thậm chí": 1,
+          "ngay cả": 1,
+          "thậm chí": 1,
+          "nhưng thậm chí": 1,
+          "còn cũng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "הָיָה"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "chuyện xảy ra": 2,
+          "lúc ấy có": 1,
+          "và sống": 1,
+          "mình vốn ở": 1,
+          "để chúng nó có thể trở thành": 1,
+          "lấy": 1,
+          "nguyện và đến": 1,
+          "con được": 1,
+          "và số đó": 1,
+          "nguyện": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "לַיִל"
+        ],
+        "quoteIndex": 7,
+        "same": {
+          "tối nay": 1,
+          "đêm": 1,
+          "đêm nay": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אִישׁ"
+        ],
+        "quoteIndex": 8,
+        "same": {
+          "người đó": 3,
+          "người này": 2,
+          "chồng": 2,
+          "người": 2,
+          "một người nọ": 1,
+          "chồng của": 1,
+          "lẫn chồng mình": 1,
+          "chồng mình": 1,
+          "bên chồng": 1,
+          "một người": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "גַּם"
+        ],
+        "quoteIndex": 9,
+        "same": {
+          "cũng": 1,
+          "và thậm chí": 1,
+          "ngay cả": 1,
+          "thậm chí": 1,
+          "nhưng thậm chí": 1,
+          "còn cũng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יָלַד",
+          "בֵּן"
+        ],
+        "quoteIndex": 10,
+        "same": {
+          "và sinh được một con trai": 1,
+          "một con trai đã sinh": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Dù mẹ:3 nói mẹ:4 còn hy vọng và thậm chí tối nay mẹ:5 lấy:2 chồng:2 và:2 ngay cả mẹ:6 có thể sinh ra mấy đứa con:2 trai"
     ],
@@ -20106,6 +24500,34 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "זֹאת"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "này": 2,
+          "bấy giờ đây là": 1,
+          "đó là": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נׇעֳמִי"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "na ô mi": 18,
+          "bấy giờ na ô mi có": 1,
+          "cho na ô mi": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Na ô mi đó:2 sao"
     ],
@@ -20208,6 +24630,47 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "מָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "sao": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "קָרָא"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "gọi là": 1,
+          "hãy gọi là": 1,
+          "và được nổi": 1,
+          "nguyện được nổi tiếng": 1,
+          "vậy đặt": 1,
+          "nên họ đặt là": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נׇעֳמִי"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "na ô mi": 18,
+          "bấy giờ na ô mi có": 1,
+          "cho na ô mi": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Sao các cô có thể gọi tôi:4 là Na ô mi"
     ],
@@ -20365,6 +24828,50 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לֹא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "không": 6,
+          "chẳng phải": 3,
+          "chẳng": 2,
+          "chưa từng": 1,
+          "và chớ": 1,
+          "và đừng gì cả": 1,
+          "kẻo e": 1,
+          "hầu cho không": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שָׁמַע"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bà nghe": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בַּת"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "con gái của mẹ": 4,
+          "các con gái của mẹ": 3,
+          "con gái ta": 2,
+          "con gái của mẹ ôi": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Con gái của ta sẽ lắng nghe ta:2 phải không"
     ],
@@ -20527,6 +25034,62 @@
         "same": {
           "người đầy tớ": 2,
           "các tôi tớ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לֹא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "không": 6,
+          "chẳng phải": 2,
+          "chẳng": 2,
+          "phải không": 1,
+          "đừng": 1,
+          "chưa từng": 1,
+          "và chớ": 1,
+          "và đừng gì cả": 1,
+          "kẻo e": 1,
+          "hầu cho không": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "צָוָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "rồi truyền cho": 1,
+          "đã chỉ dẫn cho mình": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֵת",
+          "נַעַר"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "các gã trai trẻ hầu việc mình": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בִּלְתִּי"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "khỏi": 1,
+          "không": 1
         },
         "otherBooks": {}
       }
@@ -20735,6 +25298,59 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לֹא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "không": 6,
+          "chẳng phải": 2,
+          "chẳng": 2,
+          "phải không": 1,
+          "đừng": 1,
+          "chưa từng": 1,
+          "và chớ": 1,
+          "và đừng gì cả": 1,
+          "kẻo e": 1,
+          "hầu cho không": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֲשֶׁר"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "mà": 12,
+          "là người": 2,
+          "thuộc về": 2,
+          "như cách mà": 1,
+          "khi": 1,
+          "nơi nào": 1,
+          "và nơi nào": 1,
+          "ở đâu": 1,
+          "người nào mà người ấy": 1,
+          "nào mà": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יָטַב"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "khoan khoái": 1,
+          "con đã khiến cho tốt": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Con chẳng phải mẹ:3 nên kiếm cho con một chốn an thân tức là điều tốt đẹp dành cho:2"
     ],
@@ -21035,6 +25651,84 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לֹא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "không": 6,
+          "chẳng phải": 2,
+          "chẳng": 2,
+          "phải không": 1,
+          "đừng": 1,
+          "chưa từng": 1,
+          "và chớ": 1,
+          "và đừng gì cả": 1,
+          "kẻo e": 1,
+          "hầu cho không": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bô ô": 14,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "khi ấy bô ô": 1,
+          "với bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֲשֶׁר",
+          "הָיָה"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "mà mình vốn ở": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֵת"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "với": 2,
+          "cùng mẹ": 1,
+          "cùng mình": 1,
+          "lẫn": 1,
+          "cùng với": 1,
+          "cũng": 1,
+          "cùng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַעֲרָה"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "cô gái trẻ": 2,
+          "các đầy tớ gái của ta": 1,
+          "các đầy tớ gái của ông ấy": 1,
+          "các đầy tớ gái của": 1,
+          "thiếu phụ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "chẳng phải Bô ô là người bà con của chúng ta mà con:2 vốn làm việc chung với các đầy tớ gái của:2 người:2"
     ],
@@ -21282,6 +25976,37 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "from the hand of naomi": {
+        "từ tay na ô mi": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "יָד"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "tay": 1,
+          "từ tay": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נׇעֳמִי"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "na ô mi": 18,
+          "bấy giờ na ô mi có": 1,
+          "cho na ô mi": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "từ tay Na ô:2 mi"
     ],
@@ -21378,6 +26103,37 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "from the hand of naomi": {
+        "từ tay na ô mi": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "יָד"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "tay": 1,
+          "từ tay": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נׇעֳמִי"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "na ô mi": 18,
+          "bấy giờ na ô mi có": 1,
+          "cho na ô mi": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "từ tay Na ô:2 mi"
     ],
@@ -21474,6 +26230,47 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "but naomi said": {
+        "khi ấy na ô mi nói": 1,
+        "rồi na ô mi nói": 1,
+        "thế rồi na ô mi nói": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אָמַר"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nàng thưa": 3,
+          "thế là nói": 2,
+          "và nói": 2,
+          "rằng": 2,
+          "rồi nói": 2,
+          "rồi ông nói": 2,
+          "khi ấy nói": 1,
+          "nhưng họ thưa": 1,
+          "mẹ nói": 1,
+          "rồi bà nói": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נׇעֳמִי"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "na ô mi": 18,
+          "bấy giờ na ô mi có": 1,
+          "cho na ô mi": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nhưng Na ô mi nói"
     ],
@@ -21584,6 +26381,48 @@
         "quoteIndex": 2,
         "same": {
           "ân huệ": 2
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "מָצָא",
+          "חֵן",
+          "עַיִן"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "con có được ân huệ trong mắt": 1,
+          "nguyện con tìm được ân huệ trước mặt ông": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נָכַר"
+        ],
+        "quoteIndex": 4,
+        "same": {
+          "người đã quan tâm con": 1,
+          "có thể nhìn biết": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אָנֹכִי"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "chính": 2,
+          "dù phần con": 1,
+          "con là": 1,
+          "là ta": 1,
+          "mà là tôi": 1
         },
         "otherBooks": {}
       }
@@ -21845,6 +26684,18 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "but also": {
+        "cũng": 1,
+        "và thậm chí": 2,
+        "và ngay cả": 1,
+        "ngay cả": 1,
+        "thậm chí": 1,
+        "còn cũng": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "nhưng thậm chí"
     ],
@@ -21912,6 +26763,15 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "so she stayed close": {
+        "bám chặt lấy": 1,
+        "cứ theo sát": 1,
+        "con phải theo sát": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Vậy nàng theo sát"
     ],
@@ -21987,6 +26847,15 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "so now": {
+        "bây giờ": 1,
+        "vậy bây giờ": 1,
+        "thế này": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Bây giờ thế này"
     ],
@@ -22065,6 +26934,15 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "so now": {
+        "bây giờ": 1,
+        "bây giờ thế này": 1,
+        "thế này": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Vậy bây giờ"
     ],
@@ -22235,6 +27113,68 @@
           "của bô ô": 1,
           "là bô ô": 1,
           "khi ấy bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַעַל"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "giày": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אָמַר",
+          "גָּאַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "rồi ông nói với người có quyền chuộc sản nghiệp đó": 1,
+          "thế là người có quyền chuộc sản nghiệp kia đáp": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "bô ô": 15,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "khi ấy bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "קָנָה"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "hãy mua nó đi": 1,
+          "anh mua": 1,
+          "tôi mua": 1,
+          "tôi sẽ lấy": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שָׁלַף"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "cần phải cởi ra": 1
         },
         "otherBooks": {}
       },
@@ -22559,6 +27499,47 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לָקַח"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "bấy giờ ông chọn lấy": 1,
+          "bế": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bô ô": 14,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "khi ấy bô ô": 1,
+          "với bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֵת",
+          "רוּת"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "cũng ru tơ": 1,
+          "ru tơ": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Như vậy Bô ô cưới Ru tơ"
     ],
@@ -22701,6 +27682,21 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "for": {
+        "vì": 11,
+        "rằng": 5,
+        "thà rằng thì hơn": 1,
+        "dù": 1,
+        "bởi": 2,
+        "ngoại trừ": 1,
+        "và vì": 1,
+        "khi": 1,
+        "tuy": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Vì"
     ],
@@ -22778,6 +27774,34 @@
           "chúa hằng hữu": 15,
           "về còn chúa hằng hữu": 1,
           "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "נָתַן",
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nguyện chúa hằng hữu khiến": 1,
+          "chúa hằng hữu ban cho": 1,
+          "sau đó chúa hằng hữu cho": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מָצָא"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "con có được": 2,
+          "nguyện con tìm được": 1
         },
         "otherBooks": {}
       }
@@ -22969,6 +27993,44 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "yahweh be with you": {
+        "chúa hằng hữu với các con": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "chúa hằng hữu": 14,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עִם"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "cùng với": 3,
+          "với": 3,
+          "bên": 2,
+          "với các con": 1,
+          "và với mẹ": 1,
+          "cùng với mẹ": 1,
+          "đồng hành với bà": 1,
+          "từ": 1,
+          "ra khỏi vòng": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Chúa Hằng Hữu ở cùng anh chị em"
     ],
@@ -23127,6 +28189,39 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "may yahweh bless you": {
+        "chúc tụng chúa hằng hữu": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "בָּרַךְ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "được phước": 1,
+          "nguyện được phước": 1,
+          "đáng được ban phước": 1,
+          "chúc tụng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "chúa hằng hữu": 14,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nguyện Chúa:2 Hằng:2 Hữu:2 ban phước cho ông:3"
     ],
@@ -23258,6 +28353,53 @@
       {
         "lemmas": [
           "בָּרַךְ"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "nguyện ban phước cho ông": 1,
+          "nguyện được phước": 1,
+          "đáng được ban phước": 1,
+          "chúc tụng": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "הָיָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "chuyện xảy ra": 2,
+          "lúc ấy có": 1,
+          "và sống": 1,
+          "mình vốn ở": 1,
+          "để chúng nó có thể trở thành": 1,
+          "để lấy": 1,
+          "mẹ lấy": 1,
+          "lấy": 1,
+          "nguyện và đến": 1,
+          "con được": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נָכַר"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "đến nỗi ông quan tâm tới con": 1,
+          "có thể nhìn biết": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בָּרַךְ"
         ],
         "quoteIndex": 2,
         "same": {
@@ -23430,6 +28572,50 @@
           "được phước": 1,
           "đáng được ban phước": 1,
           "chúc tụng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "chúa hằng hữu": 16,
+          "về còn chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "בָּרַךְ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nguyện ban phước cho ông": 1,
+          "được phước": 1,
+          "đáng được ban phước": 1,
+          "chúc tụng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "הוּא"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "bà": 2,
+          "nàng": 2,
+          "ông": 1,
+          "cô ấy là": 1,
+          "ông ấy": 1,
+          "rồi chính": 1,
+          "người là": 1
         },
         "otherBooks": {}
       },
@@ -23632,6 +28818,50 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "בָּרַךְ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nguyện ban phước cho ông": 1,
+          "được phước": 1,
+          "nguyện được phước": 1,
+          "chúc tụng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אַתָּה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "các vị là": 2,
+          "cô là": 1,
+          "ông là": 1,
+          "con là": 1,
+          "con": 1,
+          "anh": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "chúa hằng hữu": 15,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Con đáng được Chúa Hằng Hữu ban phước"
     ],
@@ -23789,6 +29019,57 @@
           "chúa hằng hữu": 15,
           "về còn chúa hằng hữu": 1,
           "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "מִן"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "khỏi": 1,
+          "các hơn con": 1,
+          "phần": 1,
+          "từ": 1,
+          "hơn cả": 1,
+          "còn hơn ta": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֲשֶׁר"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "mà": 11,
+          "là người": 2,
+          "thuộc về": 2,
+          "như cách mà": 1,
+          "khi": 1,
+          "nơi nào": 1,
+          "và nơi nào": 1,
+          "ở đâu": 1,
+          "người nào mà người ấy": 1,
+          "nào mà": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נָתַן",
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "nguyện chúa hằng hữu làm ơn": 1,
+          "nguyện chúa hằng hữu khiến": 1,
+          "sau đó chúa hằng hữu cho": 1
         },
         "otherBooks": {}
       }
@@ -24029,6 +29310,39 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "blessed be yahweh": {
+        "nguyện chúa hằng hữu ban phước cho ông": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "בָּרַךְ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nguyện ban phước cho ông": 1,
+          "được phước": 1,
+          "nguyện được phước": 1,
+          "đáng được ban phước": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יְהֹוָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "chúa hằng hữu": 15,
+          "về còn chúa hằng hữu": 1,
+          "từ chúa hằng hữu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Chúc tụng Chúa Hằng Hữu"
     ],
@@ -24143,6 +29457,48 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "may his name be renowned": {
+        "và được nổi danh": 1,
+        "nên họ đặt tên cậu là": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "קָרָא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "gọi là": 1,
+          "hãy gọi là": 1,
+          "các cô có thể gọi là": 1,
+          "và được nổi": 1,
+          "vậy đặt": 1,
+          "nên họ đặt là": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שֵׁם"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "tên của là": 3,
+          "danh của": 3,
+          "tên còn là": 1,
+          "và tên của là": 1,
+          "tên ông này là": 1,
+          "tên của": 1,
+          "danh": 1,
+          "tên": 1,
+          "tên cậu": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Nguyện danh người:2 được nổi tiếng"
     ],
@@ -24241,6 +29597,17 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "my daughter": {
+        "các con gái của mẹ": 3,
+        "con gái của ta": 1,
+        "con gái của mẹ ôi": 1,
+        "con gái của mẹ": 3,
+        "con gái ta": 2
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "con:3 gái của mẹ"
     ],
@@ -24327,6 +29694,35 @@
         "quoteIndex": 0,
         "same": {
           "từ dòng tộc của": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {
+      "was from the clan of elimelek": {
+        "từ dòng tộc của ê li mê léc": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "מִשְׁפָּחָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "từ dòng tộc của": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֱלִימֶלֶךְ"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ê li mê léc": 4,
+          "thuộc về ê li mê léc": 1
         },
         "otherBooks": {}
       }
@@ -24467,6 +29863,32 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "מִי"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ai": 1,
+          "thế nào": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַעֲרָה",
+          "זֹאת"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "thiếu phụ này": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Cô gái trẻ này thuộc về ai thế"
     ],
@@ -24595,6 +30017,15 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "her mother in law": {
+        "mẹ chồng mình": 3,
+        "mẹ chồng": 5,
+        "mẹ chồng của mình": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "mẹ chồng Ru tơ"
     ],
@@ -24676,6 +30107,34 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "נׇעֳמִי"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "na ô mi": 18,
+          "bấy giờ na ô mi có": 1,
+          "cho na ô mi": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "חֲמוֹת"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "mẹ chồng": 5,
+          "mẹ chồng mình": 3,
+          "mẹ chồng của mình": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Na ô mi mẹ chồng Ru tơ"
     ],
@@ -24788,6 +30247,17 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "my daughter": {
+        "các con gái của mẹ": 3,
+        "con gái của mẹ": 3,
+        "con gái của ta": 1,
+        "con gái của mẹ ôi": 1,
+        "con gái ta": 2
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Con gái của mẹ:2"
     ],
@@ -24944,6 +30414,28 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "a kinsman redeemer": {
+        "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+        "người có quyền chuộc sản nghiệp": 2,
+        "một người khác được chuộc sản nghiệp": 1,
+        "người đó chuộc con": 1,
+        "cứ để ông ta chuộc lại": 1,
+        "chuộc lại": 1,
+        "thì ta sẽ chuộc con": 1,
+        "người có quyền chuộc sản nghiệp kia": 3,
+        "với người có quyền chuộc sản nghiệp đó": 1,
+        "anh muốn chuộc nó": 1,
+        "hãy thì chuộc đi": 1,
+        "anh chuộc": 1,
+        "có quyền chuộc nó": 1,
+        "chuộc tôi sẽ nó": 1,
+        "chuộc nó": 2,
+        "hãy nhận lấy": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Con người bà có quyền chuộc sản nghiệp"
     ],
@@ -25123,6 +30615,53 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "a kinsman redeemer a kinsman redeemer": {
+        "chuộc lại thì ta sẽ chuộc con": 1,
+        "hãy anh muốn chuộc nó thì chuộc đi": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "chuộc nó": 2,
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "anh muốn chuộc nó": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "גָּאַל"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người có quyền chuộc sản nghiệp kia": 3,
+          "chuộc nó": 2,
+          "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+          "con người bà có quyền chuộc sản nghiệp": 1,
+          "người đó chuộc con": 1,
+          "cứ để ông ta chuộc lại": 1,
+          "chuộc lại": 1,
+          "thì ta sẽ chuộc con": 1,
+          "với người có quyền chuộc sản nghiệp đó": 1,
+          "anh muốn chuộc nó": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "người có quyền chuộc sản nghiệp một người:2 khác được chuộc:2 sản:2 nghiệp:2"
     ],
@@ -25280,6 +30819,17 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "my daughter": {
+        "các con gái của mẹ": 3,
+        "con gái của mẹ": 3,
+        "con gái của ta": 1,
+        "con gái của mẹ ôi": 1,
+        "con gái ta": 2
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Con gái của mẹ:2"
     ],
@@ -25444,6 +30994,29 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "the kinsman redeemer": {
+        "người một trong số những bà con có quyền chuộc lại tài sản chúng ta": 1,
+        "con người bà có quyền chuộc sản nghiệp": 1,
+        "người có quyền chuộc sản nghiệp": 2,
+        "một người khác được chuộc sản nghiệp": 1,
+        "người đó chuộc con": 1,
+        "cứ để ông ta chuộc lại": 1,
+        "chuộc lại": 1,
+        "thì ta sẽ chuộc con": 1,
+        "với người có quyền chuộc sản nghiệp đó": 1,
+        "anh muốn chuộc nó": 1,
+        "hãy thì chuộc đi": 1,
+        "anh chuộc": 1,
+        "có quyền chuộc nó": 1,
+        "chuộc tôi sẽ nó": 1,
+        "người có quyền chuộc sản nghiệp kia": 2,
+        "chuộc nó": 2,
+        "hãy nhận lấy": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "người có quyền chuộc sản nghiệp kia"
     ],
@@ -25555,6 +31128,13 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "our brother": {
+        "các anh em mình": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "anh em của chúng ta"
     ],
@@ -25666,6 +31246,46 @@
       {
         "lemmas": [
           "יִשַׁי"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "và gie sê": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "הוּא"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "bà": 2,
+          "nàng": 2,
+          "ông ấy": 2,
+          "ông": 1,
+          "cô ấy là": 1,
+          "ông ấy là": 1,
+          "rồi chính": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אָב"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "cha": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יִשַׁי"
         ],
         "quoteIndex": 2,
         "same": {
@@ -25787,6 +31407,48 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "đừng": 5,
+          "không đâu": 1,
+          "chẳng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "קָרָא"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "các cô có thể gọi là": 1,
+          "và được nổi": 1,
+          "nguyện được nổi tiếng": 1,
+          "vậy đặt": 1,
+          "nên họ đặt là": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נׇעֳמִי"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "na ô mi": 18,
+          "bấy giờ na ô mi có": 1,
+          "cho na ô mi": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Đừng gọi tôi là Na ô mi"
     ],
@@ -25916,6 +31578,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Ma ra"
     ],
@@ -25984,6 +31649,61 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "פֶּרֶץ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "phê rết": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יָלַד"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "sinh": 8,
+          "đã sinh": 2,
+          "mẹ có thể sinh ra": 1,
+          "và sinh được": 1,
+          "đã sinh ra cậu": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "אֵת"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "với": 2,
+          "cùng mẹ": 1,
+          "cùng mình": 1,
+          "lẫn": 1,
+          "cùng với": 1,
+          "chung với": 1,
+          "cũng": 1,
+          "cùng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "חֶצְרוֹן"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "hết rôn": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Phê:2 rết:2 sinh Hết rôn"
     ],
@@ -26112,6 +31832,27 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אֵת"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "với": 2,
+          "cùng mẹ": 1,
+          "cùng mình": 1,
+          "lẫn": 1,
+          "cùng với": 1,
+          "chung với": 1,
+          "cũng": 1,
+          "cùng": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "A mi na đáp Na ha:2 sôn:2 Sanh môn"
     ],
@@ -26257,6 +31998,36 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "and uncover his feet": {
+        "rồi giở mền ở chân ông lên": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "גָּלָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "rồi giở mền": 1,
+          "mình cần bày tỏ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מַרְגְלָה"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "ở chân ông lên": 1,
+          "nơi chân mình": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "giở mền ở chân ông:3 ấy:3"
     ],
@@ -26358,6 +32129,42 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "לָקַח"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "bấy giờ ông chọn lấy": 1,
+          "như vậy cưới": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נׇעֳמִי",
+          "אֵת"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "na ô mi cũng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יֶלֶד"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "con trai": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Na ô mi bế đứa bé"
     ],
@@ -26482,6 +32289,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "nhúng mẫu bánh của con vào giấm đi"
     ],
@@ -26604,6 +32414,46 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "גַּם"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "và thậm chí": 2,
+          "cũng": 1,
+          "và ngay cả": 1,
+          "thậm chí": 1,
+          "nhưng thậm chí": 1,
+          "còn cũng": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֵּין"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "giữa con": 1,
+          "mẹ và": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "עֹמֶר"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "giữa những bó lúa": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "ngay cả ở giữa những bó lúa:2"
     ],
@@ -26724,6 +32574,18 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "even": {
+        "cũng": 1,
+        "và thậm chí": 2,
+        "và ngay cả": 1,
+        "ngay cả": 1,
+        "nhưng thậm chí": 1,
+        "còn cũng": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Thậm chí"
     ],
@@ -26795,6 +32657,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Rồi nàng:2 đập"
     ],
@@ -26941,6 +32806,28 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "one of our kinsman redeemers": {
+        "con người bà có quyền chuộc sản nghiệp": 1,
+        "người có quyền chuộc sản nghiệp": 2,
+        "một người khác được chuộc sản nghiệp": 1,
+        "người đó chuộc con": 1,
+        "cứ để ông ta chuộc lại": 1,
+        "chuộc lại": 1,
+        "thì ta sẽ chuộc con": 1,
+        "người có quyền chuộc sản nghiệp kia": 3,
+        "với người có quyền chuộc sản nghiệp đó": 1,
+        "anh muốn chuộc nó": 1,
+        "hãy thì chuộc đi": 1,
+        "anh chuộc": 1,
+        "có quyền chuộc nó": 1,
+        "chuộc tôi sẽ nó": 1,
+        "chuộc nó": 2,
+        "hãy nhận lấy": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Người một trong số những bà con:2 có quyền chuộc lại tài sản chúng:2 ta:2"
     ],
@@ -27100,6 +32987,35 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "and go down to the threshing floor": {
+        "thế là nàng đi xuống sân đạp lúa": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "יָרַד"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "thế là nàng đi xuống": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "גֹּרֶן"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "sân đạp lúa": 1,
+          "sân đập lúa": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "sân đập lúa"
     ],
@@ -27201,6 +33117,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "áo choàng"
     ],
@@ -27263,6 +33182,32 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "נׇעֳמִי"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "na ô mi": 19,
+          "cho na ô mi": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יָדַע",
+          "אִישׁ"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "để người đó biết là con": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Bấy giờ Na ô mi có bên chồng"
     ],
@@ -27385,6 +33330,40 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "הָיָה"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "chuyện xảy ra": 2,
+          "lúc ấy có": 1,
+          "và sống": 1,
+          "mình vốn ở": 1,
+          "để chúng nó có thể trở thành": 1,
+          "để lấy": 1,
+          "mẹ lấy": 1,
+          "lấy": 1,
+          "nguyện và đến": 1,
+          "con được": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "לַיִל"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "tối nay": 2,
+          "đêm nay": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Sau đó chuyện xảy ra vào lúc nửa đêm"
     ],
@@ -27515,6 +33494,14 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "now this": {
+        "đó sao": 1,
+        "này": 2
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Bấy giờ đây là"
     ],
@@ -27593,6 +33580,13 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "formerly": {
+        "mặt": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "vào thời xưa"
     ],
@@ -27684,6 +33678,72 @@
         "quoteIndex": 3,
         "same": {
           "người lấy lại": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "קוּם"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "để nối": 2,
+          "sau đó nàng đứng dậy": 1,
+          "nhưng nàng thức dậy": 1,
+          "cách chứng thực": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "הוּא"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "nàng": 2,
+          "ông ấy": 2,
+          "ông": 1,
+          "bà": 1,
+          "cô ấy là": 1,
+          "ông ấy là": 1,
+          "rồi chính": 1,
+          "người là": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "כַּלָּה"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "cô con dâu": 2,
+          "con dâu của bà": 2,
+          "với con dâu mình": 1,
+          "con dâu mình": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שׁוּב"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "hãy quay về đi": 2,
+          "để trở về": 1,
+          "hãy quay về": 1,
+          "chúng con sẽ trở về": 1,
+          "quay về đi": 1,
+          "đã trở về": 1,
+          "hoặc quay về": 1,
+          "về đã làm cho tôi quay": 1,
+          "như vậy đã trở về": 1,
+          "người phụ nữ ấy trở về": 1
         },
         "otherBooks": {}
       }
@@ -27846,6 +33906,32 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "and it happened": {
+        "chuyện xảy ra": 1,
+        "lúc ấy có": 1,
+        "và sống": 1,
+        "mình vốn ở": 1,
+        "để chúng nó có thể trở thành": 1,
+        "để lấy": 1,
+        "mẹ lấy": 1,
+        "lấy": 1,
+        "nguyện và đến": 1,
+        "con được": 1,
+        "và số đó": 1,
+        "nguyện": 1,
+        "con vốn làm việc": 1,
+        "rồi chuyện sẽ xảy ra": 1,
+        "sau đó chuyện xảy ra": 1,
+        "đến": 1,
+        "và nguyện trở nên": 1,
+        "và nàng trở thành": 1,
+        "giờ đây cậu bé sẽ trở nên": 1,
+        "và bà trở thành": 1
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Chuyện xảy ra"
     ],
@@ -27919,6 +34005,53 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אָמַר"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "nàng thưa": 3,
+          "thế là nói": 2,
+          "và nói": 2,
+          "rằng": 2,
+          "rồi nói": 2,
+          "rồi ông nói": 2,
+          "khi ấy nói": 1,
+          "nhưng họ thưa": 1,
+          "nhưng nói": 1,
+          "mẹ nói": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נׇעֳמִי"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "na ô mi": 18,
+          "bấy giờ na ô mi có": 1,
+          "cho na ô mi": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "חֲמוֹת"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "mẹ chồng": 5,
+          "mẹ chồng mình": 3,
+          "mẹ chồng của mình": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Na ô mi mẹ chồng Ru tơ nói với nàng"
     ],
@@ -28107,6 +34240,35 @@
         ],
         "quoteIndex": 2,
         "same": {
+          "và khỏi thành của": 1,
+          "tại cổng thành": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "bô ô": 14,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "với bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שַׁעַר"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "thành này": 1,
           "và khỏi thành của": 1,
           "tại cổng thành": 1
         },
@@ -28350,6 +34512,68 @@
           "của bô ô": 1,
           "là bô ô": 1,
           "khi ấy bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "נַעַל"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "giày": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "אָמַר",
+          "גָּאַל"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "rồi ông nói với người có quyền chuộc sản nghiệp đó": 1,
+          "thế là người có quyền chuộc sản nghiệp kia đáp": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "בֹּעַז"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "bô ô": 15,
+          "của bô ô": 1,
+          "là bô ô": 1,
+          "khi ấy bô ô": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "קָנָה"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "hãy mua nó đi": 1,
+          "anh mua": 1,
+          "tôi mua": 1,
+          "tôi sẽ lấy": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שָׁלַף"
+        ],
+        "quoteIndex": 5,
+        "same": {
+          "cần phải cởi ra": 1
         },
         "otherBooks": {}
       },
@@ -28626,6 +34850,20 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "פֶּרֶץ"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "phê rết": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "dòng dõi của Phê rết"
     ],
@@ -28743,6 +34981,72 @@
         "quoteIndex": 3,
         "same": {
           "người lấy lại": 1
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "קוּם"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "để nối": 2,
+          "sau đó nàng đứng dậy": 1,
+          "nhưng nàng thức dậy": 1,
+          "cách chứng thực": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "הוּא"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "nàng": 2,
+          "ông ấy": 2,
+          "ông": 1,
+          "bà": 1,
+          "cô ấy là": 1,
+          "ông ấy là": 1,
+          "rồi chính": 1,
+          "người là": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "כַּלָּה"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "cô con dâu": 2,
+          "con dâu của bà": 2,
+          "với con dâu mình": 1,
+          "con dâu mình": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "שׁוּב"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "hãy quay về đi": 2,
+          "để trở về": 1,
+          "hãy quay về": 1,
+          "chúng con sẽ trở về": 1,
+          "quay về đi": 1,
+          "đã trở về": 1,
+          "hoặc quay về": 1,
+          "về đã làm cho tôi quay": 1,
+          "như vậy đã trở về": 1,
+          "người phụ nữ ấy trở về": 1
         },
         "otherBooks": {}
       }
@@ -28905,6 +35209,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "chị của con"
     ],
@@ -28978,6 +35285,32 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "נׇעֳמִי"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "na ô mi": 19,
+          "cho na ô mi": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "יָדַע",
+          "אִישׁ"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "để người đó biết là con": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Bấy giờ Na ô mi có bên chồng"
     ],
@@ -29150,6 +35483,39 @@
         "otherBooks": {}
       }
     ],
+    "history_alignment": {
+      "ruth the moabite woman": {
+        "và ru tơ người phụ nữ mô áp": 1,
+        "ru tơ người phụ nữ mô áp": 2
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "רוּת"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ru tơ": 7,
+          "nhưng ru tơ": 1,
+          "và ru tơ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "מוֹאָבִי"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người phụ nữ mô áp": 4,
+          "nơi những phụ nữ mô áp": 1,
+          "người mô áp": 1
+        },
+        "otherBooks": {}
+      }
+    ],
     "expected": [
       "Ru tơ người phụ nữ Mô áp"
     ],
@@ -29259,6 +35625,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Ông đầy tớ gái của ông:2 đầy:2 tớ:2 gái:2 của:3"
     ],
@@ -29389,6 +35758,17 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "my daughter": {
+        "các con gái của mẹ": 3,
+        "con gái của mẹ": 3,
+        "con gái của ta": 1,
+        "con gái của mẹ ôi": 1,
+        "con gái ta": 2
+      }
+    },
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "Con gái của mẹ"
     ],

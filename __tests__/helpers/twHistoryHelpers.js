@@ -3,6 +3,11 @@
  * Step 4): adds a case's `history_tw` (same project), `history_tw_other_books` and combinations of
  * its `tw_parts` to its `history` at run time, so the case files keep the history the app sends tN
  * today. The cases are built by `buildLlmTrainingData.test.js` with `LLM_TRAINING_TOOL=translationNotes`.
+ *
+ * The word alignment history of the quote (Step 3: `history_alignment`, `history_alignment_other_books`
+ * and `alignment_parts`) is added the same way ({@link addAlignmentHistoryToCase}). In the app it is
+ * used only when the user turns on "Use word alignments", and many languages have no aligned books, so
+ * runs measure with and without it.
  */
 import { getSelectionHistoryKey } from '../../src/utils/checkingSuggestionsUtils';
 import { assembleSpanOptions } from '../../src/utils/spanAssemblyUtils';
@@ -18,6 +23,10 @@ export const MAX_COMBO_PARTS = 4;
 export const MAX_PART_RENDERINGS = 3;
 /** most combined renderings added for one case */
 export const MAX_COMBO_ENTRIES = 300;
+/** which alignment history a run adds: the same project's other verses, or with the other books too */
+export const ALIGNMENT_HISTORY_MODES = ['same', 'books'];
+/** what a run adds of it: the renderings of the whole quote, or those and the combinations of its parts */
+export const ALIGNMENT_PARTS_MODES = ['whole', 'combos'];
 
 /**
  * Combines the translationWords renderings of a translationNotes quote's parts into renderings of
@@ -99,17 +108,21 @@ export function chooseDistinctParts(parts, otherBooks) {
 }
 
 /**
- * Span suggestions for a translationNotes case from its `tw_parts` (`assembleSpanOptions`), merged
- * into a result's options: an option with the same words keeps the higher confidence; best first,
- * at most 3, as `getBestSelections` returns them.
- * @param {object} testCase - with `verse`, `targetLang`, `olWords` and `tw_parts`
+ * Span suggestions for a translationNotes case from its `tw_parts` and/or `alignment_parts`
+ * (`assembleSpanOptions`), merged into a result's options: an option with the same words keeps the
+ * higher confidence; best first, at most 3, as `getBestSelections` returns them.
+ * @param {object} testCase - with `verse`, `targetLang`, `olWords`, `tw_parts`, `alignment_parts`
  * @param {Array<object>} bestSelections - the result's options
  * @param {object} options
- * @param {'same'|'books'} options.mode - `books` uses the other books' renderings too
+ * @param {'same'|'books'} [options.mode] - use the `tw_parts`; `books` uses the other books'
+ *   renderings too
+ * @param {'same'|'books'} [options.alignmentMode] - use the `alignment_parts`, the same way
  * @returns {Array<object>}
  */
-export function addSpanOptions(testCase, bestSelections, { mode }) {
-  const parts = chooseDistinctParts(testCase?.tw_parts, mode === 'books').map(part => ({
+export function addSpanOptions(testCase, bestSelections, { mode, alignmentMode } = {}) {
+  const sourceParts = (list, sourceMode) => (sourceMode ? list || [] : []).map(part => ({ ...part, otherBooks: sourceMode === 'books' ? part.otherBooks : {} }));
+  const allParts = [...sourceParts(testCase?.tw_parts, mode), ...sourceParts(testCase?.alignment_parts, alignmentMode)];
+  const parts = chooseDistinctParts(allParts, true).map(part => ({
     renderings: part.tally, quoteIndex: part.quoteIndex, wordCount: part.lemmas.length,
   }));
   const olWords = testCase?.olWords;
@@ -167,6 +180,46 @@ export function addTwHistoryToCase(testCase, { mode, parts = 'both' }) {
     history = addTallies(history, buildTwComboHistory(testCase.tw_parts, glKey, { otherBooks }));
   }
   return { ...testCase, history };
+}
+
+/**
+ * A case with its word alignment history added to its `history`, for a run.
+ * @param {object} testCase - a translationNotes case with `history_alignment`,
+ *   `history_alignment_other_books` and `alignment_parts`; a case without them is returned as it is
+ * @param {object} options
+ * @param {'same'|'books'} options.mode - `books` adds the other books' alignments too
+ * @param {'whole'|'combos'} [options.parts='whole'] - the renderings of the whole quote, or those and
+ *   the combinations of its parts ({@link buildTwComboHistory})
+ * @returns {object}
+ */
+export function addAlignmentHistoryToCase(testCase, { mode, parts = 'whole' }) {
+  if (!testCase?.history_alignment && !testCase?.alignment_parts) {
+    return testCase;
+  }
+
+  const otherBooks = mode === 'books';
+  let history = addTallies(testCase.history || {}, testCase.history_alignment);
+
+  if (otherBooks) {
+    history = addTallies(history, testCase.history_alignment_other_books);
+  }
+
+  if (parts === 'combos') {
+    const glKey = getSelectionHistoryKey(testCase.glPhrase || '', testCase.glLang);
+    history = addTallies(history, buildTwComboHistory(testCase.alignment_parts, glKey, { otherBooks }));
+  }
+  return { ...testCase, history };
+}
+
+/**
+ * The label a run's result files get for its word alignment history, e.g. `_al-books-whole`.
+ * @param {string} [mode]
+ * @param {string} [parts='whole']
+ * @param {boolean} [spans=false] - span suggestions from the alignment parts: `-span`
+ * @returns {string} - '' without a mode
+ */
+export function getAlignmentHistoryLabel(mode, parts = 'whole', spans = false) {
+  return mode ? `_al-${mode}-${parts}${spans ? '-span' : ''}` : '';
 }
 
 /**

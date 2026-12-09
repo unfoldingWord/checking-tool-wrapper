@@ -50,6 +50,17 @@
  *   LLM_TRAINING_TW_SPANS      with LLM_TRAINING_TW_HISTORY: set to 1 to add span suggestions built
  *                              from the tW parts of the quote (`assembleSpanOptions` in
  *                              `src/utils/spanAssemblyUtils.js`); the result files get `-span`
+ *   LLM_TRAINING_ALIGNMENT_HISTORY  translationNotes cases: `same` adds each case's word alignment history
+ *                              (the renderings of the same run of original-language lemmas in the
+ *                              project's other aligned verses) to its `history`, `books` that of the
+ *                              other books too (`addAlignmentHistoryToCase`; plans/translation-notes-
+ *                              suggestions.md, Step 3). In the app this source is used only when the
+ *                              user turns on "Use word alignments", so compare with runs without it.
+ *                              The result files get `_al-<mode>-<parts>`
+ *   LLM_TRAINING_ALIGNMENT_PARTS  with LLM_TRAINING_ALIGNMENT_HISTORY: `whole` (default; the renderings
+ *                              of the whole quote) or `combos` (also the combinations of its parts)
+ *   LLM_TRAINING_ALIGNMENT_SPANS  with LLM_TRAINING_ALIGNMENT_HISTORY: set to 1 to add span suggestions
+ *                              built from the alignment parts (with LLM_TRAINING_TW_SPANS, from both)
  *   LLM_TRAINING_OL_SOURCE_DIR folder of the training files that `promptEval` cases name in
  *                              `sourceFile` (default llmTrainingData)
  *
@@ -77,7 +88,9 @@ import {
   summarizeByAlgorithmConfidence, topOneByThreshold,
 } from './helpers/suggestionsHelpers';
 import { getPromptVariantFromEnv, installPromptVariant } from './helpers/promptVariants';
-import { TW_HISTORY_MODES, TW_PARTS_MODES } from './helpers/twHistoryHelpers';
+import {
+  ALIGNMENT_HISTORY_MODES, ALIGNMENT_PARTS_MODES, TW_HISTORY_MODES, TW_PARTS_MODES,
+} from './helpers/twHistoryHelpers';
 
 const env = process.env;
 const RUN = env.LLM_TRAINING_RUN === '1';
@@ -116,6 +129,20 @@ if (TW_HISTORY_MODE) {
   SETTINGS.twHistoryMode = TW_HISTORY_MODE;
   SETTINGS.twPartsMode = parts;
   SETTINGS.twSpans = env.LLM_TRAINING_TW_SPANS === '1';
+}
+
+const ALIGNMENT_HISTORY_MODE = (env.LLM_TRAINING_ALIGNMENT_HISTORY || '').trim();
+
+if (ALIGNMENT_HISTORY_MODE) {
+  const parts = (env.LLM_TRAINING_ALIGNMENT_PARTS || 'whole').trim();
+
+  if (!ALIGNMENT_HISTORY_MODES.includes(ALIGNMENT_HISTORY_MODE) || !ALIGNMENT_PARTS_MODES.includes(parts)) {
+    throw new Error(`unknown LLM_TRAINING_ALIGNMENT_HISTORY "${ALIGNMENT_HISTORY_MODE}" or LLM_TRAINING_ALIGNMENT_PARTS ` +
+      `"${parts}"; known: ${ALIGNMENT_HISTORY_MODES.join(', ')} and ${ALIGNMENT_PARTS_MODES.join(', ')}`);
+  }
+  SETTINGS.alignmentHistoryMode = ALIGNMENT_HISTORY_MODE;
+  SETTINGS.alignmentPartsMode = parts;
+  SETTINGS.alignmentSpans = env.LLM_TRAINING_ALIGNMENT_SPANS === '1';
 }
 
 /** prompt variant of an AI run, '' for the app's prompt (plans/improve-single-prompt.md) */

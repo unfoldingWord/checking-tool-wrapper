@@ -28,10 +28,6 @@
         "hy vọng": 2,
         "sự mong đợi": 1
       },
-      "life": {
-        "sự sống": 1,
-        "cuộc sống": 1
-      },
       "eternal": {
         "đời đời": 10
       },
@@ -60,17 +56,6 @@
       },
       {
         "lemmas": [
-          "ζωή"
-        ],
-        "quoteIndex": 2,
-        "same": {},
-        "otherBooks": {
-          "sự sống": 1,
-          "cuộc sống": 1
-        }
-      },
-      {
-        "lemmas": [
           "αἰώνιος"
         ],
         "quoteIndex": 3,
@@ -80,6 +65,34 @@
         "otherBooks": {
           "đời đời": 10
         }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ἐπί",
+          "ἐλπίς"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "trong hy vọng": 1,
+          "trong sự mong đợi": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἐλπίς",
+          "ζωή",
+          "αἰώνιος"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "niềm hy vọng chắc chắn về sự sống đời đời": 1
+        },
+        "otherBooks": {}
       }
     ],
     "expected": [
@@ -229,14 +242,11 @@
       "faith": {
         "đức tin": 2,
         "tín nhiệm": 1
-      },
-      "in faith": {
-        "trong đức tin": 1
       }
     },
     "history_tw_other_books": {
       "faith": {
-        "đức tin": 25
+        "đức tin": 13
       },
       "of faith": {
         "về đức tin": 1,
@@ -258,15 +268,73 @@
         "quoteIndex": 2,
         "same": {
           "đức tin": 3,
-          "trong đức tin": 1,
           "tín nhiệm": 1
         },
         "otherBooks": {
-          "đức tin": 26,
+          "đức tin": 14,
           "về đức tin": 1,
           "của đức tin": 1,
           "trong đức tin": 1,
           "bởi đức tin": 18
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "κατά"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "phù hợp với": 2,
+          "vì": 1,
+          "theo": 1,
+          "trong mỗi": 1,
+          "bởi": 1,
+          "theo như": 1
+        },
+        "otherBooks": {
+          "theo": 36,
+          "hằng": 9,
+          "trong": 4,
+          "như": 4,
+          "mỗi": 4,
+          "theo như": 4,
+          "theo cách": 3,
+          "chống lại": 3,
+          "qua": 3,
+          "khắp": 3
+        }
+      },
+      {
+        "lemmas": [
+          "κοινός"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "là tầm thường ô uế": 1
+        }
+      },
+      {
+        "lemmas": [
+          "πίστις"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "đức tin": 3,
+          "trong đức tin": 1,
+          "tín nhiệm": 1
+        },
+        "otherBooks": {
+          "đức tin": 27,
+          "bởi đức tin": 18,
+          "của đức tin": 2,
+          "trong đức tin": 1,
+          "với đức tin": 1,
+          "về đức tin": 1
         }
       }
     ],
@@ -404,10 +472,10 @@
     "history_tw_other_books": {
       "of christ": {
         "của chúa cứu thế": 15,
-        "chúa cứu thế": 2,
+        "về chúa cứu thế": 2,
         "thế về chúa cứu": 1,
-        "thuộc về chúa cứu thế": 1,
-        "về chúa cứu thế": 1
+        "chúa cứu thế": 1,
+        "thuộc về chúa cứu thế": 1
       },
       "christ": {
         "chúa cứu thế": 60,
@@ -422,22 +490,15 @@
       "christ is": {
         "chúa cứu thế": 1
       },
-      "fathers": {
-        "cha": 1,
-        "tổ phụ": 1
-      },
-      "father s": {
-        "của cha": 1
-      },
       "of god": {
         "của thiên chúa": 48,
         "của ngài": 1,
-        "thuộc thiên chúa": 1,
+        "thuộc thiên chúa": 2,
         "về thiên chúa": 1,
         "thiên của chúa": 5,
         "thiên chúa": 5,
         "chúa": 1,
-        "con thiên chúa": 1
+        "a đam con thiên chúa": 1
       },
       "to god": {
         "thiên chúa": 8,
@@ -447,7 +508,7 @@
         "quy về thiên chúa": 1
       },
       "god": {
-        "thiên chúa": 119,
+        "thiên chúa": 118,
         "là thiên chúa": 5,
         "thần thánh": 1,
         "lạy thiên chúa": 3,
@@ -542,8 +603,8 @@
         "chúa giê xu": 5
       },
       "to jesus": {
-        "với chúa giê xu": 1,
-        "chúa giê xu": 2
+        "với chúa giê xu": 2,
+        "chúa giê xu": 1
       },
       "joshua": {
         "giô suê": 1
@@ -590,17 +651,15 @@
         ],
         "quoteIndex": 0,
         "same": {
-          "ân điển": 2,
-          "nhờ ân điển": 1
+          "ân điển": 1
         },
         "otherBooks": {
-          "ân điển": 8,
+          "ân điển": 7,
           "bởi ân điển": 3,
           "ơn phước": 1,
           "lòng biết ơn": 1,
           "ơn": 1,
-          "trong sự đẹp lòng": 1,
-          "đầy ân sủng": 1
+          "trong sự đẹp lòng": 1
         }
       },
       {
@@ -610,7 +669,7 @@
         "quoteIndex": 2,
         "same": {},
         "otherBooks": {
-          "sự bình an": 4,
+          "sự bình an": 3,
           "của sự hòa bình": 1,
           "bình an": 11,
           "lòng hòa nhã": 1,
@@ -649,26 +708,21 @@
         ],
         "quoteIndex": 4,
         "same": {
-          "của thiên chúa": 6,
+          "của thiên chúa": 4,
           "thiên chúa": 5
         },
         "otherBooks": {
-          "của thiên chúa": 46,
-          "thiên chúa": 104,
-          "của ngài": 1,
-          "thuộc thiên chúa": 1,
-          "là thiên chúa": 5,
+          "của thiên chúa": 20,
+          "thiên chúa": 22,
+          "là thiên chúa": 1,
           "thuộc về thiên chúa": 2,
           "thần thánh": 1,
           "thần": 2,
-          "cho thiên chúa": 5,
-          "với thiên chúa": 5,
+          "cho thiên chúa": 1,
+          "với thiên chúa": 2,
           "về thiên chúa": 1,
-          "dâng lên thiên chúa": 1,
-          "thiên của chúa": 4,
-          "quy về thiên chúa": 1,
-          "con thiên chúa": 1,
-          "lạy thiên chúa": 2
+          "thiên của chúa": 1,
+          "quy về thiên chúa": 1
         }
       },
       {
@@ -678,10 +732,8 @@
         "quoteIndex": 5,
         "same": {},
         "otherBooks": {
-          "cha": 12,
-          "của cha": 3,
-          "tổ phụ": 1,
-          "lạy cha": 4
+          "cha": 5,
+          "lạy cha": 3
         }
       },
       {
@@ -705,10 +757,10 @@
           "chúa cứu thế": 2
         },
         "otherBooks": {
-          "của chúa cứu thế": 14,
-          "chúa cứu thế": 62,
+          "của chúa cứu thế": 8,
+          "chúa cứu thế": 55,
           "thế về chúa cứu": 1,
-          "thuộc về chúa cứu thế": 2,
+          "thuộc về chúa cứu thế": 1,
           "đấng cứu thế": 2,
           "cứu đấng thế": 1
         }
@@ -723,7 +775,7 @@
         },
         "otherBooks": {
           "giê xu": 33,
-          "chúa giê xu": 84,
+          "chúa giê xu": 21,
           "của chúa giê xu": 1,
           "với chúa giê xu": 1,
           "giô suê": 1,
@@ -741,9 +793,10 @@
         "quoteIndex": 9,
         "same": {},
         "otherBooks": {
-          "của chúa cứu thế": 2,
-          "chúa cứu thế": 2,
-          "về chúa cứu thế": 1,
+          "về chúa cứu thế": 2,
+          "chúa cứu thế": 8,
+          "của chúa cứu thế": 8,
+          "thuộc về chúa cứu thế": 1,
           "của người được xức dầu": 1
         }
       },
@@ -753,17 +806,40 @@
           "θεός"
         ],
         "quoteIndex": 9,
-        "same": {},
+        "same": {
+          "của thiên chúa": 2
+        },
         "otherBooks": {
-          "thiên chúa": 35,
-          "lạy thiên chúa": 1,
-          "của thiên chúa": 6,
-          "cho thiên chúa": 1,
-          "thiên của chúa": 1,
+          "của thiên chúa": 32,
+          "thiên chúa": 116,
+          "của ngài": 1,
+          "thuộc thiên chúa": 2,
+          "với thiên chúa": 3,
+          "dâng lên thiên chúa": 1,
+          "lạy thiên chúa": 3,
+          "cho thiên chúa": 5,
+          "thiên của chúa": 4,
           "thưa thiên chúa": 1,
           "cùng thiên chúa": 1,
-          "là thiên chúa": 1,
-          "chúa": 1
+          "là thiên chúa": 5,
+          "chúa": 1,
+          "a đam con thiên chúa": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "χάρις"
+        ],
+        "quoteIndex": 9,
+        "same": {
+          "nhờ ân điển": 1,
+          "ân điển": 1
+        },
+        "otherBooks": {
+          "ân điển": 3,
+          "của ân điển": 1,
+          "đầy ân sủng": 1
         }
       },
       {
@@ -774,19 +850,10 @@
         "quoteIndex": 9,
         "same": {},
         "otherBooks": {
-          "cha đối với": 1
-        }
-      },
-      {
-        "lemmas": [
-          "ὁ",
-          "χάρις"
-        ],
-        "quoteIndex": 9,
-        "same": {},
-        "otherBooks": {
-          "ân điển": 2,
-          "của ân điển": 1
+          "cha đối với": 1,
+          "cha": 6,
+          "của cha": 2,
+          "lạy cha": 1
         }
       },
       {
@@ -797,7 +864,33 @@
         "quoteIndex": 9,
         "same": {},
         "otherBooks": {
-          "bình an": 1
+          "bình an": 1,
+          "sự bình an": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "Ἰησοῦς"
+        ],
+        "quoteIndex": 9,
+        "same": {},
+        "otherBooks": {
+          "chúa giê xu": 62,
+          "với chúa giê xu": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "σωτήρ"
+        ],
+        "quoteIndex": 9,
+        "same": {
+          "cứu chúa": 3
+        },
+        "otherBooks": {
+          "là cứu chúa": 1
         }
       },
       {
@@ -806,11 +899,90 @@
         ],
         "quoteIndex": 10,
         "same": {
-          "cứu chúa": 5
+          "cứu chúa": 2
         },
         "otherBooks": {
-          "là cứu chúa": 1,
           "đấng giải cứu": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "χάρις"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ân điển": 2,
+          "nhờ ân điển": 1
+        },
+        "otherBooks": {
+          "ân điển": 10,
+          "bởi ân điển": 3,
+          "ơn nghĩa": 3,
+          "lòng biết ơn": 2,
+          "với lòng biết ơn": 1,
+          "lời cảm tạ": 1,
+          "tặng phẩm": 1,
+          "của ân điển": 1,
+          "ơn phước": 1,
+          "ơn": 1
+        }
+      },
+      {
+        "lemmas": [
+          "καί",
+          "εἰρήνη",
+          "ἀπό",
+          "θεός",
+          "πατήρ"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "và sự bình an từ thiên chúa cha": 1
+        }
+      },
+      {
+        "lemmas": [
+          "πατήρ",
+          "καί"
+        ],
+        "quoteIndex": 5,
+        "same": {},
+        "otherBooks": {
+          "cha và": 2,
+          "của cha và": 1
+        }
+      },
+      {
+        "lemmas": [
+          "χριστός",
+          "Ἰησοῦς",
+          "ὁ"
+        ],
+        "quoteIndex": 7,
+        "same": {},
+        "otherBooks": {
+          "chúa cứu thế giê xu": 2
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "σωτήρ",
+          "ἐγώ"
+        ],
+        "quoteIndex": 9,
+        "same": {
+          "cứu chúa chúng ta": 2,
+          "cứu chúa của chúng ta": 1,
+          "về cứu chúa chúng ta": 1
+        },
+        "otherBooks": {
+          "là cứu chúa của tôi": 1
         }
       }
     ],
@@ -1155,10 +1327,12 @@
           "πίστις"
         ],
         "quoteIndex": 1,
-        "same": {},
+        "same": {
+          "trong đức tin": 1
+        },
         "otherBooks": {
+          "đức tin": 13,
           "với đức tin": 1,
-          "đức tin": 1,
           "của đức tin": 1
         }
       },
@@ -1169,15 +1343,61 @@
         "quoteIndex": 2,
         "same": {
           "đức tin": 3,
-          "trong đức tin": 1,
           "tín nhiệm": 1
         },
         "otherBooks": {
-          "đức tin": 26,
+          "đức tin": 14,
           "về đức tin": 1,
           "của đức tin": 1,
           "trong đức tin": 1,
           "bởi đức tin": 18
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "in the faith": {
+        "trong đức tin": 1
+      }
+    },
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ἐν",
+          "ὁ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "trong": 2,
+          "bằng": 1
+        },
+        "otherBooks": {
+          "trong": 129,
+          "vào": 15,
+          "trên": 15,
+          "khi": 13,
+          "tại": 11,
+          "nơi": 7,
+          "trong khi": 6,
+          "ở": 6,
+          "trong lúc": 5,
+          "bởi": 5
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "πίστις"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "trong đức tin": 1
+        },
+        "otherBooks": {
+          "đức tin": 14,
+          "của đức tin": 1,
+          "đức tin của họ": 1,
+          "với đức tin": 1
         }
       }
     ],
@@ -1330,8 +1550,8 @@
         "quoteIndex": 1,
         "same": {},
         "otherBooks": {
+          "đức tin": 13,
           "với đức tin": 1,
-          "đức tin": 1,
           "của đức tin": 1
         }
       },
@@ -1345,11 +1565,46 @@
           "tín nhiệm": 1
         },
         "otherBooks": {
-          "đức tin": 26,
+          "đức tin": 14,
           "về đức tin": 1,
           "của đức tin": 1,
           "trong đức tin": 1,
           "bởi đức tin": 18
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὑγιαίνω"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "lành mạnh": 2,
+          "họ có thể được lành mạnh": 1
+        },
+        "otherBooks": {
+          "bình an vô sự": 1,
+          "khỏe mạnh": 1,
+          "đang mạnh khỏe": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "πίστις"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "đức tin": 1
+        },
+        "otherBooks": {
+          "đức tin": 14,
+          "của đức tin": 1,
+          "đức tin của họ": 1,
+          "với đức tin": 1
         }
       }
     ],
@@ -1483,6 +1738,60 @@
     "tw_parts": [
       {
         "lemmas": [
+          "ὁ",
+          "ἀγάπη"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "tình yêu thương": 7,
+          "là tình yêu thương": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἀγάπη"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "tình yêu thương": 6,
+          "và tình yêu thương": 1,
+          "lòng yêu thương": 1,
+          "lòng yêu mến": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "in love": {
+        "tình yêu thương": 7,
+        "là tình yêu thương": 1,
+        "lòng yêu mến": 1
+      }
+    },
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὁ"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "người": 7,
+          "ấy": 3,
+          "những ai": 3,
+          "đó": 3,
+          "những người": 2,
+          "những điều": 2,
+          "ai": 2,
+          "lợi ích": 2,
+          "mình": 2,
+          "là điều": 1
+        }
+      },
+      {
+        "lemmas": [
           "ἀγάπη"
         ],
         "quoteIndex": 1,
@@ -1605,6 +1914,56 @@
       }
     },
     "tw_parts": [
+      {
+        "lemmas": [
+          "ὁ",
+          "ὑπομονή"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "sự kiên trì chịu đựng": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὑπομονή"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "về tính kiên nhẫn chịu đựng": 1,
+          "sự kiên trì": 1,
+          "sự bền lòng": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "and in perseverance": {
+        "sự kiên trì chịu đựng": 1
+      }
+    },
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὁ"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "người": 7,
+          "ấy": 3,
+          "những ai": 3,
+          "đó": 3,
+          "những người": 2,
+          "những điều": 2,
+          "ai": 2,
+          "lợi ích": 2,
+          "mình": 2,
+          "là điều": 1
+        }
+      },
       {
         "lemmas": [
           "ὑπομονή"
@@ -1733,6 +2092,29 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὁ"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "người": 7,
+          "ấy": 3,
+          "những ai": 3,
+          "đó": 3,
+          "những người": 2,
+          "những điều": 2,
+          "ai": 2,
+          "lợi ích": 2,
+          "mình": 2,
+          "là điều": 1
+        }
+      }
+    ],
     "expected": [
       "sự bất kính"
     ],
@@ -1864,6 +2246,51 @@
           "đam mê": 1
         },
         "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὁ"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "người": 7,
+          "ấy": 3,
+          "những ai": 3,
+          "đó": 3,
+          "những người": 2,
+          "những điều": 2,
+          "ai": 2,
+          "lợi ích": 2,
+          "mình": 2,
+          "là điều": 1
+        }
+      },
+      {
+        "lemmas": [
+          "κοσμικός"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "dưới đất": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἐπιθυμία"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "đam mê": 1
+        },
+        "otherBooks": {
+          "với niềm ao ước": 1
+        }
       }
     ],
     "expected": [
@@ -2000,18 +2427,34 @@
       }
     },
     "history_tw": {},
-    "history_tw_other_books": {
-      "a command": {
-        "mạng lịnh": 2
-      }
-    },
-    "tw_parts": [
+    "history_tw_other_books": {},
+    "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "μετά",
+          "πᾶς"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "tất ở với cả": 1
+        },
+        "otherBooks": {
+          "ở với tất cả": 1,
+          "với mọi người": 1,
+          "ở cùng hết thảy": 1
+        }
+      },
       {
         "lemmas": [
           "ἐπιταγή"
         ],
         "quoteIndex": 2,
-        "same": {},
+        "same": {
+          "mệnh lệnh": 1
+        },
         "otherBooks": {
           "mạng lịnh": 2
         }
@@ -2151,6 +2594,52 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "πᾶς"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "mọi": 61,
+          "tất cả": 54,
+          "hết thảy": 35,
+          "mọi người": 20,
+          "mọi sự": 16,
+          "mọi thứ": 8,
+          "muôn": 8,
+          "mọi việc": 8,
+          "muôn vật": 8,
+          "khắp": 7
+        }
+      },
+      {
+        "lemmas": [
+          "ἐνδείκνυμι"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "phải chứng tỏ": 1
+        },
+        "otherBooks": {
+          "anh chị em đã minh chứng": 1,
+          "minh chứng": 1
+        }
+      },
+      {
+        "lemmas": [
+          "πραΰτης"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "hiền hòa": 1
+        }
+      }
+    ],
     "expected": [
       "tỏ ra hết sức khiêm nhường"
     ],
@@ -2306,6 +2795,45 @@
           "những đam mê": 1
         },
         "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ἐπιθυμία"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "những đam mê": 1
+        },
+        "otherBooks": {
+          "với niềm ao ước": 1
+        }
+      },
+      {
+        "lemmas": [
+          "καί",
+          "ἡδονή"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "và lạc thú": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ποικίλος"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "đủ thứ": 1,
+          "khác nhau": 1,
+          "đủ các loại": 1
+        }
       }
     ],
     "expected": [
@@ -2472,9 +3000,6 @@
     "history_tw_other_books": {
       "of evil": {
         "gian tà": 1
-      },
-      "in evil": {
-        "đối với điều ác": 1
       }
     },
     "tw_parts": [
@@ -2485,8 +3010,41 @@
         "quoteIndex": 1,
         "same": {},
         "otherBooks": {
-          "gian tà": 1,
-          "đối với điều ác": 1
+          "gian tà": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ἐν"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "trong": 136,
+          "bởi": 19,
+          "ở": 14,
+          "với": 14,
+          "bằng": 12,
+          "nhờ": 10,
+          "giữa vòng": 9,
+          "trên": 9,
+          "tại": 7,
+          "giữa": 7
+        }
+      },
+      {
+        "lemmas": [
+          "κακία",
+          "καί"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "gian tà và": 1
         }
       }
     ],
@@ -2673,12 +3231,6 @@
         "sự công chính": 2,
         "công chính": 1
       },
-      "work": {
-        "công việc": 7
-      },
-      "deed": {
-        "việc": 1
-      },
       "of righteousness": {
         "của sự công chính": 2,
         "công chính": 1
@@ -2691,17 +3243,6 @@
       }
     },
     "tw_parts": [
-      {
-        "lemmas": [
-          "ἔργον"
-        ],
-        "quoteIndex": 0,
-        "same": {},
-        "otherBooks": {
-          "công việc": 7,
-          "việc": 1
-        }
-      },
       {
         "lemmas": [
           "ὁ",
@@ -2721,6 +3262,56 @@
         "same": {},
         "otherBooks": {
           "sự công chính": 2,
+          "của sự công chính": 2,
+          "công chính": 2,
+          "công lý": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ἔργον",
+          "ὁ"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "công việc": 1,
+          "những công việc": 1,
+          "việc làm": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "ἐν"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "trong": 7,
+          "những người trong": 2,
+          "ai trong": 2,
+          "ai ở": 2,
+          "ngoài": 1,
+          "bên trong": 1,
+          "ở trong": 1,
+          "những vật trên": 1,
+          "những ai trong": 1,
+          "ở": 1
+        }
+      },
+      {
+        "lemmas": [
+          "δικαιοσύνη"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "sự công chính": 3,
           "của sự công chính": 2,
           "công chính": 2,
           "công lý": 1
@@ -2900,9 +3491,6 @@
         "lòng thương xót": 3,
         "ơn thương xót": 1
       },
-      "their": {
-        "của họ": 2
-      },
       "his mercy": {
         "lòng thương xót": 1
       },
@@ -2913,12 +3501,14 @@
     "tw_parts": [
       {
         "lemmas": [
-          "αὐτός"
+          "ὁ",
+          "ἔλεος"
         ],
-        "quoteIndex": 2,
+        "quoteIndex": 1,
         "same": {},
         "otherBooks": {
-          "của họ": 2
+          "lòng thương xót": 2,
+          "ơn thương xót": 1
         }
       },
       {
@@ -2929,7 +3519,36 @@
         "same": {},
         "otherBooks": {
           "sự thương xót": 1,
+          "lòng thương xót": 3
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "κατά",
+          "ὁ",
+          "αὐτός"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "theo cách như vậy": 2,
+          "theo cùng một ấy": 1,
+          "theo ngài": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἔλεος"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
           "lòng thương xót": 5,
+          "sự thương xót": 1,
           "ơn thương xót": 1
         }
       }
@@ -3139,10 +3758,72 @@
           "χάρις"
         ],
         "quoteIndex": 0,
+        "same": {
+          "ân điển": 1
+        },
+        "otherBooks": {
+          "ân điển": 3,
+          "của ân điển": 1,
+          "đầy ân sủng": 1
+        }
+      },
+      {
+        "lemmas": [
+          "χάρις"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "ân điển": 2
+        },
+        "otherBooks": {
+          "ân điển": 7,
+          "bởi ân điển": 3,
+          "ơn phước": 1,
+          "lòng biết ơn": 1,
+          "ơn": 1,
+          "trong sự đẹp lòng": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὁ"
+        ],
+        "quoteIndex": 0,
         "same": {},
         "otherBooks": {
-          "ân điển": 2,
-          "của ân điển": 1
+          "người": 7,
+          "ấy": 3,
+          "những ai": 3,
+          "đó": 3,
+          "những người": 2,
+          "những điều": 2,
+          "ai": 2,
+          "lợi ích": 2,
+          "mình": 2,
+          "là điều": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἐκεῖνος"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "đó": 16,
+          "ấy": 11,
+          "cho họ": 2,
+          "kia": 2,
+          "người đó": 1,
+          "các vị ấy": 1,
+          "họ": 1,
+          "về quê hương": 1,
+          "những kẻ kia": 1,
+          "cho người ta": 1
         }
       },
       {
@@ -3154,13 +3835,16 @@
           "ân điển": 3
         },
         "otherBooks": {
-          "ân điển": 8,
+          "ân điển": 10,
           "bởi ân điển": 3,
+          "ơn nghĩa": 3,
+          "lòng biết ơn": 2,
+          "với lòng biết ơn": 1,
+          "lời cảm tạ": 1,
+          "tặng phẩm": 1,
+          "của ân điển": 1,
           "ơn phước": 1,
-          "lòng biết ơn": 1,
-          "ơn": 1,
-          "trong sự đẹp lòng": 1,
-          "đầy ân sủng": 1
+          "ơn": 1
         }
       }
     ],
@@ -3326,6 +4010,14 @@
         }
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "strife": {
+        "các bè phái xung đột": 1,
+        "tranh chấp": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "sự cãi cọ"
     ],
@@ -3417,8 +4109,7 @@
         "tin": 1
       },
       "to believe": {
-        "phải tin": 1,
-        "để tin": 1
+        "phải tin": 1
       },
       "you did believe": {
         "ông đã tin": 1
@@ -3462,8 +4153,41 @@
           "chỉ tin": 1,
           "hãy có lòng tin": 1,
           "các ông tin": 2,
-          "để tin": 1,
           "sẽ giao phó": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὅς",
+          "πιστεύω"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "mà anh chị em có đức tin họ": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἐγώ"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "tôi": 70,
+          "chúng ta": 44,
+          "của tôi": 24,
+          "chúng tôi": 24,
+          "ta": 19,
+          "của chúng ta": 12,
+          "của ta": 11,
+          "cho tôi": 8,
+          "mình": 8,
+          "cho chúng ta": 6
         }
       }
     ],
@@ -3611,6 +4335,52 @@
         }
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "οἶνος"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "rượu": 6
+        }
+      },
+      {
+        "lemmas": [
+          "πολλός"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "nhiều": 1
+        },
+        "otherBooks": {
+          "nhiều": 26,
+          "nhiều người": 10,
+          "của nhiều người": 2,
+          "lắm": 2,
+          "lớn lao": 2,
+          "việc lớn": 2,
+          "nhiều chi thể": 1,
+          "càng": 1,
+          "nhiều cái khác": 1,
+          "rất nhiều": 1
+        }
+      },
+      {
+        "lemmas": [
+          "δουλόω"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "bị ràng buộc": 1,
+          "tôi đã khiến làm đầy tớ": 1
+        }
+      }
+    ],
     "expected": [
       "bị nô lệ:2 cho rượu"
     ],
@@ -3738,12 +4508,12 @@
       "of god": {
         "của thiên chúa": 48,
         "của ngài": 1,
-        "thuộc thiên chúa": 1,
+        "thuộc thiên chúa": 2,
         "về thiên chúa": 1,
         "thiên của chúa": 5,
         "thiên chúa": 5,
         "chúa": 1,
-        "con thiên chúa": 1
+        "a đam con thiên chúa": 1
       },
       "to god": {
         "thiên chúa": 8,
@@ -3753,7 +4523,7 @@
         "quy về thiên chúa": 1
       },
       "god": {
-        "thiên chúa": 119,
+        "thiên chúa": 118,
         "là thiên chúa": 5,
         "thần thánh": 1,
         "lạy thiên chúa": 3,
@@ -3825,20 +4595,55 @@
       {
         "lemmas": [
           "ὁ",
+          "λόγος",
+          "ὁ",
           "θεός"
         ],
         "quoteIndex": 2,
         "same": {},
         "otherBooks": {
-          "thiên chúa": 35,
-          "lạy thiên chúa": 1,
-          "của thiên chúa": 6,
-          "cho thiên chúa": 1,
-          "thiên của chúa": 1,
+          "lời thiên chúa": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "θεός"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "của thiên chúa": 2
+        },
+        "otherBooks": {
+          "của thiên chúa": 32,
+          "thiên chúa": 116,
+          "của ngài": 1,
+          "thuộc thiên chúa": 2,
+          "với thiên chúa": 3,
+          "dâng lên thiên chúa": 1,
+          "lạy thiên chúa": 3,
+          "cho thiên chúa": 5,
+          "thiên của chúa": 4,
           "thưa thiên chúa": 1,
           "cùng thiên chúa": 1,
-          "là thiên chúa": 1,
-          "chúa": 1
+          "là thiên chúa": 5,
+          "chúa": 1,
+          "a đam con thiên chúa": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "λόγος"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "lời": 1
+        },
+        "otherBooks": {
+          "tin": 1,
+          "của đạo chúa": 1,
+          "những lời": 1
         }
       },
       {
@@ -3851,7 +4656,7 @@
         "same": {},
         "otherBooks": {
           "lời của thiên chúa": 2,
-          "lời thiên chúa": 4,
+          "lời thiên chúa": 3,
           "đạo của thiên chúa": 1
         }
       },
@@ -3860,16 +4665,11 @@
           "λόγος"
         ],
         "quoteIndex": 3,
-        "same": {
-          "lời": 1
-        },
+        "same": {},
         "otherBooks": {
           "lời tường trình": 1,
           "tin đồn": 1,
-          "tin": 1,
-          "của đạo chúa": 1,
-          "đạo": 3,
-          "những lời": 1
+          "đạo": 3
         }
       },
       {
@@ -3878,26 +4678,21 @@
         ],
         "quoteIndex": 5,
         "same": {
-          "của thiên chúa": 6,
+          "của thiên chúa": 4,
           "thiên chúa": 5
         },
         "otherBooks": {
-          "của thiên chúa": 46,
-          "thiên chúa": 104,
-          "của ngài": 1,
-          "thuộc thiên chúa": 1,
-          "là thiên chúa": 5,
+          "của thiên chúa": 20,
+          "thiên chúa": 22,
+          "là thiên chúa": 1,
           "thuộc về thiên chúa": 2,
           "thần thánh": 1,
           "thần": 2,
-          "cho thiên chúa": 5,
-          "với thiên chúa": 5,
+          "cho thiên chúa": 1,
+          "với thiên chúa": 2,
           "về thiên chúa": 1,
-          "dâng lên thiên chúa": 1,
-          "thiên của chúa": 4,
-          "quy về thiên chúa": 1,
-          "con thiên chúa": 1,
-          "lạy thiên chúa": 2
+          "thiên của chúa": 1,
+          "quy về thiên chúa": 1
         }
       },
       {
@@ -3911,6 +4706,52 @@
         "otherBooks": {
           "tôi bị xúc phạm": 1,
           "xúc phạm": 2,
+          "sỉ nhục": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ἵνα",
+          "μή",
+          "ὁ"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "để không": 2,
+          "cho hầu chẳng": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "λόγος",
+          "ὁ",
+          "θεός"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "lời thiên chúa": 4,
+          "lời của thiên chúa": 2,
+          "đạo của thiên chúa": 1
+        }
+      },
+      {
+        "lemmas": [
+          "βλασφημέω"
+        ],
+        "quoteIndex": 6,
+        "same": {
+          "sỉ vả": 1
+        },
+        "otherBooks": {
+          "xúc phạm": 2,
+          "tôi bị xúc phạm": 1,
           "sỉ nhục": 1
         }
       }
@@ -4090,40 +4931,11 @@
       }
     },
     "history_tw": {},
-    "history_tw_other_books": {
-      "people": {
-        "dân chúng": 17,
-        "người": 4,
-        "dân": 1,
-        "người dân": 1
-      },
-      "to people": {
-        "với dân": 1,
-        "cho dân": 2,
-        "dân": 1
-      },
-      "of the people": {
-        "dân chúng": 2,
-        "đoàn dân": 1,
-        "của dân chúng": 1,
-        "trong dân chúng": 1,
-        "dân": 1
-      },
-      "a people": {
-        "một dân": 1
-      },
-      "for people": {
-        "cho con dân": 1
-      },
-      "to the people": {
-        "người": 1,
-        "cho dân chúng": 1
-      },
-      "of the peoples": {
-        "dân": 1
-      }
-    },
-    "tw_parts": [
+    "history_tw_other_books": {},
+    "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
       {
         "lemmas": [
           "λαός"
@@ -4131,18 +4943,16 @@
         "quoteIndex": 0,
         "same": {},
         "otherBooks": {
-          "dân chúng": 19,
-          "với dân": 1,
-          "một dân": 1,
-          "cho con dân": 1,
-          "cho dân": 2,
+          "dân chúng": 22,
+          "dân": 6,
           "người": 5,
-          "dân": 4,
-          "cho dân chúng": 1,
-          "đoàn dân": 1,
-          "của dân chúng": 1,
-          "người dân": 1,
-          "trong dân chúng": 1
+          "của dân chúng": 3,
+          "cho dân": 3,
+          "một dân": 2,
+          "với dân": 1,
+          "của dân ngài": 1,
+          "cho dành dân sự": 1,
+          "dân sự": 1
         }
       }
     ],
@@ -4285,6 +5095,19 @@
         }
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "having been justified": {
+        "tôi được xưng công chính": 1,
+        "đã được xưng công chính": 1,
+        "chứng tỏ công chính": 1,
+        "xưng công chính": 1,
+        "được xưng công chính": 1,
+        "đều xưng là công chính": 1,
+        "đã được biện minh": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "sau khi được xưng công chính"
     ],
@@ -4388,6 +5211,17 @@
         }
       }
     ],
+    "history_alignment": {
+      "blameless": {
+        "không chỗ chê trách": 1
+      }
+    },
+    "history_alignment_other_books": {
+      "blameless": {
+        "cho không chỗ trách được": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "không chỗ chê trách"
     ],
@@ -4463,6 +5297,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "sự liêm chính:2"
     ],
@@ -4536,6 +5373,52 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "μηδείς"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "chẳng nào": 1,
+          "không ai": 1,
+          "không gì": 1
+        },
+        "otherBooks": {
+          "đừng ai": 4,
+          "không gì": 2,
+          "không": 2,
+          "đừng thứ gì": 2,
+          "bất kỳ nào": 1,
+          "không điều gì": 1,
+          "đừng": 1,
+          "đừng với ai": 1,
+          "không với ai": 1,
+          "không được với ai": 1
+        }
+      },
+      {
+        "lemmas": [
+          "σύ"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "anh chị em": 117,
+          "mình": 17,
+          "của anh chị em": 16,
+          "cho anh chị em": 15,
+          "anh em": 14,
+          "các ông": 12,
+          "con": 10,
+          "ngài": 9,
+          "trong anh chị em": 5,
+          "với anh chị em": 5
+        }
+      }
+    ],
     "expected": [
       "Đừng để ai coi thường con"
     ],
@@ -4654,6 +5537,29 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "εἰμί"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "là": 83,
+          "có": 27,
+          "thì": 11,
+          "ở": 10,
+          "tôi là": 7,
+          "anh chị em là": 7,
+          "đó là": 6,
+          "sẽ là": 6,
+          "được": 4,
+          "sẽ có": 4
+        }
+      }
+    ],
     "expected": [
       "không:2 hiếu chiến phải"
     ],
@@ -4752,12 +5658,58 @@
       }
     },
     "history_tw": {},
-    "history_tw_other_books": {
-      "their": {
-        "của họ": 2
-      }
-    },
-    "tw_parts": [
+    "history_tw_other_books": {},
+    "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ἵνα"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "để": 8,
+          "hầu cho": 2,
+          "đó là để": 1,
+          "sao cho": 1
+        },
+        "otherBooks": {
+          "để": 82,
+          "hầu cho": 21,
+          "sao cho": 6,
+          "rằng": 2,
+          "ấy là": 2,
+          "đó là": 2,
+          "để cho": 2,
+          "là sao cho": 1,
+          "dầu cho": 1,
+          "cho hầu": 1
+        }
+      },
+      {
+        "lemmas": [
+          "μηδείς"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "chẳng nào": 1,
+          "đừng ai": 1,
+          "không ai": 1
+        },
+        "otherBooks": {
+          "đừng ai": 4,
+          "không gì": 2,
+          "không": 2,
+          "đừng thứ gì": 2,
+          "bất kỳ nào": 1,
+          "không điều gì": 1,
+          "đừng": 1,
+          "đừng với ai": 1,
+          "không với ai": 1,
+          "không được với ai": 1
+        }
+      },
       {
         "lemmas": [
           "αὐτός"
@@ -4765,7 +5717,28 @@
         "quoteIndex": 2,
         "same": {},
         "otherBooks": {
-          "của họ": 2
+          "ngài": 43,
+          "mình": 27,
+          "họ": 22,
+          "của ngài": 20,
+          "của họ": 13,
+          "chính": 12,
+          "cùng": 10,
+          "người": 9,
+          "ông": 8,
+          "cùng một": 7
+        }
+      },
+      {
+        "lemmas": [
+          "λείπω"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "còn dở dang": 1
+        },
+        "otherBooks": {
+          "đang thiếu": 1
         }
       }
     ],
@@ -4924,6 +5897,32 @@
         }
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ἵνα",
+          "μή",
+          "εἰμί"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "hầu cho không có": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἄκαρπος"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "chẳng kết quả gì": 1
+        }
+      }
+    ],
     "expected": [
       "để chẳng trở nên không kết quả"
     ],
@@ -5048,22 +6047,19 @@
     },
     "history_tw": {
       "grace": {
-        "ân điển": 2
-      },
-      "by the grace": {
-        "nhờ ân điển": 1
+        "ân điển": 1
       }
     },
     "history_tw_other_books": {
       "grace": {
-        "ân điển": 7,
+        "ân điển": 6,
         "ơn phước": 1
       },
       "by the grace": {
         "bởi ân điển": 2
       },
       "peace": {
-        "sự bình an": 4,
+        "sự bình an": 3,
         "bình an": 8,
         "lòng hòa nhã": 1,
         "hòa bình": 1,
@@ -5090,9 +6086,6 @@
       "the grace": {
         "ân điển": 1
       },
-      "gracious": {
-        "đầy ân sủng": 1
-      },
       "peace be": {
         "bình an": 1
       }
@@ -5104,17 +6097,15 @@
         ],
         "quoteIndex": 0,
         "same": {
-          "ân điển": 2,
-          "nhờ ân điển": 1
+          "ân điển": 1
         },
         "otherBooks": {
-          "ân điển": 8,
+          "ân điển": 7,
           "bởi ân điển": 3,
           "ơn phước": 1,
           "lòng biết ơn": 1,
           "ơn": 1,
-          "trong sự đẹp lòng": 1,
-          "đầy ân sủng": 1
+          "trong sự đẹp lòng": 1
         }
       },
       {
@@ -5124,7 +6115,7 @@
         "quoteIndex": 2,
         "same": {},
         "otherBooks": {
-          "sự bình an": 4,
+          "sự bình an": 3,
           "của sự hòa bình": 1,
           "bình an": 11,
           "lòng hòa nhã": 1,
@@ -5132,6 +6123,43 @@
           "của sự bình an": 1,
           "an toàn": 1,
           "hòa": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "χάρις"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ân điển": 2,
+          "nhờ ân điển": 1
+        },
+        "otherBooks": {
+          "ân điển": 10,
+          "bởi ân điển": 3,
+          "ơn nghĩa": 3,
+          "lòng biết ơn": 2,
+          "với lòng biết ơn": 1,
+          "lời cảm tạ": 1,
+          "tặng phẩm": 1,
+          "của ân điển": 1,
+          "ơn phước": 1,
+          "ơn": 1
+        }
+      },
+      {
+        "lemmas": [
+          "καί",
+          "εἰρήνη"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "và sự bình an": 1
         }
       }
     ],
@@ -5262,6 +6290,39 @@
         }
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "πρεσβύτης"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "già": 1
+        }
+      },
+      {
+        "lemmas": [
+          "εἰμί"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "là": 83,
+          "có": 27,
+          "thì": 11,
+          "ở": 10,
+          "tôi là": 7,
+          "anh chị em là": 7,
+          "đó là": 6,
+          "sẽ là": 6,
+          "được": 4,
+          "sẽ có": 4
+        }
+      }
+    ],
     "expected": [
       "quý ông có tuổi phải"
     ],
@@ -5361,22 +6422,12 @@
         "quý ông có tuổi phải": 1
       }
     },
-    "history_tw": {
-      "in the same way": {
-        "tương tự": 1
-      }
-    },
-    "history_tw_other_books": {
-      "in the same way": {
-        "một cách đó": 1,
-        "tương tự như vậy": 1
-      },
-      "likewise": {
-        "cũng như vậy": 1,
-        "cứ thế": 1
-      }
-    },
-    "tw_parts": [
+    "history_tw": {},
+    "history_tw_other_books": {},
+    "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
       {
         "lemmas": [
           "ὡσαύτως"
@@ -5562,33 +6613,19 @@
       "lord": {
         "lạy chúa": 1
       },
-      "servant": {
-        "tôi tớ": 1,
-        "đầy tớ": 6,
-        "người đầy tớ": 2,
-        "tên đầy tớ": 1,
-        "một đầy tớ": 1
-      },
       "a servant": {
         "một đầy tớ": 2,
         "đầy tớ": 1
       },
-      "to servant": {
-        "với đầy tớ": 2
+      "servant": {
+        "người đầy tớ": 2,
+        "đầy tớ": 4,
+        "tên đầy tớ": 1,
+        "một đầy tớ": 1
       },
       "servants": {
-        "những đầy tớ": 2,
-        "các đầy tớ": 1,
-        "đầy tớ": 2
-      },
-      "slave": {
-        "đầy tớ": 3
-      },
-      "of slave": {
-        "của đầy tớ": 1
-      },
-      "to the servant": {
-        "với đầy tớ": 1
+        "những đầy tớ": 1,
+        "đầy tớ": 1
       },
       "are subjected": {
         "cũng bị khuất phục": 1,
@@ -5608,14 +6645,10 @@
           "trong thân phận nô lệ": 1,
           "là nô lệ": 1,
           "nô lệ": 3,
-          "tôi tớ": 1,
           "một đầy tớ": 3,
-          "đầy tớ": 12,
-          "với đầy tớ": 3,
           "người đầy tớ": 2,
-          "những đầy tớ": 2,
-          "của đầy tớ": 1,
-          "các đầy tớ": 1,
+          "đầy tớ": 6,
+          "những đầy tớ": 1,
           "tên đầy tớ": 1
         }
       },
@@ -5653,6 +6686,86 @@
           "phục": 1,
           "cũng bị khuất phục": 1,
           "bị khuất phục": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "δοῦλος"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "tôi tớ": 1
+        },
+        "otherBooks": {
+          "đầy tớ": 12,
+          "nô lệ": 3,
+          "với đầy tớ": 3,
+          "một đầy tớ": 3,
+          "những đầy tớ": 2,
+          "người đầy tớ": 2,
+          "trong thân phận nô lệ": 1,
+          "là nô lệ": 1,
+          "của đầy tớ": 1,
+          "các đầy tớ": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἴδιος"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "đúng": 1,
+          "chính": 1,
+          "mình": 1
+        },
+        "otherBooks": {
+          "của mình": 6,
+          "riêng": 3,
+          "của chính mình": 3,
+          "mình": 2,
+          "cách riêng biệt": 1,
+          "của bản thân": 1,
+          "chính mình": 1,
+          "chính": 1,
+          "cho mình": 1,
+          "nhà mình": 1
+        }
+      },
+      {
+        "lemmas": [
+          "δεσπότης"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "lạy chúa": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὑποτάσσω"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "và vâng phục": 1,
+          "vâng phục": 1
+        },
+        "otherBooks": {
+          "ngài đã đặt": 2,
+          "thuận phục": 2,
+          "chịu phục": 1,
+          "phải thuận phục": 1,
+          "khiến thuận phục": 1,
+          "đã bị bắt phải phục": 1,
+          "sẽ chịu phục": 1,
+          "đã bắt phục": 1,
+          "chúng ta sẽ thuận phục": 1,
+          "thiên mà chúa bắt phục": 1
         }
       }
     ],
@@ -5798,6 +6911,29 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὁ"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "người": 7,
+          "ấy": 3,
+          "những ai": 3,
+          "đó": 3,
+          "những người": 2,
+          "những điều": 2,
+          "ai": 2,
+          "lợi ích": 2,
+          "mình": 2,
+          "là điều": 1
+        }
+      }
+    ],
     "expected": [
       "Các anh chị em tín hữu của chúng ta"
     ],
@@ -5911,6 +7047,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "our": {
+        "chúng ta": 44,
+        "của chúng ta": 12,
+        "tôi của": 3,
+        "cho tôi": 8,
+        "của tôi": 24,
+        "tôi": 70,
+        "tôi thuộc": 4,
+        "đối với chúng ta": 2,
+        "chúng tôi": 24,
+        "dành cho chúng ta": 2,
+        "cho chúng ta": 6,
+        "tôi đến": 1,
+        "của thầy": 2,
+        "cá nhân": 1,
+        "mình": 8,
+        "ta": 19,
+        "của chúng tôi": 3,
+        "dành cho tôi": 1,
+        "cho chúng tôi": 3,
+        "đối với tôi": 5,
+        "can hệ đến tôi": 1,
+        "chúng ta được hiện hữu": 1,
+        "của mình": 6,
+        "trên tôi": 1,
+        "với chúng ta": 1,
+        "của ta": 11,
+        "cho con": 2,
+        "con": 5,
+        "ta là của": 1,
+        "bản thân": 1,
+        "chính": 1,
+        "của con": 2,
+        "tôi cho": 2,
+        "ta của": 3,
+        "đến cho tôi": 1,
+        "thầy": 6,
+        "trước chúng tôi": 1,
+        "của chúng con": 2,
+        "chúng con": 4,
+        "chúng của tôi": 1,
+        "với tôi": 2,
+        "cha": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "của:2 chúng ta:2"
     ],
@@ -5978,6 +7162,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "us": {
+        "chúng ta": 44,
+        "của chúng ta": 12,
+        "tôi của": 3,
+        "cho tôi": 8,
+        "của tôi": 24,
+        "tôi": 70,
+        "tôi thuộc": 4,
+        "đối với chúng ta": 2,
+        "chúng tôi": 24,
+        "dành cho chúng ta": 2,
+        "cho chúng ta": 6,
+        "tôi đến": 1,
+        "của thầy": 2,
+        "cá nhân": 1,
+        "mình": 8,
+        "ta": 19,
+        "của chúng tôi": 3,
+        "dành cho tôi": 1,
+        "cho chúng tôi": 3,
+        "đối với tôi": 5,
+        "can hệ đến tôi": 1,
+        "chúng ta được hiện hữu": 1,
+        "của mình": 6,
+        "trên tôi": 1,
+        "với chúng ta": 1,
+        "của ta": 11,
+        "cho con": 2,
+        "con": 5,
+        "ta là của": 1,
+        "bản thân": 1,
+        "chính": 1,
+        "của con": 2,
+        "tôi cho": 2,
+        "ta của": 3,
+        "đến cho tôi": 1,
+        "thầy": 6,
+        "trước chúng tôi": 1,
+        "của chúng con": 2,
+        "chúng con": 4,
+        "chúng của tôi": 1,
+        "với tôi": 2,
+        "cha": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -6043,6 +7275,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "our": {
+        "chúng ta": 44,
+        "của chúng ta": 12,
+        "tôi của": 3,
+        "cho tôi": 8,
+        "của tôi": 24,
+        "tôi": 70,
+        "tôi thuộc": 4,
+        "đối với chúng ta": 2,
+        "chúng tôi": 24,
+        "dành cho chúng ta": 2,
+        "cho chúng ta": 6,
+        "tôi đến": 1,
+        "của thầy": 2,
+        "cá nhân": 1,
+        "mình": 8,
+        "ta": 19,
+        "của chúng tôi": 3,
+        "dành cho tôi": 1,
+        "cho chúng tôi": 3,
+        "đối với tôi": 5,
+        "can hệ đến tôi": 1,
+        "chúng ta được hiện hữu": 1,
+        "của mình": 6,
+        "trên tôi": 1,
+        "với chúng ta": 1,
+        "của ta": 11,
+        "cho con": 2,
+        "con": 5,
+        "ta là của": 1,
+        "bản thân": 1,
+        "chính": 1,
+        "của con": 2,
+        "tôi cho": 2,
+        "ta của": 3,
+        "đến cho tôi": 1,
+        "thầy": 6,
+        "trước chúng tôi": 1,
+        "của chúng con": 2,
+        "chúng con": 4,
+        "chúng của tôi": 1,
+        "với tôi": 2,
+        "cha": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -6109,6 +7389,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "us": {
+        "chúng ta": 44,
+        "của chúng ta": 12,
+        "tôi của": 3,
+        "cho tôi": 8,
+        "của tôi": 24,
+        "tôi": 70,
+        "tôi thuộc": 4,
+        "đối với chúng ta": 2,
+        "chúng tôi": 24,
+        "dành cho chúng ta": 2,
+        "cho chúng ta": 6,
+        "tôi đến": 1,
+        "của thầy": 2,
+        "cá nhân": 1,
+        "mình": 8,
+        "ta": 19,
+        "của chúng tôi": 3,
+        "dành cho tôi": 1,
+        "cho chúng tôi": 3,
+        "đối với tôi": 5,
+        "can hệ đến tôi": 1,
+        "chúng ta được hiện hữu": 1,
+        "của mình": 6,
+        "trên tôi": 1,
+        "với chúng ta": 1,
+        "của ta": 11,
+        "cho con": 2,
+        "con": 5,
+        "ta là của": 1,
+        "bản thân": 1,
+        "chính": 1,
+        "của con": 2,
+        "tôi cho": 2,
+        "ta của": 3,
+        "đến cho tôi": 1,
+        "thầy": 6,
+        "trước chúng tôi": 1,
+        "của chúng con": 2,
+        "chúng con": 4,
+        "chúng của tôi": 1,
+        "với tôi": 2,
+        "cha": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -6175,6 +7503,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "us": {
+        "chúng ta": 44,
+        "của chúng ta": 12,
+        "tôi của": 3,
+        "cho tôi": 8,
+        "của tôi": 24,
+        "tôi": 70,
+        "tôi thuộc": 4,
+        "đối với chúng ta": 2,
+        "chúng tôi": 24,
+        "dành cho chúng ta": 2,
+        "cho chúng ta": 6,
+        "tôi đến": 1,
+        "của thầy": 2,
+        "cá nhân": 1,
+        "mình": 8,
+        "ta": 19,
+        "của chúng tôi": 3,
+        "dành cho tôi": 1,
+        "cho chúng tôi": 3,
+        "đối với tôi": 5,
+        "can hệ đến tôi": 1,
+        "chúng ta được hiện hữu": 1,
+        "của mình": 6,
+        "trên tôi": 1,
+        "với chúng ta": 1,
+        "của ta": 11,
+        "cho con": 2,
+        "con": 5,
+        "ta là của": 1,
+        "bản thân": 1,
+        "chính": 1,
+        "của con": 2,
+        "tôi cho": 2,
+        "ta của": 3,
+        "đến cho tôi": 1,
+        "thầy": 6,
+        "trước chúng tôi": 1,
+        "của chúng con": 2,
+        "chúng con": 4,
+        "chúng của tôi": 1,
+        "với tôi": 2,
+        "cha": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -6241,6 +7617,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "us": {
+        "chúng ta": 44,
+        "của chúng ta": 12,
+        "tôi của": 3,
+        "cho tôi": 8,
+        "của tôi": 24,
+        "tôi": 70,
+        "tôi thuộc": 4,
+        "đối với chúng ta": 2,
+        "chúng tôi": 24,
+        "dành cho chúng ta": 2,
+        "cho chúng ta": 6,
+        "tôi đến": 1,
+        "của thầy": 2,
+        "cá nhân": 1,
+        "mình": 8,
+        "ta": 19,
+        "của chúng tôi": 3,
+        "dành cho tôi": 1,
+        "cho chúng tôi": 3,
+        "đối với tôi": 5,
+        "can hệ đến tôi": 1,
+        "chúng ta được hiện hữu": 1,
+        "của mình": 6,
+        "trên tôi": 1,
+        "với chúng ta": 1,
+        "của ta": 11,
+        "cho con": 2,
+        "con": 5,
+        "ta là của": 1,
+        "bản thân": 1,
+        "chính": 1,
+        "của con": 2,
+        "tôi cho": 2,
+        "ta của": 3,
+        "đến cho tôi": 1,
+        "thầy": 6,
+        "trước chúng tôi": 1,
+        "của chúng con": 2,
+        "chúng con": 4,
+        "chúng của tôi": 1,
+        "với tôi": 2,
+        "cha": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "chúng:2 ta:2"
     ],
@@ -6307,6 +7731,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "we": {
+        "chúng ta": 44,
+        "của chúng ta": 12,
+        "tôi của": 3,
+        "cho tôi": 8,
+        "của tôi": 24,
+        "tôi": 70,
+        "tôi thuộc": 4,
+        "đối với chúng ta": 2,
+        "chúng tôi": 24,
+        "dành cho chúng ta": 2,
+        "cho chúng ta": 6,
+        "tôi đến": 1,
+        "của thầy": 2,
+        "cá nhân": 1,
+        "mình": 8,
+        "ta": 19,
+        "của chúng tôi": 3,
+        "dành cho tôi": 1,
+        "cho chúng tôi": 3,
+        "đối với tôi": 5,
+        "can hệ đến tôi": 1,
+        "chúng ta được hiện hữu": 1,
+        "của mình": 6,
+        "trên tôi": 1,
+        "với chúng ta": 1,
+        "của ta": 11,
+        "cho con": 2,
+        "con": 5,
+        "ta là của": 1,
+        "bản thân": 1,
+        "chính": 1,
+        "của con": 2,
+        "tôi cho": 2,
+        "ta của": 3,
+        "đến cho tôi": 1,
+        "thầy": 6,
+        "trước chúng tôi": 1,
+        "của chúng con": 2,
+        "chúng con": 4,
+        "chúng của tôi": 1,
+        "với tôi": 2,
+        "cha": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -6376,6 +7848,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "our": {
+        "chúng ta": 44,
+        "của chúng ta": 12,
+        "tôi của": 3,
+        "cho tôi": 8,
+        "của tôi": 24,
+        "tôi": 70,
+        "tôi thuộc": 4,
+        "đối với chúng ta": 2,
+        "chúng tôi": 24,
+        "dành cho chúng ta": 2,
+        "cho chúng ta": 6,
+        "tôi đến": 1,
+        "của thầy": 2,
+        "cá nhân": 1,
+        "mình": 8,
+        "ta": 19,
+        "của chúng tôi": 3,
+        "dành cho tôi": 1,
+        "cho chúng tôi": 3,
+        "đối với tôi": 5,
+        "can hệ đến tôi": 1,
+        "chúng ta được hiện hữu": 1,
+        "của mình": 6,
+        "trên tôi": 1,
+        "với chúng ta": 1,
+        "của ta": 11,
+        "cho con": 2,
+        "con": 5,
+        "ta là của": 1,
+        "bản thân": 1,
+        "chính": 1,
+        "của con": 2,
+        "tôi cho": 2,
+        "ta của": 3,
+        "đến cho tôi": 1,
+        "thầy": 6,
+        "trước chúng tôi": 1,
+        "của chúng con": 2,
+        "chúng con": 4,
+        "chúng của tôi": 1,
+        "với tôi": 2,
+        "cha": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -6445,6 +7965,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "us": {
+        "chúng ta": 44,
+        "của chúng ta": 12,
+        "tôi của": 3,
+        "cho tôi": 8,
+        "của tôi": 24,
+        "tôi": 70,
+        "tôi thuộc": 4,
+        "đối với chúng ta": 2,
+        "chúng tôi": 24,
+        "dành cho chúng ta": 2,
+        "cho chúng ta": 6,
+        "tôi đến": 1,
+        "của thầy": 2,
+        "cá nhân": 1,
+        "mình": 8,
+        "ta": 19,
+        "của chúng tôi": 3,
+        "dành cho tôi": 1,
+        "cho chúng tôi": 3,
+        "đối với tôi": 5,
+        "can hệ đến tôi": 1,
+        "chúng ta được hiện hữu": 1,
+        "của mình": 6,
+        "trên tôi": 1,
+        "với chúng ta": 1,
+        "của ta": 11,
+        "cho con": 2,
+        "con": 5,
+        "ta là của": 1,
+        "bản thân": 1,
+        "chính": 1,
+        "của con": 2,
+        "tôi cho": 2,
+        "ta của": 3,
+        "đến cho tôi": 1,
+        "thầy": 6,
+        "trước chúng tôi": 1,
+        "của chúng con": 2,
+        "chúng con": 4,
+        "chúng của tôi": 1,
+        "với tôi": 2,
+        "cha": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "chúng ta"
     ],
@@ -6514,6 +8082,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "our": {
+        "chúng ta": 44,
+        "của chúng ta": 12,
+        "tôi của": 3,
+        "cho tôi": 8,
+        "của tôi": 24,
+        "tôi": 70,
+        "tôi thuộc": 4,
+        "đối với chúng ta": 2,
+        "chúng tôi": 24,
+        "dành cho chúng ta": 2,
+        "cho chúng ta": 6,
+        "tôi đến": 1,
+        "của thầy": 2,
+        "cá nhân": 1,
+        "mình": 8,
+        "ta": 19,
+        "của chúng tôi": 3,
+        "dành cho tôi": 1,
+        "cho chúng tôi": 3,
+        "đối với tôi": 5,
+        "can hệ đến tôi": 1,
+        "chúng ta được hiện hữu": 1,
+        "của mình": 6,
+        "trên tôi": 1,
+        "với chúng ta": 1,
+        "của ta": 11,
+        "cho con": 2,
+        "con": 5,
+        "ta là của": 1,
+        "bản thân": 1,
+        "chính": 1,
+        "của con": 2,
+        "tôi cho": 2,
+        "ta của": 3,
+        "đến cho tôi": 1,
+        "thầy": 6,
+        "trước chúng tôi": 1,
+        "của chúng con": 2,
+        "chúng con": 4,
+        "chúng của tôi": 1,
+        "với tôi": 2,
+        "cha": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "chúng:2 ta:2"
     ],
@@ -6583,6 +8199,29 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὁ"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "người": 7,
+          "ấy": 3,
+          "những ai": 3,
+          "đó": 3,
+          "những người": 2,
+          "những điều": 2,
+          "ai": 2,
+          "lợi ích": 2,
+          "mình": 2,
+          "là điều": 1
+        }
+      }
+    ],
     "expected": [
       "Các anh chị em tín hữu của chúng ta"
     ],
@@ -6706,6 +8345,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "us": {
+        "chúng ta": 44,
+        "của chúng ta": 12,
+        "tôi của": 3,
+        "cho tôi": 8,
+        "của tôi": 24,
+        "tôi": 70,
+        "tôi thuộc": 4,
+        "đối với chúng ta": 2,
+        "chúng tôi": 24,
+        "dành cho chúng ta": 2,
+        "cho chúng ta": 6,
+        "tôi đến": 1,
+        "của thầy": 2,
+        "cá nhân": 1,
+        "mình": 8,
+        "ta": 19,
+        "của chúng tôi": 3,
+        "dành cho tôi": 1,
+        "cho chúng tôi": 3,
+        "đối với tôi": 5,
+        "can hệ đến tôi": 1,
+        "chúng ta được hiện hữu": 1,
+        "của mình": 6,
+        "trên tôi": 1,
+        "với chúng ta": 1,
+        "của ta": 11,
+        "cho con": 2,
+        "con": 5,
+        "ta là của": 1,
+        "bản thân": 1,
+        "chính": 1,
+        "của con": 2,
+        "tôi cho": 2,
+        "ta của": 3,
+        "đến cho tôi": 1,
+        "thầy": 6,
+        "trước chúng tôi": 1,
+        "của chúng con": 2,
+        "chúng con": 4,
+        "chúng của tôi": 1,
+        "với tôi": 2,
+        "cha": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "chúng ta:2"
     ],
@@ -6776,6 +8463,55 @@
       }
     },
     "tw_parts": [
+      {
+        "lemmas": [
+          "ἀνέγκλητος"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "không chỗ chê trách": 1
+        },
+        "otherBooks": {
+          "cho không chỗ trách được": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "εἰ",
+          "τις"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "nếu ai": 4,
+          "nếu người nào": 3,
+          "nếu kẻ nào": 2,
+          "nếu của ai": 2,
+          "nếu nào": 2,
+          "có chăng cho ai": 1,
+          "nếu bất kỳ người nào": 1
+        }
+      },
+      {
+        "lemmas": [
+          "τις",
+          "εἰμί"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "có kia": 2,
+          "là thứ gì": 1,
+          "là cái chi": 1,
+          "một số trong anh chị em đã từng": 1,
+          "nọ bị": 1,
+          "có nọ": 1
+        }
+      },
       {
         "lemmas": [
           "ἀνέγκλητος"
@@ -6919,6 +8655,71 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "εἷς"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "một": 1
+        },
+        "otherBooks": {
+          "một": 41,
+          "một người": 9,
+          "chỉ một": 3,
+          "người này": 2,
+          "cho một": 2,
+          "có một": 1,
+          "chỉ duy nhất": 1,
+          "đầu": 1,
+          "một ai": 1,
+          "thần chân duy nhất": 1
+        }
+      },
+      {
+        "lemmas": [
+          "γυνή"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "vợ": 29,
+          "phụ nữ": 17,
+          "người phụ nữ": 9,
+          "một phụ nữ": 8,
+          "những người phụ nữ": 2,
+          "của người phụ nữ": 1,
+          "đối với người phụ nữ": 1,
+          "đối với phụ nữ": 1,
+          "đối với vợ": 1,
+          "thưa người chị em": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἀνήρ"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "chồng": 1
+        },
+        "otherBooks": {
+          "chồng": 16,
+          "đàn ông": 11,
+          "một người": 7,
+          "người": 6,
+          "người đàn ông": 5,
+          "của người đàn ông": 1,
+          "chồng đối với": 1,
+          "với chồng": 1,
+          "thưa người anh em": 1,
+          "với một người": 1
+        }
+      }
+    ],
     "expected": [
       "chồng của một vợ"
     ],
@@ -7024,13 +8825,6 @@
       }
     },
     "history_tw_other_books": {
-      "children": {
-        "con": 1,
-        "con cái": 1
-      },
-      "child": {
-        "người con": 1
-      },
       "is faithful": {
         "là thành tín": 2,
         "thành tín": 1
@@ -7055,18 +8849,6 @@
     "tw_parts": [
       {
         "lemmas": [
-          "τέκνον"
-        ],
-        "quoteIndex": 0,
-        "same": {},
-        "otherBooks": {
-          "con": 1,
-          "người con": 1,
-          "con cái": 1
-        }
-      },
-      {
-        "lemmas": [
           "πιστός"
         ],
         "quoteIndex": 1,
@@ -7081,6 +8863,44 @@
           "thành tín": 1,
           "thì trung tín": 1,
           "đáng tin cậy": 2
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "τέκνον"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "con": 1
+        },
+        "otherBooks": {
+          "con cái": 7,
+          "con": 5,
+          "con ơi": 3,
+          "người con": 1,
+          "con cháu": 1
+        }
+      },
+      {
+        "lemmas": [
+          "πιστός"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "đáng tin cậy": 1,
+          "là đáng tin cậy": 1
+        },
+        "otherBooks": {
+          "trung tín": 8,
+          "là thành tín": 3,
+          "đáng tin cậy": 2,
+          "thành tín": 1,
+          "một người đáng tin cậy": 1,
+          "thì trung tín": 1
         }
       }
     ],
@@ -7133,7 +8953,7 @@
       ],
       "quoteString": "τέκνα & πιστά",
       "occurrence": 1,
-      "occurrenceNote": "This could refer to: (1) children who believe in Jesus. Alternate translation: [children who are faithful to God]; (2) children who are trustworthy. Alternate translation: [children who are honest]"
+      "occurrenceNote": "This could refer to: (1) children who believe in Jesus. Alternate translation: [children who are faithful to God]; or (2) children who are trustworthy. Alternate translation: [children who are honest]"
     },
     "olWords": [
       {
@@ -7226,6 +9046,24 @@
           "tôi đã xin": 1,
           "đã trói buộc": 1,
           "cầu nguyện": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὅς",
+          "δέω"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "những điều cần": 1,
+          "mà những ngày này là phải": 1,
+          "là người mà đã trói buộc": 1,
+          "là ngày mà người ta phải": 1
         }
       }
     ],
@@ -7362,26 +9200,20 @@
     "history_tw": {},
     "history_tw_other_books": {
       "home": {
-        "nhà": 5
+        "nhà": 3
       },
       "household": {
         "cho nhà": 1
       },
       "house": {
         "ngôi nhà": 2,
-        "nhà": 26,
+        "nhà": 14,
         "đền thờ": 1
       },
       "the house": {
         "dòng dõi": 1,
         "nhà": 2,
         "gia tộc": 1
-      },
-      "to house": {
-        "nhà": 2
-      },
-      "houses": {
-        "nhà": 1
       },
       "will be a house": {
         "nhà là": 1
@@ -7395,13 +9227,52 @@
         "quoteIndex": 1,
         "same": {},
         "otherBooks": {
-          "nhà": 36,
+          "nhà": 19,
           "cho nhà": 1,
           "ngôi nhà": 2,
           "dòng dõi": 1,
           "gia tộc": 1,
           "nhà là": 1,
           "đền thờ": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὅλος"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "cả": 8,
+          "tất cả": 4,
+          "toàn": 3,
+          "khắp": 3,
+          "toàn thân": 1,
+          "hoàn toàn": 1,
+          "cả lên": 1,
+          "hết": 1
+        }
+      },
+      {
+        "lemmas": [
+          "οἶκος"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "nhà": 39,
+          "ngôi nhà": 2,
+          "cho nhà": 1,
+          "của gia đình": 1,
+          "với nhà": 1,
+          "dòng dõi": 1,
+          "đền thờ": 1,
+          "nhà là": 1,
+          "gia tộc": 1
         }
       }
     ],
@@ -7555,6 +9426,33 @@
         }
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "αἰσχρός"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "là sự ô nhục": 1,
+          "đáng xấu hổ": 1
+        }
+      },
+      {
+        "lemmas": [
+          "χάριν"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "mục đích": 1
+        },
+        "otherBooks": {
+          "vì": 1
+        }
+      }
+    ],
     "expected": [
       "vì cớ lợi lộc đáng xấu hổ"
     ],
@@ -7687,6 +9585,66 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "but you": {
+        "mặt khác anh chị em": 1,
+        "rồi anh chị em": 1,
+        "còn anh chị em": 3,
+        "nhưng ngài": 2,
+        "còn con": 1,
+        "còn các ông": 1,
+        "nhưng của anh em": 1,
+        "mà không có anh chị em": 1,
+        "còn anh": 2,
+        "con còn": 1,
+        "nhưng các người": 1,
+        "mặt khác của cô": 1,
+        "nhưng với anh em": 1,
+        "nhưng anh em": 2,
+        "còn anh em": 1
+      }
+    },
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "σύ"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "anh chị em": 117,
+          "mình": 17,
+          "của anh chị em": 16,
+          "cho anh chị em": 15,
+          "anh em": 14,
+          "các ông": 12,
+          "con": 10,
+          "ngài": 9,
+          "trong anh chị em": 5,
+          "với anh chị em": 5
+        }
+      },
+      {
+        "lemmas": [
+          "δέ"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "nhưng": 123,
+          "còn": 52,
+          "mà": 27,
+          "mặt khác": 23,
+          "tuy nhiên": 11,
+          "rồi": 8,
+          "trái lại": 4,
+          "hoặc": 3,
+          "nhưng là": 3,
+          "bấy giờ": 3
+        }
+      }
+    ],
     "expected": [
       "Nhưng con"
     ],
@@ -7786,6 +9744,39 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "εὐάρεστος"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "vừa ý": 1
+        }
+      },
+      {
+        "lemmas": [
+          "εἰμί"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "là": 83,
+          "có": 27,
+          "thì": 11,
+          "ở": 10,
+          "tôi là": 7,
+          "anh chị em là": 7,
+          "đó là": 6,
+          "sẽ là": 6,
+          "được": 4,
+          "sẽ có": 4
+        }
+      }
+    ],
     "expected": [
       "làm vui lòng chủ:2"
     ],
@@ -7898,6 +9889,34 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "μή"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "không": 9,
+          "và không": 1,
+          "chứ không": 1,
+          "chẳng": 1
+        },
+        "otherBooks": {
+          "không": 98,
+          "đừng": 66,
+          "chẳng": 15,
+          "chẳng lẽ": 15,
+          "kẻo": 6,
+          "không phải": 5,
+          "chẳng gì": 4,
+          "khỏi": 4,
+          "chớ": 2,
+          "chẳng phải": 2
+        }
+      }
+    ],
     "expected": [
       "không ăn cắp"
     ],
@@ -8008,6 +10027,52 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὅς",
+          "δίδωμι"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "là kẻ đã được ban cho": 1,
+          "mà ông đã giao": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἑαυτοῦ"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "mình": 19,
+          "tự mình": 10,
+          "chính mình": 10,
+          "cho mình": 7,
+          "tự": 6,
+          "của mình": 6,
+          "bản thân": 4,
+          "của riêng mình": 3,
+          "nhau": 3,
+          "với chính mình": 2
+        }
+      },
+      {
+        "lemmas": [
+          "ὑπέρ",
+          "ἐγώ"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "thay cho chúng ta": 2
+        }
+      }
+    ],
     "expected": [
       "Đấng đã phó chính mình Ngài vì chúng ta"
     ],
@@ -8194,12 +10259,6 @@
         "tôi nài khuyên": 2,
         "tôi khích lệ": 1
       },
-      "we comfort": {
-        "chúng tôi xoa dịu": 1
-      },
-      "may be encouraged": {
-        "được khích lệ": 1
-      },
       "i encouraged": {
         "tôi đã khích lệ": 1
       },
@@ -8227,9 +10286,6 @@
       "he begged": {
         "ông cầu xin": 1
       },
-      "he is comforted": {
-        "anh ta được an ủi": 1
-      },
       "exhorting": {
         "trong khi khuyên dạy": 1
       },
@@ -8249,8 +10305,6 @@
         },
         "otherBooks": {
           "tôi nài khuyên": 3,
-          "chúng tôi xoa dịu": 1,
-          "được khích lệ": 1,
           "tôi đã khích lệ": 1,
           "tôi khích lệ": 1,
           "hãy khích lệ": 1,
@@ -8260,12 +10314,37 @@
           "chúng cứ van xin": 1,
           "chúng xin": 1,
           "ông cầu xin": 1,
-          "anh ta được an ủi": 1,
           "trong khi khuyên dạy": 1,
           "khuyên dỗ": 1
         }
       }
     ],
+    "history_alignment": {
+      "exhort": {
+        "để khích lệ người khác": 1,
+        "con hãy khuyên dạy": 1
+      }
+    },
+    "history_alignment_other_books": {
+      "exhort": {
+        "tôi nài khuyên": 3,
+        "được khích lệ": 1,
+        "tôi đã khích lệ": 1,
+        "tôi khích lệ": 1,
+        "chúng tôi xoa dịu": 1,
+        "khích lệ nhau": 1,
+        "tôi khích lệ anh chị em": 1,
+        "hãy khích lệ": 1,
+        "khuyên dỗ": 1,
+        "anh ta được an ủi": 1,
+        "trong khi khuyên dạy": 1,
+        "họ nài xin": 1,
+        "chúng cứ van xin": 1,
+        "chúng xin": 1,
+        "ông cầu xin": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "khích lệ"
     ],
@@ -8358,6 +10437,52 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "μηδείς"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "chẳng nào": 1,
+          "không ai": 1,
+          "không gì": 1
+        },
+        "otherBooks": {
+          "đừng ai": 4,
+          "không gì": 2,
+          "không": 2,
+          "đừng thứ gì": 2,
+          "bất kỳ nào": 1,
+          "không điều gì": 1,
+          "đừng": 1,
+          "đừng với ai": 1,
+          "không với ai": 1,
+          "không được với ai": 1
+        }
+      },
+      {
+        "lemmas": [
+          "σύ"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "anh chị em": 117,
+          "mình": 17,
+          "của anh chị em": 16,
+          "cho anh chị em": 15,
+          "anh em": 14,
+          "các ông": 12,
+          "con": 10,
+          "ngài": 9,
+          "trong anh chị em": 5,
+          "với anh chị em": 5
+        }
+      }
+    ],
     "expected": [
       "Đừng để ai coi thường con"
     ],
@@ -8503,6 +10628,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "các bảng phả hệ"
     ],
@@ -8616,14 +10744,10 @@
     "history_tw_other_books": {
       "lawyers": {
         "các thầy dạy luật": 1,
-        "giới luật gia": 2,
         "các luật gia": 1
       },
       "a lawyer": {
         "một luật gia": 1
-      },
-      "of the lawyers": {
-        "trong các luật gia": 1
       }
     },
     "tw_parts": [
@@ -8638,12 +10762,25 @@
         "otherBooks": {
           "các thầy dạy luật": 1,
           "một luật gia": 1,
-          "trong các luật gia": 1,
-          "giới luật gia": 2,
           "các luật gia": 1
         }
       }
     ],
+    "history_alignment": {
+      "about the law": {
+        "luật sư": 1
+      }
+    },
+    "history_alignment_other_books": {
+      "about the law": {
+        "một luật gia": 1,
+        "trong các luật gia": 1,
+        "giới luật gia": 2,
+        "các luật gia": 1,
+        "các thầy dạy luật": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "về luật pháp"
     ],
@@ -8769,6 +10906,47 @@
         "otherBooks": {
           "anh chị em khước từ": 1,
           "sau khi khước từ": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ἄνθρωπος"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người": 2,
+          "của những kẻ": 1,
+          "cho nhiều người": 1
+        },
+        "otherBooks": {
+          "người": 43,
+          "một người": 14,
+          "người ta": 14,
+          "loài người": 7,
+          "người đàn ông": 6,
+          "của loài người": 4,
+          "những người": 4,
+          "người đời": 3,
+          "con người": 3,
+          "một người đàn ông": 3
+        }
+      },
+      {
+        "lemmas": [
+          "παραιτέομαι"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "được cáo lỗi": 2,
+          "đã van xin": 1,
+          "anh chị em khước từ": 1,
+          "sau khi khước từ": 1,
+          "từ chối": 1
         }
       }
     ],
@@ -8940,6 +11118,69 @@
       }
     },
     "tw_parts": [
+      {
+        "lemmas": [
+          "νουθεσία"
+        ],
+        "quoteIndex": 4,
+        "same": {},
+        "otherBooks": {
+          "việc răn bảo": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "μετά"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "ở với": 2,
+          "với": 1
+        },
+        "otherBooks": {
+          "với": 35,
+          "cùng với": 14,
+          "sau": 14,
+          "cùng": 5,
+          "sau khi": 4,
+          "chung với": 4,
+          "ở với": 2,
+          "giữa vòng": 2,
+          "sau đó": 2,
+          "ở cùng": 2
+        }
+      },
+      {
+        "lemmas": [
+          "εἷς",
+          "καί"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "chỉ duy nhất và": 1
+        }
+      },
+      {
+        "lemmas": [
+          "δεύτερος"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "thứ hai": 2,
+          "người thứ hai": 2,
+          "điều thứ hai": 1,
+          "cho giao ước thứ hai": 1,
+          "phần thứ hai": 1,
+          "lần thứ hai": 1,
+          "canh hai": 1
+        }
+      },
       {
         "lemmas": [
           "νουθεσία"
@@ -9133,15 +11374,27 @@
       }
     },
     "history_tw": {},
-    "history_tw_other_books": {
-      "i sent": {
-        "tôi sai đi": 1
+    "history_tw_other_books": {},
+    "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὅταν"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "khi": 36,
+          "lúc": 1,
+          "sau khi": 1,
+          "khi nào": 1,
+          "hễ khi nào": 1,
+          "bất cứ lúc nào": 1,
+          "khi mà": 1
+        }
       },
-      "i will send": {
-        "tôi sẽ sai phái": 1
-      }
-    },
-    "tw_parts": [
       {
         "lemmas": [
           "πέμπω"
@@ -9149,8 +11402,28 @@
         "quoteIndex": 1,
         "same": {},
         "otherBooks": {
+          "sai đến": 2,
+          "tôi sẽ sai phái": 1,
           "tôi sai đi": 1,
-          "tôi sẽ sai phái": 1
+          "chủ sai": 1,
+          "xin hãy sai": 1,
+          "người có thể sai": 1,
+          "ta sẽ sai đến": 1,
+          "được sai": 1,
+          "gửi đến": 1,
+          "được sai đi": 1
+        }
+      },
+      {
+        "lemmas": [
+          "πρός",
+          "σύ",
+          "ἤ"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "anh cùng chị em hay": 1
         }
       }
     ],
@@ -9393,6 +11666,31 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "σπουδαίως"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "tha thiết": 1
+        }
+      },
+      {
+        "lemmas": [
+          "προπέμπω"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "có thể tiễn lên đường": 1,
+          "hãy giúp lên đường": 1
+        }
+      }
+    ],
     "expected": [
       "Hãy đưa lên đường thật chu đáo"
     ],
@@ -9550,6 +11848,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "εἰς",
+          "ὁ"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "trong": 30,
+          "vào": 23,
+          "đến": 17,
+          "cho đến": 11,
+          "để": 9,
+          "lên": 7,
+          "trên": 6,
+          "cho": 5,
+          "về": 5,
+          "ở": 3
+        }
+      },
+      {
+        "lemmas": [
+          "ἀναγκαῖος"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "thiết yếu": 1,
+          "cần": 1
+        }
+      },
+      {
+        "lemmas": [
+          "χρεία"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "nhu cầu": 9,
+          "cần": 3,
+          "nhu cầu ấy": 1,
+          "cần thiết": 1
+        }
+      }
+    ],
     "expected": [
       "đáp ứng những nhu cầu cần thiết"
     ],
@@ -9732,6 +12078,57 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὁ",
+          "μετά"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "là điều đến sau": 1,
+          "đấng sau khi": 1,
+          "với đội quân với": 1,
+          "những người cùng": 1,
+          "cho những người cùng đi với": 1
+        }
+      },
+      {
+        "lemmas": [
+          "μετά",
+          "ἐγώ"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "với tôi": 3,
+          "cùng với tôi": 1,
+          "cùng tôi": 1,
+          "cùng với cha": 1,
+          "ở chung với thầy": 1,
+          "với thầy": 1,
+          "với chúng tôi": 1,
+          "chung với chúng ta": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἐγώ",
+          "πᾶς"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "chúng ta hết thảy": 1,
+          "tất cả chúng ta": 1,
+          "mọi tôi": 1,
+          "tôi hết thảy": 1
+        }
+      }
+    ],
     "expected": [
       "Tất cả những người ở với ta"
     ],
@@ -9857,6 +12254,39 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "πρός",
+          "πᾶς"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "với bất kỳ nào": 1,
+          "cho mọi": 1
+        },
+        "otherBooks": {
+          "cho mọi người": 1,
+          "với tất cả họ": 1
+        }
+      },
+      {
+        "lemmas": [
+          "πᾶς",
+          "ἄνθρωπος"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "mọi người": 1
+        },
+        "otherBooks": {
+          "trong tất cả mọi người": 1,
+          "mọi người": 1
+        }
+      }
+    ],
     "expected": [
       "với mọi người"
     ],
@@ -9954,6 +12384,71 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "for men": {
+        "loài người": 2,
+        "của loài người": 1,
+        "trong một người": 1,
+        "của người đó": 1,
+        "cho loài người": 1,
+        "một người": 1,
+        "của người": 1,
+        "người": 30,
+        "người ta": 7,
+        "cho người ta": 1,
+        "người số": 1,
+        "người đàn ông": 5,
+        "kẻ": 1,
+        "ngài": 1,
+        "những người": 1,
+        "người đàn ông ấy": 1
+      }
+    },
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὁ"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "người": 7,
+          "ấy": 3,
+          "những ai": 3,
+          "đó": 3,
+          "những người": 2,
+          "những điều": 2,
+          "ai": 2,
+          "lợi ích": 2,
+          "mình": 2,
+          "là điều": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἄνθρωπος"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "người": 2,
+          "của những kẻ": 1,
+          "người nào": 1
+        },
+        "otherBooks": {
+          "người": 43,
+          "một người": 14,
+          "người ta": 14,
+          "loài người": 7,
+          "người đàn ông": 6,
+          "của loài người": 4,
+          "những người": 4,
+          "người đời": 3,
+          "con người": 3,
+          "một người đàn ông": 3
+        }
+      }
+    ],
     "expected": [
       "cho:2 nhiều người"
     ],
@@ -10035,26 +12530,25 @@
       }
     },
     "history_tw": {},
-    "history_tw_other_books": {
-      "children": {
-        "con": 1,
-        "con cái": 1
-      },
-      "child": {
-        "người con": 1
-      }
-    },
-    "tw_parts": [
+    "history_tw_other_books": {},
+    "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
       {
         "lemmas": [
           "τέκνον"
         ],
         "quoteIndex": 1,
-        "same": {},
-        "otherBooks": {
-          "con": 1,
-          "người con": 1,
+        "same": {
           "con cái": 1
+        },
+        "otherBooks": {
+          "con cái": 7,
+          "con": 5,
+          "con ơi": 3,
+          "người con": 1,
+          "con cháu": 1
         }
       }
     ],
@@ -10138,7 +12632,7 @@
     },
     "history_tw": {
       "of god": {
-        "của thiên chúa": 3,
+        "của thiên chúa": 1,
         "thiên chúa": 1
       },
       "god": {
@@ -10148,26 +12642,15 @@
     },
     "history_tw_other_books": {
       "of god": {
-        "của thiên chúa": 43,
-        "của ngài": 1,
-        "thuộc thiên chúa": 1,
+        "của thiên chúa": 17,
         "về thiên chúa": 1,
-        "thiên của chúa": 4,
-        "thiên chúa": 3,
-        "con thiên chúa": 1
-      },
-      "to god": {
-        "thiên chúa": 4,
-        "cho thiên chúa": 3,
-        "với thiên chúa": 5,
-        "quy về thiên chúa": 1
+        "thiên của chúa": 1,
+        "thiên chúa": 1
       },
       "god": {
-        "thiên chúa": 90,
-        "là thiên chúa": 5,
-        "thần thánh": 1,
-        "cho thiên chúa": 2,
-        "lạy thiên chúa": 2
+        "thiên chúa": 14,
+        "là thiên chúa": 1,
+        "thần thánh": 1
       },
       "god s": {
         "thuộc về thiên chúa": 2,
@@ -10176,8 +12659,10 @@
       "gods": {
         "thần": 2
       },
-      "be to god": {
-        "dâng lên thiên chúa": 1
+      "to god": {
+        "cho thiên chúa": 1,
+        "với thiên chúa": 2,
+        "quy về thiên chúa": 1
       },
       "stewards": {
         "những người quản lý": 2
@@ -10210,26 +12695,21 @@
         ],
         "quoteIndex": 0,
         "same": {
-          "của thiên chúa": 5,
+          "của thiên chúa": 3,
           "thiên chúa": 5
         },
         "otherBooks": {
-          "của thiên chúa": 46,
-          "thiên chúa": 104,
-          "của ngài": 1,
-          "thuộc thiên chúa": 1,
-          "là thiên chúa": 5,
+          "của thiên chúa": 20,
+          "thiên chúa": 22,
+          "là thiên chúa": 1,
           "thuộc về thiên chúa": 2,
           "thần thánh": 1,
           "thần": 2,
-          "cho thiên chúa": 5,
-          "với thiên chúa": 5,
+          "cho thiên chúa": 1,
+          "với thiên chúa": 2,
           "về thiên chúa": 1,
-          "dâng lên thiên chúa": 1,
-          "thiên của chúa": 4,
-          "quy về thiên chúa": 1,
-          "con thiên chúa": 1,
-          "lạy thiên chúa": 2
+          "thiên của chúa": 1,
+          "quy về thiên chúa": 1
         }
       },
       {
@@ -10243,6 +12723,45 @@
           "người quản gia": 1,
           "một viên quản lý": 1,
           "viên quản lý": 2
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "θεός"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "thiên chúa": 3,
+          "của thiên chúa": 2
+        },
+        "otherBooks": {
+          "thiên chúa": 171,
+          "của thiên chúa": 83,
+          "cho thiên chúa": 7,
+          "là thiên chúa": 6,
+          "thiên của chúa": 6,
+          "với thiên chúa": 5,
+          "lạy thiên chúa": 3,
+          "thuộc về thiên chúa": 2,
+          "thần": 2,
+          "của ngài": 1
+        }
+      },
+      {
+        "lemmas": [
+          "οἰκονόμος"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "những người quản lý": 2,
+          "viên quản lý": 2,
+          "người quản gia": 1,
+          "một viên quản lý": 1
         }
       }
     ],
@@ -10355,6 +12874,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "yêu mến điều tốt lành"
     ],
@@ -10441,6 +12963,13 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "he must hold tightly to": {
+        "hắn sẽ tận tụy": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "giữ vững"
     ],
@@ -10521,14 +13050,53 @@
     "tw_parts": [
       {
         "lemmas": [
+          "ὁ",
+          "διδασκαλία"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "sự dạy dỗ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
           "διδασκαλία"
         ],
         "quoteIndex": 1,
         "same": {
-          "sự dạy dỗ": 1,
           "việc dạy dỗ": 2
         },
         "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὁ",
+          "διδασκαλία",
+          "ὁ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "việc dạy dỗ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "ὑγιαίνω"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "lành mạnh": 1
+        },
+        "otherBooks": {
+          "người khỏe mạnh": 1
+        }
       }
     ],
     "expected": [
@@ -10661,6 +13229,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "đám nói năng huênh hoang"
     ],
@@ -10767,9 +13338,6 @@
       "what is evil": {
         "điều dữ": 1
       },
-      "bad": {
-        "phần khổ": 1
-      },
       "evil": {
         "điều ác": 1
       }
@@ -10784,6 +13352,34 @@
         "otherBooks": {
           "những điều xấu xa": 1,
           "điều gian ác": 1,
+          "điều dữ": 1,
+          "điều ác": 1
+        }
+      },
+      {
+        "lemmas": [
+          "θηρίον"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "con thú nào": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "κακός"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "những điều xấu xa": 1,
+          "điều gian ác": 1,
+          "xấu": 1,
           "điều dữ": 1,
           "phần khổ": 1,
           "điều ác": 1
@@ -10953,10 +13549,12 @@
           "πίστις"
         ],
         "quoteIndex": 3,
-        "same": {},
+        "same": {
+          "trong đức tin": 1
+        },
         "otherBooks": {
+          "đức tin": 13,
           "với đức tin": 1,
-          "đức tin": 1,
           "của đức tin": 1
         }
       },
@@ -10967,15 +13565,68 @@
         "quoteIndex": 4,
         "same": {
           "đức tin": 3,
-          "trong đức tin": 1,
           "tín nhiệm": 1
         },
         "otherBooks": {
-          "đức tin": 26,
+          "đức tin": 14,
           "về đức tin": 1,
           "của đức tin": 1,
           "trong đức tin": 1,
           "bởi đức tin": 18
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ἵνα"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "để": 7,
+          "hầu cho": 2,
+          "sao cho": 2,
+          "đó là để": 1
+        },
+        "otherBooks": {
+          "để": 82,
+          "hầu cho": 21,
+          "sao cho": 6,
+          "rằng": 2,
+          "ấy là": 2,
+          "đó là": 2,
+          "để cho": 2,
+          "là sao cho": 1,
+          "dầu cho": 1,
+          "cho hầu": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὑγιαίνω"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "lành mạnh": 3
+        },
+        "otherBooks": {
+          "bình an vô sự": 1,
+          "khỏe mạnh": 1,
+          "đang mạnh khỏe": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἐν",
+          "ὁ",
+          "πίστις"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "trong đức tin": 1
         }
       }
     ],
@@ -11152,24 +13803,32 @@
       }
     },
     "history_tw": {},
-    "history_tw_other_books": {
-      "truth": {
-        "chân lý": 1
-      },
-      "in the truth": {
-        "trong chân lý": 1
-      }
-    },
-    "tw_parts": [
+    "history_tw_other_books": {},
+    "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
       {
         "lemmas": [
-          "ἀλήθεια"
+          "ἀποστρέφω",
+          "ὁ"
         ],
-        "quoteIndex": 2,
+        "quoteIndex": 0,
         "same": {},
         "otherBooks": {
-          "chân lý": 1,
-          "trong chân lý": 1
+          "kẻ mê hoặc": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ὁ",
+          "ἀλήθεια"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "trong chân lý": 1,
+          "về chân lý": 1
         }
       }
     ],
@@ -11311,12 +13970,50 @@
     "tw_parts": [
       {
         "lemmas": [
+          "ὁ",
+          "διδασκαλία"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "sự dạy dỗ": 1
+        },
+        "otherBooks": {}
+      },
+      {
+        "lemmas": [
           "διδασκαλία"
         ],
         "quoteIndex": 2,
         "same": {
-          "sự dạy dỗ": 1,
           "việc dạy dỗ": 2
+        },
+        "otherBooks": {}
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὁ",
+          "ὑγιαίνω"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "lành mạnh": 1
+        },
+        "otherBooks": {
+          "người khỏe mạnh": 1
+        }
+      },
+      {
+        "lemmas": [
+          "διδασκαλία"
+        ],
+        "quoteIndex": 2,
+        "same": {
+          "việc dạy dỗ": 2,
+          "sự dạy dỗ": 1
         },
         "otherBooks": {}
       }
@@ -11487,6 +14184,52 @@
         }
       }
     ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "οἶνος"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "rượu": 6
+        }
+      },
+      {
+        "lemmas": [
+          "πολλός"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "nhiều": 1
+        },
+        "otherBooks": {
+          "nhiều": 26,
+          "nhiều người": 10,
+          "của nhiều người": 2,
+          "lắm": 2,
+          "lớn lao": 2,
+          "việc lớn": 2,
+          "nhiều chi thể": 1,
+          "càng": 1,
+          "nhiều cái khác": 1,
+          "rất nhiều": 1
+        }
+      },
+      {
+        "lemmas": [
+          "δουλόω"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "bị ràng buộc": 1,
+          "tôi đã khiến làm đầy tớ": 1
+        }
+      }
+    ],
     "expected": [
       "bị nô lệ:2 cho rượu"
     ],
@@ -11624,6 +14367,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "đúng đắn"
     ],
@@ -11747,6 +14493,60 @@
         "same": {},
         "otherBooks": {
           "sự vô đạo": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "λυτρόω"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "để cứu chuộc": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἐγώ",
+          "ἀπό"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "đến từ dành cho chúng ta": 1,
+          "ta từ": 1,
+          "cho tôi trước": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἀπό",
+          "πᾶς"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "mọi": 1,
+          "từ tất cả chiến lợi phẩm": 1,
+          "khỏi mọi": 1,
+          "từ hết thảy": 1,
+          "đến từ khắp": 1,
+          "bởi hết thảy": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἀνομία"
+        ],
+        "quoteIndex": 4,
+        "same": {},
+        "otherBooks": {
+          "sự vô đạo": 1,
+          "các việc vô luật pháp": 1
         }
       }
     ],
@@ -11935,6 +14735,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "việc:2 rửa sạch của:2 ơn tái sinh"
     ],
@@ -12080,6 +14883,54 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὅς"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "mà": 73,
+          "là đấng": 10,
+          "điều": 9,
+          "ai": 9,
+          "mà đó": 8,
+          "khi": 7,
+          "là điều mà": 4,
+          "là người": 4,
+          "là đấng mà": 4,
+          "ngài": 4
+        }
+      },
+      {
+        "lemmas": [
+          "ἐκχέω"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "sẽ chảy ra ngoài": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἐπί",
+          "ἐγώ"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "chúng trên tôi": 1,
+          "trên tôi": 1,
+          "vì tôi": 1,
+          "xuống chúng tôi": 1,
+          "ngự trên ta": 1
+        }
+      }
+    ],
     "expected": [
       "là Đấng mà Thiên Chúa đã tuôn đổ cách dư dật trên chúng ta"
     ],
@@ -12296,6 +15147,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "đã bị lầm lạc"
     ],
@@ -12420,6 +15274,32 @@
       }
     },
     "tw_parts": [
+      {
+        "lemmas": [
+          "ἄκαρπος"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "chẳng kết quả gì": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ἵνα",
+          "μή",
+          "εἰμί"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "hầu cho không có": 1
+        }
+      },
       {
         "lemmas": [
           "ἄκαρπος"
@@ -12558,9 +15438,6 @@
     },
     "history_tw": {},
     "history_tw_other_books": {
-      "we are disciplined": {
-        "chúng ta bị sửa phạt": 1
-      },
       "having punished": {
         "sau khi phạt": 1,
         "khi phạt xong": 1
@@ -12574,9 +15451,46 @@
         "quoteIndex": 0,
         "same": {},
         "otherBooks": {
-          "chúng ta bị sửa phạt": 1,
           "sau khi phạt": 1,
           "khi phạt xong": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "παιδεύω"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "chúng ta bị sửa phạt": 1,
+          "ngài sửa phạt": 1,
+          "sửa phạt": 1,
+          "sửa dạy chúng ta": 1,
+          "sau khi phạt": 1,
+          "khi phạt xong": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ἐγώ"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "tôi": 70,
+          "chúng ta": 44,
+          "của tôi": 24,
+          "chúng tôi": 24,
+          "ta": 19,
+          "của chúng ta": 12,
+          "của ta": 11,
+          "cho tôi": 8,
+          "mình": 8,
+          "cho chúng ta": 6
         }
       }
     ],
@@ -12678,6 +15592,30 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "of that one": {
+        "cho họ": 2,
+        "người đó": 1,
+        "các vị ấy": 1,
+        "họ": 1,
+        "đó": 16,
+        "về quê hương": 1,
+        "những kẻ kia": 1,
+        "cho người ta": 1,
+        "ấy": 11,
+        "các đầy tớ đó": 1,
+        "kia": 2,
+        "bản": 1,
+        "người kia": 1,
+        "con đường đó": 1,
+        "sau": 1,
+        "đến nỗi": 1,
+        "chính ấy": 1,
+        "bầy heo": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "Ngài"
     ],
@@ -12759,19 +15697,98 @@
     "tw_parts": [
       {
         "lemmas": [
+          "ὁ",
           "λόγος"
         ],
-        "quoteIndex": 1,
+        "quoteIndex": 0,
         "same": {
           "lời": 1
         },
         "otherBooks": {
-          "lời tường trình": 1,
-          "tin đồn": 1,
           "tin": 1,
           "của đạo chúa": 1,
-          "đạo": 3,
           "những lời": 1
+        }
+      },
+      {
+        "lemmas": [
+          "λόγος"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "lời tường trình": 1,
+          "tin đồn": 1,
+          "đạo": 3
+        }
+      }
+    ],
+    "history_alignment": {
+      "this message": {
+        "lời": 2
+      }
+    },
+    "history_alignment_other_books": {
+      "this message": {
+        "sứ điệp": 1,
+        "lời": 12,
+        "lời nói": 2,
+        "sứ điệp này": 1,
+        "sứ điệp ấy": 1,
+        "lời khai trình": 1,
+        "thông điệp": 1,
+        "của đạo chúa": 1,
+        "những lời ấy": 1,
+        "lời giải trình": 1,
+        "mấy chuyện": 1,
+        "những lời": 3,
+        "đạo": 5,
+        "tin đồn": 1,
+        "tin": 1,
+        "các lời": 1
+      }
+    },
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ὁ"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "người": 7,
+          "ấy": 3,
+          "những ai": 3,
+          "đó": 3,
+          "những người": 2,
+          "những điều": 2,
+          "ai": 2,
+          "lợi ích": 2,
+          "mình": 2,
+          "là điều": 1
+        }
+      },
+      {
+        "lemmas": [
+          "λόγος"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "lời": 2,
+          "sứ điệp": 1,
+          "với sứ điệp": 1
+        },
+        "otherBooks": {
+          "lời": 16,
+          "lời nói": 7,
+          "sứ điệp": 5,
+          "những lời": 5,
+          "đạo": 5,
+          "từ": 2,
+          "của lời lẽ": 1,
+          "những phát ngôn": 1,
+          "bởi các lời lẽ": 1,
+          "một lời nào": 1
         }
       }
     ],
@@ -12861,6 +15878,128 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "these things": {
+        "như thế này": 1,
+        "này": 74,
+        "những điều này": 7,
+        "các việc ấy": 2,
+        "đây": 9,
+        "lý do ấy": 1,
+        "sau đây": 1,
+        "việc này": 2,
+        "điều này": 13,
+        "lý do đó": 1,
+        "việc ấy": 9,
+        "cớ ấy": 3,
+        "chúng": 1,
+        "trong ba điều ấy": 1,
+        "họ": 3,
+        "ngài": 2,
+        "kẻ ấy": 1,
+        "những lời này": 5,
+        "lý do này": 1,
+        "ấy": 13,
+        "tội": 1,
+        "những kẻ đó": 1,
+        "vụ việc đó": 1,
+        "làm vậy": 1,
+        "như vậy": 6,
+        "cái này": 1,
+        "cái kia": 1,
+        "cô ấy": 1,
+        "người ấy": 2,
+        "cương vị ấy": 1,
+        "tình trạng đó": 1,
+        "tình trạng ấy": 1,
+        "người đó": 2,
+        "thế này": 3,
+        "các điều ấy": 1,
+        "trong các quyền đó": 1,
+        "cớ đó": 2,
+        "đây là": 6,
+        "các vi phạm đó": 1,
+        "tức": 3,
+        "lúc này thì": 1,
+        "lúc kia thì": 1,
+        "đức tin": 1,
+        "các đời con cháu": 1,
+        "những người này": 2,
+        "của chúng": 1,
+        "đó": 9,
+        "vậy": 1,
+        "những người ấy": 1,
+        "đấng này": 1,
+        "một chỗ khác": 1,
+        "các việc này": 1,
+        "điều ấy": 1,
+        "vua ấy": 1,
+        "nghĩa": 1,
+        "đấng ấy": 2,
+        "những vật ấy": 1,
+        "qua việc ấy": 1,
+        "bởi các sinh tế này": 1,
+        "những sinh tế ấy": 1,
+        "điều đó": 1,
+        "những việc kia": 1,
+        "con trai ấy": 1,
+        "thai ấy": 1,
+        "như thế": 1,
+        "những việc ấy": 6,
+        "lẽ đó": 1,
+        "những việc này": 3,
+        "thế": 2,
+        "nay": 3,
+        "chúng trong số": 1,
+        "những điều đó": 2,
+        "những điều ấy": 1,
+        "hiện nay": 1,
+        "người phụ nữ này": 1,
+        "những lời ấy": 3,
+        "cho vị này": 1,
+        "người này": 5,
+        "chuyện này": 3,
+        "kia": 3,
+        "hắn ta": 2,
+        "chuyện": 3,
+        "những việc đó": 1,
+        "các lời này": 1,
+        "các điều răn ấy": 1,
+        "mấy lời đó": 1,
+        "các lời ấy": 2,
+        "những người": 1,
+        "với anh này": 1,
+        "con trẻ này": 1,
+        "bà": 1,
+        "anh ta": 1,
+        "nó": 1,
+        "chính nó": 1,
+        "những kẻ ấy": 1,
+        "bà này": 1,
+        "những thứ": 1,
+        "các việc đó": 1,
+        "khi những việc ấy": 1,
+        "những điều": 1,
+        "chén này": 1,
+        "lời này": 2,
+        "ông này": 1,
+        "anh này": 1,
+        "gã này": 1,
+        "hắn": 1,
+        "những chuyện ấy": 2,
+        "ông": 1,
+        "chính ông": 1,
+        "việc": 1,
+        "các việc trên": 1,
+        "đến hôm nay": 1,
+        "các việc kia": 1,
+        "lời đó": 1,
+        "về những việc đó": 1,
+        "việc đó": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "những điều ấy"
     ],
@@ -12928,6 +16067,50 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "greet you": {
+        "gửi lời chào đến anh chị em": 1,
+        "chào thăm anh chị em": 3
+      }
+    },
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ἀσπάζομαι"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "chào thăm": 3,
+          "gửi lời chào": 1,
+          "hãy chào": 1,
+          "chào đón": 1,
+          "xin được chào thăm": 1,
+          "thăm hỏi": 1,
+          "chào hỏi": 1
+        }
+      },
+      {
+        "lemmas": [
+          "σύ"
+        ],
+        "quoteIndex": 1,
+        "same": {},
+        "otherBooks": {
+          "anh chị em": 117,
+          "mình": 17,
+          "của anh chị em": 16,
+          "cho anh chị em": 15,
+          "anh em": 14,
+          "các ông": 12,
+          "con": 10,
+          "ngài": 9,
+          "trong anh chị em": 5,
+          "với anh chị em": 5
+        }
+      }
+    ],
     "expected": [
       "gửi lời chào thăm con"
     ],
@@ -13021,6 +16204,67 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "of you": {
+        "ở với anh chị em": 1,
+        "anh chị em": 117,
+        "cho anh chị em": 15,
+        "trong anh chị em": 5,
+        "của mình": 3,
+        "tự": 1,
+        "mình": 17,
+        "với anh chị em": 5,
+        "anh em": 14,
+        "về anh": 2,
+        "của anh chị em": 16,
+        "người kia": 1,
+        "của ngươi": 2,
+        "từ nơi anh chị em": 1,
+        "đến anh chị em": 1,
+        "thuộc về anh chị em": 1,
+        "đến với anh chị em": 1,
+        "đối với anh chị em": 2,
+        "giữa vòng anh chị em": 1,
+        "từ anh chị em": 1,
+        "con": 10,
+        "ngài": 9,
+        "cho người": 1,
+        "của người": 1,
+        "người": 1,
+        "của ngài": 4,
+        "của con": 2,
+        "anh với chị em": 1,
+        "các con": 4,
+        "trong vòng anh chị em": 1,
+        "con là": 2,
+        "trên con": 1,
+        "cho con": 1,
+        "cho quý ngài": 1,
+        "của ông": 1,
+        "ông": 4,
+        "cho ông": 4,
+        "cô": 5,
+        "của cô": 2,
+        "của bà": 1,
+        "của anh em": 2,
+        "cho anh em": 3,
+        "của các người": 1,
+        "để nghịch các người": 1,
+        "với anh em": 3,
+        "cho ngươi": 2,
+        "các ngươi": 2,
+        "ngươi": 1,
+        "trước anh em": 1,
+        "cha": 4,
+        "con của": 2,
+        "anh": 1,
+        "các ông": 12,
+        "thầy": 1,
+        "cho các ông": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "anh chị em"
     ],
@@ -13088,6 +16332,33 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "but": {
+        "nhưng": 123,
+        "mà": 27,
+        "hoặc": 3,
+        "còn": 52,
+        "nhưng là": 3,
+        "mặt khác": 23,
+        "tuy nhiên": 11,
+        "trái lại": 4,
+        "rồi": 8,
+        "dẫu vậy": 1,
+        "mà còn": 1,
+        "thay vào đó": 1,
+        "thế rồi": 2,
+        "bấy giờ": 3,
+        "và": 3,
+        "mà là": 1,
+        "thế nhưng": 3,
+        "tuy": 1,
+        "và mặt khác": 1,
+        "thế thì": 1,
+        "nhưng mặt khác": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "Nhưng"
     ],
@@ -13148,6 +16419,33 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "but": {
+        "nhưng": 123,
+        "mà": 27,
+        "hoặc": 3,
+        "còn": 52,
+        "nhưng là": 3,
+        "mặt khác": 23,
+        "tuy nhiên": 11,
+        "trái lại": 4,
+        "rồi": 8,
+        "dẫu vậy": 1,
+        "mà còn": 1,
+        "thay vào đó": 1,
+        "thế rồi": 2,
+        "bấy giờ": 3,
+        "và": 3,
+        "mà là": 1,
+        "thế nhưng": 3,
+        "tuy": 1,
+        "và mặt khác": 1,
+        "thế thì": 1,
+        "nhưng mặt khác": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "tuy nhiên"
     ],
@@ -13214,6 +16512,9 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [],
     "expected": [
       "người dạy dỗ điều tốt lành"
     ],
@@ -13303,6 +16604,39 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "but": {
+        "thay vào đó là phải": 1,
+        "mà": 1,
+        "nhưng": 1
+      }
+    },
+    "history_alignment_other_books": {
+      "but": {
+        "mà là": 16,
+        "tuy nhiên": 20,
+        "nhưng": 24,
+        "dẫu vậy": 1,
+        "nhưng là": 15,
+        "trái lại": 17,
+        "nhưng mà": 1,
+        "mà": 3,
+        "thay vào đó": 6,
+        "trái lại là": 5,
+        "thế mà": 1,
+        "mặt khác": 1,
+        "vẫn": 1,
+        "dầu vậy": 1,
+        "nhưng để": 1,
+        "ngoại trừ": 1,
+        "mà chỉ": 2,
+        "thay vào đó là": 1,
+        "ấy thế mà": 1,
+        "nhưng đâu chỉ có thế": 1,
+        "thế nhưng": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "mà thay vào đó"
     ],
@@ -13383,6 +16717,33 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {
+      "but": {
+        "nhưng": 123,
+        "mà": 27,
+        "hoặc": 3,
+        "còn": 52,
+        "nhưng là": 3,
+        "mặt khác": 23,
+        "tuy nhiên": 11,
+        "trái lại": 4,
+        "rồi": 8,
+        "dẫu vậy": 1,
+        "mà còn": 1,
+        "thay vào đó": 1,
+        "thế rồi": 2,
+        "bấy giờ": 3,
+        "và": 3,
+        "mà là": 1,
+        "thế nhưng": 3,
+        "tuy": 1,
+        "và mặt khác": 1,
+        "thế thì": 1,
+        "nhưng mặt khác": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "Nhưng"
     ],
@@ -13448,6 +16809,29 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "δέ"
+        ],
+        "quoteIndex": 0,
+        "same": {},
+        "otherBooks": {
+          "nhưng": 123,
+          "còn": 52,
+          "mà": 27,
+          "mặt khác": 23,
+          "tuy nhiên": 11,
+          "rồi": 8,
+          "trái lại": 4,
+          "hoặc": 3,
+          "nhưng là": 3,
+          "bấy giờ": 3
+        }
+      }
+    ],
     "expected": [
       "Nhưng hãy tránh"
     ],
@@ -13534,6 +16918,33 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "so that": {
+        "đó là để": 1,
+        "để": 8,
+        "hầu cho": 1,
+        "sao cho": 2
+      }
+    },
+    "history_alignment_other_books": {
+      "so that": {
+        "rằng": 2,
+        "để": 82,
+        "hầu cho": 21,
+        "ấy là": 2,
+        "đó là": 2,
+        "để cho": 2,
+        "sao cho": 6,
+        "là sao cho": 1,
+        "dầu cho": 1,
+        "cho hầu": 1,
+        "vì": 1,
+        "ấy là cho": 1,
+        "thì": 1,
+        "nên": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "hầu cho"
     ],
@@ -13599,6 +17010,33 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "so that": {
+        "đó là để": 1,
+        "hầu cho": 2,
+        "để": 7,
+        "sao cho": 2
+      }
+    },
+    "history_alignment_other_books": {
+      "so that": {
+        "rằng": 2,
+        "để": 82,
+        "hầu cho": 21,
+        "ấy là": 2,
+        "đó là": 2,
+        "để cho": 2,
+        "sao cho": 6,
+        "là sao cho": 1,
+        "dầu cho": 1,
+        "cho hầu": 1,
+        "vì": 1,
+        "ấy là cho": 1,
+        "thì": 1,
+        "nên": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "để"
     ],
@@ -13660,6 +17098,33 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "so that": {
+        "đó là để": 1,
+        "hầu cho": 1,
+        "để": 8,
+        "sao cho": 2
+      }
+    },
+    "history_alignment_other_books": {
+      "so that": {
+        "rằng": 2,
+        "để": 82,
+        "hầu cho": 21,
+        "ấy là": 2,
+        "đó là": 2,
+        "để cho": 2,
+        "sao cho": 6,
+        "là sao cho": 1,
+        "dầu cho": 1,
+        "cho hầu": 1,
+        "vì": 1,
+        "ấy là cho": 1,
+        "thì": 1,
+        "nên": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "hầu cho"
     ],
@@ -13726,6 +17191,33 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "so that": {
+        "đó là để": 1,
+        "hầu cho": 2,
+        "để": 7,
+        "sao cho": 2
+      }
+    },
+    "history_alignment_other_books": {
+      "so that": {
+        "rằng": 2,
+        "để": 82,
+        "hầu cho": 21,
+        "ấy là": 2,
+        "đó là": 2,
+        "để cho": 2,
+        "sao cho": 6,
+        "là sao cho": 1,
+        "dầu cho": 1,
+        "cho hầu": 1,
+        "vì": 1,
+        "ấy là cho": 1,
+        "thì": 1,
+        "nên": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "để"
     ],
@@ -13787,6 +17279,33 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "so that": {
+        "đó là để": 1,
+        "hầu cho": 2,
+        "để": 7,
+        "sao cho": 2
+      }
+    },
+    "history_alignment_other_books": {
+      "so that": {
+        "rằng": 2,
+        "để": 82,
+        "hầu cho": 21,
+        "ấy là": 2,
+        "đó là": 2,
+        "để cho": 2,
+        "sao cho": 6,
+        "là sao cho": 1,
+        "dầu cho": 1,
+        "cho hầu": 1,
+        "vì": 1,
+        "ấy là cho": 1,
+        "thì": 1,
+        "nên": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "để"
     ],
@@ -13848,6 +17367,33 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "so that": {
+        "đó là để": 1,
+        "hầu cho": 2,
+        "để": 7,
+        "sao cho": 2
+      }
+    },
+    "history_alignment_other_books": {
+      "so that": {
+        "rằng": 2,
+        "để": 82,
+        "hầu cho": 21,
+        "ấy là": 2,
+        "đó là": 2,
+        "để cho": 2,
+        "sao cho": 6,
+        "là sao cho": 1,
+        "dầu cho": 1,
+        "cho hầu": 1,
+        "vì": 1,
+        "ấy là cho": 1,
+        "thì": 1,
+        "nên": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "để"
     ],
@@ -13909,6 +17455,33 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "so that": {
+        "đó là để": 1,
+        "hầu cho": 2,
+        "để": 7,
+        "sao cho": 2
+      }
+    },
+    "history_alignment_other_books": {
+      "so that": {
+        "rằng": 2,
+        "để": 82,
+        "hầu cho": 21,
+        "ấy là": 2,
+        "đó là": 2,
+        "để cho": 2,
+        "sao cho": 6,
+        "là sao cho": 1,
+        "dầu cho": 1,
+        "cho hầu": 1,
+        "vì": 1,
+        "ấy là cho": 1,
+        "thì": 1,
+        "nên": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "để"
     ],
@@ -13968,12 +17541,58 @@
       }
     },
     "history_tw": {},
-    "history_tw_other_books": {
-      "their": {
-        "của họ": 2
-      }
-    },
-    "tw_parts": [
+    "history_tw_other_books": {},
+    "tw_parts": [],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "ἵνα"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "để": 8,
+          "hầu cho": 2,
+          "đó là để": 1,
+          "sao cho": 1
+        },
+        "otherBooks": {
+          "để": 82,
+          "hầu cho": 21,
+          "sao cho": 6,
+          "rằng": 2,
+          "ấy là": 2,
+          "đó là": 2,
+          "để cho": 2,
+          "là sao cho": 1,
+          "dầu cho": 1,
+          "cho hầu": 1
+        }
+      },
+      {
+        "lemmas": [
+          "μηδείς"
+        ],
+        "quoteIndex": 1,
+        "same": {
+          "chẳng nào": 1,
+          "đừng ai": 1,
+          "không ai": 1
+        },
+        "otherBooks": {
+          "đừng ai": 4,
+          "không gì": 2,
+          "không": 2,
+          "đừng thứ gì": 2,
+          "bất kỳ nào": 1,
+          "không điều gì": 1,
+          "đừng": 1,
+          "đừng với ai": 1,
+          "không với ai": 1,
+          "không được với ai": 1
+        }
+      },
       {
         "lemmas": [
           "αὐτός"
@@ -13981,7 +17600,28 @@
         "quoteIndex": 2,
         "same": {},
         "otherBooks": {
-          "của họ": 2
+          "ngài": 43,
+          "mình": 27,
+          "họ": 22,
+          "của ngài": 20,
+          "của họ": 13,
+          "chính": 12,
+          "cùng": 10,
+          "người": 9,
+          "ông": 8,
+          "cùng một": 7
+        }
+      },
+      {
+        "lemmas": [
+          "λείπω"
+        ],
+        "quoteIndex": 3,
+        "same": {
+          "còn dở dang": 1
+        },
+        "otherBooks": {
+          "đang thiếu": 1
         }
       }
     ],
@@ -14110,6 +17750,27 @@
     "history_tw": {},
     "history_tw_other_books": {},
     "tw_parts": [],
+    "history_alignment": {
+      "for": {
+        "vì": 5
+      }
+    },
+    "history_alignment_other_books": {
+      "for": {
+        "vì": 241,
+        "bởi": 32,
+        "sự thật là": 1,
+        "nên": 1,
+        "do": 5,
+        "thế thì": 1,
+        "thật": 1,
+        "đối với": 1,
+        "bởi vì": 1,
+        "ấy do": 1,
+        "vì thật": 1
+      }
+    },
+    "alignment_parts": [],
     "expected": [
       "Vì"
     ],
@@ -14182,6 +17843,63 @@
         "same": {},
         "otherBooks": {
           "có từng": 1
+        }
+      }
+    ],
+    "history_alignment": {},
+    "history_alignment_other_books": {},
+    "alignment_parts": [
+      {
+        "lemmas": [
+          "εἰμί",
+          "γάρ"
+        ],
+        "quoteIndex": 0,
+        "same": {
+          "vì có": 1,
+          "vì chúng là": 1
+        },
+        "otherBooks": {
+          "vì sẽ có": 2,
+          "anh vì chị em chỉ là": 1,
+          "vì sẽ trở nên": 1,
+          "vì cậu sẽ được": 1,
+          "vì anh ta": 1,
+          "do ông vốn đã": 1,
+          "vì đang": 1,
+          "vì có": 1
+        }
+      },
+      {
+        "lemmas": [
+          "ποτέ"
+        ],
+        "quoteIndex": 2,
+        "same": {},
+        "otherBooks": {
+          "có từng": 2,
+          "bao giờ": 1,
+          "khi": 1
+        }
+      },
+      {
+        "lemmas": [
+          "καί",
+          "ἐγώ"
+        ],
+        "quoteIndex": 3,
+        "same": {},
+        "otherBooks": {
+          "và của chúng ta": 1,
+          "rồi chúng tôi": 1,
+          "rồi chúng ta": 1,
+          "chúng tôi cũng": 1,
+          "cũng chúng ta": 1,
+          "và chúng ta": 1,
+          "và chúng ta được hiện hữu": 1,
+          "chúng ta cũng": 1,
+          "cũng chúng tôi": 1,
+          "mà con": 1
         }
       }
     ],

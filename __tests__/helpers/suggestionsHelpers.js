@@ -29,7 +29,7 @@ import {
 import { normalizeString } from '../../src/helpers/stringHelpers';
 import { addTallies, buildRunOlHistories } from './olHistoryHelpers';
 import {
-  addSpanOptions, addTwHistoryToCase, getTwHistoryLabel,
+  addAlignmentHistoryToCase, addSpanOptions, addTwHistoryToCase, getAlignmentHistoryLabel, getTwHistoryLabel,
 } from './twHistoryHelpers';
 import { addGlosses } from './olGlossHelpers';
 
@@ -261,9 +261,13 @@ export async function runTestCase(testCase, settings) {
   const start = process.hrtime.bigint();
   const [result] = await getBestSelections(options);
 
-  // translationNotes: span suggestions from the translationWords parts of the quote (twHistoryHelpers.js)
-  if (settings?.twSpans && settings.twHistoryMode && testCase.tw_parts && result && !result.error) {
-    result.bestSelections = addSpanOptions(testCase, result.bestSelections, { mode: settings.twHistoryMode });
+  // translationNotes: span suggestions from the translationWords and/or alignment parts of the quote
+  // (twHistoryHelpers.js)
+  const twSpanMode = settings?.twSpans && testCase.tw_parts ? settings.twHistoryMode : undefined;
+  const alignmentSpanMode = settings?.alignmentSpans && testCase.alignment_parts ? settings.alignmentHistoryMode : undefined;
+
+  if ((twSpanMode || alignmentSpanMode) && result && !result.error) {
+    result.bestSelections = addSpanOptions(testCase, result.bestSelections, { mode: twSpanMode, alignmentMode: alignmentSpanMode });
   }
 
   const elapsedMs = Number(process.hrtime.bigint() - start) / 1e6;
@@ -325,6 +329,9 @@ export async function runTestCases(testCases, settings = {}) {
  * @param {string} [settings.twHistoryMode] - 'same' or 'books': adds a translationNotes case's
  *   translationWords history to its `history` (`addTwHistoryToCase`)
  * @param {string} [settings.twPartsMode] - 'raw', 'combos' or 'both' (default)
+ * @param {string} [settings.alignmentHistoryMode] - 'same' or 'books': adds a translationNotes case's
+ *   word alignment history to its `history` (`addAlignmentHistoryToCase`)
+ * @param {string} [settings.alignmentPartsMode] - 'whole' (default) or 'combos'
  * @returns {Promise<Array<{id: string, result: object, options: object, elapsedMs: number}>|null>}
  *   - one element per case, as {@link runTestCases} returns them; `null` when the file does not
  *   exist. Throws if the file is not valid JSON
@@ -335,9 +342,13 @@ export async function runTestCasesFromJson(testDataPath, settings = {}) {
   if (fs.existsSync(testDataPath)) {
     const fileCases = JSON.parse(fs.readFileSync(testDataPath, 'utf8'));
     // translationNotes cases: their translationWords history added to `history` (twHistoryHelpers.js)
-    const testCases = settings.twHistoryMode ?
-      fileCases.map(testCase => addTwHistoryToCase(testCase, { mode: settings.twHistoryMode, parts: settings.twPartsMode })) :
-      fileCases;
+    // and their word alignment history (addAlignmentHistoryToCase)
+    const testCases = fileCases
+      .map(testCase => (settings.twHistoryMode ?
+        addTwHistoryToCase(testCase, { mode: settings.twHistoryMode, parts: settings.twPartsMode }) : testCase))
+      .map(testCase => (settings.alignmentHistoryMode ?
+        addAlignmentHistoryToCase(testCase, { mode: settings.alignmentHistoryMode, parts: settings.alignmentPartsMode }) :
+        testCase));
     const runSettings = ['same', 'books'].includes(settings.olHistoryMode) && !settings.olHistories ?
       {
         ...settings,
@@ -509,7 +520,8 @@ export function percentile(sorted, fraction) {
  */
 export function getRunDataLabel(settings = {}) {
   return (settings?.olHistoryMode ? `_ol-${settings.olHistoryMode}` : '') +
-    getTwHistoryLabel(settings?.twHistoryMode, settings?.twPartsMode, settings?.twSpans);
+    getTwHistoryLabel(settings?.twHistoryMode, settings?.twPartsMode, settings?.twSpans) +
+    getAlignmentHistoryLabel(settings?.alignmentHistoryMode, settings?.alignmentPartsMode, settings?.alignmentSpans);
 }
 
 /**

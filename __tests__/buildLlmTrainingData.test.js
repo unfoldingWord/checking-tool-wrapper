@@ -18,6 +18,13 @@
  * same answers by the original-language words they are for, in quote order, for combining them into
  * renderings of the whole quote (`twHistoryHelpers.js`):
  * `[{ lemmas: ['ἐλπίς'], quoteIndex: 1, same: { rendering: count }, otherBooks: { rendering: count } }]`.
+ * Each tN case also gets its word alignment history (plans/translation-notes-suggestions.md, Step 3), from
+ * every aligned verse of those projects other than its own: `history_alignment` (the same project) and
+ * `history_alignment_other_books`, the target words aligned to the same run of original-language lemmas
+ * as the whole quote, keyed by the case's own GL phrase, and `alignment_parts` (runs of the quote, in the
+ * shape of `tw_parts`; `getAlignmentQuoteHistory` in `src/utils/alignmentQuoteHistoryUtils.js`). The app
+ * uses alignment history only when the user turns on "Use word alignments", and many languages have no
+ * aligned books, so it is kept apart from `history` and runs add it only when asked.
  *
  * Skipped unless `LLM_TRAINING_BUILD=1`, so `npm test` does not read the translationCore folder.
  * Run it with `npm run build:llm-training-data`, e.g.
@@ -90,7 +97,12 @@ import { bibleIdSort, getAlignedTextFromBible } from '../src/helpers/gatewayLang
 import {
   cleanGlQuote, getSelectionHistoryKey, getSelectionsForBook,
 } from '../src/utils/checkingSuggestionsUtils';
-import { getAlignedTargetWords, getVerseAlignments } from '../src/utils/alignmentHistoryUtils';
+import {
+  getAlignedTargetWords, getAlignmentChapterPath, getVerseAlignments,
+} from '../src/utils/alignmentHistoryUtils';
+import {
+  buildAlignmentQuoteIndex, getAlignmentQuoteHistory, toAlignedVerse,
+} from '../src/utils/alignmentQuoteHistoryUtils';
 import { toAppSelectionHistory } from './helpers/suggestionsHelpers';
 import { getCaseOlWords, makeOlBibleLoader } from './helpers/olHistoryHelpers';
 
@@ -232,6 +244,8 @@ function buildProject(name) {
   let answered = 0;
   // translationNotes: the project's translationWords checks with an answer, for `history_tw`
   const twChecks = IS_TN ? loadTwChecksOfLanguage(name, targetLang, glLang, glOwner, getOlBook) : null;
+  // translationNotes: every aligned verse of those projects, for `history_alignment` (Step 3)
+  const alignmentIndex = IS_TN ? loadAlignmentIndexOfLanguage(name, targetLang, getOlBook) : null;
 
   for (const file of fs.readdirSync(indexFolder).filter(f => f.endsWith('.json')).sort()) {
     const groupChecks = readJson(path.join(indexFolder, file)).filter(check => check?.contextId);
@@ -276,9 +290,13 @@ function buildProject(name) {
       const historyTw = twChecks ? twHistoryOf(true) : undefined;
       const historyTwOtherBooks = twChecks ? twHistoryOf(false) : undefined;
       const twParts = twChecks ? getTwPartsForQuote(twChecks, check.contextId, olWords, name, targetLang) : undefined;
+      const glPhrase = cleanGlQuote(glText);
+      const alignment = alignmentIndex ?
+        getAlignmentHistoryForCase(alignmentIndex, check.contextId, olWords, name, getSelectionHistoryKey(glPhrase, glLang), targetLang) :
+        {};
       return toEntry(name, check, {
-        targetLang, glLang, glOwner, glPhrase: cleanGlQuote(glText), history, historyTw, historyTwOtherBooks, twParts, glBibleName,
-        olWords,
+        targetLang, glLang, glOwner, glPhrase, history, historyTw, historyTwOtherBooks, twParts, glBibleName,
+        olWords, ...alignment,
       });
     }).filter(Boolean);
 
@@ -298,6 +316,16 @@ function buildProject(name) {
     console.log(`${name}: ${twChecks.length} translationWords checks with an answer in ${projects.join(', ')}; ` +
       `of ${entries.length} cases, ${withTw} have history_tw (same project), ${withOther} history_tw_other_books, ` +
       `${withEither} either`);
+  }
+
+  if (alignmentIndex) {
+    const has = key => entry => Object.keys(entry[key]).length > 0;
+    const withSame = entries.filter(has('history_alignment')).length;
+    const withOther = entries.filter(has('history_alignment_other_books')).length;
+    const withParts = entries.filter(entry => entry.alignment_parts.length > 0).length;
+
+    console.log(`${name}: ${alignmentIndex.verses.length} aligned verses; of ${entries.length} cases, ${withSame} have ` +
+      `history_alignment (same project), ${withOther} history_alignment_other_books, ${withParts} alignment_parts`);
   }
 
   const outFile = path.join(OUT_DIR, `${name}_${glOwner}_${glLang}.json`);
@@ -358,6 +386,88 @@ function loadTwChecksOfLanguage(name, targetLang, glLang, glOwner, getOlBook) {
     }
   }
   return checks;
+}
+
+/**
+ * Indexes every aligned verse of the projects with the same target language and resource id as
+ * `name` (as {@link loadTwChecksOfLanguage} picks them) by runs of original-language lemmas
+ * (`buildAlignmentQuoteIndex`), for the alignment history of translationNotes quotes.
+ * @param {string} name - the current project's folder name
+ * @param {string} targetLang
+ * @param {function(string): (object|null)} getOlBook
+ * @returns {object} - from `buildAlignmentQuoteIndex`
+ */
+function loadAlignmentIndexOfLanguage(name, targetLang, getOlBook) {
+  const prefix = name.split('_').slice(0, 2).join('_') + '_';
+  const projectsFolder = path.join(TC_HOME, 'projects');
+  const verses = [];
+
+  for (const projectName of fs.readdirSync(projectsFolder).filter(f => f.startsWith(prefix)).sort()) {
+    const projectPath = path.join(projectsFolder, projectName);
+    const manifest = readJsonIfExists(path.join(projectPath, 'manifest.json'));
+    const bookId = manifest?.project?.id;
+    const olBook = bookId && getOlBook(bookId);
+
+    if (!olBook || manifest.target_language?.id !== targetLang) {
+      continue;
+    }
+
+    const alignmentFolder = path.dirname(getAlignmentChapterPath(projectPath, bookId, 1));
+    const chapterFiles = fs.existsSync(alignmentFolder) ? fs.readdirSync(alignmentFolder).filter(f => /^\d+\.json$/.test(f)) : [];
+    const chapters = {};
+
+    for (const file of chapterFiles) {
+      const chapter = file.replace('.json', '');
+      const alignmentChapter = readJsonIfExists(path.join(alignmentFolder, file)) || {};
+
+      for (const verse of Object.keys(alignmentChapter)) {
+        const aligned = toAlignedVerse({
+          projectName, bookId, chapter, verse,
+          verseText: getVerseText(projectPath, bookId, { chapter, verse }, chapters),
+          alignments: alignmentChapter[verse]?.alignments,
+        }, olBook[chapter]?.[verse]?.verseObjects);
+
+        if (aligned) {
+          verses.push(aligned);
+        }
+      }
+    }
+  }
+  return buildAlignmentQuoteIndex(verses);
+}
+
+/**
+ * A translationNotes case's alignment history (plans/translation-notes-suggestions.md, Step 3), from
+ * the verses that align the same run of lemmas as its quote, other than its own verse:
+ * `history_alignment` (the current project's other verses) and `history_alignment_other_books`, each
+ * `{ glKey: { rendering: count } }` keyed by the case's own GL phrase (the renderings are of the same
+ * original words, so they are for this phrase), and `alignment_parts` (runs of the quote, in the shape
+ * of `tw_parts`).
+ * @param {object} alignmentIndex - from {@link loadAlignmentIndexOfLanguage}
+ * @param {object} contextId - the translationNotes check
+ * @param {Array<{lemma: string}>|null} olWords - its quote's original-language words
+ * @param {string} projectName - the current project
+ * @param {string} glKey - the case's GL phrase as the history keys it
+ * @param {string} targetLang
+ * @returns {{historyAlignment: object, historyAlignmentOtherBooks: object, alignmentParts: Array}}
+ */
+export function getAlignmentHistoryForCase(alignmentIndex, contextId, olWords, projectName, glKey, targetLang) {
+  const { whole, parts } = olWords?.length ? getAlignmentQuoteHistory(alignmentIndex, olWords.map(word => word.lemma), {
+    targetLang,
+    isExcluded: verse => verse.projectName === projectName && isSameVerse(
+      {
+        reference: {
+          bookId: verse.bookId, chapter: verse.chapter, verse: verse.verse,
+        },
+      }, contextId),
+    sourceOf: verse => (verse.projectName === projectName ? 'same' : 'otherBooks'),
+  }) : { whole: { same: {}, otherBooks: {} }, parts: [] };
+  const keyed = tally => (Object.keys(tally).length && glKey ? { [glKey]: tally } : {});
+  return {
+    historyAlignment: keyed(whole.same),
+    historyAlignmentOtherBooks: keyed(whole.otherBooks),
+    alignmentParts: parts,
+  };
 }
 
 /**
@@ -487,6 +597,7 @@ export function isSameVerse(a, b) {
  */
 function toEntry(projectName, check, {
   targetLang, glLang, glOwner, glPhrase, history, historyTw, historyTwOtherBooks, twParts, glBibleName, olWords,
+  historyAlignment, historyAlignmentOtherBooks, alignmentParts,
 }) {
   const {
     contextId, verseText, answer, selections,
@@ -510,6 +621,9 @@ function toEntry(projectName, check, {
     ...(historyTw ? { history_tw: historyTw } : {}),
     ...(historyTwOtherBooks ? { history_tw_other_books: historyTwOtherBooks } : {}),
     ...(twParts ? { tw_parts: twParts } : {}),
+    ...(historyAlignment ? { history_alignment: historyAlignment } : {}),
+    ...(historyAlignmentOtherBooks ? { history_alignment_other_books: historyAlignmentOtherBooks } : {}),
+    ...(alignmentParts ? { alignment_parts: alignmentParts } : {}),
     expected: [answer.text],
     selections,
     contextId: {
