@@ -27,3 +27,4 @@ llmTraining/.llama.cpp/
 .travis.yml
 .mcp.json
 CLAUDE.md
+/llmTrainingData/translationNotes/results/
