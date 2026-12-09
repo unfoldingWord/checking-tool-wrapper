@@ -1,6 +1,6 @@
 /* eslint-env jest */
 import {
-  buildAlignmentQuoteIndex, getAlignmentQuoteHistory, getLemmaKey, toAlignedVerse,
+  buildAlignmentQuoteIndex, calibrateQuoteConfidences, getAlignmentQuoteHistory, getLemmaKey, toAlignedVerse,
 } from '../src/utils/alignmentQuoteHistoryUtils';
 import {
   addAlignmentHistoryToCase, addSpanOptions, getAlignmentHistoryLabel,
@@ -112,5 +112,38 @@ describe('alignment history in runs', () => {
   it('labels the run', () => {
     expect(getAlignmentHistoryLabel()).toEqual('');
     expect(getAlignmentHistoryLabel('books', 'combos', true)).toEqual('_al-books-combos-span');
+  });
+});
+
+describe('calibrateQuoteConfidences', () => {
+  const option = (text, confidence, extra = {}) => ({
+    selections: text.split(' ').map(word => ({ text: word, occurrence: 1 })), confidence, ...extra,
+  });
+  const details = {
+    glPhrase: 'in the truth', targetLang: 'vi', selectionHistory: { truth: { 'Chân lý': 3 } },
+  };
+
+  it('keeps a full-length rendering from the selection history', () => {
+    const options = [option('trong chân lý', 90)];
+
+    expect(calibrateQuoteConfidences(options, { ...details, selectionHistory: { 'in the truth': { 'trong chân lý': 1 } } }))
+      .toEqual(options);
+  });
+
+  it('lowers renderings from alignment history and short ones, and sorts best first', () => {
+    const result = calibrateQuoteConfidences([
+      option('chân lý', 99), // selection history, short: x0.8
+      option('lẽ thật', 99), // alignment, short: x0.4
+      option('trong lẽ thật', 99), // alignment, full: x0.8
+      option('ở trong lẽ', 50, { isSpanSuggestion: true }), // span: kept
+    ], details);
+
+    expect(result.map(item => [item.selections.map(s => s.text).join(' '), item.confidence])).toEqual([
+      ['chân lý', 79], ['trong lẽ thật', 79], ['ở trong lẽ', 50], ['lẽ thật', 40],
+    ]);
+  });
+
+  it('handles no options', () => {
+    expect(calibrateQuoteConfidences(undefined, details)).toEqual([]);
   });
 });

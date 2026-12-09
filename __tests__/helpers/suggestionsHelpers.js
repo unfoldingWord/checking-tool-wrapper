@@ -26,6 +26,7 @@ import {
   buildChatMessages, getBestSelections, getExtraParams, getSelectionHistoryKey, getValidChatMessages, getWordList,
   normalizeForCompare, wordSimilarity,
 } from '../../src/utils/checkingSuggestionsUtils';
+import { calibrateQuoteConfidences } from '../../src/utils/alignmentQuoteHistoryUtils';
 import { normalizeString } from '../../src/helpers/stringHelpers';
 import { addTallies, buildRunOlHistories } from './olHistoryHelpers';
 import {
@@ -202,6 +203,7 @@ export function testCaseToSelectionOptions(testCase, settings = {}) {
     apiToken,
     toolName = 'translationWords',
     olHistories,
+    algorithmCertainConfidence,
   } = settings;
   const contextId = testCase.contextId || { occurrence: testCase.occurrence || 1 };
   const { glExtra, ...olHistory } = olHistories?.get(testCase.id) || {};
@@ -232,6 +234,9 @@ export function testCaseToSelectionOptions(testCase, settings = {}) {
     llmExtraParams,
     llmEnableThinking,
     apiToken,
+    // AI runs: the algorithm confidence from which its answer is used without the AI (default
+    // ALGORITHM_CERTAIN_CONFIDENCE); above 100 the AI is asked for every case
+    ...(Number.isFinite(algorithmCertainConfidence) ? { algorithmCertainConfidence } : {}),
   };
 }
 
@@ -265,6 +270,17 @@ export async function runTestCase(testCase, settings) {
   // (twHistoryHelpers.js)
   const twSpanMode = settings?.twSpans && testCase.tw_parts ? settings.twHistoryMode : undefined;
   const alignmentSpanMode = settings?.alignmentSpans && testCase.alignment_parts ? settings.alignmentHistoryMode : undefined;
+
+  // translationNotes: the algorithm's confidences scaled by where the rendering comes from
+  // (`calibrateQuoteConfidences`; algorithm runs only: in AI runs the algorithm decides inside
+  // getBestSelections)
+  if (settings?.quoteCalibration && !settings.llmQueryUrl && result && !result.error) {
+    result.bestSelections = calibrateQuoteConfidences(result.bestSelections, {
+      glPhrase: testCase.glPhrase,
+      selectionHistory: testCase.selectionHistory || testCase.history,
+      targetLang: testCase.targetLang,
+    });
+  }
 
   if ((twSpanMode || alignmentSpanMode) && result && !result.error) {
     result.bestSelections = addSpanOptions(testCase, result.bestSelections, { mode: twSpanMode, alignmentMode: alignmentSpanMode });
@@ -344,6 +360,8 @@ export async function runTestCasesFromJson(testDataPath, settings = {}) {
     // translationNotes cases: their translationWords history added to `history` (twHistoryHelpers.js)
     // and their word alignment history (addAlignmentHistoryToCase)
     const testCases = fileCases
+      // the history without what the run adds, for calibrateQuoteConfidences
+      .map(testCase => (settings.quoteCalibration ? { ...testCase, selectionHistory: testCase.history } : testCase))
       .map(testCase => (settings.twHistoryMode ?
         addTwHistoryToCase(testCase, { mode: settings.twHistoryMode, parts: settings.twPartsMode }) : testCase))
       .map(testCase => (settings.alignmentHistoryMode ?
@@ -521,7 +539,10 @@ export function percentile(sorted, fraction) {
 export function getRunDataLabel(settings = {}) {
   return (settings?.olHistoryMode ? `_ol-${settings.olHistoryMode}` : '') +
     getTwHistoryLabel(settings?.twHistoryMode, settings?.twPartsMode, settings?.twSpans) +
-    getAlignmentHistoryLabel(settings?.alignmentHistoryMode, settings?.alignmentPartsMode, settings?.alignmentSpans);
+    getAlignmentHistoryLabel(settings?.alignmentHistoryMode, settings?.alignmentPartsMode, settings?.alignmentSpans) +
+    (settings?.quoteCalibration && !settings?.llmQueryUrl ? '_cal' : '') +
+    (Number.isFinite(settings?.algorithmCertainConfidence) && settings?.llmQueryUrl ?
+      `_certain-${settings.algorithmCertainConfidence}` : '');
 }
 
 /**
@@ -557,7 +578,9 @@ export async function runTestCasesFromJsonAndSaveResults(testDataPath, settings 
   fs.mkdirSync(destFolder, { recursive: true });
 
   // for an AI run, compare with the algorithm's saved results for the same data, band by band of its confidence
-  const algorithmResultsPath = path.join(destFolder, `${baseFileName_}_Algorithm${dataLabel}.results.json`);
+  // (without `_certain-<n>`, which only AI runs have)
+  const algorithmDataLabel = getRunDataLabel({ ...settings, llmQueryUrl: null });
+  const algorithmResultsPath = path.join(destFolder, `${baseFileName_}_Algorithm${algorithmDataLabel}.results.json`);
 
   if (settings?.llmQueryUrl && fs.existsSync(algorithmResultsPath)) {
     const testCases = JSON.parse(fs.readFileSync(testDataPath, 'utf8'));

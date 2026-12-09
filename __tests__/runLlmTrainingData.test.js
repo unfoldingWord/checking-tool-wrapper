@@ -61,6 +61,16 @@
  *                              of the whole quote) or `combos` (also the combinations of its parts)
  *   LLM_TRAINING_ALIGNMENT_SPANS  with LLM_TRAINING_ALIGNMENT_HISTORY: set to 1 to add span suggestions
  *                              built from the alignment parts (with LLM_TRAINING_TW_SPANS, from both)
+ *   LLM_TRAINING_QUOTE_CALIBRATION  algorithm runs of translationNotes cases: set to 1 to scale the
+ *                              algorithm's confidences with `calibrateQuoteConfidences`
+ *                              (`src/utils/alignmentQuoteHistoryUtils.js`): lower for renderings that are
+ *                              not in the case's own `history` and for ones shorter than the GL phrase;
+ *                              the result files get `_cal`
+ *   LLM_TRAINING_ALGORITHM_CERTAIN  AI runs: the algorithm confidence from which the algorithm's answer
+ *                              is used without asking the AI (the job's `algorithmCertainConfidence`;
+ *                              default ALGORITHM_CERTAIN_CONFIDENCE, 95). 101 asks the AI for every case,
+ *                              so any threshold can be scored afterwards; the result files get
+ *                              `_certain-<n>` (the algorithm results they compare with keep no label)
  *   LLM_TRAINING_OL_SOURCE_DIR folder of the training files that `promptEval` cases name in
  *                              `sourceFile` (default llmTrainingData)
  *
@@ -129,6 +139,16 @@ if (TW_HISTORY_MODE) {
   SETTINGS.twHistoryMode = TW_HISTORY_MODE;
   SETTINGS.twPartsMode = parts;
   SETTINGS.twSpans = env.LLM_TRAINING_TW_SPANS === '1';
+}
+
+SETTINGS.quoteCalibration = env.LLM_TRAINING_QUOTE_CALIBRATION === '1';
+
+if (env.LLM_TRAINING_ALGORITHM_CERTAIN) {
+  SETTINGS.algorithmCertainConfidence = Number(env.LLM_TRAINING_ALGORITHM_CERTAIN);
+
+  if (!Number.isFinite(SETTINGS.algorithmCertainConfidence)) {
+    throw new Error(`LLM_TRAINING_ALGORITHM_CERTAIN must be a number, not "${env.LLM_TRAINING_ALGORITHM_CERTAIN}"`);
+  }
 }
 
 const ALIGNMENT_HISTORY_MODE = (env.LLM_TRAINING_ALIGNMENT_HISTORY || '').trim();

@@ -383,6 +383,60 @@ change. On the 2,653 cases with whole-quote alignment history: 64.1% against 62.
 algorithm 13.9%, the app 50.9%. Unlike the single-word tW lines (45.1%), whole-quote lines don't
 hurt the AI, but they don't help it much either: the model already finds most of what they give.
 
+**AI with combos (`al-books-combos`, 2026-12-09).** 47.7% paired, against 49.9% without alignment history:
+444 cases right only with combos, 588 only without, p = 8e-6. On the 2,653 cases with whole-quote history
+it is 64.0% (like `al-books-whole`, 64.1%); the loss is all in the 3,806 cases with parts only, 40.1% →
+35.5% (p = 5e-14), where too-short answers rise from 1,746 to 1,951, as with the single-word tW lines.
+So the AI gets the whole-quote renderings only, never combinations of parts; combos and spans are for
+the algorithm.
+
+**Calibration (2026-12-09).** At 95 or more the algorithm's answers were right 79.5% of the time with
+`al-books-whole` and 72.4% with `al-books-combos` (89.1% without alignment history), and the app uses
+them without the AI. Of the 126 wrong ones with `al-books-whole`, 111 were too short (the answer had a
+small word more: "là sự chết" for "sự chết", "trong chân lý" for "chân lý") and in 123 the right answer
+was in no history, so the algorithm could not have chosen it: the fix is the confidence, not the
+choice. What predicts a wrong answer (same run, by confidence band): whether the rendering is in the
+tN group's own `history` (at 95+: 97% right when full length) or came only from alignment history (81%),
+and whether it has fewer words than the GL phrase (at 95+: 84% and 46%).
+
+`calibrateQuoteConfidences` (`src/utils/alignmentQuoteHistoryUtils.js`) scales the confidence by
+`QUOTE_CONFIDENCE_FACTORS`: rendering in the selection history ×1, or ×0.8 when it has fewer words than
+the GL phrase; otherwise ×0.8, or ×0.4 when shorter. Span options keep their (capped) confidence. The
+factors are right answers / sum of confidences at 60 or more, fitted on 1 Corinthians and Hebrews
+(1.11, 0.77, 0.83, 0.40 for `al-books-whole`; 1.13, 0.79, 0.79, 0.36 for combos), rounded, and checked on
+Luke, Ruth and Titus: expected calibration error 0.138 → 0.060 (whole) and 0.178 → 0.064 (combos). The
+runner applies it with `LLM_TRAINING_QUOTE_CALIBRATION=1` (`_cal`):
+
+| Algorithm run | Top-1 | ≥95 | ≥95 right | ≥95 right, held-out books |
+|---|---|---|---|---|
+| baseline | 9.8% | 330 | 89.1% | 91.0% |
+| baseline `_cal` | 10.0% | 261 | 89.7% | 90.8% |
+| `al-books-whole` | 18.6% | 615 | 79.5% | 80.6% |
+| `al-books-whole_cal` | 18.8% | 157 | 96.8% | 98.4% |
+| `al-books-combos` | 20.6% | 736 | 72.4% | 74.3% |
+| `al-books-combos_cal` | 20.8% | 152 | 96.7% | 96.8% |
+| `tw-books-both-span` + `al-books-combos-span` `_cal` | 23.0% | 122 | 96.7% | 95.6% |
+
+Top-1 rises a little (reordering), and the answers the app would take without the AI are right about
+97% of the time again. Without alignment history the calibration changes little; the baseline's 95+
+answers (89%) are the existing tW scoring on tN data.
+
+**Threshold with the AI (2026-12-09).** An AI run that asked the AI for every case
+(`LLM_TRAINING_ALGORITHM_CERTAIN=101`, `al-books-whole`) scored with each algorithm run's answers used at
+or above a threshold, the AI's otherwise (a script in the session; by exact words; this assumes the
+calibration runs before the app's `algorithmFirst` choice, which the app does not do yet):
+
+| Algorithm answers from | AI always | ≥100 | ≥95 | ≥80 | ≥60 |
+|---|---|---|---|---|---|
+| `al-books-whole` (uncalibrated) | 50.6% | 50.6% | 50.3% (615 answers, 79.5% right; AI 82.4%) | 50.2% | 49.5% |
+| `al-books-whole_cal` | 50.6% | 50.6% | **50.7%** (157, 96.8%; AI 94.9%) | 50.6% | 50.6% |
+| `tw-books-both-span` + `al-books-combos-span` `_cal` | 50.6% | 50.6% | 50.6% (122, 96.7%; AI 95.1%) | 49.1% | 48.0% |
+
+With the calibration, the shipped threshold of 95 is safe again (50.7%, against 50.3% uncalibrated), but
+the algorithm adds almost nothing on top of the AI: the AI is right about as often on the cases where
+the algorithm is sure. For tN the algorithm's role is the suggestions without an AI model (23.0% best,
+against 9.8% today), and keeping the AI from being overruled by wrong sure answers.
+
 ### Step 4: translationWords history for the original-language words in the tN quote
 
 **4a. Build the history.**

@@ -245,3 +245,53 @@ function tallyRenderings(index, lemmas, {
 function topRenderings(tally, max) {
   return Object.fromEntries(Object.entries(tally).sort((a, b) => b[1] - a[1]).slice(0, max));
 }
+
+/**
+ * How much the algorithm's confidence is scaled for a translationNotes answer, by where its rendering
+ * comes from and whether it has fewer words than the GL phrase (plans/translation-notes-suggestions.md,
+ * Step 3, calibration). Fitted on the Vietnamese tN cases of 1 Corinthians and Hebrews (factor = right
+ * answers / sum of confidences, for confidences of 60 or more), rounded, and checked on Luke, Ruth and
+ * Titus: answers from alignment history alone were right far less often than their confidence said,
+ * mostly because the translator's answer had a small word more (e.g. "là sự chết" for "sự chết").
+ */
+export const QUOTE_CONFIDENCE_FACTORS = {
+  selection: { full: 1, short: 0.8 },
+  alignment: { full: 0.8, short: 0.4 },
+};
+
+/**
+ * Scales the algorithm's confidences for a translationNotes check with {@link QUOTE_CONFIDENCE_FACTORS}:
+ * a rendering that is not in the selection history (so it came from alignment history) and a rendering
+ * with fewer words than the GL phrase get lower confidences. Span options (`isSpanSuggestion`) keep
+ * theirs, which are capped already. The options are returned best first.
+ * @param {Array<{selections: Array<{text: string}>, confidence: number}>} options - the algorithm's options
+ * @param {object} details
+ * @param {string} details.glPhrase - the check's GL phrase
+ * @param {Object<string, Object<string, number>>} details.selectionHistory - the history without the
+ *   alignment history (`{ glKey: { rendering: count } }`)
+ * @param {string} details.targetLang
+ * @returns {Array<object>} - new option objects; `[]` for none
+ */
+export function calibrateQuoteConfidences(options, {
+  glPhrase, selectionHistory, targetLang,
+}) {
+  const selected = new Set();
+
+  for (const tally of Object.values(selectionHistory || {})) {
+    for (const rendering of Object.keys(tally || {})) {
+      selected.add(getSelectionHistoryKey(rendering, targetLang));
+    }
+  }
+
+  const glWords = (glPhrase || '').split(/\s+/).filter(Boolean).length;
+  return (options || []).map(option => {
+    if (option.isSpanSuggestion) {
+      return option;
+    }
+
+    const words = (option.selections || []).map(selection => selection.text);
+    const source = selected.has(getSelectionHistoryKey(words.join(' '), targetLang)) ? 'selection' : 'alignment';
+    const factor = QUOTE_CONFIDENCE_FACTORS[source][words.length < glWords ? 'short' : 'full'];
+    return factor === 1 ? option : { ...option, confidence: Math.round(option.confidence * factor) };
+  }).sort((a, b) => b.confidence - a.confidence);
+}
