@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "train-te-tit-1-4-christ-f6ja",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "christ",
+    "verse": "మన ఉమ్మడి విశ్వాసంలో ఒక నిజమైన కుమారుడు తీతుకు తండ్రియైన దేవుడు, మరియు మన రక్షకుడు క్రీస్తు యేసు నుండి కృప, మరియు సమాధానం. \n\\p",
+    "glPhrase": "de Cristo",
+    "history": {
+      "de jesucristo": {
+        "క్రీస్తు యొక్క": 1
+      }
+    },
+    "expected": [
+      "క్రీస్తు"
+    ],
+    "selections": [
+      {
+        "text": "క్రీస్తు",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 1,
+        "verse": 4
+      },
+      "tool": "translationWords",
+      "groupId": "christ",
+      "checkId": "f6ja",
+      "quote": "Χριστοῦ",
+      "quoteString": "Χριστοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "christ"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 1:4, tW christ, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-13-christ-smpv",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "christ",
+    "verse": "శుభప్రదమైన నిరీక్షణ మరియు  మన మహా దేవుడు, మరియు రక్షకుడు యేసు క్రీస్తు యొక్క  మహిమ యొక్క ప్రత్యక్షత పొందడానికి మనం ఎదురుచూస్తూఉండగా,\n\\p",
+    "glPhrase": "Jesucristo",
+    "history": {
+      "de jesucristo": {
+        "క్రీస్తు యొక్క": 1
+      },
+      "de cristo": {
+        "క్రీస్తు": 1
+      }
+    },
+    "expected": [
+      "క్రీస్తు"
+    ],
+    "selections": [
+      {
+        "text": "క్రీస్తు",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 13
+      },
+      "tool": "translationWords",
+      "groupId": "christ",
+      "checkId": "smpv",
+      "quote": "Χριστοῦ",
+      "quoteString": "Χριστοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "christ"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:13, tW christ, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-3-6-christ-bmkx",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "christ",
+    "verse": "ఆయనను దేవుడు మన రక్షకుడు యేసు క్రీస్తు ద్వారా మన మీద సమృద్ధిగా కుమ్మరించాడు,",
+    "glPhrase": "Jesucristo",
+    "history": {
+      "de jesucristo": {
+        "క్రీస్తు యొక్క": 1
+      },
+      "de cristo": {
+        "క్రీస్తు": 1
+      },
+      "jesucristo": {
+        "క్రీస్తు": 1
+      }
+    },
+    "expected": [
+      "క్రీస్తు"
+    ],
+    "selections": [
+      {
+        "text": "క్రీస్తు",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 3,
+        "verse": 6
+      },
+      "tool": "translationWords",
+      "groupId": "christ",
+      "checkId": "bmkx",
+      "quote": "Χριστοῦ",
+      "quoteString": "Χριστοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "christ"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 3:6, tW christ, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-1-2-god-hmks",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "god",
+    "verse": "యదార్ధవంతుడైన దేవుడు అన్ని కాలాల యుగాలకు ముందే శాశ్వత జీవం యొక్క నిశ్చిత నిరీక్షణతో కూడిన వాగ్దానంచేసాడు.",
+    "glPhrase": "Dios",
+    "history": {
+      "de dios": {
+        "దేవునియొక్క": 1,
+        "దేవుని": 1
+      }
+    },
+    "expected": [
+      "దేవుడు"
+    ],
+    "selections": [
+      {
+        "text": "దేవుడు",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 1,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "hmks",
+      "quote": "Θεὸς",
+      "quoteString": "Θεὸς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεὸς",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 1:2, tW god, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-1-3-god-uj2x",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "god",
+    "verse": "అయితే సరైన సమయంలో మన రక్షకుడు దేవుని ఆజ్ఞ ప్రకారం నాకు అప్పగించబడినటువంటి ప్రకటన వలన తన వాక్కును ఆయన వెల్లడిచేశాడు. \n\\p",
+    "glPhrase": "de Dios",
+    "history": {
+      "de dios": {
+        "దేవునియొక్క": 1,
+        "దేవుని": 1
+      },
+      "dios": {
+        "దేవుడు": 1
+      }
+    },
+    "expected": [
+      "దేవుని"
+    ],
+    "selections": [
+      {
+        "text": "దేవుని",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 1,
+        "verse": 3
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "uj2x",
+      "quote": "Θεοῦ",
+      "quoteString": "Θεοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 1:3, tW god, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-1-7-god-mm9y",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "god",
+    "verse": "ఎందుకనగా అధ్యక్షుడు నిందారహితుడు వలే దేవుని ఇంటి సేవ నిర్వహించే వాడుగా ఉండాలి. అహంకారి కాక, త్వరగా కోపపడేవాడు కాక, మద్యానికి అలవాటు పడినవాడు కాక, దెబ్బలాడేవాడు కాక, దురాశపరుడు కాక,",
+    "glPhrase": "de Dios",
+    "history": {
+      "de dios": {
+        "దేవునియొక్క": 1,
+        "దేవుని": 2
+      },
+      "dios": {
+        "దేవుడు": 1
+      }
+    },
+    "expected": [
+      "దేవుని"
+    ],
+    "selections": [
+      {
+        "text": "దేవుని",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 1,
+        "verse": 7
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "mm9y",
+      "quote": "Θεοῦ",
+      "quoteString": "Θεοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 1:7, tW god, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-1-16-god-rjjt",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "god",
+    "verse": "దేవుడు తెలుసు అని వారు చెప్పుకొంటారు అయితే వారి పనుల వలన ఆయనను నిరాకరించారు. వారు అసహ్యులు, మరియు అవిధేయులు, మరియు ఎలాంటి మంచి పని విషయంలోనూ పనికి రానివారు.",
+    "glPhrase": "a Dios",
+    "history": {
+      "de dios": {
+        "దేవునియొక్క": 1,
+        "దేవుని": 3
+      },
+      "dios": {
+        "దేవుడు": 1
+      }
+    },
+    "expected": [
+      "దేవుడు"
+    ],
+    "selections": [
+      {
+        "text": "దేవుడు",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 1,
+        "verse": 16
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "rjjt",
+      "quote": "Θεὸν",
+      "quoteString": "Θεὸν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεὸν",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 1:16, tW god, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-10-god-pynk",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "god",
+    "verse": "దొంగతనం చేయకుండా అయితే బదులుగా  సమస్త మంచి విశ్వాసం కనుపరచుము. తద్వారా మన రక్షకుడు అయిన దేవుని గురించిన ఉపదేశానికి అన్ని విధాలుగా వారు కీర్తి తెస్తారు. \n\\p",
+    "glPhrase": "de Dios",
+    "history": {
+      "de dios": {
+        "దేవునియొక్క": 1,
+        "దేవుని": 3
+      },
+      "dios": {
+        "దేవుడు": 1
+      },
+      "a dios": {
+        "దేవుడు": 1
+      }
+    },
+    "expected": [
+      "దేవుని"
+    ],
+    "selections": [
+      {
+        "text": "దేవుని",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 10
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "pynk",
+      "quote": "Θεοῦ",
+      "quoteString": "Θεοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:10, tW god, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-13-god-scfu",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "god",
+    "verse": "శుభప్రదమైన నిరీక్షణ మరియు  మన మహా దేవుడు, మరియు రక్షకుడు యేసు క్రీస్తు యొక్క  మహిమ యొక్క ప్రత్యక్షత పొందడానికి మనం ఎదురుచూస్తూఉండగా,\n\\p",
+    "glPhrase": "Dios",
+    "history": {
+      "de dios": {
+        "దేవునియొక్క": 1,
+        "దేవుని": 4
+      },
+      "dios": {
+        "దేవుడు": 1
+      },
+      "a dios": {
+        "దేవుడు": 1
+      }
+    },
+    "expected": [
+      "దేవుడు"
+    ],
+    "selections": [
+      {
+        "text": "దేవుడు",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 13
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "scfu",
+      "quote": "Θεοῦ",
+      "quoteString": "Θεοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:13, tW god, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-3-4-god-g4b9",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "god",
+    "verse": "అయితే మన రక్షకుడు దేవుని దయ, మరియు మానవుల కోసం ఆయన ప్రేమ ప్రత్యక్షం అయినప్పుడు",
+    "glPhrase": "Dios",
+    "history": {
+      "de dios": {
+        "దేవునియొక్క": 1,
+        "దేవుని": 4
+      },
+      "dios": {
+        "దేవుడు": 2
+      },
+      "a dios": {
+        "దేవుడు": 1
+      }
+    },
+    "expected": [
+      "దేవుని"
+    ],
+    "selections": [
+      {
+        "text": "దేవుని",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 3,
+        "verse": 4
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "g4b9",
+      "quote": "Θεοῦ",
+      "quoteString": "Θεοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 3:4, tW god, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-3-8-god-gbdk",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "god",
+    "verse": "ఈ సందేశం నమ్మదగినది, మరియు దేవుని విశ్వసించినవారు మంచిపనులలో తాము పాల్గొనడానికి జాగ్రత్తగా ఉండేలా నీవు ఈ సంగతుల మీద నొక్కిచెప్పాలని నేను కోరుతున్నాను. ఈ సంగతులు మంచివి, మరియు ప్రతిఒక్కరికోసం ప్రయోజనకరం.\n\\p",
+    "glPhrase": "en Dios",
+    "history": {
+      "de dios": {
+        "దేవునియొక్క": 1,
+        "దేవుని": 4
+      },
+      "dios": {
+        "దేవుడు": 2,
+        "దేవుని": 1
+      },
+      "a dios": {
+        "దేవుడు": 1
+      }
+    },
+    "expected": [
+      "దేవుని"
+    ],
+    "selections": [
+      {
+        "text": "దేవుని",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 3,
+        "verse": 8
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "gbdk",
+      "quote": "Θεῷ",
+      "quoteString": "Θεῷ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεῷ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 3:8, tW god, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-1-16-good-yxnn",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "good",
+    "verse": "దేవుడు తెలుసు అని వారు చెప్పుకొంటారు అయితే వారి పనుల వలన ఆయనను నిరాకరించారు. వారు అసహ్యులు, మరియు అవిధేయులు, మరియు ఎలాంటి మంచి పని విషయంలోనూ పనికి రానివారు.",
+    "glPhrase": "buena",
+    "history": {
+      "amante del bien": {
+        "మంచి దానికి స్నేహితుడు": 1
+      }
+    },
+    "expected": [
+      "మంచి"
+    ],
+    "selections": [
+      {
+        "text": "మంచి",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 1,
+        "verse": 16
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "yxnn",
+      "quote": "ἀγαθὸν",
+      "quoteString": "ἀγαθὸν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἀγαθὸν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,AA,,,,ANS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 1:16, tW good, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-5-good-mguz",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "good",
+    "verse": "నిగ్రహంగా , పవిత్రులుగా, మంచి ఇంటి యజమానిగా, తమ సొంత భర్తలకు లోబడుతూ ఉండాలని, తద్వారా దేవుని వాక్యము దూషించబడకుండా ఉంటుంది.\n\\p",
+    "glPhrase": "buenas",
+    "history": {
+      "amante del bien": {
+        "మంచి దానికి స్నేహితుడు": 1
+      },
+      "buena": {
+        "మంచి": 1
+      }
+    },
+    "expected": [
+      "మంచి"
+    ],
+    "selections": [
+      {
+        "text": "మంచి",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "mguz",
+      "quote": "ἀγαθάς",
+      "quoteString": "ἀγαθάς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἀγαθάς",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:5, tW good, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-7-good-ncv7",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "good",
+    "verse": "మంచి పనుల విషయంలో అన్నివిధాలలో నిన్నునీవే ఆదర్శంగా కనపరచుకొనేలాఉండు. ఉపదేశంలో నిష్కళంకంగా మర్యాదతో,",
+    "glPhrase": "de buenas",
+    "history": {
+      "amante del bien": {
+        "మంచి దానికి స్నేహితుడు": 1
+      },
+      "buena": {
+        "మంచి": 1
+      },
+      "buenas": {
+        "మంచి": 1
+      }
+    },
+    "expected": [
+      "మంచి"
+    ],
+    "selections": [
+      {
+        "text": "మంచి",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 7
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "ncv7",
+      "quote": "καλῶν",
+      "quoteString": "καλῶν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "καλῶν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,GNP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:7, tW good, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-10-good-d9wq",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "good",
+    "verse": "దొంగతనం చేయకుండా అయితే బదులుగా  సమస్త మంచి విశ్వాసం కనుపరచుము. తద్వారా మన రక్షకుడు అయిన దేవుని గురించిన ఉపదేశానికి అన్ని విధాలుగా వారు కీర్తి తెస్తారు. \n\\p",
+    "glPhrase": "buena",
+    "history": {
+      "amante del bien": {
+        "మంచి దానికి స్నేహితుడు": 1
+      },
+      "buena": {
+        "మంచి": 1
+      },
+      "buenas": {
+        "మంచి": 1
+      },
+      "de buenas": {
+        "మంచి": 1
+      }
+    },
+    "expected": [
+      "మంచి"
+    ],
+    "selections": [
+      {
+        "text": "మంచి",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 10
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "d9wq",
+      "quote": "ἀγαθήν",
+      "quoteString": "ἀγαθήν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἀγαθήν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,NS,,,,AFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:10, tW good, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-3-1-good-w9yp",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "good",
+    "verse": "పరిపాలకులకూ అధికారులుకూ లోబడడానికి, వారికి విధేయులైఉండడానికి, ప్రతి మంచి పని కోసం సంసిద్ధంగా ఉండడానికి వారికి జ్ఞాపకంచెయ్యి.",
+    "glPhrase": "buena",
+    "history": {
+      "amante del bien": {
+        "మంచి దానికి స్నేహితుడు": 1
+      },
+      "buena": {
+        "మంచి": 2
+      },
+      "buenas": {
+        "మంచి": 1
+      },
+      "de buenas": {
+        "మంచి": 1
+      }
+    },
+    "expected": [
+      "మంచి"
+    ],
+    "selections": [
+      {
+        "text": "మంచి",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 3,
+        "verse": 1
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "w9yp",
+      "quote": "ἀγαθὸν",
+      "quoteString": "ἀγαθὸν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἀγαθὸν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,AA,,,,ANS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 3:1, tW good, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-1-4-jesus-jgfj",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "jesus",
+    "verse": "మన ఉమ్మడి విశ్వాసంలో ఒక నిజమైన కుమారుడు తీతుకు తండ్రియైన దేవుడు, మరియు మన రక్షకుడు క్రీస్తు యేసు నుండి కృప, మరియు సమాధానం. \n\\p",
+    "glPhrase": "Jesús",
+    "history": {
+      "de jesucristo": {
+        "యేసు": 1
+      }
+    },
+    "expected": [
+      "యేసు"
+    ],
+    "selections": [
+      {
+        "text": "యేసు",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 1,
+        "verse": 4
+      },
+      "tool": "translationWords",
+      "groupId": "jesus",
+      "checkId": "jgfj",
+      "quote": "Ἰησοῦ",
+      "quoteString": "Ἰησοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "jesus"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 1:4, tW jesus, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-13-jesus-mgn9",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "jesus",
+    "verse": "శుభప్రదమైన నిరీక్షణ మరియు  మన మహా దేవుడు, మరియు రక్షకుడు యేసు క్రీస్తు యొక్క  మహిమ యొక్క ప్రత్యక్షత పొందడానికి మనం ఎదురుచూస్తూఉండగా,\n\\p",
+    "glPhrase": "Jesucristo",
+    "history": {
+      "de jesucristo": {
+        "యేసు": 1
+      },
+      "jesús": {
+        "యేసు": 1
+      }
+    },
+    "expected": [
+      "యేసు"
+    ],
+    "selections": [
+      {
+        "text": "యేసు",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 13
+      },
+      "tool": "translationWords",
+      "groupId": "jesus",
+      "checkId": "mgn9",
+      "quote": "Ἰησοῦ",
+      "quoteString": "Ἰησοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "jesus"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:13, tW jesus, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-3-6-jesus-snat",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "jesus",
+    "verse": "ఆయనను దేవుడు మన రక్షకుడు యేసు క్రీస్తు ద్వారా మన మీద సమృద్ధిగా కుమ్మరించాడు,",
+    "glPhrase": "Jesucristo",
+    "history": {
+      "de jesucristo": {
+        "యేసు": 1
+      },
+      "jesús": {
+        "యేసు": 1
+      },
+      "jesucristo": {
+        "యేసు": 1
+      }
+    },
+    "expected": [
+      "యేసు"
+    ],
+    "selections": [
+      {
+        "text": "యేసు",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 3,
+        "verse": 6
+      },
+      "tool": "translationWords",
+      "groupId": "jesus",
+      "checkId": "snat",
+      "quote": "Ἰησοῦ",
+      "quoteString": "Ἰησοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "jesus"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 3:6, tW jesus, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-1-16-know-napb",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "know",
+    "verse": "దేవుడు తెలుసు అని వారు చెప్పుకొంటారు అయితే వారి పనుల వలన ఆయనను నిరాకరించారు. వారు అసహ్యులు, మరియు అవిధేయులు, మరియు ఎలాంటి మంచి పని విషయంలోనూ పనికి రానివారు.",
+    "glPhrase": "conocer",
+    "history": {
+      "al conocimiento": {
+        "జ్ఞానం": 1
+      }
+    },
+    "expected": [
+      "తెలుసు అని"
+    ],
+    "selections": [
+      {
+        "text": "తెలుసు",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "అని",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 1,
+        "verse": 16
+      },
+      "tool": "translationWords",
+      "groupId": "know",
+      "checkId": "napb",
+      "quote": "εἰδέναι",
+      "quoteString": "εἰδέναι",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "εἰδέναι",
+        "occurrence": 1,
+        "lemma": "εἴδω",
+        "strong": "G14920",
+        "morph": "Gr,V,NEA,,,,,"
+      }
+    ],
+    "tags": [
+      "training",
+      "know"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 1:16, tW know, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-3-11-know-syjf",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "know",
+    "verse": "అలాటి ఒక వ్యక్తి సరైన దారి నుండి తప్పిపోయాడు మరియు పాపం చేస్తున్నాడు,  తనకు తానే శిక్షవిధించుకొంటున్నాడు అని తెలుసు.\n\\p",
+    "glPhrase": "sabes",
+    "history": {
+      "al conocimiento": {
+        "జ్ఞానం": 1
+      },
+      "conocer": {
+        "తెలుసు అని": 1
+      }
+    },
+    "expected": [
+      "తెలుసు"
+    ],
+    "selections": [
+      {
+        "text": "తెలుసు",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 3,
+        "verse": 11
+      },
+      "tool": "translationWords",
+      "groupId": "know",
+      "checkId": "syjf",
+      "quote": "εἰδὼς",
+      "quoteString": "εἰδὼς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "εἰδὼς",
+        "occurrence": 1,
+        "lemma": "εἴδω",
+        "strong": "G14920",
+        "morph": "Gr,V,PEA,NMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "know"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 3:11, tW know, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-3-15-love-xuej",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "love",
+    "verse": "నా దగ్గర ఉన్నవారు అందరూ నీకు వందనాలు చెపుతున్నారు. విశ్వాసంలో మమ్మల్ని ప్రేమించే వారికి వందనాలుచెప్పు. కృప మీ అందరితో ఉంటుంది.",
+    "glPhrase": "aman",
+    "history": {
+      "amadoras de sus esposos": {
+        "తమ భర్తలను ప్రేమించు వారుగా": 1
+      },
+      "y amadoras de sus hijos": {
+        "ప్రేమించువారుగా మరియు తమ బిడ్డలను": 1
+      }
+    },
+    "expected": [
+      "ప్రేమించే"
+    ],
+    "selections": [
+      {
+        "text": "ప్రేమించే",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 3,
+        "verse": 15
+      },
+      "tool": "translationWords",
+      "groupId": "love",
+      "checkId": "xuej",
+      "quote": "φιλοῦντας",
+      "quoteString": "φιλοῦντας",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "φιλοῦντας",
+        "occurrence": 1,
+        "lemma": "φιλέω",
+        "strong": "G53680",
+        "morph": "Gr,V,PPA,AMP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "love"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 3:15, tW love, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-5-purify-j8nj",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "purify",
+    "verse": "నిగ్రహంగా , పవిత్రులుగా, మంచి ఇంటి యజమానిగా, తమ సొంత భర్తలకు లోబడుతూ ఉండాలని, తద్వారా దేవుని వాక్యము దూషించబడకుండా ఉంటుంది.\n\\p",
+    "glPhrase": "puras",
+    "history": {
+      "son puras": {
+        "పవిత్రం": 1
+      },
+      "es puro": {
+        "పవిత్రం": 1
+      }
+    },
+    "expected": [
+      "పవిత్రులుగా"
+    ],
+    "selections": [
+      {
+        "text": "పవిత్రులుగా",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "purify",
+      "checkId": "j8nj",
+      "quote": "ἁγνάς",
+      "quoteString": "ἁγνάς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἁγνάς",
+        "occurrence": 1,
+        "lemma": "ἁγνός",
+        "strong": "G00530",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "purify"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:5, tW purify, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-14-purify-bxw8",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "purify",
+    "verse": "మనలను సమస్త దుర్మార్గం నుంచీ విమోచించడం కోసం , మరియు తనకోసం ఒక ప్రత్యేక ప్రజగా, మంచిపనులకోసం ఆసక్తిగలవారుగా పవిత్రపరచుకోవడానికి ఆయన మనకోసం తననుతాను అర్పించుకొన్నాడు.",
+    "glPhrase": "purifique",
+    "history": {
+      "son puras": {
+        "పవిత్రం": 1
+      },
+      "es puro": {
+        "పవిత్రం": 1
+      },
+      "puras": {
+        "పవిత్రులుగా": 1
+      }
+    },
+    "expected": [
+      "పవిత్రపరచుకోవడానికి"
+    ],
+    "selections": [
+      {
+        "text": "పవిత్రపరచుకోవడానికి",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 14
+      },
+      "tool": "translationWords",
+      "groupId": "purify",
+      "checkId": "bxw8",
+      "quote": "καθαρίσῃ",
+      "quoteString": "καθαρίσῃ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "καθαρίσῃ",
+        "occurrence": 1,
+        "lemma": "καθαρίζω",
+        "strong": "G25110",
+        "morph": "Gr,V,SAA3,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "purify"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:14, tW purify, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-1-13-rebuke-crce",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "rebuke",
+    "verse": "ఈ సాక్ష్యం సత్యంగా ఉంది. ఈ కారణం కోసం వారిని కఠినంగా గద్దించు తద్వారా వారు విశ్వాసంలో స్థిరులుగా ఉంటారు.",
+    "glPhrase": "repréndelos",
+    "history": {
+      "reprender": {
+        "గద్దించడానికి": 1
+      }
+    },
+    "expected": [
+      "గద్దించు"
+    ],
+    "selections": [
+      {
+        "text": "గద్దించు",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 1,
+        "verse": 13
+      },
+      "tool": "translationWords",
+      "groupId": "rebuke",
+      "checkId": "crce",
+      "quote": "ἔλεγχε",
+      "quoteString": "ἔλεγχε",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἔλεγχε",
+        "occurrence": 1,
+        "lemma": "ἐλέγχω",
+        "strong": "G16510",
+        "morph": "Gr,V,MPA2,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "rebuke"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 1:13, tW rebuke, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-15-rebuke-rvsu",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "rebuke",
+    "verse": "ఈ విషయాలను మాట్లాడు, మరియు పూర్తి అధికారంతో హెచ్చరించు, మరియు గద్దించు. ఎవ్వరూ నిన్ను నిర్లక్ష్యపెట్టకుండాచూచుకో.",
+    "glPhrase": "reprende",
+    "history": {
+      "reprender": {
+        "గద్దించడానికి": 1
+      },
+      "repréndelos": {
+        "గద్దించు": 1
+      }
+    },
+    "expected": [
+      "గద్దించు"
+    ],
+    "selections": [
+      {
+        "text": "గద్దించు",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 15
+      },
+      "tool": "translationWords",
+      "groupId": "rebuke",
+      "checkId": "rvsu",
+      "quote": "ἔλεγχε",
+      "quoteString": "ἔλεγχε",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἔλεγχε",
+        "occurrence": 1,
+        "lemma": "ἐλέγχω",
+        "strong": "G16510",
+        "morph": "Gr,V,MPA2,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "rebuke"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:15, tW rebuke, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-12-righteous-dr9j",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "righteous",
+    "verse": "మనకు శిక్షణ ఇస్తుంది, తద్వారా భక్తిహీనతనూ, మరియు ఈ లోక సంబంధమైన దురాశలు తిరస్కరించి, ఈ ప్రస్తుత యుగంలో వివేకంతోనూ, మరియు నీతి, మరియు భక్తిమార్గంలో మనము జీవిస్తూ ఉంటాము.",
+    "glPhrase": "justa",
+    "history": {
+      "justo": {
+        "నీతిపరుడు": 1
+      }
+    },
+    "expected": [
+      "నీతి"
+    ],
+    "selections": [
+      {
+        "text": "నీతి",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 12
+      },
+      "tool": "translationWords",
+      "groupId": "righteous",
+      "checkId": "dr9j",
+      "quote": "δικαίως",
+      "quoteString": "δικαίως",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "δικαίως",
+        "occurrence": 1,
+        "lemma": "δικαίως",
+        "strong": "G13460",
+        "morph": "Gr,D,,,,,,,,,"
+      }
+    ],
+    "tags": [
+      "training",
+      "righteous"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:12, tW righteous, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-3-5-righteous-sqsf",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "righteous",
+    "verse": "మనం చేసిన నీతి యొక్క పనులు మూలంగా కాదు అయితే తన కనికరం చేత నూతన జన్మ సంబంధమైన స్నానం ద్వారా, మరియు పరిశుద్ధాత్మ నూతనస్వభావం కలిగించడం చేత మనలను ఆయన రక్షించాడు.",
+    "glPhrase": "de justicia",
+    "history": {
+      "justo": {
+        "నీతిపరుడు": 1
+      },
+      "justa": {
+        "నీతి": 1
+      }
+    },
+    "expected": [
+      "నీతి"
+    ],
+    "selections": [
+      {
+        "text": "నీతి",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 3,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "righteous",
+      "checkId": "sqsf",
+      "quote": "δικαιοσύνῃ",
+      "quoteString": "δικαιοσύνῃ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "δικαιοσύνῃ",
+        "occurrence": 1,
+        "lemma": "δικαιοσύνη",
+        "strong": "G13430",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "righteous"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 3:5, tW righteous, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-5-selfcontrol-z2h3",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "selfcontrol",
+    "verse": "నిగ్రహంగా , పవిత్రులుగా, మంచి ఇంటి యజమానిగా, తమ సొంత భర్తలకు లోబడుతూ ఉండాలని, తద్వారా దేవుని వాక్యము దూషించబడకుండా ఉంటుంది.\n\\p",
+    "glPhrase": "que sean prudentes",
+    "history": {
+      "dueño de sí mismo": {
+        "ఆశానిగ్రహం కలవాడుగా ఉండాలి": 1
+      }
+    },
+    "expected": [
+      "నిగ్రహంగా"
+    ],
+    "selections": [
+      {
+        "text": "నిగ్రహంగా",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "selfcontrol",
+      "checkId": "z2h3",
+      "quote": "σώφρονας",
+      "quoteString": "σώφρονας",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "σώφρονας",
+        "occurrence": 1,
+        "lemma": "σώφρων",
+        "strong": "G49980",
+        "morph": "Gr,NS,,,,AFP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "selfcontrol"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:5, tW selfcontrol, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-6-selfcontrol-wz6r",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "selfcontrol",
+    "verse": "అదే విధంగా యువకులు నిగ్రహంగా ఉండాలని హెచ్చరించు.",
+    "glPhrase": "a pensar con sensatez",
+    "history": {
+      "dueño de sí mismo": {
+        "ఆశానిగ్రహం కలవాడుగా ఉండాలి": 1
+      },
+      "que sean prudentes": {
+        "నిగ్రహంగా": 1
+      }
+    },
+    "expected": [
+      "నిగ్రహంగా ఉండాలని"
+    ],
+    "selections": [
+      {
+        "text": "నిగ్రహంగా",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "ఉండాలని",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 6
+      },
+      "tool": "translationWords",
+      "groupId": "selfcontrol",
+      "checkId": "wz6r",
+      "quote": "σωφρονεῖν",
+      "quoteString": "σωφρονεῖν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "σωφρονεῖν",
+        "occurrence": 1,
+        "lemma": "σωφρονέω",
+        "strong": "G49930",
+        "morph": "Gr,V,NPA,,,,,"
+      }
+    ],
+    "tags": [
+      "training",
+      "selfcontrol"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:6, tW selfcontrol, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-5-slander-rhfd",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "slander",
+    "verse": "నిగ్రహంగా , పవిత్రులుగా, మంచి ఇంటి యజమానిగా, తమ సొంత భర్తలకు లోబడుతూ ఉండాలని, తద్వారా దేవుని వాక్యము దూషించబడకుండా ఉంటుంది.\n\\p",
+    "glPhrase": "sea difamada",
+    "history": {
+      "calumniadoras": {
+        "కొండెకత్తెలు": 1
+      }
+    },
+    "expected": [
+      "దూషించబడకుండా"
+    ],
+    "selections": [
+      {
+        "text": "దూషించబడకుండా",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "slander",
+      "checkId": "rhfd",
+      "quote": "βλασφημῆται",
+      "quoteString": "βλασφημῆται",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "βλασφημῆται",
+        "occurrence": 1,
+        "lemma": "βλασφημέω",
+        "strong": "G09870",
+        "morph": "Gr,V,SPP3,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "slander"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:5, tW slander, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-3-2-slander-sq5t",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "slander",
+    "verse": "ఎవరినీ దూషించకుండుటకు, సమాధానంగా, మృదువుగాఉండుటకు, అందరు మనుషుల పట్ల సంపూర్ణమైన వినయం చూపించడానికి.",
+    "glPhrase": "que hablen mal",
+    "history": {
+      "calumniadoras": {
+        "కొండెకత్తెలు": 1
+      },
+      "sea difamada": {
+        "దూషించబడకుండా": 1
+      }
+    },
+    "expected": [
+      "దూషించకుండుటకు"
+    ],
+    "selections": [
+      {
+        "text": "దూషించకుండుటకు",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 3,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "slander",
+      "checkId": "sq5t",
+      "quote": "βλασφημεῖν",
+      "quoteString": "βλασφημεῖν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "βλασφημεῖν",
+        "occurrence": 1,
+        "lemma": "βλασφημέω",
+        "strong": "G09870",
+        "morph": "Gr,V,NPA,,,,,"
+      }
+    ],
+    "tags": [
+      "training",
+      "slander"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 3:2, tW slander, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-2-9-subject-hhgu",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "subject",
+    "verse": "బానిసలు అన్నివిషయాలలో తమ సొంత యజమానులకు విధేయులై ఉండాలి,  సంతోషపెట్టేవారిగా మరియు వాదులాడ కుండా ఉండాలి,",
+    "glPhrase": "Que se sometan",
+    "history": {
+      "sujetas": {
+        "లోబడుతూ ఉండాలని": 1
+      }
+    },
+    "expected": [
+      "విధేయులై ఉండాలి"
+    ],
+    "selections": [
+      {
+        "text": "విధేయులై",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "ఉండాలి",
+        "occurrence": 1,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 2,
+        "verse": 9
+      },
+      "tool": "translationWords",
+      "groupId": "subject",
+      "checkId": "hhgu",
+      "quote": "ὑποτάσσεσθαι",
+      "quoteString": "ὑποτάσσεσθαι",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ὑποτάσσεσθαι",
+        "occurrence": 1,
+        "lemma": "ὑποτάσσω",
+        "strong": "G52930",
+        "morph": "Gr,V,NPM,,,,,"
+      }
+    ],
+    "tags": [
+      "training",
+      "subject"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 2:9, tW subject, GL es-419 glt/v42_es-419_gl"
+  },
+  {
+    "id": "train-te-tit-3-1-subject-s4xn",
+    "targetLang": "te",
+    "glLang": "es-419",
+    "glOwner": "es-419_gl",
+    "groupId": "subject",
+    "verse": "పరిపాలకులకూ అధికారులుకూ లోబడడానికి, వారికి విధేయులైఉండడానికి, ప్రతి మంచి పని కోసం సంసిద్ధంగా ఉండడానికి వారికి జ్ఞాపకంచెయ్యి.",
+    "glPhrase": "que se sometan",
+    "history": {
+      "sujetas": {
+        "లోబడుతూ ఉండాలని": 1
+      },
+      "que se sometan": {
+        "విధేయులై ఉండాలి": 1
+      }
+    },
+    "expected": [
+      "లోబడడానికి"
+    ],
+    "selections": [
+      {
+        "text": "లోబడడానికి",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "tit",
+        "chapter": 3,
+        "verse": 1
+      },
+      "tool": "translationWords",
+      "groupId": "subject",
+      "checkId": "s4xn",
+      "quote": "ὑποτάσσεσθαι",
+      "quoteString": "ὑποτάσσεσθαι",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ὑποτάσσεσθαι",
+        "occurrence": 1,
+        "lemma": "ὑποτάσσω",
+        "strong": "G52930",
+        "morph": "Gr,V,NPM,,,,,"
+      }
+    ],
+    "tags": [
+      "training",
+      "subject"
+    ],
+    "madeUp": false,
+    "source": "te_glt_tit_book 3:1, tW subject, GL es-419 glt/v42_es-419_gl"
+  }
+]

@@ -1077,3 +1077,60 @@ function replaceTextInVerseObjects(verseObjects, findText, replaceText) {
   }
   return verseObjects_;
 }
+
+describe('gatewayLanguageHelpers Unicode forms of quote words', () => {
+  // Ruth 2:4 in the ULT: the alignment has dagesh before qamats ('ָּ'),
+  // while the NFC translationNotes quote has qamats before dagesh.
+  const alignedWord = 'בָּ֚א';
+  const quoteWord = alignedWord.normalize('NFC');
+  const otherWord = 'בֵּ֣ית';
+  const verseObjects = [
+    {
+      tag: 'zaln', type: 'milestone', content: alignedWord, occurrence: 1, occurrences: 1,
+      children: [{
+        text: 'coming', tag: 'w', type: 'word', occurrence: 1, occurrences: 1,
+      }],
+    },
+    { type: 'text', text: ' ' },
+    {
+      tag: 'zaln', type: 'milestone', content: otherWord, occurrence: 1, occurrences: 1,
+      children: [{
+        text: 'house', tag: 'w', type: 'word', occurrence: 1, occurrences: 1,
+      }],
+    },
+  ];
+  const bookData = { 2: { 4: { verseObjects } } };
+
+  it('test data has two encodings of the same word', () => {
+    expect(quoteWord).not.toEqual(alignedWord);
+  });
+
+  it('matchQuoteToAlignedWords rewrites array quote words in the aligned form', () => {
+    const quote = [{ word: quoteWord, occurrence: 1 }, { word: otherWord, occurrence: 1 }];
+    const result = gatewayLanguageHelpers.matchQuoteToAlignedWords(verseObjects, quote);
+    expect(result).toEqual([{ word: alignedWord, occurrence: 1 }, { word: otherWord, occurrence: 1 }]);
+    expect(result[1]).toBe(quote[1]);
+    expect(quote[0].word).toEqual(quoteWord);
+  });
+
+  it('matchQuoteToAlignedWords rewrites string quote words in the aligned form', () => {
+    expect(gatewayLanguageHelpers.matchQuoteToAlignedWords(verseObjects, `${quoteWord} ${otherWord}`))
+      .toEqual(`${alignedWord} ${otherWord}`);
+  });
+
+  it('matchQuoteToAlignedWords returns the quote itself when nothing changes', () => {
+    const quote = [{ word: otherWord, occurrence: 1 }];
+    expect(gatewayLanguageHelpers.matchQuoteToAlignedWords(verseObjects, quote)).toBe(quote);
+    expect(gatewayLanguageHelpers.matchQuoteToAlignedWords(verseObjects, 'xyz')).toBe('xyz');
+    expect(gatewayLanguageHelpers.matchQuoteToAlignedWords(verseObjects, undefined)).toBe(undefined);
+  });
+
+  it('getAlignedTextFromBible finds a quote word in another Unicode form', () => {
+    const contextId = {
+      reference: { chapter: 2, verse: 4 },
+      quote: [{ word: quoteWord, occurrence: 1 }, { word: otherWord, occurrence: 1 }],
+      occurrence: 1,
+    };
+    expect(gatewayLanguageHelpers.getAlignedTextFromBible(contextId, bookData)).toEqual('coming house');
+  });
+});

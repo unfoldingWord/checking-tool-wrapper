@@ -3,6 +3,8 @@ import React, { useState, useEffect } from 'react';
 import PropTypes from 'prop-types';
 import { VerseCheck, verseHelpers } from 'tc-ui-toolkit';
 import { connect } from 'react-redux';
+import isEqual from 'deep-equal';
+
 // helpers
 import { optimizeSelections } from '../helpers/selectionHelpers';
 import { getInvalidQuoteMessage } from '../helpers/checkAreaHelpers';
@@ -46,6 +48,7 @@ function useLocalState(initialState) {
 
 function VerseCheckWrapper({
   goToNext,
+  gatewayLanguageCode,
   manifest,
   translate,
   contextId,
@@ -66,13 +69,18 @@ function VerseCheckWrapper({
   isVerseInvalidated,
   validateSelections,
   unfilteredVerseText,
-  selectionsReducer: {
-    selections,
-    nothingToSelect,
-  },
+  selectionsReducer: { selections, nothingToSelect },
   commentsReducer: { text: commentText },
   bookmarksReducer: { enabled: bookmarkEnabled },
   editVerseInScripturePane,
+  getSuggestions, // if defined will call to get suggestions
+  updateSelectionsData, // if defined will call to update suggestions
+  saveSettingsForChecking, // if defined will call save latest settings
+  readSettingsForChecking, // if defined will get latest settings
+  getModelsForChecking, // if defined will fetch available models
+  getLocalServerStatus, // if defined will report whether the local AI server is usable
+  getAiResponse, // if defined will send a generic prompt to the AI and return the response text
+  defaultAlgorithmCertainConfidence, // default algorithm certain confidence shown in the configure AI dialog
 }) {
   // Determine screen mode
   const initialMode = getInitialMode();
@@ -104,17 +112,17 @@ function VerseCheckWrapper({
     alignedGlTextState: '',
   });
 
+  // Updates mode and selections when selections change asynchronously (e.g., from file system loads)
   useEffect(() => {
     // TRICKY: for async fs loads, need to update mode and selection state when new selection loads
-    setLocalState(
-      {
-        mode: getInitialMode(),
-        newSelections: selections,
-      }
-    );
+    setLocalState({
+      mode: getInitialMode(),
+      newSelections: selections,
+    });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selections]);
 
+  // Resets component state and validates aligned GL text when context changes to a new verse
   useEffect(() => {
     let alignedGlTextState = alignedGLText;
 
@@ -139,8 +147,11 @@ function VerseCheckWrapper({
   }, [contextId]);
 
   function getInitialMode() {
-    return selections && selections.length || verseText.length === 0 ?
-      'default' : nothingToSelect ? 'default' : 'select';
+    return (selections && selections.length) || verseText.length === 0
+      ? 'default'
+      : nothingToSelect
+        ? 'default'
+        : 'select';
   }
 
   function handleOpenDialog(goToNextOrPrevious) {
@@ -175,7 +186,8 @@ function VerseCheckWrapper({
     const verseFound = targetBible?.[chapter]?.[verseRef];
     let editVerse = null;
 
-    if (!verseFound) { // reference is not exact match to single verse or span
+    if (!verseFound) {
+      // reference is not exact match to single verse or span
       const verseList = verseHelpers.getVerseList(verseRef); // get the parts
 
       if (verseList?.length) {
@@ -300,13 +312,15 @@ function VerseCheckWrapper({
     editTargetVerse(chapter, verseRef, before, newVerseText, newTags);
   }
 
-  function changeSelectionsInLocalState(newSelections) {
-    if (newSelections.length > 0) {
-      setLocalState({ newNothingToSelect: false });
-    } else {
-      setLocalState({ newNothingToSelect: nothingToSelect });
+  function changeSelectionsInLocalState(_newSelections) {
+    if (!isEqual(_newSelections, newSelections)) {
+      if (_newSelections.length > 0) {
+        setLocalState({ newNothingToSelect: false });
+      } else {
+        setLocalState({ newNothingToSelect: nothingToSelect });
+      }
+      setLocalState({ newSelections: _newSelections });
     }
-    setLocalState({ newSelections });
   }
 
   function cancelSelection() {
@@ -323,8 +337,15 @@ function VerseCheckWrapper({
 
   function saveSelection() {
     // optimize the selections to address potential issues and save
-    const selections = optimizeSelections(verseText, newSelections);
-    changeSelections(selections, newNothingToSelect);
+    const selections_ = optimizeSelections(verseText, newSelections);
+
+    updateSelectionsData({
+      alignedGLText,
+      contextId,
+      newSelections,
+      oldSelections: selections,
+    });
+    changeSelections(selections_, newNothingToSelect);
     changeMode('default');
   }
 
@@ -383,6 +404,14 @@ function VerseCheckWrapper({
         toggleNothingToSelect={toggleNothingToSelect}
         changeSelectionsInLocalState={changeSelectionsInLocalState}
         manifest={manifest}
+        getSuggestions={getSuggestions}
+        saveSettingsForChecking={saveSettingsForChecking}
+        readSettingsForChecking={readSettingsForChecking}
+        getModelsForChecking={getModelsForChecking}
+        getLocalServerStatus={getLocalServerStatus}
+        getAiResponse={getAiResponse}
+        gatewayLanguageCode={gatewayLanguageCode}
+        defaultAlgorithmCertainConfidence={defaultAlgorithmCertainConfidence}
       />
     );
   } else {
@@ -419,6 +448,14 @@ VerseCheckWrapper.propTypes = {
   addComment: PropTypes.func.isRequired,
   editTargetVerse: PropTypes.func.isRequired,
   editVerseInScripturePane: PropTypes.func.isRequired,
+  getSuggestions: PropTypes.func,
+  updateSelectionsData: PropTypes.func,
+  saveSettingsForChecking: PropTypes.func,
+  readSettingsForChecking: PropTypes.func,
+  getModelsForChecking: PropTypes.func,
+  getLocalServerStatus: PropTypes.func,
+  getAiResponse: PropTypes.func,
+  defaultAlgorithmCertainConfidence: PropTypes.number,
 };
 
 const mapStateToProps = (state, ownProps) => {
@@ -448,6 +485,7 @@ const mapStateToProps = (state, ownProps) => {
     bookmarksReducer: getBookmarksReducer(state),
     selectionsReducer: getSelectionsReducer(state),
     maximumSelections: getMaximumSelections(currentToolName),
+    gatewayLanguageCode: getGatewayLanguageCode(ownProps),
   };
 };
 

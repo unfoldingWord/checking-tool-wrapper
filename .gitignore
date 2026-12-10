@@ -5,3 +5,26 @@ lib/
 *.log
 .idea
 /coverage/
+llm-eval-results/
+llmTrainingData/finetune/
+llmTrainingData/finetune-d*/
+llmTrainingData/finetune-smoke/
+llmTrainingData/cipher/
+llmTraining/outputs/
+llmTraining/.venv/
+llmTraining/.venv-gguf/
+llmTraining/.llama.cpp/
+
+# Output of 'npm pack'
+*.tgz
+
+# intelliJ environment settings
+.idea
+
+# Claude Code: personal settings and worktrees stay local; project skills (.claude/skills) are shared
+.claude/settings.local.json
+.claude/worktrees/
+.travis.yml
+.mcp.json
+CLAUDE.md
+/llmTrainingData/translationNotes/results/

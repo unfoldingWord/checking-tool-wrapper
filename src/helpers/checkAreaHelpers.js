@@ -1,4 +1,5 @@
 import { getAlignedText } from 'tc-ui-toolkit';
+import { matchQuoteToAlignedWords } from './gatewayLanguageHelpers';
 
 /**
  * looks up the GL text from an aligned GL bible using the Original Language
@@ -23,7 +24,8 @@ export function getAlignedGLText(toolsSelectedGLs, contextId, bibles, currentToo
 
       if (bible && contextId && bible[contextId.reference.chapter] && bible[contextId.reference.chapter][contextId.reference.verse] && bible[contextId.reference.chapter][contextId.reference.verse].verseObjects) {
         const verseObjects = bible[contextId.reference.chapter][contextId.reference.verse].verseObjects;
-        const alignedText = getAlignedText(verseObjects, contextId.quote, contextId.occurrence);
+        const quote = matchQuoteToAlignedWords(verseObjects, contextId.quote);
+        const alignedText = getAlignedText(verseObjects, quote, contextId.occurrence);
 
         if (alignedText) {
           return alignedText;

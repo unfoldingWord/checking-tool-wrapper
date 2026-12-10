@@ -1,0 +1,38 @@
+# R0v8: R0v7's recipe (the app's prompt with the ORIGINAL WORDS line on no-history examples) on the data
+# of 2026-12-01: nine new projects (Old Testament 33% of the checks), and histories without the answers
+# of other checks in the same verse. Held out: the release benchmark projects, Tamil, Tajik, and the
+# Old Testament test projects ar_avd_1sa and vi_glt_rut. Data:
+#   LLM_FINETUNE_TEST_PROJECTS="ne_glt_2co ne_glt_tit bn_glt_eph es-419_est_rut en_ult_tit ar_avd_luk ta_irv_1co
+#       ta_irv_act ta_irv_heb ta_irv_jhn ta_irv_luk tg_ult_3jn ar_avd_1sa vi_glt_rut" \
+#     LLM_FINETUNE_INCLUDE=noRelatedWordInHistory LLM_FINETUNE_NO_HISTORY_SHARE=0.1 \
+#     LLM_FINETUNE_OUT_DIR=llmTrainingData/finetune-r0v8 npm run build:finetune-data
+# Train from the repo folder:
+#   llmTraining/.venv/bin/mlx_lm.lora --config llmTraining/lora-r16-r0v8-4b.yaml
+# iters = 35,065 train examples x 2 epochs / 8 = 8,766.
+model: Qwen/Qwen3-4B-Instruct-2507
+train: true
+data: llmTrainingData/finetune-r0v8      # train.jsonl, valid.jsonl, test.jsonl
+fine_tune_type: lora
+num_layers: -1                        # LoRA on every layer
+lora_parameters:
+  rank: 16
+  scale: 1.0                          # = lora_alpha / rank (alpha 16, as in Appendix A); 20 with lr 2e-4 broke the model
+  dropout: 0.0
+  keys: ["self_attn.q_proj", "self_attn.k_proj", "self_attn.v_proj", "self_attn.o_proj",
+         "mlp.gate_proj", "mlp.up_proj", "mlp.down_proj"]
+mask_prompt: true                     # loss on the assistant answer only (checked by check_data.py)
+max_seq_length: 2048
+batch_size: 8
+iters: 8766
+learning_rate: 2e-4
+lr_schedule:
+  name: cosine_decay
+  warmup: 100
+  arguments: [2e-4, 8666, 0]          # [initial lr, decay steps (iters - warmup), final lr]
+grad_checkpoint: true
+steps_per_report: 20
+steps_per_eval: 200
+val_batches: 50
+save_every: 200
+adapter_path: llmTraining/outputs/lora-r16-r0v8-4b
+seed: 3407

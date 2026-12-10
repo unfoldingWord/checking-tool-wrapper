@@ -1,9 +1,9 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import PropTypes from 'prop-types';
 import { connect } from 'react-redux';
 import { ScripturePane } from 'tc-ui-toolkit';
 import { getAvailableScripturePaneSelections } from '../helpers/resourcesHelpers';
-import { getLexiconData } from '../helpers/lexiconHelpers';
+import { getLexiconConfigsForLanguage, getLexiconDataForLanguage } from '../helpers/lexiconHelpers';
 import {
   getContextId,
   getBibles,
@@ -14,6 +14,8 @@ import {
   getUsername,
   getProjectPath,
   getCurrentToolName,
+  getGatewayLanguageCode,
+  getGatewayLanguageDirection,
 } from '../selectors';
 import { editTargetVerse } from '../state/actions/verseEditActions';
 import { contextNotEmpty } from '../utils/utils';
@@ -34,7 +36,16 @@ function ScripturePaneWrapper({
   makeSureBiblesLoadedForTool,
   onExpandedScripturePaneShow,
   editVerseInScrPane,
+  gatewayLanguageCode,
+  gatewayLanguageDirection,
 }) {
+  // lexicon popups use the gateway language's lexicon, falling back to English for each entry
+  const getLexiconData = useMemo(() => getLexiconDataForLanguage(gatewayLanguageCode), [gatewayLanguageCode]);
+  // font, size and direction for the gateway language's lexicon text in the lexicon popover
+  const lexiconConfigs = useMemo(
+    () => getLexiconConfigsForLanguage(gatewayLanguageCode, gatewayLanguageDirection),
+    [gatewayLanguageCode, gatewayLanguageDirection]);
+
   function makeTitle(manifest) {
     const { target_language, project } = manifest;
 
@@ -78,6 +89,7 @@ function ScripturePaneWrapper({
           selections={selections}
           showPopover={showPopover}
           getLexiconData={getLexiconData}
+          lexiconConfigs={lexiconConfigs}
           editTargetVerse={editTargetVerse}
           setToolSettings={setToolSettings}
           complexScriptFonts={complexScriptFonts}
@@ -113,6 +125,8 @@ ScripturePaneWrapper.propTypes = {
   setToolSettings: PropTypes.func.isRequired,
   makeSureBiblesLoadedForTool: PropTypes.func.isRequired,
   editVerseInScrPane: PropTypes.string, // if given then open verse for edit (single verse)
+  gatewayLanguageCode: PropTypes.string,
+  gatewayLanguageDirection: PropTypes.string,
   onExpandedScripturePaneShow: PropTypes.func.isRequired, // called when expanded Scripture Pane as shown or hidden
 };
 
@@ -128,6 +142,8 @@ export const mapStateToProps = (state, ownProps) => ({
   projectDetailsReducer: getProjectDetailsReducer(ownProps),
   makeSureBiblesLoadedForTool: ownProps.tc.makeSureBiblesLoadedForTool,
   addObjectPropertyToManifest: ownProps.tc.addObjectPropertyToManifest,
+  gatewayLanguageCode: getGatewayLanguageCode(ownProps),
+  gatewayLanguageDirection: getGatewayLanguageDirection(ownProps),
 });
 
 const mapDispatchToProps = (dispatch, ownProps) => {

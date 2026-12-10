@@ -1,0 +1,6629 @@
+[
+  {
+    "id": "train-id-1ti-5-8-believe-dhs4",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "believe",
+    "verse": "Tetapi jika ada seorang yang tidak menyediakan kebutuhan sanak saudaranya sendiri, dan terutama bagi anggota-anggota rumah tangganya sendiri, ia telah menyangkal iman dan lebih buruk dari pada orang yang tidak percaya.\n\\s5 \n\\p",
+    "glPhrase": "an unbeliever",
+    "history": {
+      "was believed": {
+        "dipercayai": 1
+      }
+    },
+    "expected": [
+      "pada orang yang:2 tidak:2 percaya"
+    ],
+    "selections": [
+      {
+        "text": "pada",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "orang",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "yang",
+        "occurrence": 2,
+        "occurrences": 2
+      },
+      {
+        "text": "tidak",
+        "occurrence": 2,
+        "occurrences": 2
+      },
+      {
+        "text": "percaya",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 8
+      },
+      "tool": "translationWords",
+      "groupId": "believe",
+      "checkId": "dhs4",
+      "quote": "ἀπίστου",
+      "quoteString": "ἀπίστου",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἀπίστου",
+        "occurrence": 1,
+        "lemma": "ἄπιστος",
+        "strong": "G05710",
+        "morph": "Gr,NS,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "believe"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:8, tW believe, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-2-believe-sqfq",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "believe",
+    "verse": "Tetapi, mereka yang memiliki tuan-tuan yang percaya, biarlah tidak memandang rendah,  karena mereka adalah saudara-saudara. Sebaliknya, hendaknya mereka melayani lebih sungguh, karena mereka yang menerima pelayanan yang baik adalah orang-orang percaya dan orang-orang yang dikasihi. Ajarkanlah dan nasehatkanlah hal-hal ini.\n\\s5 \n\\p",
+    "glPhrase": "believing",
+    "history": {
+      "was believed": {
+        "dipercayai": 1
+      },
+      "an unbeliever": {
+        "pada orang yang tidak percaya": 1
+      }
+    },
+    "expected": [
+      "yang:2 percaya"
+    ],
+    "selections": [
+      {
+        "text": "yang",
+        "occurrence": 2,
+        "occurrences": 5
+      },
+      {
+        "text": "percaya",
+        "occurrence": 1,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "believe",
+      "checkId": "sqfq",
+      "quote": "πιστοὺς",
+      "quoteString": "πιστοὺς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "πιστοὺς",
+        "occurrence": 1,
+        "lemma": "πιστός",
+        "strong": "G41030",
+        "morph": "Gr,NS,,,,AMP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "believe"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:2, tW believe, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-2-believe-ff7a",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "believe",
+    "verse": "Tetapi, mereka yang memiliki tuan-tuan yang percaya, biarlah tidak memandang rendah,  karena mereka adalah saudara-saudara. Sebaliknya, hendaknya mereka melayani lebih sungguh, karena mereka yang menerima pelayanan yang baik adalah orang-orang percaya dan orang-orang yang dikasihi. Ajarkanlah dan nasehatkanlah hal-hal ini.\n\\s5 \n\\p",
+    "glPhrase": "believers",
+    "history": {
+      "was believed": {
+        "dipercayai": 1
+      },
+      "an unbeliever": {
+        "pada orang yang tidak percaya": 1
+      }
+    },
+    "expected": [
+      "orang orang:2 percaya:2"
+    ],
+    "selections": [
+      {
+        "text": "orang",
+        "occurrence": 1,
+        "occurrences": 4
+      },
+      {
+        "text": "orang",
+        "occurrence": 2,
+        "occurrences": 4
+      },
+      {
+        "text": "percaya",
+        "occurrence": 2,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "believe",
+      "checkId": "ff7a",
+      "quote": "πιστοί",
+      "quoteString": "πιστοί",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "πιστοί",
+        "occurrence": 1,
+        "lemma": "πιστός",
+        "strong": "G41030",
+        "morph": "Gr,NS,,,,NMP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "believe"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:2, tW believe, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-2-christ-np8w",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "christ",
+    "verse": "kepada Timotius, anakku yang sejati dalam iman: Anugerah, kemurahan, damai sejahtera dari Allah Bapa dan Kristus Yesus Tuhan kita.\n\\s5 \n\\p",
+    "glPhrase": "Christ",
+    "history": {
+      "of christ": {
+        "kristus": 1
+      },
+      "christ": {
+        "kristus": 1
+      }
+    },
+    "expected": [
+      "Kristus"
+    ],
+    "selections": [
+      {
+        "text": "Kristus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "christ",
+      "checkId": "np8w",
+      "quote": "Χριστοῦ",
+      "quoteString": "Χριστοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "christ"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:2, tW christ, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-16-christ-dz34",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "christ",
+    "verse": "Tetapi dengan alasan inilah aku telah ditunjukkan kemurahan, supaya dalam diriku, pertama, Yesus Kristus dapat menyatakan seluruh kesabaran sebagai contoh untuk mereka yang akan percaya kepada Dia untuk hidup kekal. \n\\p",
+    "glPhrase": "Christ",
+    "history": {
+      "of christ": {
+        "kristus": 1
+      },
+      "christ": {
+        "kristus": 2
+      }
+    },
+    "expected": [
+      "Kristus"
+    ],
+    "selections": [
+      {
+        "text": "Kristus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 16
+      },
+      "tool": "translationWords",
+      "groupId": "christ",
+      "checkId": "dz34",
+      "quote": "Χριστὸς",
+      "quoteString": "Χριστὸς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Χριστὸς",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "christ"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:16, tW christ, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-2-5-christ-gmfd",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "christ",
+    "verse": "Karena hanya ada satu Allah, dan satu perantara antara Allah dan manusia, yaitu manusia Kristus Yesus. \n\\p",
+    "glPhrase": "Christ",
+    "history": {
+      "of christ": {
+        "kristus": 1
+      },
+      "christ": {
+        "kristus": 3
+      }
+    },
+    "expected": [
+      "Kristus"
+    ],
+    "selections": [
+      {
+        "text": "Kristus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 2,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "christ",
+      "checkId": "gmfd",
+      "quote": "Χριστὸς",
+      "quoteString": "Χριστὸς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Χριστὸς",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "christ"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 2:5, tW christ, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-2-7-christ-jgf5",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "christ",
+    "verse": "Untuk tujuan itulah, aku sendiri telah ditetapkan sebagai seorang pemberita dan seorang rasul. Aku memberitakan kebenaran di dalam Kristus. Aku tidak berdusta. Aku seorang pengajar bagi orang-orang bukan Yahudi dalam iman dan kebenaran.\n\\s5 \n\\p",
+    "glPhrase": "Christ",
+    "history": {
+      "of christ": {
+        "kristus": 1
+      },
+      "christ": {
+        "kristus": 4
+      }
+    },
+    "expected": [
+      "Kristus"
+    ],
+    "selections": [
+      {
+        "text": "Kristus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 2,
+        "verse": 7
+      },
+      "tool": "translationWords",
+      "groupId": "christ",
+      "checkId": "jgf5",
+      "quote": "Χριστῷ",
+      "quoteString": "Χριστῷ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "christ"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 2:7, tW christ, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-13-christ-szqh",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "christ",
+    "verse": "Karena mereka yang melayani dengan baik mereka akan memperoleh kedudukan yang baik bagi mereka sendiri dan keyakinan besar di dalam iman yang di dalam Yesus Kristus.\n\\s5 \n\\p",
+    "glPhrase": "Christ",
+    "history": {
+      "of christ": {
+        "kristus": 1
+      },
+      "christ": {
+        "kristus": 5
+      }
+    },
+    "expected": [
+      "Kristus"
+    ],
+    "selections": [
+      {
+        "text": "Kristus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 13
+      },
+      "tool": "translationWords",
+      "groupId": "christ",
+      "checkId": "szqh",
+      "quote": "Χριστῷ",
+      "quoteString": "Χριστῷ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Χριστῷ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "christ"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:13, tW christ, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-11-christ-qbnf",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "christ",
+    "verse": "Tetapi tolaklah janda-janda yang lebih muda, karena ketika mereka menjadi tidak setia kepada Kristus, mereka ingin menikah, \n\\p",
+    "glPhrase": "Christ",
+    "history": {
+      "of christ": {
+        "kristus": 1
+      },
+      "christ": {
+        "kristus": 6
+      }
+    },
+    "expected": [
+      "kepada Kristus"
+    ],
+    "selections": [
+      {
+        "text": "kepada",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "Kristus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 11
+      },
+      "tool": "translationWords",
+      "groupId": "christ",
+      "checkId": "qbnf",
+      "quote": [
+        {
+          "word": "τοῦ",
+          "occurrence": 1
+        },
+        {
+          "word": "Χριστοῦ",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τοῦ Χριστοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "christ"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:11, tW christ, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-21-christ-zrxb",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "christ",
+    "verse": "Aku menghimbau di depan Allah, dan Kristus Yesus, dan malaikat-malaikat terpilih, agar engkau menjaga hal-hal ini tanpa prasangka, melakukan tidak satupun berdasarkan keberpihakkan. \n\\p",
+    "glPhrase": "Christ",
+    "history": {
+      "of christ": {
+        "kristus": 1
+      },
+      "christ": {
+        "kristus": 6,
+        "kepada kristus": 1
+      }
+    },
+    "expected": [
+      "Kristus"
+    ],
+    "selections": [
+      {
+        "text": "Kristus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 21
+      },
+      "tool": "translationWords",
+      "groupId": "christ",
+      "checkId": "zrxb",
+      "quote": "Χριστοῦ",
+      "quoteString": "Χριστοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "christ"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:21, tW christ, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-3-christ-zgwy",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "christ",
+    "verse": "Jika seseorang mengajar ajaran yang lain dan tidak menerima perkataan-perkataan yang sehat, yaitu kata-kata Tuhan kita Yesus Kristus, dan ajaran yang sesuai dengan  kesalehan. \n\\p",
+    "glPhrase": "Christ",
+    "history": {
+      "of christ": {
+        "kristus": 1
+      },
+      "christ": {
+        "kristus": 7,
+        "kepada kristus": 1
+      }
+    },
+    "expected": [
+      "Kristus"
+    ],
+    "selections": [
+      {
+        "text": "Kristus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 3
+      },
+      "tool": "translationWords",
+      "groupId": "christ",
+      "checkId": "zgwy",
+      "quote": "Χριστοῦ",
+      "quoteString": "Χριστοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Χριστοῦ",
+        "occurrence": 1,
+        "lemma": "χριστός",
+        "strong": "G55470",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "christ"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:3, tW christ, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-19-conscience-ssby",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "conscience",
+    "verse": "Mempertahankan iman dan hati nurani yang baik yang beberapa orang telah menolak, berkenaan dengan iman, mereka telah kandas . \n\\p",
+    "glPhrase": "a conscience",
+    "history": {
+      "a conscience": {
+        "dari hati nurani": 1
+      }
+    },
+    "expected": [
+      "hati nurani"
+    ],
+    "selections": [
+      {
+        "text": "hati",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "nurani",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 19
+      },
+      "tool": "translationWords",
+      "groupId": "conscience",
+      "checkId": "ssby",
+      "quote": "συνείδησιν",
+      "quoteString": "συνείδησιν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "συνείδησιν",
+        "occurrence": 1,
+        "lemma": "συνείδησις",
+        "strong": "G48930",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "conscience"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:19, tW conscience, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-2-conscience-zcc5",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "conscience",
+    "verse": "dalam  kemunafikan,  dusta, hati nurani (mereka) sendiri telah dicap, \n\\p",
+    "glPhrase": "in conscience",
+    "history": {
+      "a conscience": {
+        "dari hati nurani": 1,
+        "hati nurani": 1
+      }
+    },
+    "expected": [
+      "hati nurani"
+    ],
+    "selections": [
+      {
+        "text": "hati",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "nurani",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "conscience",
+      "checkId": "zcc5",
+      "quote": "συνείδησιν",
+      "quoteString": "συνείδησιν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "συνείδησιν",
+        "occurrence": 1,
+        "lemma": "συνείδησις",
+        "strong": "G48930",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "conscience"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:2, tW conscience, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-1-deceive-n7yu",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "deceive",
+    "verse": "Sekarang Roh mengatakan dengan jelas bahwa pada waktu-waktu kemudian beberapa orang akan meninggalkan iman, mengalihkan perhatiannya kepada roh-roh pendusta dan ajaran setan-setan, \n\\p",
+    "glPhrase": "deceiving",
+    "history": {
+      "was deceived": {
+        "yang ditipu": 1
+      },
+      "having been deceived": {
+        "yang ditipu": 1
+      }
+    },
+    "expected": [
+      "pendusta"
+    ],
+    "selections": [
+      {
+        "text": "pendusta",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 1
+      },
+      "tool": "translationWords",
+      "groupId": "deceive",
+      "checkId": "n7yu",
+      "quote": "πλάνοις",
+      "quoteString": "πλάνοις",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "πλάνοις",
+        "occurrence": 1,
+        "lemma": "πλάνος",
+        "strong": "G41080",
+        "morph": "Gr,AA,,,,DNP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "deceive"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:1, tW deceive, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-1-doctrine-ezdt",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "doctrine",
+    "verse": "Sekarang Roh mengatakan dengan jelas bahwa pada waktu-waktu kemudian beberapa orang akan meninggalkan iman, mengalihkan perhatiannya kepada roh-roh pendusta dan ajaran setan-setan, \n\\p",
+    "glPhrase": "teachings",
+    "history": {
+      "to teach differently": {
+        "untuk mengajarkan ajaran yang berbeda": 1
+      }
+    },
+    "expected": [
+      "ajaran"
+    ],
+    "selections": [
+      {
+        "text": "ajaran",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 1
+      },
+      "tool": "translationWords",
+      "groupId": "doctrine",
+      "checkId": "ezdt",
+      "quote": "διδασκαλίαις",
+      "quoteString": "διδασκαλίαις",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "διδασκαλίαις",
+        "occurrence": 1,
+        "lemma": "διδασκαλία",
+        "strong": "G13190",
+        "morph": "Gr,N,,,,,DFP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "doctrine"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:1, tW doctrine, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-16-doctrine-rsqz",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "doctrine",
+    "verse": "Perhatikan dirimu sendiri dan pengajaran. Lanjutkanlah semuanya. Karena dengan melakukan ini, maka engkau akan menyelamatkan dirimu sendiri dan mereka yang mendengarkan engkau.\n\n\\s5",
+    "glPhrase": "to the teaching",
+    "history": {
+      "to teach differently": {
+        "untuk mengajarkan ajaran yang berbeda": 1
+      },
+      "teachings": {
+        "ajaran": 1
+      }
+    },
+    "expected": [
+      "pengajaran"
+    ],
+    "selections": [
+      {
+        "text": "pengajaran",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 16
+      },
+      "tool": "translationWords",
+      "groupId": "doctrine",
+      "checkId": "rsqz",
+      "quote": [
+        {
+          "word": "τῇ",
+          "occurrence": 1
+        },
+        {
+          "word": "διδασκαλίᾳ",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τῇ διδασκαλίᾳ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τῇ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,DFS,"
+      },
+      {
+        "word": "διδασκαλίᾳ",
+        "occurrence": 1,
+        "lemma": "διδασκαλία",
+        "strong": "G13190",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "doctrine"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:16, tW doctrine, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-1-elder-sm8a",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "elder",
+    "verse": "Janganlah engkau marah kepada laki-laki yang tua. Sebaliknya, nasehatilah sebagai seorang bapa, laki-laki yang  muda sebagai saudara-saudara laki-laki. \n\\p",
+    "glPhrase": "an older man",
+    "history": {
+      "of the council of elders": {
+        "penatua": 1
+      }
+    },
+    "expected": [
+      "kepada laki laki:2 yang tua"
+    ],
+    "selections": [
+      {
+        "text": "kepada",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "laki",
+        "occurrence": 1,
+        "occurrences": 6
+      },
+      {
+        "text": "laki",
+        "occurrence": 2,
+        "occurrences": 6
+      },
+      {
+        "text": "yang",
+        "occurrence": 1,
+        "occurrences": 2
+      },
+      {
+        "text": "tua",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 1
+      },
+      "tool": "translationWords",
+      "groupId": "elder",
+      "checkId": "sm8a",
+      "quote": "πρεσβυτέρῳ",
+      "quoteString": "πρεσβυτέρῳ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "πρεσβυτέρῳ",
+        "occurrence": 1,
+        "lemma": "πρεσβύτερος",
+        "strong": "G42450",
+        "morph": "Gr,NS,,,,DMSC"
+      }
+    ],
+    "tags": [
+      "training",
+      "elder"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:1, tW elder, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-2-elder-sbkt",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "elder",
+    "verse": "Perempuan-perempuan yang tua, sebagai seorang ibu, perempuan-perempuan muda sebagai saudari-saudari dengan segala kemurnian.\n\\s5 \n\\p",
+    "glPhrase": "older women",
+    "history": {
+      "of the council of elders": {
+        "penatua": 1
+      },
+      "an older man": {
+        "kepada laki laki yang tua": 1
+      }
+    },
+    "expected": [
+      "yang tua"
+    ],
+    "selections": [
+      {
+        "text": "yang",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "tua",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "elder",
+      "checkId": "sbkt",
+      "quote": "πρεσβυτέρας",
+      "quoteString": "πρεσβυτέρας",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "πρεσβυτέρας",
+        "occurrence": 1,
+        "lemma": "πρεσβύτερος",
+        "strong": "G42450",
+        "morph": "Gr,NS,,,,AFPC"
+      }
+    ],
+    "tags": [
+      "training",
+      "elder"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:2, tW elder, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-19-elder-u6fz",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "elder",
+    "verse": "Janganlah menerima tuduhan menentang seorang penatua kecuali jika berdasarkan dua atau tiga saksi. \n\\p",
+    "glPhrase": "an elder",
+    "history": {
+      "of the council of elders": {
+        "penatua": 1
+      },
+      "an older man": {
+        "kepada laki laki yang tua": 1
+      },
+      "older women": {
+        "yang tua": 1
+      }
+    },
+    "expected": [
+      "seorang penatua"
+    ],
+    "selections": [
+      {
+        "text": "seorang",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "penatua",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 19
+      },
+      "tool": "translationWords",
+      "groupId": "elder",
+      "checkId": "u6fz",
+      "quote": "πρεσβυτέρου",
+      "quoteString": "πρεσβυτέρου",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "πρεσβυτέρου",
+        "occurrence": 1,
+        "lemma": "πρεσβύτερος",
+        "strong": "G42450",
+        "morph": "Gr,NS,,,,GMSC"
+      }
+    ],
+    "tags": [
+      "training",
+      "elder"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:19, tW elder, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-13-exhort-z96n",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "exhort",
+    "verse": "Sampai aku datang, perhatikan pembacaan, nasehat, pengajaran.\n\\s5 \n\\p",
+    "glPhrase": "to the exhortation",
+    "history": {
+      "i urge": {
+        "aku menasehati": 1
+      }
+    },
+    "expected": [
+      "nasehat"
+    ],
+    "selections": [
+      {
+        "text": "nasehat",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 13
+      },
+      "tool": "translationWords",
+      "groupId": "exhort",
+      "checkId": "z96n",
+      "quote": [
+        {
+          "word": "τῇ",
+          "occurrence": 2
+        },
+        {
+          "word": "παρακλήσει",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τῇ παρακλήσει",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τῇ",
+        "occurrence": 2,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,DFS,"
+      },
+      {
+        "word": "παρακλήσει",
+        "occurrence": 1,
+        "lemma": "παράκλησις",
+        "strong": "G38740",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "exhort"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:13, tW exhort, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-1-exhort-uran",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "exhort",
+    "verse": "Janganlah engkau marah kepada laki-laki yang tua. Sebaliknya, nasehatilah sebagai seorang bapa, laki-laki yang  muda sebagai saudara-saudara laki-laki. \n\\p",
+    "glPhrase": "exhort him",
+    "history": {
+      "i urge": {
+        "aku menasehati": 1
+      },
+      "to the exhortation": {
+        "nasehat": 1
+      }
+    },
+    "expected": [
+      "nasehatilah"
+    ],
+    "selections": [
+      {
+        "text": "nasehatilah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 1
+      },
+      "tool": "translationWords",
+      "groupId": "exhort",
+      "checkId": "uran",
+      "quote": "παρακάλει",
+      "quoteString": "παρακάλει",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "παρακάλει",
+        "occurrence": 1,
+        "lemma": "παρακαλέω",
+        "strong": "G38700",
+        "morph": "Gr,V,MPA2,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "exhort"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:1, tW exhort, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-2-exhort-arb9",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "exhort",
+    "verse": "Tetapi, mereka yang memiliki tuan-tuan yang percaya, biarlah tidak memandang rendah,  karena mereka adalah saudara-saudara. Sebaliknya, hendaknya mereka melayani lebih sungguh, karena mereka yang menerima pelayanan yang baik adalah orang-orang percaya dan orang-orang yang dikasihi. Ajarkanlah dan nasehatkanlah hal-hal ini.\n\\s5 \n\\p",
+    "glPhrase": "urge",
+    "history": {
+      "i urge": {
+        "aku menasehati": 1
+      },
+      "to the exhortation": {
+        "nasehat": 1
+      },
+      "exhort him": {
+        "nasehatilah": 1
+      }
+    },
+    "expected": [
+      "nasehatkanlah"
+    ],
+    "selections": [
+      {
+        "text": "nasehatkanlah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "exhort",
+      "checkId": "arb9",
+      "quote": "παρακάλει",
+      "quoteString": "παρακάλει",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "παρακάλει",
+        "occurrence": 1,
+        "lemma": "παρακαλέω",
+        "strong": "G38700",
+        "morph": "Gr,V,MPA2,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "exhort"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:2, tW exhort, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-5-faith-u5r5",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "faith",
+    "verse": "Dan tujuan akhir dari perintah adalah kasih dari hati yang murni, dan hati nurani yang baik, dan dari iman yang tulus. \n\\p",
+    "glPhrase": "a faith",
+    "history": {
+      "the faith": {
+        "iman": 1
+      }
+    },
+    "expected": [
+      "dari:3 iman"
+    ],
+    "selections": [
+      {
+        "text": "dari",
+        "occurrence": 3,
+        "occurrences": 3
+      },
+      {
+        "text": "iman",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "faith",
+      "checkId": "u5r5",
+      "quote": "πίστεως",
+      "quoteString": "πίστεως",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "πίστεως",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "faith"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:5, tW faith, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-19-faith-quuk",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "faith",
+    "verse": "Mempertahankan iman dan hati nurani yang baik yang beberapa orang telah menolak, berkenaan dengan iman, mereka telah kandas . \n\\p",
+    "glPhrase": "faith",
+    "history": {
+      "the faith": {
+        "iman": 1
+      },
+      "a faith": {
+        "dari iman": 1
+      }
+    },
+    "expected": [
+      "iman"
+    ],
+    "selections": [
+      {
+        "text": "iman",
+        "occurrence": 1,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 19
+      },
+      "tool": "translationWords",
+      "groupId": "faith",
+      "checkId": "quuk",
+      "quote": "πίστιν",
+      "quoteString": "πίστιν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "πίστιν",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "faith"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:19, tW faith, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-2-15-faith-p6uj",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "faith",
+    "verse": "Namun demikian, ia akan diselamatkan melalui melahirkan anak, jika mereka tetap di dalam iman dan kasih dan pengudusan dengan pengendalian diri.\n\n\\s5",
+    "glPhrase": "faith",
+    "history": {
+      "the faith": {
+        "iman": 1
+      },
+      "a faith": {
+        "dari iman": 1
+      },
+      "faith": {
+        "iman": 1
+      }
+    },
+    "expected": [
+      "iman"
+    ],
+    "selections": [
+      {
+        "text": "iman",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 2,
+        "verse": 15
+      },
+      "tool": "translationWords",
+      "groupId": "faith",
+      "checkId": "p6uj",
+      "quote": "πίστει",
+      "quoteString": "πίστει",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "πίστει",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "faith"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 2:15, tW faith, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-13-faith-mmwj",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "faith",
+    "verse": "Karena mereka yang melayani dengan baik mereka akan memperoleh kedudukan yang baik bagi mereka sendiri dan keyakinan besar di dalam iman yang di dalam Yesus Kristus.\n\\s5 \n\\p",
+    "glPhrase": "the faith",
+    "history": {
+      "the faith": {
+        "iman": 1
+      },
+      "a faith": {
+        "dari iman": 1
+      },
+      "faith": {
+        "iman": 2
+      }
+    },
+    "expected": [
+      "iman"
+    ],
+    "selections": [
+      {
+        "text": "iman",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 13
+      },
+      "tool": "translationWords",
+      "groupId": "faith",
+      "checkId": "mmwj",
+      "quote": "πίστει",
+      "quoteString": "πίστει",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "πίστει",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "faith"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:13, tW faith, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-6-faith-s5e2",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "faith",
+    "verse": "Apabila engkau menanamkan hal-hal ini kepada saudara-saudara, engkau akan menjadi pelayan Yesus Kristus yang baik. Karena engkau sedang diberi makan dengan kata-kata iman dari ajaran yang baik yang telah engkau ikuti. \n\\p",
+    "glPhrase": "of the faith",
+    "history": {
+      "the faith": {
+        "iman": 2
+      },
+      "a faith": {
+        "dari iman": 1
+      },
+      "faith": {
+        "iman": 2
+      }
+    },
+    "expected": [
+      "iman"
+    ],
+    "selections": [
+      {
+        "text": "iman",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 6
+      },
+      "tool": "translationWords",
+      "groupId": "faith",
+      "checkId": "s5e2",
+      "quote": [
+        {
+          "word": "τῆς",
+          "occurrence": 1
+        },
+        {
+          "word": "πίστεως",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τῆς πίστεως",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τῆς",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GFS,"
+      },
+      {
+        "word": "πίστεως",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "faith"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:6, tW faith, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-8-faith-m5d5",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "faith",
+    "verse": "Tetapi jika ada seorang yang tidak menyediakan kebutuhan sanak saudaranya sendiri, dan terutama bagi anggota-anggota rumah tangganya sendiri, ia telah menyangkal iman dan lebih buruk dari pada orang yang tidak percaya.\n\\s5 \n\\p",
+    "glPhrase": "faith",
+    "history": {
+      "the faith": {
+        "iman": 2
+      },
+      "a faith": {
+        "dari iman": 1
+      },
+      "faith": {
+        "iman": 2
+      },
+      "of the faith": {
+        "iman": 1
+      }
+    },
+    "expected": [
+      "iman"
+    ],
+    "selections": [
+      {
+        "text": "iman",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 8
+      },
+      "tool": "translationWords",
+      "groupId": "faith",
+      "checkId": "m5d5",
+      "quote": "πίστιν",
+      "quoteString": "πίστιν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "πίστιν",
+        "occurrence": 1,
+        "lemma": "πίστις",
+        "strong": "G41020",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "faith"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:8, tW faith, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-4-god-r2w7",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "Jangan menghiraukan dongeng-dongeng dan silsilah-silsilah yang tiada putus-putusnya, yang menimbulkan perselisihan dan bukannya penatalayanan Allah, (yang adalah) dalam iman.\n\\s5\n\\p",
+    "glPhrase": "of God",
+    "history": {
+      "of god": {
+        "dari allah": 1
+      }
+    },
+    "expected": [
+      "Allah"
+    ],
+    "selections": [
+      {
+        "text": "Allah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 4
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "r2w7",
+      "quote": "Θεοῦ",
+      "quoteString": "Θεοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:4, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-17-god-gnjm",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "Dan kepada Raja segala zaman, kekal, tidak kelihatan, satu-satunya Allah, hormat dan kemuliaan kekal sampai selama-lamanya. Amin.\n\\s5",
+    "glPhrase": "the God",
+    "history": {
+      "of god": {
+        "dari allah": 1,
+        "allah": 1
+      }
+    },
+    "expected": [
+      "Allah"
+    ],
+    "selections": [
+      {
+        "text": "Allah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 17
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "gnjm",
+      "quote": "Θεῷ",
+      "quoteString": "Θεῷ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεῷ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:17, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-2-3-god-shbg",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "Ini  {adalah} hal yang baik dan berkenan di hadapan Allah Juruselamat kita. \n\\p",
+    "glPhrase": "God",
+    "history": {
+      "of god": {
+        "dari allah": 1,
+        "allah": 1
+      },
+      "the god": {
+        "allah": 1
+      }
+    },
+    "expected": [
+      "Allah"
+    ],
+    "selections": [
+      {
+        "text": "Allah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 2,
+        "verse": 3
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "shbg",
+      "quote": "Θεοῦ",
+      "quoteString": "Θεοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 2:3, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-2-5-god-ytu5",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "Karena hanya ada satu Allah, dan satu perantara antara Allah dan manusia, yaitu manusia Kristus Yesus. \n\\p",
+    "glPhrase": "God",
+    "history": {
+      "of god": {
+        "dari allah": 1,
+        "allah": 1
+      },
+      "the god": {
+        "allah": 1
+      },
+      "god": {
+        "allah": 1
+      }
+    },
+    "expected": [
+      "Allah"
+    ],
+    "selections": [
+      {
+        "text": "Allah",
+        "occurrence": 1,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 2,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "ytu5",
+      "quote": "Θεός",
+      "quoteString": "Θεός",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεός",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 2:5, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-2-5-god-h3nq",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "Karena hanya ada satu Allah, dan satu perantara antara Allah dan manusia, yaitu manusia Kristus Yesus. \n\\p",
+    "glPhrase": "of God",
+    "history": {
+      "of god": {
+        "dari allah": 1,
+        "allah": 1
+      },
+      "the god": {
+        "allah": 1
+      },
+      "god": {
+        "allah": 1
+      }
+    },
+    "expected": [
+      "antara Allah:2"
+    ],
+    "selections": [
+      {
+        "text": "antara",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "Allah",
+        "occurrence": 2,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 2,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "h3nq",
+      "quote": "Θεοῦ",
+      "quoteString": "Θεοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 2:5, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-15-god-wku2",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "Tetapi apabila aku menunda, supaya engkau tahu bagaimana seseorang harus berperilaku di dalam rumah Allah yang adalah jemaat Allah yang hidup, sebagai pilar dan dasar dari kebenaran.\n\\s5\n\\p",
+    "glPhrase": "of God",
+    "history": {
+      "of god": {
+        "dari allah": 1,
+        "allah": 1,
+        "antara allah": 1
+      },
+      "the god": {
+        "allah": 1
+      },
+      "god": {
+        "allah": 2
+      }
+    },
+    "expected": [
+      "Allah"
+    ],
+    "selections": [
+      {
+        "text": "Allah",
+        "occurrence": 1,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 15
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "wku2",
+      "quote": "Θεοῦ",
+      "quoteString": "Θεοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:15, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-15-god-dhup-2",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "Tetapi apabila aku menunda, supaya engkau tahu bagaimana seseorang harus berperilaku di dalam rumah Allah yang adalah jemaat Allah yang hidup, sebagai pilar dan dasar dari kebenaran.\n\\s5\n\\p",
+    "glPhrase": "of the God",
+    "occurrence": 2,
+    "history": {
+      "of god": {
+        "dari allah": 1,
+        "allah": 1,
+        "antara allah": 1
+      },
+      "the god": {
+        "allah": 1
+      },
+      "god": {
+        "allah": 2
+      }
+    },
+    "expected": [
+      "Allah:2"
+    ],
+    "selections": [
+      {
+        "text": "Allah",
+        "occurrence": 2,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 15
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "dhup",
+      "quote": "Θεοῦ",
+      "quoteString": "Θεοῦ",
+      "occurrence": 2
+    },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 2,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:15, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-3-god-ac4f",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "dengan melarang untuk menikah, untuk makan makanan-makanan yang Allah telah ciptakan untuk penerimaan dengan pengucapan syukur oleh orang-orang percaya dan yang telah mengenal kebenaran. \n\\p",
+    "glPhrase": "God",
+    "history": {
+      "of god": {
+        "dari allah": 1,
+        "allah": 2,
+        "antara allah": 1
+      },
+      "the god": {
+        "allah": 1
+      },
+      "god": {
+        "allah": 2
+      },
+      "of the god": {
+        "allah": 1
+      }
+    },
+    "expected": [
+      "Allah"
+    ],
+    "selections": [
+      {
+        "text": "Allah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 3
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "ac4f",
+      "quote": [
+        {
+          "word": "ὁ",
+          "occurrence": 1
+        },
+        {
+          "word": "Θεὸς",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "ὁ Θεὸς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ὁ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,NMS,"
+      },
+      {
+        "word": "Θεὸς",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:3, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-4-god-eanr",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "Karena semua ciptaan Allah {adalah} baik, dan tidak sesuatupun yang diterima dengan ucapan syukur {adalah} najis, \n\\p",
+    "glPhrase": "of God",
+    "history": {
+      "of god": {
+        "dari allah": 1,
+        "allah": 2,
+        "antara allah": 1
+      },
+      "the god": {
+        "allah": 1
+      },
+      "god": {
+        "allah": 3
+      },
+      "of the god": {
+        "allah": 1
+      }
+    },
+    "expected": [
+      "Allah"
+    ],
+    "selections": [
+      {
+        "text": "Allah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 4
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "eanr",
+      "quote": "Θεοῦ",
+      "quoteString": "Θεοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:4, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-4-god-ypqq",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "Tetapi jika seorang janda memiliki anak-anak atau cucu-cucu, biarlah mereka pertama-tama belajar untuk menghormati rumah tangga mereka sendiri dan membalas perbuatan baik orang tua dan nenek, karena hal ini adalah berkenan di hadapan Allah.\n\\s5 \n\\p",
+    "glPhrase": "God",
+    "history": {
+      "of god": {
+        "dari allah": 1,
+        "allah": 3,
+        "antara allah": 1
+      },
+      "the god": {
+        "allah": 1
+      },
+      "god": {
+        "allah": 3
+      },
+      "of the god": {
+        "allah": 1
+      }
+    },
+    "expected": [
+      "Allah"
+    ],
+    "selections": [
+      {
+        "text": "Allah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 4
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "ypqq",
+      "quote": [
+        {
+          "word": "τοῦ",
+          "occurrence": 1
+        },
+        {
+          "word": "Θεοῦ",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τοῦ Θεοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:4, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-5-god-b5qm",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "Tetapi seorang yang sungguh-sungguh janda dan telah ditinggalkan sendirian, ia telah menaruh pengharapannya pada Allah, dan terus menerus dalam permohonan-permohonan dan doa-doa malam dan siang. \n\\p",
+    "glPhrase": "God",
+    "history": {
+      "of god": {
+        "dari allah": 1,
+        "allah": 3,
+        "antara allah": 1
+      },
+      "the god": {
+        "allah": 1
+      },
+      "god": {
+        "allah": 4
+      },
+      "of the god": {
+        "allah": 1
+      }
+    },
+    "expected": [
+      "Allah"
+    ],
+    "selections": [
+      {
+        "text": "Allah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "b5qm",
+      "quote": "Θεὸν",
+      "quoteString": "Θεὸν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεὸν",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,AMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:5, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-21-god-vfyr",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "Aku menghimbau di depan Allah, dan Kristus Yesus, dan malaikat-malaikat terpilih, agar engkau menjaga hal-hal ini tanpa prasangka, melakukan tidak satupun berdasarkan keberpihakkan. \n\\p",
+    "glPhrase": "God",
+    "history": {
+      "of god": {
+        "dari allah": 1,
+        "allah": 3,
+        "antara allah": 1
+      },
+      "the god": {
+        "allah": 1
+      },
+      "god": {
+        "allah": 5
+      },
+      "of the god": {
+        "allah": 1
+      }
+    },
+    "expected": [
+      "Allah"
+    ],
+    "selections": [
+      {
+        "text": "Allah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 21
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "vfyr",
+      "quote": [
+        {
+          "word": "τοῦ",
+          "occurrence": 1
+        },
+        {
+          "word": "Θεοῦ",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τοῦ Θεοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:21, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-1-god-fny2",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "Semua orang yang ada di bawah belenggu perbudakan, biarlah mereka menganggap tuan-tuan mereka sendiri layak menerima semua penghormatan, supaya nama Allah dan ajaran tidak dihujat orang. \n\\p",
+    "glPhrase": "of God",
+    "history": {
+      "of god": {
+        "dari allah": 1,
+        "allah": 3,
+        "antara allah": 1
+      },
+      "the god": {
+        "allah": 1
+      },
+      "god": {
+        "allah": 6
+      },
+      "of the god": {
+        "allah": 1
+      }
+    },
+    "expected": [
+      "Allah"
+    ],
+    "selections": [
+      {
+        "text": "Allah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 1
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "fny2",
+      "quote": [
+        {
+          "word": "τοῦ",
+          "occurrence": 1
+        },
+        {
+          "word": "Θεοῦ",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τοῦ Θεοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "Θεοῦ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:1, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-17-god-gt68",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "god",
+    "verse": "Perintahkan kepada orang-orang kaya di zaman ini agar tidak sombong, atau berharap kepada kekayaan, yang tidak pasti. tetapi kepada Allah yang menyediakan semua dengan kelimpahan bagi kita untuk kenikmatan. \n\\p",
+    "glPhrase": "God",
+    "history": {
+      "of god": {
+        "dari allah": 1,
+        "allah": 4,
+        "antara allah": 1
+      },
+      "the god": {
+        "allah": 1
+      },
+      "god": {
+        "allah": 6
+      },
+      "of the god": {
+        "allah": 1
+      }
+    },
+    "expected": [
+      "Allah"
+    ],
+    "selections": [
+      {
+        "text": "Allah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 17
+      },
+      "tool": "translationWords",
+      "groupId": "god",
+      "checkId": "gt68",
+      "quote": "Θεῷ",
+      "quoteString": "Θεῷ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Θεῷ",
+        "occurrence": 1,
+        "lemma": "θεός",
+        "strong": "G23160",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "god"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:17, tW god, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-2-2-godly-k5q6",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "godly",
+    "verse": "untuk raja-raja dan semua orang yang ada dalam kekuasan, agar kita bisa hidup tenang dan tenteram dalam segala kesalehan dan kehormatan. \n\\p",
+    "glPhrase": "godliness",
+    "history": {
+      "the ungodly": {
+        "untuk orang fasik": 1
+      },
+      "the unholy": {
+        "untuk mereka yang tidak percaya tuhan": 1
+      }
+    },
+    "expected": [
+      "kesalehan"
+    ],
+    "selections": [
+      {
+        "text": "kesalehan",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 2,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "godly",
+      "checkId": "k5q6",
+      "quote": "εὐσεβείᾳ",
+      "quoteString": "εὐσεβείᾳ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "εὐσεβείᾳ",
+        "occurrence": 1,
+        "lemma": "εὐσέβεια",
+        "strong": "G21500",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "godly"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 2:2, tW godly, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-16-godly-khnp",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "godly",
+    "verse": "Dan tanpa penyangkalan besar adalah rahasia kesalehan: Yang telah dinyatakan di dalam daging, dibenarkan di dalam Roh, dilihat oleh para malaikat, diberitakan di antara bangsa-bangsa, dipercayai di dunia, diangkat dalam kemuliaan.\"\n\n\\s5",
+    "glPhrase": "of godliness",
+    "history": {
+      "the ungodly": {
+        "untuk orang fasik": 1
+      },
+      "the unholy": {
+        "untuk mereka yang tidak percaya tuhan": 1
+      },
+      "godliness": {
+        "kesalehan": 1
+      }
+    },
+    "expected": [
+      "kesalehan"
+    ],
+    "selections": [
+      {
+        "text": "kesalehan",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 16
+      },
+      "tool": "translationWords",
+      "groupId": "godly",
+      "checkId": "khnp",
+      "quote": [
+        {
+          "word": "τῆς",
+          "occurrence": 1
+        },
+        {
+          "word": "εὐσεβείας",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τῆς εὐσεβείας",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τῆς",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GFS,"
+      },
+      {
+        "word": "εὐσεβείας",
+        "occurrence": 1,
+        "lemma": "εὐσέβεια",
+        "strong": "G21500",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "godly"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:16, tW godly, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-3-godly-x7pt",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "godly",
+    "verse": "Jika seseorang mengajar ajaran yang lain dan tidak menerima perkataan-perkataan yang sehat, yaitu kata-kata Tuhan kita Yesus Kristus, dan ajaran yang sesuai dengan  kesalehan. \n\\p",
+    "glPhrase": "godliness",
+    "history": {
+      "the ungodly": {
+        "untuk orang fasik": 1
+      },
+      "the unholy": {
+        "untuk mereka yang tidak percaya tuhan": 1
+      },
+      "godliness": {
+        "kesalehan": 1
+      },
+      "of godliness": {
+        "kesalehan": 1
+      }
+    },
+    "expected": [
+      "kesalehan"
+    ],
+    "selections": [
+      {
+        "text": "kesalehan",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 3
+      },
+      "tool": "translationWords",
+      "groupId": "godly",
+      "checkId": "x7pt",
+      "quote": "εὐσέβειαν",
+      "quoteString": "εὐσέβειαν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "εὐσέβειαν",
+        "occurrence": 1,
+        "lemma": "εὐσέβεια",
+        "strong": "G21500",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "godly"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:3, tW godly, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-5-godly-nzff",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "godly",
+    "verse": "perselisihan-perselisihan,  orang-orang   yang pikirannya telah rusak dan telah meninggalkan kebenaran. Mereka berpikir bahwa kesalehan adalah jalan menjadi kaya\n\\s5 \n\\p",
+    "glPhrase": "godliness",
+    "history": {
+      "the ungodly": {
+        "untuk orang fasik": 1
+      },
+      "the unholy": {
+        "untuk mereka yang tidak percaya tuhan": 1
+      },
+      "godliness": {
+        "kesalehan": 2
+      },
+      "of godliness": {
+        "kesalehan": 1
+      }
+    },
+    "expected": [
+      "kesalehan"
+    ],
+    "selections": [
+      {
+        "text": "kesalehan",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "godly",
+      "checkId": "nzff",
+      "quote": [
+        {
+          "word": "τὴν",
+          "occurrence": 1
+        },
+        {
+          "word": "εὐσέβειαν",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τὴν εὐσέβειαν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τὴν",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,AFS,"
+      },
+      {
+        "word": "εὐσέβειαν",
+        "occurrence": 1,
+        "lemma": "εὐσέβεια",
+        "strong": "G21500",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "godly"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:5, tW godly, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-6-godly-p5he",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "godly",
+    "verse": "Tetapi kesalehan yang disertai rasa cukup merupakan keuntungan yang besar. \n\\p",
+    "glPhrase": "godliness",
+    "history": {
+      "the ungodly": {
+        "untuk orang fasik": 1
+      },
+      "the unholy": {
+        "untuk mereka yang tidak percaya tuhan": 1
+      },
+      "godliness": {
+        "kesalehan": 3
+      },
+      "of godliness": {
+        "kesalehan": 1
+      }
+    },
+    "expected": [
+      "kesalehan yang:2"
+    ],
+    "selections": [
+      {
+        "text": "kesalehan",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "yang",
+        "occurrence": 2,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 6
+      },
+      "tool": "translationWords",
+      "groupId": "godly",
+      "checkId": "p5he",
+      "quote": [
+        {
+          "word": "ἡ",
+          "occurrence": 1
+        },
+        {
+          "word": "εὐσέβεια",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "ἡ εὐσέβεια",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἡ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,NFS,"
+      },
+      {
+        "word": "εὐσέβεια",
+        "occurrence": 1,
+        "lemma": "εὐσέβεια",
+        "strong": "G21500",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "godly"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:6, tW godly, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-8-good-w64z",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "Tetapi kita tahu bahwa Taurat itu baik jika seseorang menggunakannya dengan tepat.\n\\s5 \n\\p",
+    "glPhrase": "is good",
+    "history": {
+      "good": {
+        "yang baik": 1
+      }
+    },
+    "expected": [
+      "itu baik"
+    ],
+    "selections": [
+      {
+        "text": "itu",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "baik",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 8
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "w64z",
+      "quote": "καλὸς",
+      "quoteString": "καλὸς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "καλὸς",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,NP,,,,NMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:8, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-19-good-nm6d",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "Mempertahankan iman dan hati nurani yang baik yang beberapa orang telah menolak, berkenaan dengan iman, mereka telah kandas . \n\\p",
+    "glPhrase": "good",
+    "history": {
+      "good": {
+        "yang baik": 1
+      },
+      "is good": {
+        "itu baik": 1
+      }
+    },
+    "expected": [
+      "yang baik"
+    ],
+    "selections": [
+      {
+        "text": "yang",
+        "occurrence": 1,
+        "occurrences": 2
+      },
+      {
+        "text": "baik",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 19
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "nm6d",
+      "quote": "ἀγαθὴν",
+      "quoteString": "ἀγαθὴν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἀγαθὴν",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,AA,,,,AFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:19, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-2-3-good-dckw",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "Ini  {adalah} hal yang baik dan berkenan di hadapan Allah Juruselamat kita. \n\\p",
+    "glPhrase": "is good",
+    "history": {
+      "good": {
+        "yang baik": 2
+      },
+      "is good": {
+        "itu baik": 1
+      }
+    },
+    "expected": [
+      "hal yang baik"
+    ],
+    "selections": [
+      {
+        "text": "hal",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "yang",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "baik",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 2,
+        "verse": 3
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "dckw",
+      "quote": "καλὸν",
+      "quoteString": "καλὸν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "καλὸν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,NS,,,,NNS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 2:3, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-1-good-j6fj",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "Perkataan {ini} {adalah} bisa dipercaya: jika seseorang menghendaki menjadi penilik, ia menghendaki pekerjaan yang mulia. \n\\p",
+    "glPhrase": "good",
+    "history": {
+      "good": {
+        "yang baik": 2
+      },
+      "is good": {
+        "itu baik": 1,
+        "hal yang baik": 1
+      }
+    },
+    "expected": [
+      "mulia"
+    ],
+    "selections": [
+      {
+        "text": "mulia",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 1
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "j6fj",
+      "quote": "καλοῦ",
+      "quoteString": "καλοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "καλοῦ",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,GNS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:1, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-7-good-kxp3",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "Tetapi Ia juga harus memiliki nama baik dengan mereka di luar, sehingga ia tidak jatuh dalam hal yang memalukan dan perangkap Iblis.\n\\s5 \n\\p",
+    "glPhrase": "good",
+    "history": {
+      "good": {
+        "yang baik": 2,
+        "mulia": 1
+      },
+      "is good": {
+        "itu baik": 1,
+        "hal yang baik": 1
+      }
+    },
+    "expected": [
+      "baik"
+    ],
+    "selections": [
+      {
+        "text": "baik",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 7
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "kxp3",
+      "quote": "καλὴν",
+      "quoteString": "καλὴν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "καλὴν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,AFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:7, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-13-good-gs3u",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "Karena mereka yang melayani dengan baik mereka akan memperoleh kedudukan yang baik bagi mereka sendiri dan keyakinan besar di dalam iman yang di dalam Yesus Kristus.\n\\s5 \n\\p",
+    "glPhrase": "well",
+    "history": {
+      "good": {
+        "yang baik": 2,
+        "mulia": 1,
+        "baik": 1
+      },
+      "is good": {
+        "itu baik": 1,
+        "hal yang baik": 1
+      }
+    },
+    "expected": [
+      "dengan baik"
+    ],
+    "selections": [
+      {
+        "text": "dengan",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "baik",
+        "occurrence": 1,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 13
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "gs3u",
+      "quote": "καλῶς",
+      "quoteString": "καλῶς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "καλῶς",
+        "occurrence": 1,
+        "lemma": "καλῶς",
+        "strong": "G25730",
+        "morph": "Gr,D,,,,,,,,,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:13, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-13-good-arbn",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "Karena mereka yang melayani dengan baik mereka akan memperoleh kedudukan yang baik bagi mereka sendiri dan keyakinan besar di dalam iman yang di dalam Yesus Kristus.\n\\s5 \n\\p",
+    "glPhrase": "good",
+    "history": {
+      "good": {
+        "yang baik": 2,
+        "mulia": 1,
+        "baik": 1
+      },
+      "is good": {
+        "itu baik": 1,
+        "hal yang baik": 1
+      }
+    },
+    "expected": [
+      "yang:2 baik:2"
+    ],
+    "selections": [
+      {
+        "text": "yang",
+        "occurrence": 2,
+        "occurrences": 3
+      },
+      {
+        "text": "baik",
+        "occurrence": 2,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 13
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "arbn",
+      "quote": "καλὸν",
+      "quoteString": "καλὸν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "καλὸν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,NS,,,,AMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:13, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-4-good-x9ak",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "Karena semua ciptaan Allah {adalah} baik, dan tidak sesuatupun yang diterima dengan ucapan syukur {adalah} najis, \n\\p",
+    "glPhrase": "is good",
+    "history": {
+      "good": {
+        "yang baik": 3,
+        "mulia": 1,
+        "baik": 1
+      },
+      "is good": {
+        "itu baik": 1,
+        "hal yang baik": 1
+      },
+      "well": {
+        "dengan baik": 1
+      }
+    },
+    "expected": [
+      "adalah baik"
+    ],
+    "selections": [
+      {
+        "text": "adalah",
+        "occurrence": 1,
+        "occurrences": 2
+      },
+      {
+        "text": "baik",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 4
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "x9ak",
+      "quote": "καλόν",
+      "quoteString": "καλόν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "καλόν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,NP,,,,NNS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:4, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-6-good-kcum",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "Apabila engkau menanamkan hal-hal ini kepada saudara-saudara, engkau akan menjadi pelayan Yesus Kristus yang baik. Karena engkau sedang diberi makan dengan kata-kata iman dari ajaran yang baik yang telah engkau ikuti. \n\\p",
+    "glPhrase": "good",
+    "history": {
+      "good": {
+        "yang baik": 3,
+        "mulia": 1,
+        "baik": 1
+      },
+      "is good": {
+        "itu baik": 1,
+        "hal yang baik": 1,
+        "adalah baik": 1
+      },
+      "well": {
+        "dengan baik": 1
+      }
+    },
+    "expected": [
+      "baik"
+    ],
+    "selections": [
+      {
+        "text": "baik",
+        "occurrence": 1,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 6
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "kcum",
+      "quote": "καλὸς",
+      "quoteString": "καλὸς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "καλὸς",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,NS,,,,NMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:6, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-10-good-ye64",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "dikenal dalam perbuatan-perbuatan yang baik: jika ia membesarkan anak-anak, jika ia menerima orang asing, jika ia membasuh kaki orang-orang kudus, jika ia meringankan beban orang-orang yang menderita, jika ia telah berusaha melakukan setiap pekerjaan yang baik.\n\\s5 \n\\p",
+    "glPhrase": "good",
+    "history": {
+      "good": {
+        "yang baik": 3,
+        "mulia": 1,
+        "baik": 2
+      },
+      "is good": {
+        "itu baik": 1,
+        "hal yang baik": 1,
+        "adalah baik": 1
+      },
+      "well": {
+        "dengan baik": 1
+      }
+    },
+    "expected": [
+      "yang baik"
+    ],
+    "selections": [
+      {
+        "text": "yang",
+        "occurrence": 1,
+        "occurrences": 3
+      },
+      {
+        "text": "baik",
+        "occurrence": 1,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 10
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "ye64",
+      "quote": "καλοῖς",
+      "quoteString": "καλοῖς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "καλοῖς",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,DNP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:10, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-10-good-wsey",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "dikenal dalam perbuatan-perbuatan yang baik: jika ia membesarkan anak-anak, jika ia menerima orang asing, jika ia membasuh kaki orang-orang kudus, jika ia meringankan beban orang-orang yang menderita, jika ia telah berusaha melakukan setiap pekerjaan yang baik.\n\\s5 \n\\p",
+    "glPhrase": "good",
+    "history": {
+      "good": {
+        "yang baik": 3,
+        "mulia": 1,
+        "baik": 2
+      },
+      "is good": {
+        "itu baik": 1,
+        "hal yang baik": 1,
+        "adalah baik": 1
+      },
+      "well": {
+        "dengan baik": 1
+      }
+    },
+    "expected": [
+      "yang:3 baik:2"
+    ],
+    "selections": [
+      {
+        "text": "yang",
+        "occurrence": 3,
+        "occurrences": 3
+      },
+      {
+        "text": "baik",
+        "occurrence": 2,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 10
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "wsey",
+      "quote": "ἀγαθῷ",
+      "quoteString": "ἀγαθῷ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἀγαθῷ",
+        "occurrence": 1,
+        "lemma": "ἀγαθός",
+        "strong": "G00180",
+        "morph": "Gr,AA,,,,DNS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:10, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-25-good-ynae",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "Demikian juga, perbuatan-perbuatan baik nyata, dan mereka yang mempunyai lainnya tidak dapat disembunyikan.\n\n\\s5",
+    "glPhrase": "good",
+    "history": {
+      "good": {
+        "yang baik": 5,
+        "mulia": 1,
+        "baik": 2
+      },
+      "is good": {
+        "itu baik": 1,
+        "hal yang baik": 1,
+        "adalah baik": 1
+      },
+      "well": {
+        "dengan baik": 1
+      }
+    },
+    "expected": [
+      "baik"
+    ],
+    "selections": [
+      {
+        "text": "baik",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 25
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "ynae",
+      "quote": [
+        {
+          "word": "τὰ",
+          "occurrence": 2
+        },
+        {
+          "word": "καλὰ",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τὰ καλὰ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τὰ",
+        "occurrence": 2,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,NNP,"
+      },
+      {
+        "word": "καλὰ",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AR,,,,NNP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:25, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-18-good-ayex",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "Melakukan yang baik, menjadi kaya dalam perbuatan-perbuatan yang baik, menjadi murah hati, bersedia untuk berbagi. \n\\p",
+    "glPhrase": "good",
+    "history": {
+      "good": {
+        "yang baik": 5,
+        "mulia": 1,
+        "baik": 3
+      },
+      "is good": {
+        "itu baik": 1,
+        "hal yang baik": 1,
+        "adalah baik": 1
+      },
+      "well": {
+        "dengan baik": 1
+      }
+    },
+    "expected": [
+      "yang:2 baik:2"
+    ],
+    "selections": [
+      {
+        "text": "yang",
+        "occurrence": 2,
+        "occurrences": 2
+      },
+      {
+        "text": "baik",
+        "occurrence": 2,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 18
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "ayex",
+      "quote": "καλοῖς",
+      "quoteString": "καλοῖς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "καλοῖς",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,DNP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:18, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-19-good-fb69",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "good",
+    "verse": "mengumpulkan untuk dirinya sendiri dasar yang baik untuk yang akan datang, supaya mereka memiliki kehidupan yang sesungguhnya.\n\\s5 \n\\p",
+    "glPhrase": "good",
+    "history": {
+      "good": {
+        "yang baik": 6,
+        "mulia": 1,
+        "baik": 3
+      },
+      "is good": {
+        "itu baik": 1,
+        "hal yang baik": 1,
+        "adalah baik": 1
+      },
+      "well": {
+        "dengan baik": 1
+      }
+    },
+    "expected": [
+      "yang baik"
+    ],
+    "selections": [
+      {
+        "text": "yang",
+        "occurrence": 1,
+        "occurrences": 3
+      },
+      {
+        "text": "baik",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 19
+      },
+      "tool": "translationWords",
+      "groupId": "good",
+      "checkId": "fb69",
+      "quote": "καλὸν",
+      "quoteString": "καλὸν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "καλὸν",
+        "occurrence": 1,
+        "lemma": "καλός",
+        "strong": "G25700",
+        "morph": "Gr,AA,,,,AMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "good"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:19, tW good, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-4-honor-phrn",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "honor",
+    "verse": "Tetapi jika seorang janda memiliki anak-anak atau cucu-cucu, biarlah mereka pertama-tama belajar untuk menghormati rumah tangga mereka sendiri dan membalas perbuatan baik orang tua dan nenek, karena hal ini adalah berkenan di hadapan Allah.\n\\s5 \n\\p",
+    "glPhrase": "to treat in a godly way",
+    "history": {
+      "honor": {
+        "hormatilah": 1
+      }
+    },
+    "expected": [
+      "untuk menghormati"
+    ],
+    "selections": [
+      {
+        "text": "untuk",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "menghormati",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 4
+      },
+      "tool": "translationWords",
+      "groupId": "honor",
+      "checkId": "phrn",
+      "quote": "εὐσεβεῖν",
+      "quoteString": "εὐσεβεῖν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "εὐσεβεῖν",
+        "occurrence": 1,
+        "lemma": "εὐσεβέω",
+        "strong": "G21510",
+        "morph": "Gr,V,NPA,,,,,"
+      }
+    ],
+    "tags": [
+      "training",
+      "honor"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:4, tW honor, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-1-honor-wcd7",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "honor",
+    "verse": "Semua orang yang ada di bawah belenggu perbudakan, biarlah mereka menganggap tuan-tuan mereka sendiri layak menerima semua penghormatan, supaya nama Allah dan ajaran tidak dihujat orang. \n\\p",
+    "glPhrase": "of honor",
+    "history": {
+      "honor": {
+        "hormatilah": 1
+      },
+      "to treat in a godly way": {
+        "untuk menghormati": 1
+      }
+    },
+    "expected": [
+      "penghormatan"
+    ],
+    "selections": [
+      {
+        "text": "penghormatan",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 1
+      },
+      "tool": "translationWords",
+      "groupId": "honor",
+      "checkId": "wcd7",
+      "quote": "τιμῆς",
+      "quoteString": "τιμῆς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τιμῆς",
+        "occurrence": 1,
+        "lemma": "τιμή",
+        "strong": "G50920",
+        "morph": "Gr,N,,,,,GFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "honor"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:1, tW honor, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-16-honor-wxdx",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "honor",
+    "verse": "Ia saja yang memiliki kekekalan, tinggal di dalam terang yang tidak dapat dihampiri yang tidak ada dari manusia-manusia telah melihat atau dapat melihat. Bagi Dialah hormat dan kuasa, kekal. Amin.\n\\s5 \n\\p",
+    "glPhrase": "be honor",
+    "history": {
+      "honor": {
+        "hormatilah": 1
+      },
+      "to treat in a godly way": {
+        "untuk menghormati": 1
+      },
+      "of honor": {
+        "penghormatan": 1
+      }
+    },
+    "expected": [
+      "hormat"
+    ],
+    "selections": [
+      {
+        "text": "hormat",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 16
+      },
+      "tool": "translationWords",
+      "groupId": "honor",
+      "checkId": "wxdx",
+      "quote": "τιμὴ",
+      "quoteString": "τιμὴ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τιμὴ",
+        "occurrence": 1,
+        "lemma": "τιμή",
+        "strong": "G50920",
+        "morph": "Gr,N,,,,,NFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "honor"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:16, tW honor, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-14-hope-t9rb",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "hope",
+    "verse": "Aku menulis semua ini kepadamu, berharap untuk pergi kepadamu dengan segera. \n\\p",
+    "glPhrase": "hoping",
+    "history": {
+      "hope": {
+        "pengharapan": 1
+      }
+    },
+    "expected": [
+      "berharap"
+    ],
+    "selections": [
+      {
+        "text": "berharap",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 14
+      },
+      "tool": "translationWords",
+      "groupId": "hope",
+      "checkId": "t9rb",
+      "quote": "ἐλπίζων",
+      "quoteString": "ἐλπίζων",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἐλπίζων",
+        "occurrence": 1,
+        "lemma": "ἐλπίζω",
+        "strong": "G16790",
+        "morph": "Gr,V,PPA,NMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "hope"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:14, tW hope, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-5-hope-vtu7",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "hope",
+    "verse": "Tetapi seorang yang sungguh-sungguh janda dan telah ditinggalkan sendirian, ia telah menaruh pengharapannya pada Allah, dan terus menerus dalam permohonan-permohonan dan doa-doa malam dan siang. \n\\p",
+    "glPhrase": "has hoped",
+    "history": {
+      "hope": {
+        "pengharapan": 1
+      },
+      "hoping": {
+        "berharap": 1
+      }
+    },
+    "expected": [
+      "ia telah:2 menaruh pengharapannya"
+    ],
+    "selections": [
+      {
+        "text": "ia",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "telah",
+        "occurrence": 2,
+        "occurrences": 2
+      },
+      {
+        "text": "menaruh",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "pengharapannya",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "hope",
+      "checkId": "vtu7",
+      "quote": "ἤλπικεν",
+      "quoteString": "ἤλπικεν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἤλπικεν",
+        "occurrence": 1,
+        "lemma": "ἐλπίζω",
+        "strong": "G16790",
+        "morph": "Gr,V,IEA3,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "hope"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:5, tW hope, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-17-hope-rhsz",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "hope",
+    "verse": "Perintahkan kepada orang-orang kaya di zaman ini agar tidak sombong, atau berharap kepada kekayaan, yang tidak pasti. tetapi kepada Allah yang menyediakan semua dengan kelimpahan bagi kita untuk kenikmatan. \n\\p",
+    "glPhrase": "to hope",
+    "history": {
+      "hope": {
+        "pengharapan": 1
+      },
+      "hoping": {
+        "berharap": 1
+      },
+      "has hoped": {
+        "ia telah menaruh pengharapannya": 1
+      }
+    },
+    "expected": [
+      "berharap"
+    ],
+    "selections": [
+      {
+        "text": "berharap",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 17
+      },
+      "tool": "translationWords",
+      "groupId": "hope",
+      "checkId": "rhsz",
+      "quote": "ἠλπικέναι",
+      "quoteString": "ἠλπικέναι",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἠλπικέναι",
+        "occurrence": 1,
+        "lemma": "ἐλπίζω",
+        "strong": "G16790",
+        "morph": "Gr,V,NEA,,,,,"
+      }
+    ],
+    "tags": [
+      "training",
+      "hope"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:17, tW hope, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-15-household-tvbw",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "household",
+    "verse": "Tetapi apabila aku menunda, supaya engkau tahu bagaimana seseorang harus berperilaku di dalam rumah Allah yang adalah jemaat Allah yang hidup, sebagai pilar dan dasar dari kebenaran.\n\\s5\n\\p",
+    "glPhrase": "the household",
+    "history": {
+      "household": {
+        "rumah tangganya sendiri": 1
+      }
+    },
+    "expected": [
+      "rumah"
+    ],
+    "selections": [
+      {
+        "text": "rumah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 15
+      },
+      "tool": "translationWords",
+      "groupId": "household",
+      "checkId": "tvbw",
+      "quote": "οἴκῳ",
+      "quoteString": "οἴκῳ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "οἴκῳ",
+        "occurrence": 1,
+        "lemma": "οἶκος",
+        "strong": "G36240",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "household"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:15, tW household, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-8-household-qzk2",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "household",
+    "verse": "Tetapi jika ada seorang yang tidak menyediakan kebutuhan sanak saudaranya sendiri, dan terutama bagi anggota-anggota rumah tangganya sendiri, ia telah menyangkal iman dan lebih buruk dari pada orang yang tidak percaya.\n\\s5 \n\\p",
+    "glPhrase": "for household members",
+    "history": {
+      "household": {
+        "rumah tangganya sendiri": 1
+      },
+      "the household": {
+        "rumah": 1
+      }
+    },
+    "expected": [
+      "anggota anggota:2 rumah tangganya sendiri:2"
+    ],
+    "selections": [
+      {
+        "text": "anggota",
+        "occurrence": 1,
+        "occurrences": 2
+      },
+      {
+        "text": "anggota",
+        "occurrence": 2,
+        "occurrences": 2
+      },
+      {
+        "text": "rumah",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "tangganya",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "sendiri",
+        "occurrence": 2,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 8
+      },
+      "tool": "translationWords",
+      "groupId": "household",
+      "checkId": "qzk2",
+      "quote": "οἰκείων",
+      "quoteString": "οἰκείων",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "οἰκείων",
+        "occurrence": 1,
+        "lemma": "οἰκεῖος",
+        "strong": "G36090",
+        "morph": "Gr,NS,,,,GMP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "household"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:8, tW household, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-2-jesus-ytew",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "jesus",
+    "verse": "kepada Timotius, anakku yang sejati dalam iman: Anugerah, kemurahan, damai sejahtera dari Allah Bapa dan Kristus Yesus Tuhan kita.\n\\s5 \n\\p",
+    "glPhrase": "Jesus",
+    "history": {
+      "jesus": {
+        "yesus": 2
+      }
+    },
+    "expected": [
+      "Yesus"
+    ],
+    "selections": [
+      {
+        "text": "Yesus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "jesus",
+      "checkId": "ytew",
+      "quote": "Ἰησοῦ",
+      "quoteString": "Ἰησοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "jesus"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:2, tW jesus, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-16-jesus-e7yz",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "jesus",
+    "verse": "Tetapi dengan alasan inilah aku telah ditunjukkan kemurahan, supaya dalam diriku, pertama, Yesus Kristus dapat menyatakan seluruh kesabaran sebagai contoh untuk mereka yang akan percaya kepada Dia untuk hidup kekal. \n\\p",
+    "glPhrase": "Jesus",
+    "history": {
+      "jesus": {
+        "yesus": 3
+      }
+    },
+    "expected": [
+      "Yesus"
+    ],
+    "selections": [
+      {
+        "text": "Yesus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 16
+      },
+      "tool": "translationWords",
+      "groupId": "jesus",
+      "checkId": "e7yz",
+      "quote": "Ἰησοῦς",
+      "quoteString": "Ἰησοῦς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Ἰησοῦς",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "jesus"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:16, tW jesus, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-2-5-jesus-p4c6",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "jesus",
+    "verse": "Karena hanya ada satu Allah, dan satu perantara antara Allah dan manusia, yaitu manusia Kristus Yesus. \n\\p",
+    "glPhrase": "Jesus",
+    "history": {
+      "jesus": {
+        "yesus": 4
+      }
+    },
+    "expected": [
+      "Yesus"
+    ],
+    "selections": [
+      {
+        "text": "Yesus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 2,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "jesus",
+      "checkId": "p4c6",
+      "quote": "Ἰησοῦς",
+      "quoteString": "Ἰησοῦς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Ἰησοῦς",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,NMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "jesus"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 2:5, tW jesus, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-13-jesus-yc77",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "jesus",
+    "verse": "Karena mereka yang melayani dengan baik mereka akan memperoleh kedudukan yang baik bagi mereka sendiri dan keyakinan besar di dalam iman yang di dalam Yesus Kristus.\n\\s5 \n\\p",
+    "glPhrase": "Jesus",
+    "history": {
+      "jesus": {
+        "yesus": 5
+      }
+    },
+    "expected": [
+      "Yesus"
+    ],
+    "selections": [
+      {
+        "text": "Yesus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 13
+      },
+      "tool": "translationWords",
+      "groupId": "jesus",
+      "checkId": "yc77",
+      "quote": "Ἰησοῦ",
+      "quoteString": "Ἰησοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,DMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "jesus"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:13, tW jesus, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-6-jesus-neza",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "jesus",
+    "verse": "Apabila engkau menanamkan hal-hal ini kepada saudara-saudara, engkau akan menjadi pelayan Yesus Kristus yang baik. Karena engkau sedang diberi makan dengan kata-kata iman dari ajaran yang baik yang telah engkau ikuti. \n\\p",
+    "glPhrase": "of Jesus",
+    "history": {
+      "jesus": {
+        "yesus": 6
+      }
+    },
+    "expected": [
+      "Yesus"
+    ],
+    "selections": [
+      {
+        "text": "Yesus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 6
+      },
+      "tool": "translationWords",
+      "groupId": "jesus",
+      "checkId": "neza",
+      "quote": "Ἰησοῦ",
+      "quoteString": "Ἰησοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "jesus"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:6, tW jesus, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-21-jesus-b384",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "jesus",
+    "verse": "Aku menghimbau di depan Allah, dan Kristus Yesus, dan malaikat-malaikat terpilih, agar engkau menjaga hal-hal ini tanpa prasangka, melakukan tidak satupun berdasarkan keberpihakkan. \n\\p",
+    "glPhrase": "Jesus",
+    "history": {
+      "jesus": {
+        "yesus": 6
+      },
+      "of jesus": {
+        "yesus": 1
+      }
+    },
+    "expected": [
+      "Yesus"
+    ],
+    "selections": [
+      {
+        "text": "Yesus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 21
+      },
+      "tool": "translationWords",
+      "groupId": "jesus",
+      "checkId": "b384",
+      "quote": "Ἰησοῦ",
+      "quoteString": "Ἰησοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "jesus"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:21, tW jesus, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-3-jesus-wtk3",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "jesus",
+    "verse": "Jika seseorang mengajar ajaran yang lain dan tidak menerima perkataan-perkataan yang sehat, yaitu kata-kata Tuhan kita Yesus Kristus, dan ajaran yang sesuai dengan  kesalehan. \n\\p",
+    "glPhrase": "Jesus",
+    "history": {
+      "jesus": {
+        "yesus": 7
+      },
+      "of jesus": {
+        "yesus": 1
+      }
+    },
+    "expected": [
+      "Yesus"
+    ],
+    "selections": [
+      {
+        "text": "Yesus",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 3
+      },
+      "tool": "translationWords",
+      "groupId": "jesus",
+      "checkId": "wtk3",
+      "quote": "Ἰησοῦ",
+      "quoteString": "Ἰησοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Ἰησοῦ",
+        "occurrence": 1,
+        "lemma": "Ἰησοῦς",
+        "strong": "G24240",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "jesus"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:3, tW jesus, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-12-judge-nnk6",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "judge",
+    "verse": "memiliki penghakiman karena mereka telah melanggar janji pertama mereka.\n\\p",
+    "glPhrase": "judgment",
+    "history": {
+      "the judgment": {
+        "penghakiman": 1
+      }
+    },
+    "expected": [
+      "penghakiman"
+    ],
+    "selections": [
+      {
+        "text": "penghakiman",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 12
+      },
+      "tool": "translationWords",
+      "groupId": "judge",
+      "checkId": "nnk6",
+      "quote": "κρίμα",
+      "quoteString": "κρίμα",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "κρίμα",
+        "occurrence": 1,
+        "lemma": "κρίμα",
+        "strong": "G29170",
+        "morph": "Gr,N,,,,,ANS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "judge"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:12, tW judge, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-24-judge-nnuj",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "judge",
+    "verse": "Dosa-dosa dari beberapa orang adalah nyata, menuju ke dalam penghakiman. Tetapi bagi beberapa orang, mereka juga mengikuti. \n\\p",
+    "glPhrase": "judgment",
+    "history": {
+      "the judgment": {
+        "penghakiman": 1
+      },
+      "judgment": {
+        "penghakiman": 1
+      }
+    },
+    "expected": [
+      "penghakiman"
+    ],
+    "selections": [
+      {
+        "text": "penghakiman",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 24
+      },
+      "tool": "translationWords",
+      "groupId": "judge",
+      "checkId": "nnuj",
+      "quote": "κρίσιν",
+      "quoteString": "κρίσιν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "κρίσιν",
+        "occurrence": 1,
+        "lemma": "κρίσις",
+        "strong": "G29200",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "judge"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:24, tW judge, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-9-know-br4t",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "know",
+    "verse": "Dan kita tahu ini, hukum tidak dibuat hanya bagi orang yang benar, tetapi untuk orang durhaka dan pemberontak, untuk orang fasik dan orang berdosa,  untuk mereka yang tidak percaya Tuhan dan hidup duniawi. Pembunuh ayahnya dan pembunuh ibunya, bagi para pembunuh, \n\\p",
+    "glPhrase": "knowing",
+    "history": {
+      "we know": {
+        "kita tahu": 1
+      }
+    },
+    "expected": [
+      "kita tahu"
+    ],
+    "selections": [
+      {
+        "text": "kita",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "tahu",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 9
+      },
+      "tool": "translationWords",
+      "groupId": "know",
+      "checkId": "br4t",
+      "quote": "εἰδὼς",
+      "quoteString": "εἰδὼς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "εἰδὼς",
+        "occurrence": 1,
+        "lemma": "εἴδω",
+        "strong": "G14920",
+        "morph": "Gr,V,PEA,NMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "know"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:9, tW know, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-2-4-know-x9wm",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "know",
+    "verse": "yang menginginkan semua manusia untuk diselamatkan dan datang pengetahuan akan kebenaran.\n\\s5 \n\\p",
+    "glPhrase": "knowledge",
+    "history": {
+      "we know": {
+        "kita tahu": 1
+      },
+      "knowing": {
+        "kita tahu": 1
+      }
+    },
+    "expected": [
+      "pengetahuan"
+    ],
+    "selections": [
+      {
+        "text": "pengetahuan",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 2,
+        "verse": 4
+      },
+      "tool": "translationWords",
+      "groupId": "know",
+      "checkId": "x9wm",
+      "quote": "ἐπίγνωσιν",
+      "quoteString": "ἐπίγνωσιν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἐπίγνωσιν",
+        "occurrence": 1,
+        "lemma": "ἐπίγνωσις",
+        "strong": "G19220",
+        "morph": "Gr,N,,,,,AFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "know"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 2:4, tW know, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-5-know-zrvc",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "know",
+    "verse": "Karena apabila seseorang tidak tahu mengatur rumah tangganya sendiri, bagaimana ia dapat mengurus jemaat Allah?\n\\s5 \n\\p",
+    "glPhrase": "does know how",
+    "history": {
+      "we know": {
+        "kita tahu": 1
+      },
+      "knowing": {
+        "kita tahu": 1
+      },
+      "knowledge": {
+        "pengetahuan": 1
+      }
+    },
+    "expected": [
+      "ia"
+    ],
+    "selections": [
+      {
+        "text": "ia",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "know",
+      "checkId": "zrvc",
+      "quote": "οἶδεν",
+      "quoteString": "οἶδεν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "οἶδεν",
+        "occurrence": 1,
+        "lemma": "οἶδα",
+        "strong": "G14920",
+        "morph": "Gr,V,IEA3,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "know"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:5, tW know, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-15-know-tt2e",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "know",
+    "verse": "Tetapi apabila aku menunda, supaya engkau tahu bagaimana seseorang harus berperilaku di dalam rumah Allah yang adalah jemaat Allah yang hidup, sebagai pilar dan dasar dari kebenaran.\n\\s5\n\\p",
+    "glPhrase": "you may know",
+    "history": {
+      "we know": {
+        "kita tahu": 1
+      },
+      "knowing": {
+        "kita tahu": 1
+      },
+      "knowledge": {
+        "pengetahuan": 1
+      },
+      "does know how": {
+        "ia": 1
+      }
+    },
+    "expected": [
+      "engkau tahu"
+    ],
+    "selections": [
+      {
+        "text": "engkau",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "tahu",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 15
+      },
+      "tool": "translationWords",
+      "groupId": "know",
+      "checkId": "tt2e",
+      "quote": "εἰδῇς",
+      "quoteString": "εἰδῇς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "εἰδῇς",
+        "occurrence": 1,
+        "lemma": "εἴδω",
+        "strong": "G14920",
+        "morph": "Gr,V,SEA2,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "know"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:15, tW know, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-3-know-nh2x",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "know",
+    "verse": "dengan melarang untuk menikah, untuk makan makanan-makanan yang Allah telah ciptakan untuk penerimaan dengan pengucapan syukur oleh orang-orang percaya dan yang telah mengenal kebenaran. \n\\p",
+    "glPhrase": "knowing",
+    "history": {
+      "we know": {
+        "kita tahu": 1
+      },
+      "knowing": {
+        "kita tahu": 1
+      },
+      "knowledge": {
+        "pengetahuan": 1
+      },
+      "does know how": {
+        "ia": 1
+      },
+      "you may know": {
+        "engkau tahu": 1
+      }
+    },
+    "expected": [
+      "telah:2 mengenal"
+    ],
+    "selections": [
+      {
+        "text": "telah",
+        "occurrence": 2,
+        "occurrences": 2
+      },
+      {
+        "text": "mengenal",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 3
+      },
+      "tool": "translationWords",
+      "groupId": "know",
+      "checkId": "nh2x",
+      "quote": "ἐπεγνωκόσι",
+      "quoteString": "ἐπεγνωκόσι",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἐπεγνωκόσι",
+        "occurrence": 1,
+        "lemma": "ἐπιγινώσκω",
+        "strong": "G19210",
+        "morph": "Gr,V,PEA,DMP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "know"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:3, tW know, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-4-know-ytbf",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "know",
+    "verse": "dia telah menjadi sombong, tidak mengetahui apapun, sebaliknya penyakitnya {adalah} suka berbantah-bantah dan bersilat kata, yang darinya mendatangkan iri hati, perselisihan, penghinaan, kecurigaan yang jahat, \n\\p",
+    "glPhrase": "understanding",
+    "history": {
+      "we know": {
+        "kita tahu": 1
+      },
+      "knowing": {
+        "kita tahu": 1,
+        "telah mengenal": 1
+      },
+      "knowledge": {
+        "pengetahuan": 1
+      },
+      "does know how": {
+        "ia": 1
+      },
+      "you may know": {
+        "engkau tahu": 1
+      }
+    },
+    "expected": [
+      "mengetahui apapun"
+    ],
+    "selections": [
+      {
+        "text": "mengetahui",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "apapun",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 4
+      },
+      "tool": "translationWords",
+      "groupId": "know",
+      "checkId": "ytbf",
+      "quote": "ἐπιστάμενος",
+      "quoteString": "ἐπιστάμενος",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἐπιστάμενος",
+        "occurrence": 1,
+        "lemma": "ἐπίσταμαι",
+        "strong": "G19870",
+        "morph": "Gr,V,PPM,NMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "know"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:4, tW know, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-2-lord-ecwp",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "lord",
+    "verse": "kepada Timotius, anakku yang sejati dalam iman: Anugerah, kemurahan, damai sejahtera dari Allah Bapa dan Kristus Yesus Tuhan kita.\n\\s5 \n\\p",
+    "glPhrase": "Lord",
+    "history": {
+      "of the lord": {
+        "tuhan": 1
+      }
+    },
+    "expected": [
+      "Tuhan"
+    ],
+    "selections": [
+      {
+        "text": "Tuhan",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "lord",
+      "checkId": "ecwp",
+      "quote": [
+        {
+          "word": "τοῦ",
+          "occurrence": 1
+        },
+        {
+          "word": "Κυρίου",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τοῦ Κυρίου",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "Κυρίου",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "lord"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:2, tW lord, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-1-lord-eu8v",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "lord",
+    "verse": "Semua orang yang ada di bawah belenggu perbudakan, biarlah mereka menganggap tuan-tuan mereka sendiri layak menerima semua penghormatan, supaya nama Allah dan ajaran tidak dihujat orang. \n\\p",
+    "glPhrase": "masters",
+    "history": {
+      "of the lord": {
+        "tuhan": 1
+      },
+      "lord": {
+        "tuhan": 1
+      }
+    },
+    "expected": [
+      "tuan tuan:2"
+    ],
+    "selections": [
+      {
+        "text": "tuan",
+        "occurrence": 1,
+        "occurrences": 2
+      },
+      {
+        "text": "tuan",
+        "occurrence": 2,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 1
+      },
+      "tool": "translationWords",
+      "groupId": "lord",
+      "checkId": "eu8v",
+      "quote": "δεσπότας",
+      "quoteString": "δεσπότας",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "δεσπότας",
+        "occurrence": 1,
+        "lemma": "δεσπότης",
+        "strong": "G12030",
+        "morph": "Gr,N,,,,,AMP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "lord"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:1, tW lord, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-2-lord-xqev",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "lord",
+    "verse": "Tetapi, mereka yang memiliki tuan-tuan yang percaya, biarlah tidak memandang rendah,  karena mereka adalah saudara-saudara. Sebaliknya, hendaknya mereka melayani lebih sungguh, karena mereka yang menerima pelayanan yang baik adalah orang-orang percaya dan orang-orang yang dikasihi. Ajarkanlah dan nasehatkanlah hal-hal ini.\n\\s5 \n\\p",
+    "glPhrase": "masters",
+    "history": {
+      "of the lord": {
+        "tuhan": 1
+      },
+      "lord": {
+        "tuhan": 1
+      },
+      "masters": {
+        "tuan tuan": 1
+      }
+    },
+    "expected": [
+      "tuan tuan:2"
+    ],
+    "selections": [
+      {
+        "text": "tuan",
+        "occurrence": 1,
+        "occurrences": 2
+      },
+      {
+        "text": "tuan",
+        "occurrence": 2,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "lord",
+      "checkId": "xqev",
+      "quote": "δεσπότας",
+      "quoteString": "δεσπότας",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "δεσπότας",
+        "occurrence": 1,
+        "lemma": "δεσπότης",
+        "strong": "G12030",
+        "morph": "Gr,N,,,,,AMP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "lord"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:2, tW lord, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-3-lord-chbh",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "lord",
+    "verse": "Jika seseorang mengajar ajaran yang lain dan tidak menerima perkataan-perkataan yang sehat, yaitu kata-kata Tuhan kita Yesus Kristus, dan ajaran yang sesuai dengan  kesalehan. \n\\p",
+    "glPhrase": "of Lord",
+    "history": {
+      "of the lord": {
+        "tuhan": 1
+      },
+      "lord": {
+        "tuhan": 1
+      },
+      "masters": {
+        "tuan tuan": 2
+      }
+    },
+    "expected": [
+      "Tuhan"
+    ],
+    "selections": [
+      {
+        "text": "Tuhan",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 3
+      },
+      "tool": "translationWords",
+      "groupId": "lord",
+      "checkId": "chbh",
+      "quote": [
+        {
+          "word": "τοῦ",
+          "occurrence": 1
+        },
+        {
+          "word": "Κυρίου",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τοῦ Κυρίου",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "Κυρίου",
+        "occurrence": 1,
+        "lemma": "κύριος",
+        "strong": "G29620",
+        "morph": "Gr,N,,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "lord"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:3, tW lord, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-2-2-peace-pdck",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "peace",
+    "verse": "untuk raja-raja dan semua orang yang ada dalam kekuasan, agar kita bisa hidup tenang dan tenteram dalam segala kesalehan dan kehormatan. \n\\p",
+    "glPhrase": "quiet",
+    "history": {
+      "peace": {
+        "damai sejahtera": 1
+      }
+    },
+    "expected": [
+      "tenteram"
+    ],
+    "selections": [
+      {
+        "text": "tenteram",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 2,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "peace",
+      "checkId": "pdck",
+      "quote": "ἡσύχιον",
+      "quoteString": "ἡσύχιον",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἡσύχιον",
+        "occurrence": 1,
+        "lemma": "ἡσύχιος",
+        "strong": "G22720",
+        "morph": "Gr,AA,,,,AMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "peace"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 2:2, tW peace, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-3-peace-mxka",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "peace",
+    "verse": "tidak boleh pemabuk, tidak suka bertengkar, melainkan harus lemah-lembut, suka berdamai, bukan pencinta uang.\n\\s5 \n\\p",
+    "glPhrase": "peaceable",
+    "history": {
+      "peace": {
+        "damai sejahtera": 1
+      },
+      "quiet": {
+        "tenteram": 1
+      }
+    },
+    "expected": [
+      "suka:2 berdamai"
+    ],
+    "selections": [
+      {
+        "text": "suka",
+        "occurrence": 2,
+        "occurrences": 2
+      },
+      {
+        "text": "berdamai",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 3
+      },
+      "tool": "translationWords",
+      "groupId": "peace",
+      "checkId": "mxka",
+      "quote": "ἄμαχον",
+      "quoteString": "ἄμαχον",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἄμαχον",
+        "occurrence": 1,
+        "lemma": "ἄμαχος",
+        "strong": "G02690",
+        "morph": "Gr,NS,,,,AMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "peace"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:3, tW peace, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-2-8-pray-deqp",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "pray",
+    "verse": "Demikianlah, aku ingin kaum pria di manapun untuk berdoa dan menengadahkan tangannya yang kudus tanpa marah atau ragu-ragu. \n\\p",
+    "glPhrase": "to pray",
+    "history": {
+      "prayers": {
+        "doa": 1
+      }
+    },
+    "expected": [
+      "berdoa"
+    ],
+    "selections": [
+      {
+        "text": "berdoa",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 2,
+        "verse": 8
+      },
+      "tool": "translationWords",
+      "groupId": "pray",
+      "checkId": "deqp",
+      "quote": "προσεύχεσθαι",
+      "quoteString": "προσεύχεσθαι",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "προσεύχεσθαι",
+        "occurrence": 1,
+        "lemma": "προσεύχομαι",
+        "strong": "G43360",
+        "morph": "Gr,V,NPM,,,,,"
+      }
+    ],
+    "tags": [
+      "training",
+      "pray"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 2:8, tW pray, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-5-pray-byxf",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "pray",
+    "verse": "Tetapi seorang yang sungguh-sungguh janda dan telah ditinggalkan sendirian, ia telah menaruh pengharapannya pada Allah, dan terus menerus dalam permohonan-permohonan dan doa-doa malam dan siang. \n\\p",
+    "glPhrase": "prayers",
+    "history": {
+      "prayers": {
+        "doa": 1
+      },
+      "to pray": {
+        "berdoa": 1
+      }
+    },
+    "expected": [
+      "doa doa:2"
+    ],
+    "selections": [
+      {
+        "text": "doa",
+        "occurrence": 1,
+        "occurrences": 2
+      },
+      {
+        "text": "doa",
+        "occurrence": 2,
+        "occurrences": 2
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 5
+      },
+      "tool": "translationWords",
+      "groupId": "pray",
+      "checkId": "byxf",
+      "quote": [
+        {
+          "word": "ταῖς",
+          "occurrence": 2
+        },
+        {
+          "word": "προσευχαῖς",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "ταῖς προσευχαῖς",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ταῖς",
+        "occurrence": 2,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,DFP,"
+      },
+      {
+        "word": "προσευχαῖς",
+        "occurrence": 1,
+        "lemma": "προσευχή",
+        "strong": "G43350",
+        "morph": "Gr,N,,,,,DFP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "pray"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:5, tW pray, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-4-proud-vxw2",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "proud",
+    "verse": "dia telah menjadi sombong, tidak mengetahui apapun, sebaliknya penyakitnya {adalah} suka berbantah-bantah dan bersilat kata, yang darinya mendatangkan iri hati, perselisihan, penghinaan, kecurigaan yang jahat, \n\\p",
+    "glPhrase": "he is puffed up",
+    "history": {
+      "being puffed up": {
+        "dengan menjadi sombong": 1
+      }
+    },
+    "expected": [
+      "dia telah menjadi sombong"
+    ],
+    "selections": [
+      {
+        "text": "dia",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "telah",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "menjadi",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "sombong",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 4
+      },
+      "tool": "translationWords",
+      "groupId": "proud",
+      "checkId": "vxw2",
+      "quote": "τετύφωται",
+      "quoteString": "τετύφωται",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τετύφωται",
+        "occurrence": 1,
+        "lemma": "τυφόω",
+        "strong": "G51870",
+        "morph": "Gr,V,IEP3,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "proud"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:4, tW proud, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-17-proud-cga2",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "proud",
+    "verse": "Perintahkan kepada orang-orang kaya di zaman ini agar tidak sombong, atau berharap kepada kekayaan, yang tidak pasti. tetapi kepada Allah yang menyediakan semua dengan kelimpahan bagi kita untuk kenikmatan. \n\\p",
+    "glPhrase": "to be proud",
+    "history": {
+      "being puffed up": {
+        "dengan menjadi sombong": 1
+      },
+      "he is puffed up": {
+        "dia telah menjadi sombong": 1
+      }
+    },
+    "expected": [
+      "agar sombong"
+    ],
+    "selections": [
+      {
+        "text": "agar",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "sombong",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 17
+      },
+      "tool": "translationWords",
+      "groupId": "proud",
+      "checkId": "cga2",
+      "quote": "ὑψηλοφρονεῖν",
+      "quoteString": "ὑψηλοφρονεῖν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ὑψηλοφρονεῖν",
+        "occurrence": 1,
+        "lemma": "ὑψηλοφρονέω",
+        "strong": "G53090",
+        "morph": "Gr,V,NPA,,,,,"
+      }
+    ],
+    "tags": [
+      "training",
+      "proud"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:17, tW proud, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-2-purify-s7s4",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "purify",
+    "verse": "Perempuan-perempuan yang tua, sebagai seorang ibu, perempuan-perempuan muda sebagai saudari-saudari dengan segala kemurnian.\n\\s5 \n\\p",
+    "glPhrase": "purity",
+    "history": {
+      "pure": {
+        "yang murni": 1
+      }
+    },
+    "expected": [
+      "kemurnian"
+    ],
+    "selections": [
+      {
+        "text": "kemurnian",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 2
+      },
+      "tool": "translationWords",
+      "groupId": "purify",
+      "checkId": "s7s4",
+      "quote": "ἁγνίᾳ",
+      "quoteString": "ἁγνίᾳ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἁγνίᾳ",
+        "occurrence": 1,
+        "lemma": "ἁγνία",
+        "strong": "G00470",
+        "morph": "Gr,N,,,,,DFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "purify"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:2, tW purify, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-22-purify-xsy6",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "purify",
+    "verse": "Menumpangkan tangan-tangan dengan tergesa-gesa pada tidak satu orang pun. Jangan terlibat dalam dosa-dosa orang-orang lain. Jagalah dirimu murni.\n\\s5\n\\p",
+    "glPhrase": "pure",
+    "history": {
+      "pure": {
+        "yang murni": 1
+      },
+      "purity": {
+        "kemurnian": 1
+      }
+    },
+    "expected": [
+      "murni"
+    ],
+    "selections": [
+      {
+        "text": "murni",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 22
+      },
+      "tool": "translationWords",
+      "groupId": "purify",
+      "checkId": "xsy6",
+      "quote": "ἁγνὸν",
+      "quoteString": "ἁγνὸν",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἁγνὸν",
+        "occurrence": 1,
+        "lemma": "ἁγνός",
+        "strong": "G00530",
+        "morph": "Gr,NS,,,,AMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "purify"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:22, tW purify, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-4-reject-nfn7",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "reject",
+    "verse": "Karena semua ciptaan Allah {adalah} baik, dan tidak sesuatupun yang diterima dengan ucapan syukur {adalah} najis, \n\\p",
+    "glPhrase": "is to be rejected",
+    "history": {
+      "having rejected": {
+        "telah menolak": 1
+      }
+    },
+    "expected": [
+      "adalah:2 najis"
+    ],
+    "selections": [
+      {
+        "text": "adalah",
+        "occurrence": 2,
+        "occurrences": 2
+      },
+      {
+        "text": "najis",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 4
+      },
+      "tool": "translationWords",
+      "groupId": "reject",
+      "checkId": "nfn7",
+      "quote": "ἀπόβλητον",
+      "quoteString": "ἀπόβλητον",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "ἀπόβλητον",
+        "occurrence": 1,
+        "lemma": "ἀπόβλητος",
+        "strong": "G05790",
+        "morph": "Gr,NP,,,,NNS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "reject"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:4, tW reject, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-7-reject-dvpm",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "reject",
+    "verse": "Tetapi tolaklah cerita-cerita yang duniawi dan  yang disukai nenek-nenek tua. Sebaliknya, latihlah dirimu sendiri dalam kesalehan. \n\\p",
+    "glPhrase": "reject",
+    "history": {
+      "having rejected": {
+        "telah menolak": 1
+      },
+      "is to be rejected": {
+        "adalah najis": 1
+      }
+    },
+    "expected": [
+      "tolaklah"
+    ],
+    "selections": [
+      {
+        "text": "tolaklah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 7
+      },
+      "tool": "translationWords",
+      "groupId": "reject",
+      "checkId": "dvpm",
+      "quote": "παραιτοῦ",
+      "quoteString": "παραιτοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "παραιτοῦ",
+        "occurrence": 1,
+        "lemma": "παραιτέομαι",
+        "strong": "G38680",
+        "morph": "Gr,V,MPM2,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "reject"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:7, tW reject, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-11-reject-tvvu",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "reject",
+    "verse": "Tetapi tolaklah janda-janda yang lebih muda, karena ketika mereka menjadi tidak setia kepada Kristus, mereka ingin menikah, \n\\p",
+    "glPhrase": "reject",
+    "history": {
+      "having rejected": {
+        "telah menolak": 1
+      },
+      "is to be rejected": {
+        "adalah najis": 1
+      },
+      "reject": {
+        "tolaklah": 1
+      }
+    },
+    "expected": [
+      "tolaklah"
+    ],
+    "selections": [
+      {
+        "text": "tolaklah",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 11
+      },
+      "tool": "translationWords",
+      "groupId": "reject",
+      "checkId": "tvvu",
+      "quote": "παραιτοῦ",
+      "quoteString": "παραιτοῦ",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "παραιτοῦ",
+        "occurrence": 1,
+        "lemma": "παραιτέομαι",
+        "strong": "G38680",
+        "morph": "Gr,V,MPM2,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "reject"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:11, tW reject, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-6-satan-hyvy",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "satan",
+    "verse": "Ia bukan seorang petobat baru, agar ia tidak jatuh, dengan menjadi sombong, ke dalam penghakiman Iblis \n\\p",
+    "glPhrase": "of the devil",
+    "history": {
+      "to satan": {
+        "kepada setan": 1
+      }
+    },
+    "expected": [
+      "Iblis"
+    ],
+    "selections": [
+      {
+        "text": "Iblis",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 6
+      },
+      "tool": "translationWords",
+      "groupId": "satan",
+      "checkId": "hyvy",
+      "quote": [
+        {
+          "word": "τοῦ",
+          "occurrence": 1
+        },
+        {
+          "word": "διαβόλου",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τοῦ διαβόλου",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "διαβόλου",
+        "occurrence": 1,
+        "lemma": "διάβολος",
+        "strong": "G12280",
+        "morph": "Gr,NS,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "satan"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:6, tW satan, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-3-7-satan-zq5w",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "satan",
+    "verse": "Tetapi Ia juga harus memiliki nama baik dengan mereka di luar, sehingga ia tidak jatuh dalam hal yang memalukan dan perangkap Iblis.\n\\s5 \n\\p",
+    "glPhrase": "of the devil",
+    "history": {
+      "to satan": {
+        "kepada setan": 1
+      },
+      "of the devil": {
+        "iblis": 1
+      }
+    },
+    "expected": [
+      "Iblis"
+    ],
+    "selections": [
+      {
+        "text": "Iblis",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 3,
+        "verse": 7
+      },
+      "tool": "translationWords",
+      "groupId": "satan",
+      "checkId": "zq5w",
+      "quote": [
+        {
+          "word": "τοῦ",
+          "occurrence": 1
+        },
+        {
+          "word": "διαβόλου",
+          "occurrence": 1
+        }
+      ],
+      "quoteString": "τοῦ διαβόλου",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "τοῦ",
+        "occurrence": 1,
+        "lemma": "ὁ",
+        "strong": "G35880",
+        "morph": "Gr,EA,,,,GMS,"
+      },
+      {
+        "word": "διαβόλου",
+        "occurrence": 1,
+        "lemma": "διάβολος",
+        "strong": "G12280",
+        "morph": "Gr,NS,,,,GMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "satan"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 3:7, tW satan, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-2-15-save-u5pr",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "save",
+    "verse": "Namun demikian, ia akan diselamatkan melalui melahirkan anak, jika mereka tetap di dalam iman dan kasih dan pengudusan dengan pengendalian diri.\n\n\\s5",
+    "glPhrase": "she will be saved",
+    "history": {
+      "to be saved": {
+        "diselamatkan": 1
+      }
+    },
+    "expected": [
+      "ia akan diselamatkan"
+    ],
+    "selections": [
+      {
+        "text": "ia",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "akan",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "diselamatkan",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 2,
+        "verse": 15
+      },
+      "tool": "translationWords",
+      "groupId": "save",
+      "checkId": "u5pr",
+      "quote": "σωθήσεται",
+      "quoteString": "σωθήσεται",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "σωθήσεται",
+        "occurrence": 1,
+        "lemma": "σῴζω",
+        "strong": "G49820",
+        "morph": "Gr,V,IFP3,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "save"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 2:15, tW save, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-4-16-save-sd8s",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "save",
+    "verse": "Perhatikan dirimu sendiri dan pengajaran. Lanjutkanlah semuanya. Karena dengan melakukan ini, maka engkau akan menyelamatkan dirimu sendiri dan mereka yang mendengarkan engkau.\n\n\\s5",
+    "glPhrase": "you will save",
+    "history": {
+      "to be saved": {
+        "diselamatkan": 1
+      },
+      "she will be saved": {
+        "ia akan diselamatkan": 1
+      }
+    },
+    "expected": [
+      "engkau akan menyelamatkan"
+    ],
+    "selections": [
+      {
+        "text": "engkau",
+        "occurrence": 1,
+        "occurrences": 2
+      },
+      {
+        "text": "akan",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "menyelamatkan",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 4,
+        "verse": 16
+      },
+      "tool": "translationWords",
+      "groupId": "save",
+      "checkId": "sd8s",
+      "quote": "σώσεις",
+      "quoteString": "σώσεις",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "σώσεις",
+        "occurrence": 1,
+        "lemma": "σῴζω",
+        "strong": "G49820",
+        "morph": "Gr,V,IFA2,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "save"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 4:16, tW save, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-10-testimony-jc96",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "testimony",
+    "verse": "dikenal dalam perbuatan-perbuatan yang baik: jika ia membesarkan anak-anak, jika ia menerima orang asing, jika ia membasuh kaki orang-orang kudus, jika ia meringankan beban orang-orang yang menderita, jika ia telah berusaha melakukan setiap pekerjaan yang baik.\n\\s5 \n\\p",
+    "glPhrase": "being testified",
+    "history": {
+      "a testimony": {
+        "nama": 1
+      }
+    },
+    "expected": [
+      "dikenal"
+    ],
+    "selections": [
+      {
+        "text": "dikenal",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 10
+      },
+      "tool": "translationWords",
+      "groupId": "testimony",
+      "checkId": "jc96",
+      "quote": "μαρτυρουμένη",
+      "quoteString": "μαρτυρουμένη",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "μαρτυρουμένη",
+        "occurrence": 1,
+        "lemma": "μαρτυρέω",
+        "strong": "G31400",
+        "morph": "Gr,V,PPP,NFS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "testimony"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:10, tW testimony, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-19-testimony-ztau",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "testimony",
+    "verse": "Janganlah menerima tuduhan menentang seorang penatua kecuali jika berdasarkan dua atau tiga saksi. \n\\p",
+    "glPhrase": "witnesses",
+    "history": {
+      "a testimony": {
+        "nama": 1
+      },
+      "being testified": {
+        "dikenal": 1
+      }
+    },
+    "expected": [
+      "saksi"
+    ],
+    "selections": [
+      {
+        "text": "saksi",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 19
+      },
+      "tool": "translationWords",
+      "groupId": "testimony",
+      "checkId": "ztau",
+      "quote": "μαρτύρων",
+      "quoteString": "μαρτύρων",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "μαρτύρων",
+        "occurrence": 1,
+        "lemma": "μάρτυρος",
+        "strong": "G31440",
+        "morph": "Gr,N,,,,,GMP,"
+      }
+    ],
+    "tags": [
+      "training",
+      "testimony"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:19, tW testimony, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-5-21-testimony-zxm2",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "testimony",
+    "verse": "Aku menghimbau di depan Allah, dan Kristus Yesus, dan malaikat-malaikat terpilih, agar engkau menjaga hal-hal ini tanpa prasangka, melakukan tidak satupun berdasarkan keberpihakkan. \n\\p",
+    "glPhrase": "I declare",
+    "history": {
+      "a testimony": {
+        "nama": 1
+      },
+      "being testified": {
+        "dikenal": 1
+      },
+      "witnesses": {
+        "saksi": 1
+      }
+    },
+    "expected": [
+      "Aku menghimbau"
+    ],
+    "selections": [
+      {
+        "text": "Aku",
+        "occurrence": 1,
+        "occurrences": 1
+      },
+      {
+        "text": "menghimbau",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 5,
+        "verse": 21
+      },
+      "tool": "translationWords",
+      "groupId": "testimony",
+      "checkId": "zxm2",
+      "quote": "διαμαρτύρομαι",
+      "quoteString": "διαμαρτύρομαι",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "διαμαρτύρομαι",
+        "occurrence": 1,
+        "lemma": "διαμαρτύρομαι",
+        "strong": "G12630",
+        "morph": "Gr,V,IPM1,,S,"
+      }
+    ],
+    "tags": [
+      "training",
+      "testimony"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 5:21, tW testimony, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-1-18-timothy-fzud",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "timothy",
+    "verse": "Aku menempatkan perintah ini untukmu, hai anakku Timotius, sesuai dengan nubuat-nubuat yang telah mendahului mengenai engkau supaya dengan mereka engkau dapat bertarung pertarungan yang baik. \n\\p",
+    "glPhrase": "Timothy",
+    "history": {
+      "to timothy": {
+        "kepada timotius": 1
+      }
+    },
+    "expected": [
+      "Timotius"
+    ],
+    "selections": [
+      {
+        "text": "Timotius",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 1,
+        "verse": 18
+      },
+      "tool": "translationWords",
+      "groupId": "timothy",
+      "checkId": "fzud",
+      "quote": "Τιμόθεε",
+      "quoteString": "Τιμόθεε",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Τιμόθεε",
+        "occurrence": 1,
+        "lemma": "Τιμόθεος",
+        "strong": "G50950",
+        "morph": "Gr,N,,,,,VMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "timothy"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 1:18, tW timothy, GL en ult/v91_unfoldingWord"
+  },
+  {
+    "id": "train-id-1ti-6-20-timothy-brqp",
+    "targetLang": "id",
+    "glLang": "en",
+    "glOwner": "unfoldingWord",
+    "groupId": "timothy",
+    "verse": "Hai Timotius, jagalah apa yang telah dipercayakan, menghindari pembicaraan-pembicaraan duniawi dan pertentangan-pertentangan yang keliru disebut sebagai pengetahuan. \n\\p",
+    "glPhrase": "Timothy",
+    "history": {
+      "to timothy": {
+        "kepada timotius": 1
+      },
+      "timothy": {
+        "timotius": 1
+      }
+    },
+    "expected": [
+      "Timotius"
+    ],
+    "selections": [
+      {
+        "text": "Timotius",
+        "occurrence": 1,
+        "occurrences": 1
+      }
+    ],
+    "contextId": {
+      "reference": {
+        "bookId": "1ti",
+        "chapter": 6,
+        "verse": 20
+      },
+      "tool": "translationWords",
+      "groupId": "timothy",
+      "checkId": "brqp",
+      "quote": "Τιμόθεε",
+      "quoteString": "Τιμόθεε",
+      "occurrence": 1
+    },
+    "olWords": [
+      {
+        "word": "Τιμόθεε",
+        "occurrence": 1,
+        "lemma": "Τιμόθεος",
+        "strong": "G50950",
+        "morph": "Gr,N,,,,,VMS,"
+      }
+    ],
+    "tags": [
+      "training",
+      "timothy"
+    ],
+    "madeUp": false,
+    "source": "id_glt_1ti_book 6:20, tW timothy, GL en ult/v91_unfoldingWord"
+  }
+]

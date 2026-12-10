@@ -1,7 +1,7 @@
 {
   "name": "checking-tool-wrapper",
   "description": "Checking tool wrapper for translationCore App",
-  "version": "7.4.11",
+  "version": "8.0.0",
   "main": "lib/index.js",
   "files": [
     "lib",
@@ -20,14 +20,39 @@
     "lint": "eslint ./src",
     "lint:fix": "eslint ./src --fix",
     "test": "eslint ./src && jest",
+    "test:llm": "jest __tests__/llmModelSuitability.test.js",
+    "build:llm-eval-cases": "cross-env LLM_EVAL_BUILD_REAL=1 jest __tests__/buildLlmEvalRealCases.test.js",
+    "build:llm-training-data": "cross-env LLM_TRAINING_BUILD=1 jest __tests__/buildLlmTrainingData.test.js",
+    "build:tn-training-data": "cross-env LLM_TRAINING_BUILD=1 LLM_TRAINING_TOOL=translationNotes jest __tests__/buildLlmTrainingData.test.js",
+    "sync:llm-training": "rsync -rtv --modify-window=1 --exclude .venv/ --exclude .venv-gguf/ --exclude .llama.cpp/ ./llmTraining ./llmTrainingData ./llm-eval-results \"/Volumes/T7-2nd/uW Llm Training/\"",
+    "run:llm-training-data": "cross-env LLM_TRAINING_RUN=1 jest __tests__/runLlmTrainingData.test.js",
+    "check:llm-training-data": "cross-env LLM_TRAINING_CHECK=1 jest __tests__/findUnhelpfulTrainingCases.test.js",
+    "build:finetune-data": "cross-env LLM_FINETUNE_BUILD=1 jest __tests__/buildFineTuneData.test.js",
+    "build:prompt-eval-cases": "cross-env LLM_PROMPT_EVAL_BUILD=1 jest __tests__/buildPromptEvalCases.test.js",
+    "build:cipher-cases": "cross-env CIPHER_CASES_BUILD=1 jest __tests__/buildCipherCases.test.js",
+    "compare:cipher-runs": "cross-env CIPHER_COMPARE=1 jest __tests__/compareCipherRuns.test.js",
+    "calibrate:algorithm": "cross-env LLM_ALGO_CALIBRATE=1 jest __tests__/calibrateAlgorithm.test.js",
+    "add:ol-words": "cross-env LLM_OL_ADD_WORDS=1 jest __tests__/olHistory.test.js",
+    "measure:ol-history": "cross-env LLM_OL_MEASURE=1 jest __tests__/olHistory.test.js",
+    "measure:ol-cross-book": "cross-env LLM_OL_CROSS=1 jest __tests__/olCrossBook.test.js --testTimeout=3600000",
+    "measure:ol-ai-choice": "cross-env LLM_OL_AI_CHOICE=1 jest __tests__/olAiChoice.test.js",
     "fix": "eslint ./src --fix",
-    "prebuild": "rm -rf ./lib",
-    "build": "NODE_ENV=production babel ./src -d ./lib",
+    "bump:beta": "npm version prerelease --preid=beta --no-git-tag-version",
+    "prebuild": "node -e \"require('fs').rmSync('lib', { recursive: true, force: true })\"",
+    "build": "cross-env NODE_ENV=production babel ./src -d ./lib",
     "prepare": "npm run build",
     "prepublishOnly": "npm test && npm run build",
     "postpublish": "git tag v$npm_package_version && git push origin v$npm_package_version"
   },
   "jest": {
+    "testPathIgnorePatterns": [
+      "/node_modules/",
+      "<rootDir>/__tests__/helpers/",
+      "<rootDir>/llmTraining/"
+    ],
+    "modulePathIgnorePatterns": [
+      "<rootDir>/llmTraining/"
+    ],
     "setupFilesAfterEnv": [
       "<rootDir>/jest.setup.js"
     ],
@@ -52,13 +77,14 @@
     "react": "^16.14.0",
     "react-dom": "^16.14.0",
     "react-redux": "^7.1.1",
-    "string-punctuation-tokenizer": "^2.0.0",
+    "string-punctuation-tokenizer": "^2.2.0",
     "tc-electron-env": "^0.10.0",
-    "tc-source-content-updater": "^1.2.12",
+    "tc-source-content-updater": "^1.4.34",
     "tc-ui-toolkit": "^6.2.1",
     "tsv-groupdata-parser": "^0.10.0",
     "usfm-js": "^2.1.0",
-    "word-aligner": "^0.4.0"
+    "word-aligner": "^0.4.0",
+    "wordmap-lexer": "0.3.6"
   },
   "devDependencies": {
     "@babel/cli": "7.4.4",
@@ -76,6 +102,7 @@
     "babel-loader": "8.0.6",
     "babel-plugin-jest-hoist": "24.9.0",
     "bible-reference-range": "1.0.1",
+    "cross-env": "^7.0.3",
     "css-loader": "2.1.1",
     "enzyme": "3.10.0",
     "enzyme-adapter-react-16": "1.14.0",
@@ -98,15 +125,16 @@
     "react-redux": "7.1.1",
     "react-test-renderer": "16.14.0",
     "redux-mock-store": "1.5.3",
-    "string-punctuation-tokenizer": "2.0.0",
+    "string-punctuation-tokenizer": "2.2.0",
     "style-loader": "0.23.1",
     "tc-electron-env": "0.10.0",
-    "tc-source-content-updater": "1.2.12",
+    "tc-source-content-updater": "^1.4.34",
     "tc-tool": "4.0.1",
     "tc-ui-toolkit": "6.2.8",
     "tsv-groupdata-parser": "0.10.3",
     "usfm-js": "2.1.0",
-    "word-aligner": "0.4.0"
+    "word-aligner": "0.4.0",
+    "wordmap-lexer": "0.3.6"
   },
   "dependencies": {
     "@material-ui/icons": "3.0.2",
@@ -127,5 +155,9 @@
     "selections": "0.1.7",
     "semver": "6.3.0",
     "simple-git": "1.126.0"
+  },
+  "engines": {
+    "node": ">=16.14.0 <21",
+    "npm": ">=7.18.1"
   }
 }
