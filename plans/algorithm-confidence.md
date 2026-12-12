@@ -711,6 +711,93 @@ the 100 rule, `explain`), the AI path (cutoff 95), and a Commands entry for `npm
 and `calibrateAiConfidence.test.js`. `plans/algorithm-partial-match.md`: a note that its point scores are
 no longer the reported confidence. `llmTraining/README.md`: rebuilding the released model's data.
 
+### Step 8 (2026-12-12): the algorithm's options in the AI merge — measured, no `src` change
+
+**Question.** In AI mode `mergeBestSelections` orders the AI's and the algorithm's options by confidence.
+The AI's numbers (55, 75, 95) are mostly higher than the algorithm's, so when the algorithm's answer is
+right and the AI's is wrong, the algorithm's is not shown first. Can the algorithm's confidence be changed
+so that it is?
+
+**How measured.** Saved runs of the release models (0.6B R0v7 Q6_K, 1.7B R0v6 Q5_K_M, 4B R0v6 Q5_K_M;
+`llm-eval-results/{benchmark,ot-test,tamil}/cases/results`, the `bench-test-sv`, `ot-test` and
+`tamil-test-sv` sets, prompt `baseline`, seed 42; on the T7 backup) paired with the current algorithm's
+options and `explain` features, and the merge replayed offline. Checks: the 6,734 with history that the
+app sends to the AI (algorithm top below 95; checks the run answered without the AI but the current
+algorithm would not are left out). App top-1 here is the first option of the merged list (the
+algorithm's alone when the AI gave none). Throwaway scripts; not in the repo.
+
+**Calibration of the top option on those checks** (how often right at each confidence):
+
+| Confidence | AI 0.6B | AI 1.7B | AI 4B | Algorithm |
+|---|---|---|---|---|
+| 55 (AI) / 50-59 (algorithm) | 56% | 68% | 72% | 77% |
+| 75 (AI) / 80-89 (algorithm) | 75% | 79% | 79% | 85% |
+| 95 (AI) | 72% | 74% | 76% | |
+| algorithm 30-39 / 70-79 | | | | 68% / 68% |
+
+The AI's numbers are not better calibrated than the algorithm's: its 95s are right about 3 times in 4, and
+the algorithm's 50-59 are right more often than the AI's 55s.
+
+**When the two top answers differ** (algorithm right and AI wrong / AI right and algorithm wrong / both
+wrong): 0.6B 320 / 468 / 357, 1.7B 272 / 618 / 323, 4B 246 / 672 / 306. Calibration does not decide the
+order; who is right when they disagree does, and that is mostly the AI. Split by both confidences
+(AI 55/75/95 x algorithm band), no cell gives the algorithm a clear win for the 1.7B or 4B (the best,
+AI 95 with algorithm 70-79, is +8 / -3); the 0.6B has a few cells at +10 to +15. Split by the algorithm's
+features (path, exact key, count, `runsInVerse`, neighbour, `verbatimRenderings`) x AI confidence, the best
+cells are +4 to +12 checks and differ between models.
+
+**Changing the algorithm's confidence before the merge** (app top-1 of the 6,734):
+
+| Algorithm confidence | 0.6B | 1.7B | 4B |
+|---|---|---|---|
+| unchanged (today) | 4,561 (67.7%) | 4,921 (73.1%) | 5,059 (75.1%) |
+| x1.1 | 4,567 | 4,916 | 5,043 |
+| x1.2 | 4,569 | 4,918 | 5,042 |
+| x1.3 | 4,555 | 4,902 | 5,026 |
+| +10 | 4,573 | 4,924 | 5,044 |
+| +20 | 4,558 | 4,879 | 4,973 |
+| x0.8 | 4,529 | 4,928 | 5,067 |
+| never above the AI's options | 4,527 | 4,929 | 5,072 |
+
+No change moves app top-1 by more than ±0.4 points, and each change that helps one model costs another.
+
+**One consistent pattern: the AI's answer contains the algorithm's.** When the AI's top answer has every
+word of the algorithm's top answer plus more, and the algorithm's is a verbatim rendering of the exact GL
+key, the algorithm is right 16 / 4 (0.6B), 20 / 5 (1.7B), 12 / 6 (4B) times. The extra words are mostly a
+preposition or particle the translators did not align: `of God` for `God` (en, Titus), `فِي أُورُشَلِيمَ` for
+`أُورُشَلِيمَ`, `إِلَى ٱلرَّبِّ` for `ٱلرَّبِّ` (Arabic Luke, 1 Samuel), `của Bô ô` for `Bô ô` (Vietnamese Ruth).
+The algorithm scores these 70 because a second history rendering is verbatim in the verse
+(`verbatimRenderings` 2). A merge rule putting the algorithm's option first in that case (no confidence
+change):
+
+| App top-1 | 0.6B | 1.7B | 4B |
+|---|---|---|---|
+| all (6,734) | +12 | +15 | +6 |
+| bench-test-sv (2,403) | +8 | +7 | +4 |
+| ot-test (950) | +4 | +9 | +3 |
+| tamil-test-sv (3,381) | 0 | -1 | -1 |
+
+About 0.1-0.2 points; the Tamil cases where it is wrong are verb phrases (`ஞானஸ்நானம் பெற்றார்கள்`, where
+the longer AI answer is right).
+
+**Where the rest is.** With the 1.7B a right answer is in the merged list but not first in 364 checks (5.4
+points), 272 of them the algorithm's top answer. The confidences cannot separate these from the 618
+checks the other way round; that needs other evidence (original-language history, the AI's answer
+matching a lower algorithm option, the placement signals of `plans/repeated-words-placement.md`).
+
+Caveats: the AI runs had no original-language history (the app now sends it to the algorithm); one run
+per model.
+
+**Decided 2026-12-12 (author): (2), the contained-answer rule.** The algorithm marks an option that is
+a verbatim rendering of the exact GL key `isExactHistoryRendering: true` (on every call, not only with
+`explain`). `mergeBestSelections` moves the algorithm's top option just before the AI's top option when it
+is so marked and the AI's top option holds every one of its words (same text and occurrence) and more;
+both keep their confidences, so in that case the confidences shown no longer fall from first to last, and
+the move is logged. The saved runs replayed through the real `getBestSelections` and `mergeBestSelections`
+give the measured result exactly: 4,573 / 4,936 / 5,065 right first suggestions (0.6B / 1.7B / 4B, +12 /
++15 / +6 of 6,734). Unit tests in `LlmRequestQueue.test.js`; four algorithm tests now expect the flag.
+`npm test`: 45 suites, 709 tests pass.
+
 ## Summary (2026-11-21)
 
 On the held-out projects (6,076 checks, never used for fitting), the algorithm's confidence now follows the

@@ -2861,13 +2861,19 @@ export async function getBestTWordSelectionWithConfidenceAlgorithm(
     .slice(0, 3)
     .map(({
       selections, confidence, matchScore, features,
-    }, rank) => (explain ? {
+    }, rank) => ({
       selections,
       confidence,
-      features: {
-        ...features, verbatimRenderings, candidates: candidates.size, rank, matchScore,
-      },
-    } : { selections, confidence }));
+      // a rendering chosen before for this exact GL phrase, found word for word: in AI mode
+      // `mergeBestSelections` shows it before a longer AI answer that contains it
+      // (plans/algorithm-confidence.md, Step 8)
+      ...(features.exactKey && features.path === 'verbatim' && { isExactHistoryRendering: true }),
+      ...(explain && {
+        features: {
+          ...features, verbatimRenderings, candidates: candidates.size, rank, matchScore,
+        },
+      }),
+    }));
 
   // // Log the results for debugging
   // console.log('algorithm response:', {

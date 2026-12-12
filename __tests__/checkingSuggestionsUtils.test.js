@@ -396,6 +396,7 @@ describe('getBestTWordSelectionWithConfidenceAlgorithm explain', () => {
     expect(options[0]).toEqual({
       selections: [{ text: 'la', occurrence: 1 }, { text: 'iglesia', occurrence: 1 }],
       confidence: 50, // not certain: 'la iglesia' occurs twice in the verse (x 0.5)
+      isExactHistoryRendering: true, // the exact GL key's rendering, word for word (mergeBestSelections)
     });
   });
 
@@ -403,7 +404,7 @@ describe('getBestTWordSelectionWithConfidenceAlgorithm explain', () => {
     const plain = await getBestTWordSelectionWithConfidenceAlgorithm(words, 'es-419', 'church', 'en', history);
     const explained = await getBestTWordSelectionWithConfidenceAlgorithm(words, 'es-419', 'church', 'en', history, { explain: true });
 
-    expect(explained.map(({ selections, confidence }) => ({ selections, confidence }))).toEqual(plain);
+    expect(explained.map(({ features, ...option }) => option)).toEqual(plain);
     expect(explained[0].features).toMatchObject({
       path: 'verbatim',
       exactKey: true,

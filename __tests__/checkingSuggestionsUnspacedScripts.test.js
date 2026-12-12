@@ -78,7 +78,11 @@ describe('algorithm with Chinese history', () => {
   test('finds a rendering written without spaces', async () => {
     const options = await getBestTWordSelectionWithConfidenceAlgorithm(
       getWordList(VERSE), 'zh', 'reject', 'en', { reject: { '弃绝他': 6 } });
-    expect(options[0]).toEqual({ selections: [{ text: '弃绝', occurrence: 1 }, { text: '他', occurrence: 1 }], confidence: 100 });
+    expect(options[0]).toEqual({
+      selections: [{ text: '弃绝', occurrence: 1 }, { text: '他', occurrence: 1 }],
+      confidence: 100,
+      isExactHistoryRendering: true,
+    });
   });
 
   test('getBestSelections returns the selection as verse text', async () => {
@@ -90,6 +94,8 @@ describe('algorithm with Chinese history', () => {
       selectionsData: { selections: { reject: { '弃绝他': 6 } } },
       contextId: { occurrence: 1 },
     }]);
-    expect(result.bestSelections[0]).toEqual({ selections: [{ text: '弃绝他', occurrence: 1 }], confidence: 100 });
+    expect(result.bestSelections[0]).toEqual({
+      selections: [{ text: '弃绝他', occurrence: 1 }], confidence: 100, isExactHistoryRendering: true,
+    });
   });
 });

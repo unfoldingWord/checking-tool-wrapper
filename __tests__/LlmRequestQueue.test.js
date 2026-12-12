@@ -331,4 +331,54 @@ describe('LlmRequestQueue merges algorithm suggestions into AI suggestions', () 
       log.mockRestore();
     }
   });
+
+  describe('mergeBestSelections puts an exact history rendering before a longer AI answer holding it', () => {
+    const words = (...texts) => texts.map(text => ({ text, occurrence: 1 }));
+    const aiOf = { selections: words('of', 'God'), confidence: 95 };
+    const algorithmGod = {
+      selections: words('God'), confidence: 70, isAlgorithmSuggestion: true, isExactHistoryRendering: true,
+    };
+    let log;
+
+    beforeEach(() => {
+      log = jest.spyOn(console, 'log').mockImplementation(() => {});
+    });
+
+    afterEach(() => {
+      log.mockRestore();
+    });
+
+    test('moves the algorithm option just before the AI option, keeping both confidences', () => {
+      const lower = { selections: words('Lord'), confidence: 40, isAlgorithmSuggestion: true };
+
+      expect(mergeBestSelections([aiOf], [algorithmGod, lower])).toEqual([algorithmGod, aiOf, lower]);
+      expect(log).toHaveBeenCalledWith(expect.stringContaining('mergeBestSelections - moved "God:1"'));
+    });
+
+    test('keeps the confidence order when the algorithm option is not an exact history rendering', () => {
+      const { isExactHistoryRendering, ...fromRelatedKey } = algorithmGod;
+
+      expect(mergeBestSelections([aiOf], [fromRelatedKey])).toEqual([aiOf, fromRelatedKey]);
+    });
+
+    test('keeps the confidence order when the AI answer is another occurrence or other words', () => {
+      const secondGod = { selections: [{ text: 'of', occurrence: 1 }, { text: 'God', occurrence: 2 }], confidence: 95 };
+      const other = { selections: words('of', 'Christ'), confidence: 95 };
+
+      expect(mergeBestSelections([secondGod], [algorithmGod])).toEqual([secondGod, algorithmGod]);
+      expect(mergeBestSelections([other], [algorithmGod])).toEqual([other, algorithmGod]);
+    });
+
+    test('only compares the top options', () => {
+      const aiGod = { selections: words('God'), confidence: 95 };
+
+      // the AI's second option holds the words, not its first
+      expect(mergeBestSelections([aiGod, aiOf], [algorithmGod])[0]).toEqual({
+        ...aiGod, isAiSuggestion: true, isAlgorithmSuggestion: true,
+      });
+      // the algorithm's second option is held in the AI's answer, not its first
+      const algorithmLord = { ...algorithmGod, selections: words('Lord'), confidence: 75 };
+      expect(mergeBestSelections([aiOf], [algorithmLord, algorithmGod])).toEqual([aiOf, algorithmLord, algorithmGod]);
+    });
+  });
 });

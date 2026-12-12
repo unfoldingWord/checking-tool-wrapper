@@ -7,12 +7,49 @@ import {
 } from './checkingSuggestionsUtils';
 
 /**
+ * Key of an option's words and occurrences, e.g. `[["la",1],["iglesia",1]]`.
+ * @param {object} option - a suggestion option
+ * @returns {string}
+ */
+const optionWordsKey = option => JSON.stringify((option?.selections || []).map(({ text, occurrence }) => [text, occurrence]));
+
+/**
+ * Whether the AI's top option holds every word of `algorithmOption` (same text and occurrence) and
+ * more. Then the AI has usually added a word the translators leave out (`of God` for `God`, `إِلَى
+ * ٱلرَّبِّ` for `ٱلرَّبِّ`), and when the algorithm's option is a rendering chosen before for this exact GL
+ * phrase, found word for word (`isExactHistoryRendering`), it was right 3-4 times as often as the AI
+ * (plans/algorithm-confidence.md, Step 8).
+ * @param {object} aiTop - the AI's top option
+ * @param {object} algorithmOption - the algorithm's top option
+ * @returns {boolean}
+ */
+function aiAnswerContainsHistoryRendering(aiTop, algorithmOption) {
+  if (!aiTop || !algorithmOption?.isExactHistoryRendering) {
+    return false;
+  }
+
+  const wordKey = ({ text, occurrence }) => `${text}\u0000${occurrence}`;
+  const aiWords = new Set((aiTop.selections || []).map(wordKey));
+  const algorithmWords = new Set((algorithmOption.selections || []).map(wordKey));
+  return algorithmWords.size > 0 && aiWords.size > algorithmWords.size &&
+    [...algorithmWords].every(word => aiWords.has(word));
+}
+
+/**
  * Merges the AI's and the algorithm's suggestion options, best first. An option whose words and
  * occurrences are in both lists is kept once, with the higher confidence (the AI's on a tie), and is
  * marked both `isAiSuggestion` and `isAlgorithmSuggestion`; each option dropped that way is logged.
+ *
+ * One exception to the confidence order: when the AI's top option holds every word of the algorithm's
+ * top option and more, and the algorithm's is a rendering chosen before for this exact GL phrase,
+ * found word for word (`isExactHistoryRendering`), the algorithm's option is moved just before the AI's,
+ * keeping both confidences (so the confidences shown no longer fall from first to last). Measured on
+ * the release models' benchmark runs: +6 to +15 right first suggestions of 6,734 checks sent to the AI
+ * (plans/algorithm-confidence.md, Step 8).
  * @param {Array<object>} aiOptions - the AI's `bestSelections`
  * @param {Array<object>} algorithmOptions - the algorithm's `bestSelections`
- * @returns {Array<object>} - the merged options, sorted by confidence (highest first)
+ * @returns {Array<object>} - the merged options, sorted by confidence (highest first) but for the
+ *   exception above
  */
 export function mergeBestSelections(aiOptions = [], algorithmOptions = []) {
   const byWords = new Map();
@@ -24,7 +61,7 @@ export function mergeBestSelections(aiOptions = [], algorithmOptions = []) {
   algorithmOptions.forEach(option => sourceOf.set(option, 'algorithm'));
 
   for (const option of [...aiOptions, ...algorithmOptions]) {
-    const words = JSON.stringify((option?.selections || []).map(({ text, occurrence }) => [text, occurrence]));
+    const words = optionWordsKey(option);
     const kept = byWords.get(words);
 
     if (!kept || option.confidence > kept.confidence) {
@@ -41,8 +78,25 @@ export function mergeBestSelections(aiOptions = [], algorithmOptions = []) {
       console.log(`mergeBestSelections - dropped ${describe(option)}, same words as ${describe(kept)}`);
     }
   }
+
   // sort is stable, so on equal confidence the AI's options stay first
-  return [...byWords.values()].sort((a, b) => b.confidence - a.confidence);
+  const merged = [...byWords.values()].sort((a, b) => b.confidence - a.confidence);
+  const [aiTop] = aiOptions;
+  const [algorithmTop] = algorithmOptions;
+
+  if (aiAnswerContainsHistoryRendering(aiTop, algorithmTop)) {
+    const aiIndex = merged.indexOf(byWords.get(optionWordsKey(aiTop)));
+    const algorithmIndex = merged.indexOf(byWords.get(optionWordsKey(algorithmTop)));
+
+    if (aiIndex >= 0 && algorithmIndex > aiIndex) {
+      const [moved] = merged.splice(algorithmIndex, 1);
+      merged.splice(aiIndex, 0, moved);
+      console.log(`mergeBestSelections - moved ${describe(moved)} before ${describe(merged[aiIndex + 1])}, ` +
+        'which holds its words and more');
+    }
+  }
+
+  return merged;
 }
 
 /**
