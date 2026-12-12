@@ -15,13 +15,12 @@
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
-import {
-  getWordList, normalizeForCompare, placeSelectionsInVerse,
-} from '../src/utils/checkingSuggestionsUtils';
+import { getWordList, placeSelectionsInVerse } from '../src/utils/checkingSuggestionsUtils';
 import { getCheckOlPlace } from '../src/utils/originalLanguageUtils';
 import { normalizePhrase, optionText } from '../scripts/compare-prompt-variants';
 import { makeOlBibleLoader } from './helpers/olHistoryHelpers';
 import { heldOutFiles } from './helpers/adversarialFamilies';
+import { toFirstRun } from './helpers/mergedListHelpers';
 
 const RUN = process.env.REPEATED_PLACEMENT_RESCORE === '1';
 const ROOT = path.resolve(__dirname, '..');
@@ -30,37 +29,7 @@ const SETS = ['known-hist', 'known-nohist', 'tamil-hist', 'tamil-nohist'];
 const METHODS = ['Algorithm', '0.6b', '1.7b', '4b'];
 const CUTOFF = 95;
 
-/**
- * The selections put back on the first run of their words (the inverse of moving them), when they
- * are an adjacent run of verse words; otherwise unchanged.
- * @param {Array<{text: string, occurrence: number}>} selections
- * @param {string[]} wordList
- * @param {string} langId
- * @returns {Array<{text: string, occurrence: number}>}
- */
-export function toFirstRun(selections, wordList, langId) {
-  const positions = (selections || []).map(({ text, occurrence }) => {
-    let seen = 0;
-    return wordList.findIndex(word => word === text && ++seen === (occurrence || 1));
-  });
-
-  if (!positions.length || positions.some((p, i) => p < 0 || (i && p !== positions[i - 1] + 1))) {
-    return selections;
-  }
-
-  const normalized = wordList.map(word => normalizeForCompare(word, langId));
-  const runWords = positions.map(p => normalized[p]);
-  const start = normalized.findIndex((_, s) => runWords.every((word, o) => normalized[s + o] === word));
-  return runWords.map((_, offset) => {
-    const text = wordList[start + offset];
-    let occurrence = 0;
-
-    for (let i = 0; i <= start + offset; i++) {
-      occurrence += wordList[i] === text ? 1 : 0;
-    }
-    return { text, occurrence };
-  });
-}
+export { toFirstRun }; // moved to helpers/mergedListHelpers.js, also used by scoreMergedList.test.js
 
 describe('repeated-words placement rescoring', () => {
   test('toFirstRun puts a moved selection back on the first run', () => {

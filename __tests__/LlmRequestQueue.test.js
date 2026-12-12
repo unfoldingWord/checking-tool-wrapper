@@ -349,24 +349,31 @@ describe('LlmRequestQueue merges algorithm suggestions into AI suggestions', () 
     });
 
     test('moves the algorithm option just before the AI option, keeping both confidences', () => {
-      const lower = { selections: words('Lord'), confidence: 40, isAlgorithmSuggestion: true };
+      const lower = {
+        selections: words('Lord'), confidence: 40, isAlgorithmSuggestion: true,
+      };
 
       expect(mergeBestSelections([aiOf], [algorithmGod, lower])).toEqual([algorithmGod, aiOf, lower]);
       expect(log).toHaveBeenCalledWith(expect.stringContaining('mergeBestSelections - moved "God:1"'));
     });
 
     test('keeps the confidence order when the algorithm option is not an exact history rendering', () => {
-      const { isExactHistoryRendering, ...fromRelatedKey } = algorithmGod;
+      const fromRelatedKey = {
+        selections: words('God'), confidence: 70, isAlgorithmSuggestion: true,
+      };
 
       expect(mergeBestSelections([aiOf], [fromRelatedKey])).toEqual([aiOf, fromRelatedKey]);
     });
 
-    test('keeps the confidence order when the AI answer is another occurrence or other words', () => {
+    test('does not move for an AI answer of another occurrence or other words (only the next rule swaps them)', () => {
       const secondGod = { selections: [{ text: 'of', occurrence: 1 }, { text: 'God', occurrence: 2 }], confidence: 95 };
       const other = { selections: words('of', 'Christ'), confidence: 95 };
+      const lower = { selections: words('Lord'), confidence: 80 };
 
-      expect(mergeBestSelections([secondGod], [algorithmGod])).toEqual([secondGod, algorithmGod]);
-      expect(mergeBestSelections([other], [algorithmGod])).toEqual([other, algorithmGod]);
+      // with an option between them, the AI answer stays first
+      expect(mergeBestSelections([secondGod, lower], [algorithmGod])).toEqual([secondGod, lower, algorithmGod]);
+      expect(mergeBestSelections([other, lower], [algorithmGod])).toEqual([other, lower, algorithmGod]);
+      expect(log).not.toHaveBeenCalledWith(expect.stringContaining('which holds its words and more'));
     });
 
     test('only compares the top options', () => {
@@ -376,9 +383,71 @@ describe('LlmRequestQueue merges algorithm suggestions into AI suggestions', () 
       expect(mergeBestSelections([aiGod, aiOf], [algorithmGod])[0]).toEqual({
         ...aiGod, isAiSuggestion: true, isAlgorithmSuggestion: true,
       });
-      // the algorithm's second option is held in the AI's answer, not its first
-      const algorithmLord = { ...algorithmGod, selections: words('Lord'), confidence: 75 };
-      expect(mergeBestSelections([aiOf], [algorithmLord, algorithmGod])).toEqual([aiOf, algorithmLord, algorithmGod]);
+
+      // the algorithm's second option is held in the AI's answer, not its first: not moved before the AI's
+      // answer for that (the next rule swaps the first two, since `Lord` is an exact history rendering)
+      const algorithmLord = {
+        ...algorithmGod, selections: words('Lord'), confidence: 75,
+      };
+      log.mockClear();
+      expect(mergeBestSelections([aiOf], [algorithmLord, algorithmGod])).toEqual([algorithmLord, aiOf, algorithmGod]);
+      expect(log).not.toHaveBeenCalledWith(expect.stringContaining('which holds its words and more'));
+    });
+  });
+
+  describe('mergeBestSelections puts an exact history rendering in second place before a first option that is not one', () => {
+    const words = (...texts) => texts.map(text => ({ text, occurrence: 1 }));
+    const exact = (text, confidence) => ({
+      selections: words(text), confidence, isAlgorithmSuggestion: true, isExactHistoryRendering: true,
+    });
+    let log;
+
+    beforeEach(() => {
+      log = jest.spyOn(console, 'log').mockImplementation(() => {});
+    });
+
+    afterEach(() => {
+      log.mockRestore();
+    });
+
+    test('swaps the first two, keeping both confidences', () => {
+      const ai = { selections: words('fe'), confidence: 95 };
+      const algorithm = exact('creer', 70);
+      const third = {
+        selections: words('amor'), confidence: 40, isAlgorithmSuggestion: true,
+      };
+
+      expect(mergeBestSelections([ai], [algorithm, third])).toEqual([algorithm, ai, third]);
+      expect(log).toHaveBeenCalledWith(expect.stringContaining('mergeBestSelections - moved "creer:1" (algorithm, confidence 70), a rendering chosen before'));
+    });
+
+    test('swaps when the second option is the AI copy of an exact history rendering', () => {
+      const aiFe = { selections: words('fe'), confidence: 95 };
+      const aiCreer = { selections: words('creer'), confidence: 90 };
+      const merged = mergeBestSelections([aiFe, aiCreer], [exact('creer', 70)]);
+
+      expect(merged.map(option => option.selections[0].text)).toEqual(['creer', 'fe']);
+      expect(merged[0]).toMatchObject({
+        confidence: 90, isAiSuggestion: true, isAlgorithmSuggestion: true,
+      });
+    });
+
+    test('keeps the order when the first option is an exact history rendering too, also as the AI copy', () => {
+      const aiFe = { selections: words('fe'), confidence: 95 };
+
+      expect(mergeBestSelections([], [exact('fe', 80), exact('creer', 70)]).map(option => option.confidence)).toEqual([80, 70]);
+      expect(mergeBestSelections([aiFe], [exact('fe', 80), exact('creer', 70)]).map(option => option.selections[0].text))
+        .toEqual(['fe', 'creer']);
+    });
+
+    test('keeps the order when the second option is not an exact history rendering, or there is one option', () => {
+      const ai = { selections: words('fe'), confidence: 95 };
+      const related = {
+        selections: words('creer'), confidence: 70, isAlgorithmSuggestion: true,
+      };
+
+      expect(mergeBestSelections([ai], [related])).toEqual([ai, related]);
+      expect(mergeBestSelections([ai], [])).toEqual([ai]);
     });
   });
 });

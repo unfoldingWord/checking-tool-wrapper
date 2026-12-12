@@ -36,6 +36,7 @@
     "measure:ol-history": "cross-env LLM_OL_MEASURE=1 jest __tests__/olHistory.test.js",
     "measure:ol-cross-book": "cross-env LLM_OL_CROSS=1 jest __tests__/olCrossBook.test.js --testTimeout=3600000",
     "measure:ol-ai-choice": "cross-env LLM_OL_AI_CHOICE=1 jest __tests__/olAiChoice.test.js",
+    "score:merged-list": "cross-env MERGED_LIST_SCORE=1 jest __tests__/scoreMergedList.test.js",
     "fix": "eslint ./src --fix",
     "bump:beta": "npm version prerelease --preid=beta --no-git-tag-version",
     "prebuild": "node -e \"require('fs').rmSync('lib', { recursive: true, force: true })\"",

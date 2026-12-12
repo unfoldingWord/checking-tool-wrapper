@@ -64,7 +64,12 @@ import {
   fetchAlignmentQuoteIndex,
   getQuoteAlignmentHistory,
 } from './utils/alignmentQuoteHistoryUtils';
-import { TRANSLATION_NOTES } from './common/constants';
+import { TRANSLATION_NOTES, TRANSLATION_WORDS } from './common/constants';
+import {
+  countEdgeWords,
+  getEdgeWordsForVerse,
+  readProjectSelectionEntries,
+} from './utils/edgeWordUtils';
 import {
   countOlSelections,
   getCheckOlKeys,
@@ -120,6 +125,13 @@ const selectionsData = {
   // each check's `olHistory`
   olSelections: null,
 };
+
+/**
+ * Edge-word counts of the current project's saved translationWords selections, every group of the
+ * book (`countEdgeWords`; plans/combined-suggestion-quality.md, Step 2); `key` is the project folder and
+ * book they were read for. Cleared when a selection is saved.
+ */
+const edgeWordsCache = { key: null, counts: null };
 
 /** books of the original-language bibles read for the history, by book id */
 const olBooksCache = {};
@@ -422,6 +434,7 @@ function Container({
                   selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId, gatewayLanguageQuote_),
                   olWords: getOlWordsForCheck(projectSaveLocation, contextId),
                   placement: getPlacementForCheck(projectSaveLocation, contextId, verseText, targetLanguageDetails?.id),
+                  edgeWords: getEdgeWordsForCheck(projectSaveLocation, contextId, verseText, targetLanguageDetails?.id),
                 };
 
                 // eslint-disable-next-line no-await-in-loop
@@ -677,6 +690,40 @@ function Container({
   }
 
   /**
+   * The edge-word counts of the words of a check's verse, from the project's saved translationWords
+   * selections in every group of the book except the check's own verse, for the edge-word option
+   * that `LlmRequestQueue` adds (`addEdgeWordOption`; plans/combined-suggestion-quality.md, Step 2).
+   * The project's selections are read once per project and book, and again after a selection is saved.
+   * @param {string} projectSaveLocation - path to the current project folder
+   * @param {object} checkContextId - the check
+   * @param {string} verseText - the check's target verse text
+   * @param {string} targetLanguageId
+   * @returns {object|null} - null for other tools, or when nothing could be read
+   */
+  function getEdgeWordsForCheck(projectSaveLocation, checkContextId, verseText, targetLanguageId) {
+    const bookId = checkContextId?.reference?.bookId;
+
+    if (toolName !== TRANSLATION_WORDS || !projectSaveLocation || !bookId) {
+      return null;
+    }
+
+    try {
+      const cacheKey = `${projectSaveLocation}\u0000${bookId}`;
+
+      if (edgeWordsCache.key !== cacheKey) {
+        const entries = readProjectSelectionEntries(projectSaveLocation, toolName, bookId,
+          contextId => getVerseText(targetBible, contextId, true)?.verseText);
+        edgeWordsCache.counts = countEdgeWords(entries, targetLanguageId);
+        edgeWordsCache.key = cacheKey;
+      }
+      return getEdgeWordsForVerse(edgeWordsCache.counts, verseText, checkContextId.reference, targetLanguageId);
+    } catch (e) {
+      console.warn(`getEdgeWordsForCheck - could not read the edge words`, e);
+      return null;
+    }
+  }
+
+  /**
    * What `getBestSelections` needs to place a suggestion on the right copy of its words when they
    * occur more than once in the verse (`placeSelectionsInVerse`; plans/repeated-words-placement.md):
    * where the check's original-language quote sits in its verse, and the target words the project's
@@ -757,6 +804,8 @@ function Container({
    * @param {Array} data.oldSelections - selections before the change
    */
   function updateSelectionsData(data) {
+    // the edge-word counts are read again with this selection
+    edgeWordsCache.key = null;
     const alignedGLText = cleanGlQuote(data?.alignedGLText);
     const newSelections = data?.newSelections;
     const oldSelections = data?.oldSelections;
@@ -1152,6 +1201,7 @@ function Container({
       selectionsData: getSelectionsDataForCheck(projectSaveLocation, contextId, alignedGLText),
       olWords: getOlWordsForCheck(projectSaveLocation, contextId),
       placement: getPlacementForCheck(projectSaveLocation, contextId, verseText, targetLanguageDetails?.id),
+      edgeWords: getEdgeWordsForCheck(projectSaveLocation, contextId, verseText, targetLanguageDetails?.id),
       targetLanguageDetails,
       verseText,
     });

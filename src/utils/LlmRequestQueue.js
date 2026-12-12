@@ -1,5 +1,6 @@
 import { ALGORITHM } from '../common/constants';
 import delay from './delay';
+import { addEdgeWordOption } from './edgeWordUtils';
 import {
   getBestSelections,
   redactOptions,
@@ -46,10 +47,18 @@ function aiAnswerContainsHistoryRendering(aiTop, algorithmOption) {
  * keeping both confidences (so the confidences shown no longer fall from first to last). Measured on
  * the release models' benchmark runs: +6 to +15 right first suggestions of 6,734 checks sent to the AI
  * (plans/algorithm-confidence.md, Step 8).
+ *
+ * Then, when the second option is such a rendering (the algorithm gave its words with
+ * `isExactHistoryRendering`) and the first is not, the two are swapped, again keeping both
+ * confidences. The first is then an answer never chosen for this GL phrase, usually the AI's.
+ * Measured on the release models' benchmark, OT and Tamil runs (9,250 checks): +14 / +9 / +9 right
+ * first suggestions for the 0.6B / 1.7B / 4B, no set losing more than one. On held-out NEW-DEV and
+ * FT-DEV runs of the older D3 models: +48 and +24 of 1,539
+ * (plans/combined-suggestion-quality.md, Step 1).
  * @param {Array<object>} aiOptions - the AI's `bestSelections`
  * @param {Array<object>} algorithmOptions - the algorithm's `bestSelections`
  * @returns {Array<object>} - the merged options, sorted by confidence (highest first) but for the
- *   exception above
+ *   two exceptions above
  */
 export function mergeBestSelections(aiOptions = [], algorithmOptions = []) {
   const byWords = new Map();
@@ -94,6 +103,18 @@ export function mergeBestSelections(aiOptions = [], algorithmOptions = []) {
       console.log(`mergeBestSelections - moved ${describe(moved)} before ${describe(merged[aiIndex + 1])}, ` +
         'which holds its words and more');
     }
+  }
+
+  // words of the algorithm's options that are renderings chosen before for this exact GL phrase; an
+  // option of both kept as the AI's copy does not carry the flag itself
+  const exactHistoryWords = new Set(algorithmOptions.filter(option => option?.isExactHistoryRendering).map(optionWordsKey));
+  const isExactHistory = option => exactHistoryWords.has(optionWordsKey(option));
+
+  if (merged.length > 1 && isExactHistory(merged[1]) && !isExactHistory(merged[0])) {
+    const [first, second] = merged;
+    merged.splice(0, 2, second, first);
+    console.log(`mergeBestSelections - moved ${describe(second)}, a rendering chosen before for this phrase, ` +
+      `before ${describe(first)}`);
   }
 
   return merged;
@@ -547,6 +568,8 @@ export class LlmRequestQueue {
           // read before the fallback below clears llmQueryUrl and llmUseLocalServer
           const llmMode = isLlmRequest(requestData);
           let haveAsuggestion = this.testIfWeHaveASuggestion(result);
+          // the algorithm's options, which carry `isExactHistoryRendering`, for the edge-word option
+          let algorithmOptions = result?.model === ALGORITHM ? result.bestSelections : null;
 
           // in AI mode the algorithm suggestions are also made and merged with the AI's (unless the
           // algorithm already answered first); if the AI gave none, the algorithm's are used alone
@@ -556,6 +579,8 @@ export class LlmRequestQueue {
               ...requestData, llmQueryUrl: '', llmUseLocalServer: false,
             });
 
+            algorithmOptions = algorithmResult?.bestSelections;
+
             if (!haveAsuggestion) {
               // console.log(`processNextRequest - empty suggestion, using algorithm`);
               algorithmResult.llmError = result?.error;
@@ -564,6 +589,17 @@ export class LlmRequestQueue {
             } else if (this.testIfWeHaveASuggestion(algorithmResult)) {
               result.bestSelections = mergeBestSelections(result.bestSelections, algorithmResult.bestSelections);
             }
+          }
+
+          // a second option of the first plus a word the translator usually includes at that edge
+          // (plans/combined-suggestion-quality.md, Step 2)
+          if (requestData?.edgeWords && !result?.error && result?.bestSelections?.length) {
+            result.bestSelections = addEdgeWordOption(result.bestSelections, {
+              verseText: requestData.verseText,
+              edgeWords: requestData.edgeWords,
+              langId: requestData.targetLanguageDetails?.id,
+              exactHistoryOptions: algorithmOptions || [],
+            });
           }
 
           if (haveAsuggestion && llmMode) {
