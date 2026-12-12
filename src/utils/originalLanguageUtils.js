@@ -243,6 +243,39 @@ export function getCheckOlPlace(contextId, olBook) {
   return null;
 }
 
+/**
+ * How many times the first word of a check's original-language quote occurs in its OL verse (compared
+ * as `getCheckOlPlace` finds it: exactly, else loosely). When the target verse has as many copies of a
+ * suggestion's words, the check's occurrence tells which copy renders it (`placeSelectionsInVerse`;
+ * plans/combined-suggestion-quality.md, Step 3).
+ * @param {object} contextId - the check's context
+ * @param {object|null} olBook - the check's book of the OL bible, keyed by chapter then verse
+ * @returns {number|null} - null when the verse or the quote is not found
+ */
+export function getCheckOlCount(contextId, olBook) {
+  const {
+    chapter, verse, bookId,
+  } = contextId?.reference || {};
+  const verseObjects = olBook?.[chapter]?.[verse]?.verseObjects;
+  const quoteWords = verseObjects && getQuoteOlWords(contextId, verseObjects);
+
+  if (!quoteWords) {
+    return null;
+  }
+
+  const verseWords = getOlVerseWords(verseObjects);
+  const origLangId = getOrigLangId(bookId);
+  const { word, occurrence } = quoteWords[0];
+
+  for (const toKey of [w => normalizeForCompare(w, origLangId), w => getLooseOlForm(w, origLangId)]) {
+    if (findNth(verseWords, word, occurrence, toKey)) {
+      const wanted = toKey(word);
+      return verseWords.filter(verseWord => toKey(verseWord.text) === wanted).length;
+    }
+  }
+  return null;
+}
+
 /** the English lexicons of the OL words, by testament, in `resources/en/lexicons` */
 const OL_LEXICONS = { G: 'ugl', H: 'uhl' };
 

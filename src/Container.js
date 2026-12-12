@@ -72,6 +72,7 @@ import {
 } from './utils/edgeWordUtils';
 import {
   countOlSelections,
+  getCheckOlCount,
   getCheckOlKeys,
   getCheckOlPlace,
   getCheckOlWordsWithGlosses,
@@ -751,6 +752,7 @@ function Container({
     }
     return {
       olPlace: olBook ? getCheckOlPlace(checkContextId, olBook) : null,
+      olCount: olBook ? getCheckOlCount(checkContextId, olBook) : null,
       alignedSelections,
     };
   }

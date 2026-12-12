@@ -63,7 +63,7 @@ import path from 'path';
 import {
   getBestSelections, getWordList, ALGORITHM_CERTAIN_CONFIDENCE,
 } from '../src/utils/checkingSuggestionsUtils';
-import { getCheckOlPlace } from '../src/utils/originalLanguageUtils';
+import { getCheckOlCount, getCheckOlPlace } from '../src/utils/originalLanguageUtils';
 import { addEdgeWordOption, getEdgeWordsForVerse } from '../src/utils/edgeWordUtils';
 import { testCaseToSelectionOptions, optionText } from './helpers/suggestionsHelpers';
 import { buildRunOlHistories, makeOlBibleLoader } from './helpers/olHistoryHelpers';
@@ -285,9 +285,11 @@ describe('mergedListHelpers', () => {
           options.explainAlgorithm = true;
         }
 
-        const olPlace = olBibles ?
-          getCheckOlPlace(options.contextId, olBibles.getBook(options.contextId?.reference?.bookId)) : null;
-        const placement = Number.isFinite(olPlace) ? { occurrence: options.contextId?.occurrence, olPlace } : null;
+        const olBook = olBibles ? olBibles.getBook(options.contextId?.reference?.bookId) : null;
+        const olPlace = olBook ? getCheckOlPlace(options.contextId, olBook) : null;
+        const placement = Number.isFinite(olPlace) ? {
+          occurrence: options.contextId?.occurrence, olPlace, olCount: getCheckOlCount(options.contextId, olBook),
+        } : null;
 
         if (placement) {
           options.placement = placement;

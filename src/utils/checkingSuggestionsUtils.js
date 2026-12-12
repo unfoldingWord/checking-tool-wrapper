@@ -1675,6 +1675,15 @@ function selectionsStart(selections, wordList) {
 }
 
 /**
+ * Largest distance, as a share of the verse, between the OL place and the copy the check's occurrence
+ * picks, for `placeSelectionsInVerse` to take that copy when the OL verse has as many copies of the
+ * quote's word as the target verse has of the suggestion's words (plans/combined-suggestion-quality.md,
+ * Step 3: on the case files' 6,449 repeated answers, 89.6% → 91.6% right copies, no language worse; without
+ * this limit, 91.0% and Russian, Persian and Bengali a little worse).
+ */
+export const OCCURRENCE_MATCH_MAX_PLACE_DISTANCE = 0.3;
+
+/**
  * Places a suggestion on the right copy of its words when they occur more than once in the verse
  * (plans/repeated-words-placement.md). Both suggestion paths place a rendering at its first match;
  * this moves it to another run of the same words, chosen by, in order:
@@ -1682,7 +1691,10 @@ function selectionsStart(selections, wordList) {
  *    (the translator's statement of which words render it): the run nearest them;
  * 2. `olPlace`: where the original-language quote sits in its verse, as a share of the verse
  *    (`getCheckOlPlace`): the run at the nearest share of the target verse. On the case files this
- *    chose the right run for 88.8% of repeated answers, against 64.3% for the occurrence;
+ *    chose the right run for 88.8% of repeated answers, against 64.3% for the occurrence. But when the
+ *    quote's word occurs in the OL verse as many times as the target verse has runs (`olCount`), the
+ *    nth run for the check's nth occurrence, if it is within {@link OCCURRENCE_MATCH_MAX_PLACE_DISTANCE}
+ *    of the OL place (the same counts make the occurrence direct evidence);
  * 3. `occurrence`: the check's occurrence of its quote: the nth run, as `moveSelectionsToOccurrence`.
  * Applied only when it is safe: the selections are an adjacent run of verse words, placed on the
  * first of the non-overlapping runs of the same words (compared with `normalizeForCompare`), and the
@@ -1693,6 +1705,8 @@ function selectionsStart(selections, wordList) {
  * @param {object} [placement]
  * @param {number} [placement.occurrence] - the check's occurrence of its original-language quote
  * @param {number|null} [placement.olPlace] - from `getCheckOlPlace`, 0 to 1
+ * @param {number|null} [placement.olCount] - from `getCheckOlCount`: copies of the quote's first
+ *   word in the OL verse
  * @param {Array<{text: string, occurrence: number}>|null} [placement.alignedSelections] - the
  *   check's aligned target words in the project, when the verse is aligned
  * @param {string} [langId=''] - target-language code, for lowercasing
@@ -1736,13 +1750,19 @@ export function placeSelectionsInVerse(selections, wordList, placement = {}, lan
   const nearest = distance => runStarts.reduce((best, start, i) =>
     (distance(start) < distance(runStarts[best]) ? i : best), 0);
   const aligned = selectionsStart(placement.alignedSelections, wordList);
-  const { occurrence, olPlace } = placement;
+  const {
+    occurrence, olPlace, olCount,
+  } = placement;
+  const share = start => start / wordList.length;
   let run;
 
   if (aligned !== null) {
     run = nearest(start => Math.abs(start - aligned));
   } else if (Number.isFinite(olPlace)) {
-    run = nearest(start => Math.abs(start / wordList.length - olPlace));
+    const nth = (occurrence || 1) - 1;
+    const countsMatch = olCount === runStarts.length && nth < runStarts.length &&
+      Math.abs(share(runStarts[nth]) - olPlace) <= OCCURRENCE_MATCH_MAX_PLACE_DISTANCE;
+    run = countsMatch ? nth : nearest(start => Math.abs(share(start) - olPlace));
   } else {
     run = occurrence > 1 && runStarts.length >= occurrence ? occurrence - 1 : 0;
   }

@@ -68,6 +68,25 @@ describe('original-language history', () => {
     expect(getCheckOlPlace(contextId(1), null)).toBeNull();
   });
 
+  test('getCheckOlCount counts the quote\'s first word in its OL verse, or gives null', () => {
+    // eslint-disable-next-line global-require
+    const { getCheckOlCount } = require('../src/utils/originalLanguageUtils');
+    const book = {
+      1: {
+        1: {
+          verseObjects: [olWord('καὶ', 'καί', 'G25320'), olWord('πίστιν', 'πίστις', 'G41020'),
+            olWord('καὶ', 'καί', 'G25320'), olWord('πίστιν', 'πίστις', 'G41020'), olWord('ἐλπίδα', 'ἐλπίς', 'G16800')],
+        },
+      },
+    };
+    const { contextId } = check('tit', 1, 1, 'πίστιν');
+
+    expect(getCheckOlCount(contextId, book)).toBe(2);
+    expect(getCheckOlCount({ ...contextId, quote: 'ἐλπίδα' }, book)).toBe(1);
+    expect(getCheckOlCount({ ...contextId, quote: 'ἀγάπη' }, book)).toBeNull();
+    expect(getCheckOlCount(contextId, null)).toBeNull();
+  });
+
   test('getCheckOlKeys and getOlHistoryForCheck find the check\'s keys, or give null', () => {
     const olSelections = { lemma: { 'πίστις': { fe: 2 } }, form: {} };
     const { contextId } = check('tit', 1, 2, 'πίστει');

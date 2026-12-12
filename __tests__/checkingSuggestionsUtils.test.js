@@ -358,6 +358,17 @@ describe('placeSelectionsInVerse (plans/repeated-words-placement.md)', () => {
     ['an occurrence past the runs keeps the first', { occurrence: 3 }, first],
     ['aligned words not in the verse fall back to the OL place', { alignedSelections: [{ text: 'Señor', occurrence: 1 }], olPlace: 0.75 }, second],
     ['nothing to go on keeps the first run', {}, first],
+    // Step 3 of plans/combined-suggestion-quality.md: as many OL copies as runs make the occurrence direct
+    // evidence, when its run is near the OL place (the runs are at 0.18 and 0.73 of the verse)
+    ['as many OL copies as runs: the nth run, though the OL place is nearer the first', {
+      olPlace: 0.44, occurrence: 2, olCount: 2,
+    }, second],
+    ['without as many OL copies, the OL place chooses', {
+      olPlace: 0.44, occurrence: 2, olCount: 3,
+    }, first],
+    ['the nth run too far from the OL place: the OL place chooses', {
+      olPlace: 0.6, occurrence: 1, olCount: 2,
+    }, second],
   ])('%s', (_, placement, expected) => {
     expect(placeSelectionsInVerse(first, verse, placement, 'es-419')).toEqual(expected);
   });

@@ -323,8 +323,47 @@ These match the offline net counts: 1.7B +85-5 = +80 with all verses, and +47-5 
   - Algorithm alone: 846 → 911 / 891.
 - **Real projects** are between the two cases: a translator who checks a book group by group has saved selections across the whole book for the groups already done.
 
-### Step 3: the right words at another copy (75 checks, 1.7B, with the app's placement)
-The author earlier turned down a second suggestion on another copy. Look first at why `placeSelectionsInVerse` chose the wrong copy in these 75 (55 of them Tamil). Then bring them to the author: fix the placement, or reconsider the second-copy option for these cases only.
+### Step 3: the right words at another copy (75 checks, 1.7B, with the app's placement) (done 2026-12-12)
+The author earlier turned down a second suggestion on another copy. Look first at why `placeSelectionsInVerse` chose the wrong copy in these 75 (55 of them Tamil). Then bring them to the author: fix the placement, or reconsider the second-copy option for these cases only. (The author chose: improve placement only, Q3.)
+
+#### Result (2026-12-12): one placement rule, +14 top-1 for each model
+
+**Why the copy was wrong.** For an unaligned verse the app takes the copy nearest the original-language (OL) place, as a share of the verse. That works poorly where the word order differs most from Greek and Hebrew: Tamil, which puts the verb last, was 74% right, against 85-98% for most other languages. In the app an aligned verse is placed by its alignment instead, so this is about unaligned verses only.
+
+**Signals measured** (`WRONG_COPY_DUMP=1 npx jest --no-watchman __tests__/wrongCopyPlacement.test.js` writes the signals per check; the analysis scripts are in the session's scratchpad). On the 560 checks of the eval sets whose answer repeats, right copy:
+
+| Signal | All | Tamil | Arabic |
+|---|---|---|---|
+| OL place (the app before) | 86.2% | 74.4% | 96.5% |
+| occurrence alone | 64.8% | 74.0% | 58.9% |
+| **occurrence when the OL verse has as many copies of the quote's word as the target verse has runs, else OL place** | **90.4%** | **84.3%** | 97.7% |
+| a per-project map from OL place to target place, learned from the project's other answers | 81.8% | 65.0% | 96.5% |
+| GL place (where the GL phrase sits in the GL verse) | 72.0% | 60.5% | 82.6% |
+
+The count match makes the occurrence direct evidence: with two copies of the Greek word and two copies of the target words, the check's second occurrence is the second copy. The learned map did worse and was dropped.
+
+**Checked on all case files** (`llmTrainingData`, 6,449 repeated answers): count match alone, 89.6% → 91.0% (175 gained, 82 lost, p 7e-9), but Russian (-2), Persian (-3) and Bengali (-1) a little worse. With a guard, that the nth copy lies within 0.3 of the OL place (`OCCURRENCE_MATCH_MAX_PLACE_DISTANCE`): 91.6% (153 gained, 25 lost) and no language worse; Tamil gains less (+11 instead of +22 checks). The guard was chosen on this data.
+
+**In the app.**
+- `getCheckOlCount` (`originalLanguageUtils.js`) counts the quote's first word in its OL verse.
+- `Container.js` adds it to each request's `placement` (`olCount`).
+- `placeSelectionsInVerse` takes the nth copy when the counts match and the guard holds, else the nearest copy to the OL place, as before.
+
+**Real-code check** (`npm run score:merged-list`):
+
+| | top-1 before → after | top-2 (no edge words) |
+|---|---|---|
+| 0.6B R0v7 | 7,093 → 7,107 | 7,461 → 7,475 |
+| 1.7B R0v6 | 7,452 → 7,466 | 7,787 → 7,801 |
+| 4B R0v6 | 7,576 → 7,590 | 7,912 → 7,926 |
+| algorithm alone | 5,777 → 5,787 | 6,013 → 6,023 |
+
+- By set, top-1: bench +5/+6/+5, OT -1 for each model (one check), Tamil +10/+9/+10.
+- Wrong-copy misses for the 1.7B: 75 → 62. Without the guard, 33 of the 75 would have been fixed; with it, 13.
+- With the edge-word option too (all verses): top-2 7,548 / 7,881 / 7,991.
+- Held-out (NEW-DEV + FT-DEV, D3 models), top-1: 996 → 1,002 and 1,051 → 1,057; algorithm 735 → 737.
+
+**Left:** the 62 still wrong are mostly Tamil checks where the counts differ or the guard blocks the move. Placing while parsing the AI's answer (`plans/repeated-words-placement.md`, Future) is still open.
 
 ### Step 4: a second row from the AI (for the 464 with no shared word, and the too-short ones)
 Retrain with labels holding a second row. For example: the algorithm's best other option when it differs, the history rendering one word shorter or longer, or the answer from another history key. Give each row a confidence measured on held-out data (proposal 5).
