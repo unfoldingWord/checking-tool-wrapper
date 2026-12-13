@@ -6,8 +6,10 @@
 import { mergeBestSelections } from '../../src/utils/LlmRequestQueue';
 import {
   ALGORITHM_CERTAIN_CONFIDENCE, getWordList, normalizeForCompare, placeSelectionsInVerse, toVerseTextSelections,
+  parseLlmSelectionOptions,
 } from '../../src/utils/checkingSuggestionsUtils';
 import { countEdgeWords } from '../../src/utils/edgeWordUtils';
+
 import { normalizePhrase, optionText } from './suggestionsHelpers';
 
 /** how the list of a check was built */
@@ -457,4 +459,32 @@ export function edgeWordCountsBefore(counts, reference) {
     byVerse: Object.fromEntries(Object.entries(counts?.byVerse || {})
       .filter(([key]) => before(key.split(':').map(Number)))),
   };
+}
+
+/**
+ * The AI's second answers from token probabilities (`__tests__/aiSecondAnswer.test.js`), parsed as the
+ * app parses an AI answer and placed as the app places it, best probability first; ones not in the
+ * verse are dropped.
+ * @param {Array<{text: string, prob: number}>} alts
+ * @param {string} verseText
+ * @param {object|null} placement
+ * @param {string} langId
+ * @returns {Array<{option: object, prob: number}>}
+ */
+export function parseAiAlts(alts, verseText, placement, langId) {
+  const wordList = getWordList(verseText || '');
+  return (alts || []).map(({ text, prob }) => {
+    const [option] = parseLlmSelectionOptions(text, wordList);
+
+    if (!option) {
+      return null;
+    }
+
+    const [placed] = placement ? placeOptionsAgain([option], verseText, placement, langId) : [option];
+    return {
+      option: {
+        ...placed, isAiSuggestion: true, isAiAltSuggestion: true,
+      }, prob,
+    };
+  }).filter(Boolean).sort((a, b) => b.prob - a.prob);
 }

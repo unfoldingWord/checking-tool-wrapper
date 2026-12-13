@@ -50,6 +50,12 @@
  *                              from saved selections: `all` (default; every other verse, a finished
  *                              project), `earlier` (only verses before the check, a project checked
  *                              from the start of the book) or `none`
+ *   MERGED_LIST_AI_ALT         a file from `__tests__/aiSecondAnswer.test.js`: the AI's second answers from
+ *                              token probabilities, for MERGED_LIST_AI_ALT_MODEL (default the 1.7B); each
+ *                              row gets `aiAlts` (text, prob, right), and with MERGED_LIST_AI_ALT_MIN_PROB
+ *                              the most likely one at or above it goes second, on the AI and fallback
+ *                              paths, before the edge-word option (plans/combined-suggestion-quality.md,
+ *                              Step 4)
  *   MERGED_LIST_EXPLAIN        set to 1 to run the algorithm with `explainAlgorithm` and add to each row of
  *                              `checks.jsonl` the algorithm's options with their `features` (`algorithm`)
  *                              the AI's options as placed (`aiOptions`) and the verse's words as the app
@@ -60,6 +66,7 @@
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
+import { addAiRunnerUpOption } from '../src/utils/aiRunnerUpUtils';
 import {
   getBestSelections, getWordList, ALGORITHM_CERTAIN_CONFIDENCE,
 } from '../src/utils/checkingSuggestionsUtils';
@@ -69,7 +76,7 @@ import { testCaseToSelectionOptions, optionText } from './helpers/suggestionsHel
 import { buildRunOlHistories, makeOlBibleLoader } from './helpers/olHistoryHelpers';
 import {
   LIST_PATHS, MISS_KINDS, ONE_WORD_KINDS,
-  addToTally, buildAppList, buildCaseEdgeWordCounts, classifyMiss, edgeWordCountsBefore, edgeWordProjectOf, findOneWordOff, formatMergedListReport, newTally, placeOptionsAgain,
+  addToTally, buildAppList, parseAiAlts, buildCaseEdgeWordCounts, classifyMiss, edgeWordCountsBefore, edgeWordProjectOf, findOneWordOff, formatMergedListReport, newTally, placeOptionsAgain,
   rightRank, scoreList, toFirstRun, wordOverlap,
 } from './helpers/mergedListHelpers';
 
@@ -225,6 +232,11 @@ describe('mergedListHelpers', () => {
     const placementMode = process.env.MERGED_LIST_PLACEMENT || 'ol';
     const explain = process.env.MERGED_LIST_EXPLAIN === '1';
     const edgeMode = process.env.MERGED_LIST_EDGE_WORDS || 'all';
+    const aiAltPath = process.env.MERGED_LIST_AI_ALT;
+    const aiAltModel = process.env.MERGED_LIST_AI_ALT_MODEL || 'uw-tw-qwen3-1.7b-r0v6-q5_k_m';
+    const aiAltMinProb = process.env.MERGED_LIST_AI_ALT_MIN_PROB ? Number(process.env.MERGED_LIST_AI_ALT_MIN_PROB) : null;
+    const aiAlts = aiAltPath ? new Map(fs.readFileSync(resolve(aiAltPath), 'utf8').split('\n').filter(Boolean)
+      .map(line => JSON.parse(line)).map(row => [row.id, row.alts])) : null;
 
     if (!['all', 'earlier', 'none'].includes(edgeMode)) {
       throw new Error(`MERGED_LIST_EDGE_WORDS must be 'all', 'earlier' or 'none', not '${edgeMode}'`);
@@ -317,15 +329,22 @@ describe('mergedListHelpers', () => {
             buildAppList({
               algorithmOptions, aiResult, certainConfidence,
             });
-          const built = edgeWords ? {
+          const alts = aiAlts && model === aiAltModel && [LIST_PATHS.AI, LIST_PATHS.FALLBACK].includes(appList.path) ?
+            parseAiAlts(aiAlts.get(testCase.id), options.verseText, placement, options.targetLanguageDetails?.id) : null;
+          const withAlt = alts && aiAltMinProb !== null ? {
             ...appList,
-            list: addEdgeWordOption(appList.list, {
+            // the app's own function, with the most likely runner-up as the app makes it
+            list: addAiRunnerUpOption(appList.list, alts[0], { minProb: aiAltMinProb, exactHistoryOptions: algorithmOptions }),
+          } : appList;
+          const built = edgeWords ? {
+            ...withAlt,
+            list: addEdgeWordOption(withAlt.list, {
               verseText: options.verseText,
               edgeWords,
               langId: options.targetLanguageDetails?.id,
               exactHistoryOptions: algorithmOptions,
             }),
-          } : appList;
+          } : withAlt;
           const score = scoreList(built, testCase, options.verseText);
           addToTally(tallies[name][model], score);
           addToTally(tallies.ALL[model], score);
@@ -343,6 +362,11 @@ describe('mergedListHelpers', () => {
               algorithm: !!o.isAlgorithmSuggestion,
             })),
             ...score,
+            ...(alts && {
+              aiAlts: alts.map(({ option, prob }) => ({
+                text: optionText(option), prob, right: rightRank([option], testCase.expected) === 0,
+              })),
+            }),
             ...(explain && {
               algorithm: algorithmOptions.map(o => ({
                 text: optionText(o), confidence: o.confidence, features: o.features,

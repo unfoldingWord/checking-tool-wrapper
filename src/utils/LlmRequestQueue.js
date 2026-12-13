@@ -1,5 +1,6 @@
 import { ALGORITHM } from '../common/constants';
 import delay from './delay';
+import { addAiRunnerUpOption } from './aiRunnerUpUtils';
 import { addEdgeWordOption } from './edgeWordUtils';
 import {
   getBestSelections,
@@ -570,6 +571,8 @@ export class LlmRequestQueue {
           let haveAsuggestion = this.testIfWeHaveASuggestion(result);
           // the algorithm's options, which carry `isExactHistoryRendering`, for the edge-word option
           let algorithmOptions = result?.model === ALGORITHM ? result.bestSelections : null;
+          // the AI's runner-up answer, kept when the algorithm's list is used in place of the AI's
+          const aiRunnerUp = result?.aiRunnerUp;
 
           // in AI mode the algorithm suggestions are also made and merged with the AI's (unless the
           // algorithm already answered first); if the AI gave none, the algorithm's are used alone
@@ -589,6 +592,12 @@ export class LlmRequestQueue {
             } else if (this.testIfWeHaveASuggestion(algorithmResult)) {
               result.bestSelections = mergeBestSelections(result.bestSelections, algorithmResult.bestSelections);
             }
+          }
+
+          // the AI's runner-up answer second, from its token probabilities (plans/combined-suggestion-quality.md,
+          // Step 4); added before the edge-word option, which goes in second when it applies, as scored
+          if (aiRunnerUp && !result?.error && result?.bestSelections?.length) {
+            result.bestSelections = addAiRunnerUpOption(result.bestSelections, aiRunnerUp, { exactHistoryOptions: algorithmOptions || [] });
           }
 
           // a second option of the first plus a word the translator usually includes at that edge

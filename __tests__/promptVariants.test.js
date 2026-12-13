@@ -1348,8 +1348,10 @@ describe('OL2 in the app: ORIGINAL WORDS for single requests with no history (ad
       // eslint-disable-next-line require-atomic-updates
       global.fetch = originalFetch;
     }
-    expect(bodies).toHaveLength(1);
+    // asked with the token probabilities for the runner-up answer, then, as the server refused, without
+    expect(bodies.map(body => !!body.logprobs)).toEqual([true, false]);
     expect(bodies[0].messages).toEqual(buildSingleRequestMessages(testCase).messages);
+    expect(bodies[1].messages).toEqual(bodies[0].messages);
     expect(bodies[0].messages[1].content).toContain('ORIGINAL WORDS (Greek): ἐκκλησία (G1577)');
   });
 });

@@ -365,11 +365,113 @@ The count match makes the occurrence direct evidence: with two copies of the Gre
 
 **Left:** the 62 still wrong are mostly Tamil checks where the counts differ or the guard blocks the move. Placing while parsing the AI's answer (`plans/repeated-words-placement.md`, Future) is still open.
 
-### Step 4: a second row from the AI (for the 464 with no shared word, and the too-short ones)
+### Step 4: a second row from the AI (for the 464 with no shared word, and the too-short ones) (done 2026-12-12: the runner-up answer from token probabilities, no retrain)
 Retrain with labels holding a second row. For example: the algorithm's best other option when it differs, the history rendering one word shorter or longer, or the answer from another history key. Give each row a confidence measured on held-out data (proposal 5).
 - This is the only step that changes the model, and the most costly.
 - Run it after Steps 1-2 show how much a second slot is worth.
 - Check it does not lower top-1 (D2 widened answers).
+
+#### Result (2026-12-12): the cheap check, the model's runner-up answer from token probabilities
+
+Before any retrain (Q4), I measured the answer the current 1.7B (R0v6 Q5_K_M) would have given next.
+
+**Method** (`__tests__/aiSecondAnswer.test.js`, `AI_ALT=1`; 9,250 checks, about 70 minutes on llama-server with `-np 4`):
+1. Send the app's prompt (`buildSingleRequestMessages`, kept equal to the app's by the exporter's parity test) to llama-server's `/completion` at temperature 0, with the top 5 token probabilities.
+2. In the answer field (the closing quote included, which gives a longer answer), find where the runner-up token is most likely.
+3. Force that token by its id and let the model finish greedily.
+4. The scorer (`MERGED_LIST_AI_ALT`, `MERGED_LIST_AI_ALT_MIN_PROB`) parses that answer as the app does, places it, and puts it second on the AI and fallback paths when the runner-up token's probability is at least the cutoff. It is skipped when its words are already listed, or when option 2 is an exact history rendering. It goes in before the edge-word option.
+
+**Only the single most likely branch.** Taking the next branch when the first is already listed did worse (+223 net against +284 at 0.5%, offline count). A listed runner-up agrees with the list, and the next branch mostly pushes a right option 2 down. Moving a listed runner-up from third to second changed about 30 checks, so that was dropped too.
+
+**Offline sweep** (1.7B, most likely branch only, without the exact-history skip):
+
+| Cutoff | Shown | Right when shown | Gained top-2 | Lost | Net | bench / OT / Tamil |
+|---|---|---|---|---|---|---|
+| 0.5% | 3,630 | 10% | 378 | 94 | +284 | +108 / +36 / +140 |
+| 1% | 3,166 | 12% | 368 | 89 | +279 | +105 / +33 / +141 |
+| 2% | 2,645 | 13% | 347 | 78 | +269 | +97 / +33 / +139 |
+| 5% | 1,963 | 16% | 310 | 66 | +244 | +91 / +30 / +123 |
+
+**Real code** (`npm run score:merged-list`). Top-1 is unchanged (7,466); top-2 out of 9,250:
+
+| | no edge words | edge words, all verses |
+|---|---|---|
+| no runner-up | 7,801 | 7,881 |
+| runner-up, cutoff 1% | **8,056 (+255)** | **8,098** (+217) |
+| runner-up, cutoff 5% | 8,023 (+222) | 8,067 (+186) |
+
+- **By set, cutoff 1%, no edge words:** bench 2,998 → 3,101, OT 1,270 → 1,303, Tamil 3,533 → 3,652. Tamil gains most, unlike the edge-word option.
+- **Size:** the largest gain of this plan. With both options, the 1.7B's top-2 is 87.5%, up from 84.2% at the start of the plan, and the checks with no right option fall from 1,450 to 1,042.
+- **Overlap:** the two options overlap. Edge words add +80 alone, but only +42 on top of the runner-up.
+- **Cost:** at 1%, a runner-up is shown in about a third of checks, and is right 12% of the time. At 5%, in a fifth of checks, right 16%.
+- **Not measured:** the 0.6B and 4B, and held-out data. The cutoff was chosen on these sets.
+
+**What the app would need** (written before it was built; see "In the app" below):
+1. **Token probabilities from the server.** OpenAI-style `logprobs` / `top_logprobs` on chat completions. Both servers translationCore uses give them (see "Server check" below).
+2. **A second request** that continues the answer from the forced token. llama-server's `/completion` takes token ids. Over chat completions it would need an assistant prefill as text, and a runner-up token can be part of a character (seen in Bengali), so that path needs care.
+3. **Changes in translationCore** (`electronite/queryAiApisFromMainProcess.js`) to pass the logprobs settings through, and return the probabilities, when queries go through `window.AiAPIs`.
+4. **Cost:** one extra request for about a third of the checks, about 0.3 s each on this computer.
+
+#### Server check (2026-12-12): which servers give token probabilities
+
+translationCore talks to two kinds of server, both through streamed `/v1/chat/completions` (`electronite/queryAiApisFromMainProcess.js`):
+- the llama-server it bundles (`electronite/llamaServerManager.js`, llama.cpp b12651, router mode over `~/translationCore/models`, with an API key);
+- any OpenAI-compatible server at a URL, LM Studio by default.
+
+Ollama is not installed here and was not checked.
+
+**Probe results** (a one-off probe script, then `aiSecondAnswer.test.js` with the new `AI_ALT_MODE=chat`, `AI_ALT_MODEL` and `AI_ALT_KEY`):
+
+| | bundled llama-server b12651 (router) | LM Studio 0.4.30, GGUF | LM Studio, MLX |
+|---|---|---|---|
+| `logprobs` + `top_logprobs` 5, not streamed | yes, with token `id` and `bytes` | yes, `bytes`, no `id` | yes, `bytes`, no `id` |
+| same, streamed (as the app sends) | yes | yes | yes |
+| final assistant message continued (prefill) | yes; the reply repeats the prefill | yes; the reply is only what follows | continues, but put `</think>` after it (stock Qwen3 0.6B) |
+| `/completion` with token ids | yes, through the router (needs `model`) | no (`Unexpected endpoint`) | no |
+| `/v1/completions` logprobs | yes | `logprobs: null` | `logprobs: null` |
+
+**Does a text prefill find the same runner-up as the token-id branch?** Same 300 checks (first 100 of bench, OT, Tamil), most likely branch only, the 1.7B in `~/translationCore/models` (not the r0v6 build scored above):
+- **Bundled server, chat prefill vs token ids:** when the forced start can be sent as text, the answer is the same (168 of 169). But a start that ends inside a character cannot be sent as text: that left out 61 of 100 bench and 70 of 100 Tamil checks (none in OT, which has Arabic and Vietnamese answers whose branch points fell on whole characters).
+- **LM Studio, chat prefill:** it never gives a start that ends inside a character. Its token strings for partial characters seem to lose bytes, so the forced start is often a bare space, and the model then writes a number or `।` (e.g. `"খ্রীষ্ট 95"` where the token-id branch gives `"খ্রীষ্ট খ্রীষ্ট"`). Its first answers also differ from llama.cpp's in 4-11% of checks (known: LM Studio's engine on the Mac).
+- **Wrong first answers fixed by the runner-up** (exact match of the answer field, not the app's scorer; small sample):
+
+| | bench (18 wrong) | OT | Tamil (34 wrong) | all |
+|---|---|---|---|---|
+| bundled, token ids | 10 | 8 of 25 | 7 | 25 |
+| bundled, chat prefill | 5 | 8 of 25 | 4 | 17 |
+| LM Studio, chat prefill | 7 | 12 of 29 | 2 | 21 |
+
+- 255 of 300 LM Studio checks failed with 4 requests at a time, while the model was loaded on demand. The cause was not looked at. All 300 ran one at a time.
+
+**What this means for the app:**
+- With the bundled llama-server, use `/completion` with token ids for the branch. translationCore owns that server, so the main process can call it directly. Over chat completions, more than half of the non-Latin branches are lost.
+- With LM Studio, only the text prefill is possible. It works for Latin and Arabic script, and is much weaker for Tamil.
+- Either way, translationCore's main process needs a new call: return the probabilities from the first request, and run the branch request.
+
+#### In the app (2026-12-12)
+
+**checking-tool-wrapper:**
+- `src/utils/aiRunnerUpUtils.js`: finding the branch (`findRunnerUpBranch`), whole-character checks, and `addAiRunnerUpOption`, which the scorer now uses too.
+- `getBestTWordSelectionWithConfidenceFromLlm` (single requests, thinking off, `lmOptions.runnerUp` not false):
+  1. The first query asks for 5 top tokens. A server that refuses is asked again without them, and is not asked for them again in the session.
+  2. **The second request is only made when the first query took less than 1.5 s** (`AI_RUNNER_UP_MAX_FIRST_QUERY_MS`), and only when the runner-up token is at least 1% likely (`AI_RUNNER_UP_MIN_PROB`).
+  3. When the tokens have ids (llama.cpp), the answer is continued by token ids (`completeAiTokens`); if that fails, or there are no ids (LM Studio), as a text prefill, unless the start ends inside a character.
+  4. The parsed answer is returned as `aiRunnerUp` (`{option, prob}`, the option marked `isAiSuggestion` and `isAiRunnerUp`), outside `bestSelections`.
+- `getBestSelections` places it like the other options; `LlmRequestQueue` adds it on the AI and fallback paths, after the merge and before the edge-word option, as scored.
+- Batches (`llmGrouping` above 1) get no runner-up.
+
+**translationCore** (`electronite/`):
+- `queryAiApiFromMainProcess` takes `topLogprobs` (and returns `tokenLogprobs` from the stream) and `prefill`.
+- New `completeTokensFromMainProcess` and `window.AiAPIs.completeTokens` (`ai-apis:complete-tokens`, with `localServer`).
+- `features`: `logprobs`, `prefill`, `tokenCompletion`. An older translationCore has none of them, and gets no runner-up.
+
+**Checks:**
+- `npm run score:merged-list` with the app's `addAiRunnerUpOption`: top-1 7,466, top-2 8,056 (no edge words) and 8,098 (edge words), the same as above.
+- End to end (wrapper → translationCore's main-process code → server, 20 bench and 20 Tamil checks, temperature 0):
+  - bundled llama-server: the same runner-up as the token-id measurement in all 40 (20 with one); 355 ms per check at the median, both requests included;
+  - LM Studio: the same as the prefill measurement in all 40 (15 with one). The first check took 5.8 s while the model loaded, so it got no second request.
+
+**Against a retrain** (Step 4 as first written): this gets a second AI answer from the shipped models without new training data. A retrain is only worth measuring if the app cannot get token probabilities from the servers people use.
 
 ### Step 5: smaller levers to re-measure on the merged list
 - Cap rule B on the fine-tunes.

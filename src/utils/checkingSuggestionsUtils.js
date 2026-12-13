@@ -17,6 +17,15 @@ import {
   NT_ORIG_LANG,
   OT_ORIG_LANG,
 } from '../common/constants';
+import {
+  AI_RUNNER_UP_MAX_FIRST_QUERY_MS,
+  AI_RUNNER_UP_MAX_TOKENS,
+  AI_RUNNER_UP_MIN_PROB,
+  AI_RUNNER_UP_TOP_LOGPROBS,
+  findRunnerUpBranch,
+  tokenBytes,
+  utf8DecodeWhole,
+} from './aiRunnerUpUtils';
 
 const AI_API_URL = 'http://192.168.142.70:1234';
 /** most previous-translation entries sent in an AI prompt, strongest evidence first */
@@ -135,9 +144,15 @@ const MAX_PROMPT_UNMATCHED_TRANSLATIONS = 5;
 async function streamChatMessage(options) {
   const {
     apiToken, baseUrl, model, systemPrompt, query, temperature, maxTokens, enable_thinking, extraParams,
-    messages,
+    messages, topLogprobs, prefill,
   } = options;
   const url = `${baseUrl}/v1/chat/completions`;
+  const chatMessages = getValidChatMessages(messages) || buildChatMessages(systemPrompt, query);
+
+  if (prefill) { // the start of the answer, for the model to continue
+    chatMessages.push({ role: 'assistant', content: prefill });
+  }
+
   const headers = { 'Content-Type': 'application/json' };
   let response;
 
@@ -154,10 +169,11 @@ async function streamChatMessage(options) {
         max_tokens: maxTokens,
         chat_template_kwargs: { enable_thinking },
         ...getExtraParams(extraParams),
+        ...(topLogprobs > 0 && { logprobs: true, top_logprobs: topLogprobs }),
         // these are always set here and cannot be overridden
         model,
         stream: true,
-        messages: getValidChatMessages(messages) || buildChatMessages(systemPrompt, query),
+        messages: chatMessages,
       }),
     });
   } catch (error) {
@@ -179,6 +195,7 @@ async function streamChatMessage(options) {
   let reasoningText = '';
   let buffer = '';
   let actualModel = '';
+  const tokenLogprobs = [];
 
   // eslint-disable-next-line no-constant-condition
   while (true) {
@@ -216,6 +233,12 @@ async function streamChatMessage(options) {
           replyText += delta.content;
         }
 
+        const chunkLogprobs = chunk?.choices?.[0]?.logprobs?.content;
+
+        if (Array.isArray(chunkLogprobs)) {
+          tokenLogprobs.push(...chunkLogprobs);
+        }
+
         // reasoning is kept apart so it does not get mixed into the answer
         const reasoning = delta?.reasoning_content || delta?.reasoning;
 
@@ -229,7 +252,7 @@ async function streamChatMessage(options) {
   }
   // a model that put everything in its reasoning still gets parsed
   return {
-    replyText: replyText, reasoningText, actualModel,
+    replyText: replyText, reasoningText, actualModel, tokenLogprobs: topLogprobs > 0 ? tokenLogprobs : undefined,
   };
 }
 
@@ -487,10 +510,19 @@ export function buildChatMessages(systemPrompt, query) {
  *   {@link applyThinkingDirectiveToMessages}. A translationCore whose `window.AiAPIs` lacks
  *   `features.messages` cannot send them, so they are sent there as the system prompt + query pair
  *   of {@link chatMessagesToSystemAndQuery}, with a warning.
- * @returns {Promise<{response: string, elapsedStr: string, model: string}>} Object containing:
+ * @param {number} [options.topLogprobs] - also ask for the token probabilities, with this many top tokens at
+ *   each place (`logprobs`, `top_logprobs`). A translationCore without `window.AiAPIs.features.logprobs`
+ *   cannot return them, so they are not asked for there.
+ * @param {string} [options.prefill] - the start of the answer, sent as a final assistant message for the
+ *   model to continue; `response` is then only what follows it. Throws when this translationCore cannot
+ *   send it (no `window.AiAPIs.features.prefill`).
+ * @returns {Promise<{response: string, elapsedStr: string, model: string, tokenLogprobs?: Array<object>, messages: Array<object>}>} Object containing:
  *   - **response**: The complete text of the model's reply
  *   - **elapsedStr**: Elapsed time in seconds as a string with 2 decimal places (e.g., "2.35")
  *   - **model**: The actual model name used by the server (may differ from the requested model identifier)
+ *   - **tokenLogprobs**: with `topLogprobs`, the answer's tokens as the server gives them (`token`, `bytes`,
+ *     `logprob`, `top_logprobs`, and `id` from llama.cpp); missing when the server gave none
+ *   - **messages**: the chat messages sent (before any prefill), to continue the same conversation
  * @throws {Error} If the server is unreachable, returns an error status, or the response is empty
  * @example
  * // Basic usage with defaults
@@ -525,11 +557,18 @@ export async function queryAiAPI(query, options = {}) {
     extraParams,
     messages,
     localServer = false,
+    topLogprobs,
+    prefill,
   } = options;
   const startTime = Date.now();
   const AiAPIs = getAiAPIs();
 
   checkLocalServerSupported(AiAPIs, localServer);
+
+  if (prefill && AiAPIs && !AiAPIs.features?.prefill) {
+    throw new Error('queryAiAPI - this translationCore cannot send the start of an answer');
+  }
+
   const validMessages = getValidChatMessages(messages);
   let finalMessages = validMessages && applyThinkingDirectiveToMessages(validMessages, enable_thinking);
   let finalQuery;
@@ -549,6 +588,7 @@ export async function queryAiAPI(query, options = {}) {
   let replyText_ = null;
   let reasoningText_ = null;
   let actualModel_ = null;
+  let tokenLogprobs_;
 
   const lmQueryOptions = {
     apiToken,
@@ -571,6 +611,14 @@ export async function queryAiAPI(query, options = {}) {
     lmQueryOptions.localServer = true;
   }
 
+  if (topLogprobs > 0 && (!AiAPIs || AiAPIs.features?.logprobs)) {
+    lmQueryOptions.topLogprobs = topLogprobs;
+  }
+
+  if (prefill) {
+    lmQueryOptions.prefill = prefill;
+  }
+
   // console.log('queryAiAPI - starting fetch isAiAPIQueryAvailable', isAiAPIQueryAvailable);
   let error = false;
 
@@ -584,6 +632,7 @@ export async function queryAiAPI(query, options = {}) {
       replyText_ = answer.replyText || answer.reasoningText;
       reasoningText_ = answer.reasoningText;
       actualModel_ = answer.actualModel;
+      tokenLogprobs_ = answer.tokenLogprobs;
       error = answer.error;
     } catch (e) {
       console.error(`queryAiAPI - window.AiAPIs.query error`, e);
@@ -595,10 +644,12 @@ export async function queryAiAPI(query, options = {}) {
         replyText,
         reasoningText,
         actualModel,
+        tokenLogprobs,
       } = await streamChatMessage(lmQueryOptions);
       replyText_ = replyText || reasoningText;
       reasoningText_ = reasoningText;
       actualModel_ = actualModel;
+      tokenLogprobs_ = tokenLogprobs;
     } catch (e) {
       console.error(`queryAiAPI - streamChatMessage error`, e);
       error = true;
@@ -618,12 +669,99 @@ export async function queryAiAPI(query, options = {}) {
     throw new Error(message);
   }
 
+  // llama-server gives the whole assistant message, LM Studio only what follows the prefill
+  const response = prefill && replyText_.startsWith(prefill) ? replyText_.slice(prefill.length) : replyText_;
+
   return {
-    response: replyText_,
+    response,
     reasoningText: reasoningText_,
     elapsedStr,
     model: actualModel_ || model,
+    tokenLogprobs: tokenLogprobs_?.length ? tokenLogprobs_ : undefined,
+    messages: finalMessages || validMessages && applyThinkingDirectiveToMessages(validMessages, enable_thinking) ||
+      buildChatMessages(finalSystemPrompt, finalQuery),
   };
+}
+
+/**
+ * POSTs JSON to a server and reads the JSON answer (direct HTTP, when there is no `window.AiAPIs`).
+ * @param {string} url
+ * @param {object} body
+ * @param {string} [apiToken] - bearer token
+ * @returns {Promise<object>}
+ */
+async function postJsonDirect(url, body, apiToken) {
+  const headers = { 'Content-Type': 'application/json' };
+
+  if (apiToken) {
+    headers.Authorization = `Bearer ${apiToken}`;
+  }
+
+  const response = await fetch(url, {
+    method: 'POST', headers, body: JSON.stringify(body),
+  });
+
+  if (!response.ok) {
+    throw new Error(`AI request failed (${response.status}): ${await response.text()}`);
+  }
+  return response.json();
+}
+
+/**
+ * Whether {@link completeAiTokens} can be used: with no `window.AiAPIs` (direct HTTP), or a translationCore
+ * whose `window.AiAPIs` has `features.tokenCompletion`.
+ * @returns {boolean}
+ */
+export function canCompleteAiTokens() {
+  const AiAPIs = getAiAPIs();
+  return !AiAPIs || !!(AiAPIs.features?.tokenCompletion && typeof AiAPIs.completeTokens === 'function');
+}
+
+/**
+ * Continues a chat after the given tokens, on a llama.cpp server (llama-server): the chat template is
+ * applied by the server (`/apply-template`), and `/completion` takes the prompt followed by token ids, so a
+ * token that is part of a character can be forced (LM Studio has neither endpoint).
+ *
+ * @param {object} options
+ * @param {Array<{role: string, content: string}>} options.messages - the chat as first sent
+ * @param {number[]} options.tokenIds - the answer's tokens to continue after
+ * @param {string} [options.baseUrl=AI_API_URL]
+ * @param {string} [options.apiToken]
+ * @param {string} [options.model]
+ * @param {boolean} [options.localServer] - translationCore's bundled llama-server
+ * @param {boolean} [options.enable_thinking=false]
+ * @param {number} [options.maxTokens=AI_RUNNER_UP_MAX_TOKENS]
+ * @param {number} [options.temperature=0]
+ * @returns {Promise<number[]>} - the UTF-8 bytes of the tokens generated after `tokenIds`
+ */
+export async function completeAiTokens(options) {
+  const {
+    messages, tokenIds, baseUrl = AI_API_URL, apiToken, model, localServer = false, enable_thinking = false,
+    maxTokens = AI_RUNNER_UP_MAX_TOKENS, temperature = 0,
+  } = options;
+  const AiAPIs = getAiAPIs();
+
+  checkLocalServerSupported(AiAPIs, localServer);
+
+  if (AiAPIs) {
+    if (!canCompleteAiTokens()) {
+      throw new Error('completeAiTokens - this translationCore cannot continue an answer from tokens');
+    }
+
+    const { bytes } = await AiAPIs.completeTokens({
+      baseUrl, apiToken, model, localServer: localServer || undefined, messages, tokenIds, enable_thinking, maxTokens, temperature,
+    });
+    return bytes || [];
+  }
+
+  const modelField = model ? { model } : {};
+  const { prompt } = await postJsonDirect(`${baseUrl}/apply-template`, {
+    ...modelField, messages, chat_template_kwargs: { enable_thinking },
+  }, apiToken);
+  const completion = await postJsonDirect(`${baseUrl}/completion`, {
+    ...modelField, prompt: [prompt, ...tokenIds], n_predict: maxTokens, temperature, n_probs: 1, cache_prompt: true,
+  }, apiToken);
+  return (completion.completion_probabilities || []).flatMap(tokenBytes);
 }
 
 /**
@@ -3351,6 +3489,9 @@ export function setSinglePromptOverrideForEval(builder) {
  * @param {number} [request.lmOptions.maxTokens] - max response tokens; defaults to
  *   `LLM_DEFAULT_MAX_TOKENS` when thinking is off
  * @param {string} [request.lmOptions.apiToken] - bearer token for servers that require one
+ * @param {boolean} [request.lmOptions.runnerUp=true] - with thinking off, also ask for the token
+ *   probabilities and, when the first answer took less than `AI_RUNNER_UP_MAX_FIRST_QUERY_MS`, the AI's
+ *   runner-up answer ({@link getAiRunnerUpAnswer}); not for batches
  * @returns {Promise<{error: boolean, bestSelections: Array<{selections: Array<{text: string, occurrence: number}>, confidence: number}>, elapsedStr: string, model: string, rawAnswer?: string}|Array<object>>} -
  *   an array of these results, in request order, when `request` is an array.
  *   `bestSelections` holds up to 3 options sorted by confidence, each containing:
@@ -3364,7 +3505,8 @@ export function setSinglePromptOverrideForEval(builder) {
  *   (e.g. '2.35'). `model` is the model name the server reported, or '' on failure or when
  *   nothing could be parsed. For a single request answered by the server, `rawAnswer` is the
  *   answer text as received, before parsing; the app does not use it, the evaluation results keep
- *   it (plans/improve-single-prompt.md).
+ *   it (plans/improve-single-prompt.md). `aiRunnerUp` (`{option, prob}`), when found, is the AI's
+ *   runner-up answer, which `LlmRequestQueue` puts second with `addAiRunnerUpOption`.
  * @throws Does not throw for AI or parsing failures: they are logged and an empty
  *   `bestSelections` is returned. Throws if `wordList` is missing.
  * @example
@@ -3438,13 +3580,20 @@ export async function getBestTWordSelectionWithConfidenceFromLlm(request) {
   let answer = '';
   let elapsedStr = '0';
   let model = '';
+  let tokenLogprobs;
+  let sentMessages;
+  // the runner-up answer needs the token probabilities; it is not asked for with thinking on
+  const wantRunnerUp = lmOptions.runnerUp !== false && !options.enable_thinking;
+  const startTime = Date.now();
 
   try {
     ({
       response: answer,
       elapsedStr,
       model,
-    } = await queryAiAPI(input, options));
+      tokenLogprobs,
+      messages: sentMessages,
+    } = await queryAiWithLogprobs(input, options, wantRunnerUp));
   } catch (e) {
     console.warn('AI query error', e);
     return {
@@ -3453,6 +3602,20 @@ export async function getBestTWordSelectionWithConfidenceFromLlm(request) {
       elapsedStr,
       model: '',
     };
+  }
+
+  const firstQueryMs = Date.now() - startTime;
+  let aiRunnerUp = null;
+
+  // a second request only when the first was quick, so slow computers are not slowed down more
+  if (wantRunnerUp && tokenLogprobs && firstQueryMs < AI_RUNNER_UP_MAX_FIRST_QUERY_MS) {
+    try {
+      aiRunnerUp = await getAiRunnerUpAnswer({
+        tokenLogprobs, messages: sentMessages, input, options, wordList,
+      });
+    } catch (e) {
+      console.warn('AI runner-up query error', e);
+    }
   }
 
   const bestSelections = parseLlmSelectionOptions(answer, wordList);
@@ -3464,6 +3627,7 @@ export async function getBestTWordSelectionWithConfidenceFromLlm(request) {
       elapsedStr,
       model,
       rawAnswer: answer,
+      ...(aiRunnerUp && { aiRunnerUp }),
     };
   }
 
@@ -3479,7 +3643,104 @@ export async function getBestTWordSelectionWithConfidenceFromLlm(request) {
     elapsedStr,
     model: '',
     rawAnswer: answer,
+    ...(aiRunnerUp && { aiRunnerUp }),
   };
+}
+
+/** servers (by URL, or the bundled one) that refused a request asking for token probabilities */
+const serversWithoutLogprobs = new Set();
+
+/**
+ * @param {object} options - `queryAiAPI` options
+ * @returns {string} key of the server they go to
+ */
+function serverKey(options) {
+  return options.localServer ? 'localServer' : (options.baseUrl || AI_API_URL);
+}
+
+/**
+ * Sends the first query, asking for the token probabilities when the runner-up answer is wanted. A server
+ * that refuses that request is asked again without them, and not asked for them again.
+ * @param {string} input
+ * @param {object} options - `queryAiAPI` options
+ * @param {boolean} wantRunnerUp
+ * @returns {Promise<object>} - what `queryAiAPI` gives
+ */
+async function queryAiWithLogprobs(input, options, wantRunnerUp) {
+  const key = serverKey(options);
+
+  if (!wantRunnerUp || serversWithoutLogprobs.has(key)) {
+    return queryAiAPI(input, options);
+  }
+
+  try {
+    return await queryAiAPI(input, { ...options, topLogprobs: AI_RUNNER_UP_TOP_LOGPROBS });
+  } catch (e) {
+    const answer = await queryAiAPI(input, options);
+    console.warn(`AI server ${key} refused token probabilities, so no runner-up answers will be asked for`, e);
+    serversWithoutLogprobs.add(key);
+    return answer;
+  }
+}
+
+/**
+ * The AI's runner-up answer (plans/combined-suggestion-quality.md, Step 4): where the next most likely
+ * token in the answer field is most likely, that token is forced and the model finishes the answer. On a
+ * llama.cpp server (its tokens have ids) the tokens are sent as ids, so a token that is part of a character
+ * works too; otherwise the start of the answer is sent as text, which needs whole characters.
+ *
+ * @param {object} params
+ * @param {Array<object>} params.tokenLogprobs - the first answer's tokens
+ * @param {Array<object>} params.messages - the chat messages the first query sent (for the token ids)
+ * @param {string} params.input - the first query's text
+ * @param {object} params.options - the first query's `queryAiAPI` options
+ * @param {Array<string>} params.wordList - verse words
+ * @returns {Promise<{option: object, prob: number}|null>} - the parsed answer and its token's probability
+ */
+export async function getAiRunnerUpAnswer({
+  tokenLogprobs, messages, input, options, wordList,
+}) {
+  const branch = findRunnerUpBranch(tokenLogprobs);
+
+  if (!branch || branch.prob < AI_RUNNER_UP_MIN_PROB) {
+    return null;
+  }
+
+  const ids = [...tokenLogprobs.slice(0, branch.position), branch.token].map(token => token.id);
+  let text = null;
+
+  if (ids.every(Number.isInteger) && canCompleteAiTokens()) {
+    try {
+      const bytes = await completeAiTokens({
+        ...options, messages, tokenIds: ids, maxTokens: AI_RUNNER_UP_MAX_TOKENS,
+      });
+      text = utf8DecodeWhole([...branch.startBytes, ...bytes]);
+    } catch (e) {
+      console.warn('AI runner-up: continuing from tokens failed, trying the start of the answer as text', e);
+    }
+  }
+
+  if (text === null) {
+    const start = utf8DecodeWhole(branch.startBytes);
+
+    if (start === null) {
+      return null; // the start ends inside a character, so it cannot be sent as text
+    }
+
+    // the same prompt as the first query (`queryAiAPI` adds the thinking directive again)
+    const { response } = await queryAiAPI(input, {
+      ...options, prefill: start, maxTokens: AI_RUNNER_UP_MAX_TOKENS,
+    });
+    text = start + response;
+  }
+
+  const [option] = parseLlmSelectionOptions(text, wordList);
+  return option ? {
+    option: {
+      ...option, isAiSuggestion: true, isAiRunnerUp: true,
+    },
+    prob: branch.prob,
+  } : null;
 }
 
 /**
@@ -5339,13 +5600,19 @@ export async function getBestSelections(options = {}) {
     const placement = { occurrence: job?.contextId?.occurrence, ...job?.placement };
     const result = jobResults[i];
 
-    if (result?.bestSelections?.length) {
-      const wordList = getWordList(job.verseText);
+    const wordList = getWordList(job?.verseText || '');
 
-      result.bestSelections = result.bestSelections.map(option => {
-        const selections = placeSelectionsInVerse(option.selections, wordList, placement, job.targetLanguageDetails?.id);
-        return { ...option, selections: toVerseTextSelections(selections, wordList, job.verseText) };
-      });
+    const place = option => {
+      const selections = placeSelectionsInVerse(option.selections, wordList, placement, job.targetLanguageDetails?.id);
+      return { ...option, selections: toVerseTextSelections(selections, wordList, job.verseText) };
+    };
+
+    if (result?.bestSelections?.length) {
+      result.bestSelections = result.bestSelections.map(place);
+    }
+
+    if (result?.aiRunnerUp?.option) {
+      result.aiRunnerUp = { ...result.aiRunnerUp, option: place(result.aiRunnerUp.option) };
     }
   });
 
