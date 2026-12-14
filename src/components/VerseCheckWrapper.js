@@ -79,6 +79,7 @@ function VerseCheckWrapper({
   readSettingsForChecking, // if defined will get latest settings
   getModelsForChecking, // if defined will fetch available models
   getLocalServerStatus, // if defined will report whether the local AI server is usable
+  openDownloadModelsDialog, // if defined will open translationCore's download AI models dialog
   getAiResponse, // if defined will send a generic prompt to the AI and return the response text
   defaultAlgorithmCertainConfidence, // default algorithm certain confidence shown in the configure AI dialog
 }) {
@@ -409,6 +410,7 @@ function VerseCheckWrapper({
         readSettingsForChecking={readSettingsForChecking}
         getModelsForChecking={getModelsForChecking}
         getLocalServerStatus={getLocalServerStatus}
+        openDownloadModelsDialog={openDownloadModelsDialog}
         getAiResponse={getAiResponse}
         gatewayLanguageCode={gatewayLanguageCode}
         defaultAlgorithmCertainConfidence={defaultAlgorithmCertainConfidence}
@@ -454,6 +456,7 @@ VerseCheckWrapper.propTypes = {
   readSettingsForChecking: PropTypes.func,
   getModelsForChecking: PropTypes.func,
   getLocalServerStatus: PropTypes.func,
+  openDownloadModelsDialog: PropTypes.func,
   getAiResponse: PropTypes.func,
   defaultAlgorithmCertainConfidence: PropTypes.number,
 };
@@ -479,6 +482,8 @@ const mapStateToProps = (state, ownProps) => {
     isVerseInvalidated,
     unfilteredVerseText,
     showAlert: ownProps.tc.showAlert,
+    // older translationCore versions don't have showModelUpdates
+    openDownloadModelsDialog: ownProps.tc.showModelUpdates,
     manifest: getProjectManifest(ownProps),
     commentsReducer: getCommentsReducer(state),
     setToolSettings: ownProps.tc.setToolSettings,
