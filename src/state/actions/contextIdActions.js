@@ -175,11 +175,11 @@ function changeContextIdInReducers(contextId, dispatch, state) {
   }
 
   // if check data not found in group data reducer, set to defaults
-  const selections = oldGroupObject['selections'] || [];
-  const nothingToSelect = oldGroupObject['nothingToSelect'] || false;
-  const reminders = oldGroupObject['reminders'] || false;
-  const invalidated = oldGroupObject['invalidated'] || false;
-  const comments = oldGroupObject['comments'] || '';
+  const selections = oldGroupObject && oldGroupObject['selections'] || [];
+  const nothingToSelect = oldGroupObject && oldGroupObject['nothingToSelect'] || false;
+  const reminders = oldGroupObject && oldGroupObject['reminders'] || false;
+  const invalidated = oldGroupObject && oldGroupObject['invalidated'] || false;
+  const comments = oldGroupObject && oldGroupObject['comments'] || '';
   const actionsBatch = [
     {
       type: CHANGE_CONTEXT_ID,
