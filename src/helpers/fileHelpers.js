@@ -185,6 +185,17 @@ export function getMostRecentVersionInFolder(bibleFolderPath, ownerStr = apiHelp
 }
 
 /**
+ * Search folder for the most recent version from any owner, if the folder exists. Lexicon folders are named for the org
+ *   that they came from, e.g. v0.5_unfoldingWord.
+ * @param {string} folderPath
+ * @returns {string|null} latest version found, or null if there are none
+ */
+export function getMostRecentVersionOfAnyOwner(folderPath) {
+  const versions = getNestedResourcesHelpers().listVersions(folderPath); // sorted by version, [] if there is no folder
+  return versions[versions.length - 1] || null;
+}
+
+/**
  * Search folder for most recent version, if the folder exists.
  * @param {string} bibleFolderPath
  * @param {string} ownerStr - optional owner, if not given defaults to Door43-Catalog

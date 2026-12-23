@@ -223,6 +223,11 @@ describe('original-language words and glosses for the AI prompt', () => {
     expect(getOlLexiconGloss(resourcesFolder, 'G28530', cache)).toBe('I join closely, cling to');
   });
 
+  test('getOlLexiconGloss uses the newest version from any org', () => {
+    fs.outputJsonSync(`${resourcesFolder}/en/lexicons/ugl/v0.5_unfoldingWord/content/4102.json`, { brief: 'trust, faith', long: 'x' });
+    expect(getOlLexiconGloss(resourcesFolder, 'G41020', {})).toBe('trust, faith');
+  });
+
   test('getCheckOlWordsWithGlosses', () => {
     expect(getCheckOlWordsWithGlosses(contextId, tit, resourcesFolder, {})).toEqual([{
       word: 'πίστιν', lemma: 'πίστις', strong: 'G41020', gloss: 'faith, belief, trust',

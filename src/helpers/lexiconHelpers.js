@@ -1,7 +1,7 @@
 import fs from 'fs-extra';
 import path from 'path-extra';
 import { USER_RESOURCES_PATH } from '../common/constants';
-import ResourceAPI from './ResourceAPI';
+import { getMostRecentVersionOfAnyOwner } from './fileHelpers';
 
 const FALLBACK_LANGUAGE = 'en';
 
@@ -13,11 +13,8 @@ const FALLBACK_LANGUAGE = 'en';
  */
 function getLatestLexiconPath(languageId, lexiconId) {
   const lexiconPath = path.join(USER_RESOURCES_PATH, languageId, 'lexicons', lexiconId);
-
-  if (!fs.existsSync(lexiconPath)) {
-    return undefined;
-  }
-  return ResourceAPI.getLatestVersion(lexiconPath) || undefined;
+  const version = getMostRecentVersionOfAnyOwner(lexiconPath);
+  return version ? path.join(lexiconPath, version) : undefined;
 }
 
 /**
