@@ -157,7 +157,10 @@ describeIfBuild('build alignment history evaluation sets', () => {
   let pool;
 
   beforeAll(() => {
-    pool = loadTrainingPool();
+    // jest 24 runs `beforeAll` for a skipped suite too, and the training data may not be there
+    if (env.LLM_AH_BUILD) {
+      pool = loadTrainingPool();
+    }
   });
 
   test.each(SETS)('%s', set => {
