@@ -5,6 +5,8 @@
  * long the calls took.
  *
  * Uses the algorithm path (no `llmQueryUrl`), so it makes no network call and runs in `npm test`.
+ * The training data is not kept in this repo, so the suite is skipped when the default file is
+ * not there. When `LLM_TRAINING_DATA_FILE` is set, a missing file is an error.
  *
  * Environment variables:
  *   LLM_TRAINING_DATA_FILE  training data file to run, relative to the repo folder
@@ -27,10 +29,12 @@ const DATA_FOLDER = path.join(__dirname, '..',
   process.env.LLM_TRAINING_DATA_FILE || 'llmTrainingData');
 const DATA_FILE = path.join(DATA_FOLDER, TEST_FILE);
 
-// const describeIfData = fs.existsSync(DATA_FILE) ? describe : describe.skip;
+const RUN = Boolean(process.env.LLM_TRAINING_DATA_FILE) || fs.existsSync(DATA_FILE);
+const describeIfData = RUN ? describe : describe.skip;
 
-describe(`runTestCases on ${path.basename(DATA_FILE)}`, () => {
-  const testCases = JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'));
+describeIfData(`runTestCases on ${path.basename(DATA_FILE)}`, () => {
+  // jest 24 runs this body and `beforeAll` for a skipped suite too, so the file is only read when it runs
+  const testCases = RUN ? JSON.parse(fs.readFileSync(DATA_FILE, 'utf8')) : [];
   let results;
 
   beforeAll(async () => {
