@@ -36,6 +36,14 @@ describe('getLexiconData()', () => {
     expect(getLexiconData('ugl', '1', 'en')).toEqual({ ugl: { 1: EN_1 } });
   });
 
+  it('reads the newest version, whichever org it is from', () => {
+    const newEntry = { brief: 'new', long: 'new' };
+    writeEntry('en', 'ugl', 'v0.5_unfoldingWord', '1', newEntry);
+    expect(getLexiconData('ugl', '1')).toEqual({ ugl: { 1: newEntry } });
+    writeEntry('en', 'ugl', 'v0.10_test_org', '1', EN_1);
+    expect(getLexiconData('ugl', '1')).toEqual({ ugl: { 1: EN_1 } });
+  });
+
   it('uses the gateway language lexicon when it has the entry', () => {
     writeEntry('es-419', 'ugl', 'v0.1_Door43-Catalog', '1', ES_1);
     expect(getLexiconData('ugl', '1', 'es-419')).toEqual({ ugl: { 1: ES_1 } });

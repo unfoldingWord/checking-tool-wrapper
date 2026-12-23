@@ -24,7 +24,7 @@ import {
   NT_ORIG_LANG, NT_ORIG_LANG_BIBLE, OT_ORIG_LANG, OT_ORIG_LANG_BIBLE,
 } from '../common/constants';
 import {
-  getMostRecentVersionInFolderMajor, readHelpsFolder, readJsonFile,
+  getMostRecentVersionInFolderMajor, getMostRecentVersionOfAnyOwner, readHelpsFolder, readJsonFile,
 } from '../helpers/fileHelpers';
 import { getQuoteWords } from './alignmentHistoryUtils';
 import {
@@ -303,7 +303,7 @@ export function getOlLexiconGloss(resourcesFolder, strong, glossCache) {
 
   if (!(folderKey in glossCache)) {
     const lexiconFolder = path.join(resourcesFolder, 'en', 'lexicons', lexiconId);
-    const version = getMostRecentVersionInFolderMajor(lexiconFolder);
+    const version = getMostRecentVersionOfAnyOwner(lexiconFolder);
     glossCache[folderKey] = version ? path.join(lexiconFolder, version, 'content') : null;
   }
 
